@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T20:58:43.632696+00:00",
+  "updated": "2026-11-28T23:53:24.229368+00:00",
   "forecasts": [
     {
       "book": "draftkings",
@@ -1344,12 +1344,84 @@
         "pending",
         "pending"
       ]
+    },
+    {
+      "book": "draftkings",
+      "legs": [
+        {
+          "sport": "NHL",
+          "event_id": "13c3edd2c9dc19cce0a916e9db43cc44",
+          "start": "2026-11-29T00:10:00Z",
+          "team": "St. Louis Blues",
+          "market": "spreads",
+          "line": 1.5,
+          "odds": -192,
+          "probability": 0.822727,
+          "decimal": 1.5208333333333335
+        },
+        {
+          "sport": "NHL",
+          "event_id": "5b55930ad4bc2fc98ab0d37fa53d7a59",
+          "start": "2026-11-29T00:10:00Z",
+          "team": "Detroit Red Wings",
+          "market": "spreads",
+          "line": 1.5,
+          "odds": -270,
+          "probability": 0.745845,
+          "decimal": 1.3703703703703702
+        }
+      ],
+      "probability": 0.613626819315,
+      "estimated_decimal_odds": 2.084104938271605,
+      "estimated_ev": 0.2788626843902893,
+      "captured": "2026-11-28T23:53:24.229368+00:00",
+      "result": "pending",
+      "leg_results": [
+        "pending",
+        "pending"
+      ]
+    },
+    {
+      "book": "draftkings",
+      "legs": [
+        {
+          "sport": "NHL",
+          "event_id": "5b55930ad4bc2fc98ab0d37fa53d7a59",
+          "start": "2026-11-29T00:10:00Z",
+          "team": "Detroit Red Wings",
+          "market": "spreads",
+          "line": 1.5,
+          "odds": -270,
+          "probability": 0.745845,
+          "decimal": 1.3703703703703702
+        },
+        {
+          "sport": "NHL",
+          "event_id": "b23cbb8c5378e792e7ac624fec34b7f5",
+          "start": "2026-11-29T02:10:00Z",
+          "team": "Colorado Avalanche",
+          "market": "h2h",
+          "line": null,
+          "odds": -238,
+          "probability": 0.786935,
+          "decimal": 1.4201680672268908
+        }
+      ],
+      "probability": 0.5869315350750001,
+      "estimated_decimal_odds": 1.9461562402738872,
+      "estimated_ev": 0.14226046959974337,
+      "captured": "2026-11-28T23:53:24.229368+00:00",
+      "result": "pending",
+      "leg_results": [
+        "pending",
+        "pending"
+      ]
     }
   ],
   "summary": {
     "2": {
-      "archived": 37,
-      "pending": 25,
+      "archived": 39,
+      "pending": 27,
       "settled": 12,
       "wins": 4,
       "losses": 8,

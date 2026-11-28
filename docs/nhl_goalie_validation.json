@@ -780,6 +780,37 @@
           "probability": 0.5318758719737469,
           "margin": 0.21124084945860006
         }
+      },
+      "confirmed_snapshot": {
+        "home": "Pittsburgh Penguins",
+        "away": "Toronto Maple Leafs",
+        "start": "2026-11-29T00:10:00+00:00",
+        "observed_at": "2026-11-28T23:53:24.229373+00:00",
+        "home_goalie": "Arturs Silovs",
+        "away_goalie": "Sergei Bobrovsky",
+        "both_confirmed": true,
+        "forecasts": {
+          "0.0": {
+            "probability": 0.5206683856553179,
+            "margin": 0.13538806219375332
+          },
+          "0.25": {
+            "probability": 0.5227716417224544,
+            "margin": 0.14963806219375395
+          },
+          "0.5": {
+            "probability": 0.5248616764660564,
+            "margin": 0.1638880621937535
+          },
+          "0.75": {
+            "probability": 0.526938619495664,
+            "margin": 0.17813806219375392
+          },
+          "1.0": {
+            "probability": 0.5290025985168035,
+            "margin": 0.19238806219375326
+          }
+        }
       }
     },
     "St. Louis Blues|Washington Capitals|2026-11-29T00:10:00+00:00": {
@@ -936,11 +967,42 @@
           "margin": 2.2058912723798523
         }
       }
+    },
+    "Seattle Kraken|Edmonton Oilers|2026-11-29T03:10:00+00:00": {
+      "home": "Seattle Kraken",
+      "away": "Edmonton Oilers",
+      "start": "2026-11-29T03:10:00+00:00",
+      "observed_at": "2026-11-28T23:53:24.229373+00:00",
+      "home_goalie": "Joey Daccord",
+      "away_goalie": "Devon Levi",
+      "both_confirmed": false,
+      "forecasts": {
+        "0.0": {
+          "probability": 0.4693750878850203,
+          "margin": -0.19764626728102916
+        },
+        "0.25": {
+          "probability": 0.4689206553972269,
+          "margin": -0.2007712672810292
+        },
+        "0.5": {
+          "probability": 0.46846707775834173,
+          "margin": -0.20389626728102875
+        },
+        "0.75": {
+          "probability": 0.4680143519484616,
+          "margin": -0.20702126728102893
+        },
+        "1.0": {
+          "probability": 0.46756247496403663,
+          "margin": -0.21014626728102934
+        }
+      }
     }
   },
-  "updated": "2026-11-28T20:58:43.632700+00:00",
+  "updated": "2026-11-28T23:53:24.229373+00:00",
   "summary": {
-    "recorded": 28,
+    "recorded": 29,
     "settled": 17,
     "all": {
       "0.0": {
