@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T15:58:08.105386+00:00",
+  "updated": "2026-11-28T20:58:43.632696+00:00",
   "status": "Experimental paper analysis; uncalibrated",
   "limitations": [
     "Assumes independent outcomes; distinct games do not guarantee independence.",
@@ -14,14 +14,14 @@
         "legs": [
           {
             "sport": "NHL",
-            "event_id": "5b55930ad4bc2fc98ab0d37fa53d7a59",
+            "event_id": "13c3edd2c9dc19cce0a916e9db43cc44",
             "start": "2026-11-29T00:10:00Z",
-            "team": "Nashville Predators",
+            "team": "St. Louis Blues",
             "market": "spreads",
             "line": 1.5,
-            "odds": -285,
-            "probability": 0.741991,
-            "decimal": 1.3508771929824561
+            "odds": -230,
+            "probability": 0.82229,
+            "decimal": 1.434782608695652
           },
           {
             "sport": "NHL",
@@ -30,134 +30,134 @@
             "team": "Colorado Avalanche",
             "market": "h2h",
             "line": null,
-            "odds": -258,
-            "probability": 0.790211,
-            "decimal": 1.3875968992248062
-          }
-        ],
-        "probability": 0.586329450101,
-        "estimated_decimal_odds": 1.8744730042159663,
-        "estimated_ev": 0.09905872579111707
-      },
-      {
-        "book": "draftkings",
-        "legs": [
-          {
-            "sport": "NHL",
-            "event_id": "b23cbb8c5378e792e7ac624fec34b7f5",
-            "start": "2026-11-29T02:10:00Z",
-            "team": "Colorado Avalanche",
-            "market": "h2h",
-            "line": null,
-            "odds": -258,
-            "probability": 0.790211,
-            "decimal": 1.3875968992248062
-          },
-          {
-            "sport": "NHL",
-            "event_id": "181ab785c9c2ca31d695c5e51238f74e",
-            "start": "2026-11-29T22:10:00Z",
-            "team": "Boston Bruins",
-            "market": "h2h",
-            "line": null,
-            "odds": -265,
-            "probability": 0.735591,
-            "decimal": 1.3773584905660377
-          }
-        ],
-        "probability": 0.581272099701,
-        "estimated_decimal_odds": 1.9112183706303933,
-        "estimated_ev": 0.11093791528345287
-      },
-      {
-        "book": "draftkings",
-        "legs": [
-          {
-            "sport": "NHL",
-            "event_id": "2eb8dba3fd1115cc292ba861af377253",
-            "start": "2026-11-29T00:10:00Z",
-            "team": "Toronto Maple Leafs",
-            "market": "spreads",
-            "line": 1.5,
             "odds": -238,
-            "probability": 0.70908,
+            "probability": 0.78987,
             "decimal": 1.4201680672268908
-          },
-          {
-            "sport": "NHL",
-            "event_id": "b23cbb8c5378e792e7ac624fec34b7f5",
-            "start": "2026-11-29T02:10:00Z",
-            "team": "Colorado Avalanche",
-            "market": "h2h",
-            "line": null,
-            "odds": -258,
-            "probability": 0.790211,
-            "decimal": 1.3875968992248062
           }
         ],
-        "probability": 0.56032281588,
-        "estimated_decimal_odds": 1.9706208064621198,
-        "estimated_ev": 0.10418379930857147
+        "probability": 0.6495022022999999,
+        "estimated_decimal_odds": 2.037632444282061,
+        "estimated_ev": 0.3234467600391302
       },
       {
         "book": "fanduel",
         "legs": [
           {
             "sport": "NHL",
+            "event_id": "13c3edd2c9dc19cce0a916e9db43cc44",
+            "start": "2026-11-29T00:10:00Z",
+            "team": "St. Louis Blues",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -260,
+            "probability": 0.82229,
+            "decimal": 1.3846153846153846
+          },
+          {
+            "sport": "NHL",
             "event_id": "b23cbb8c5378e792e7ac624fec34b7f5",
             "start": "2026-11-29T02:10:00Z",
             "team": "Colorado Avalanche",
             "market": "h2h",
             "line": null,
-            "odds": -250,
-            "probability": 0.790211,
-            "decimal": 1.4
+            "odds": -245,
+            "probability": 0.78987,
+            "decimal": 1.4081632653061225
+          }
+        ],
+        "probability": 0.6495022022999999,
+        "estimated_decimal_odds": 1.9497645211930925,
+        "estimated_ev": 0.26637635048131836
+      },
+      {
+        "book": "fanduel",
+        "legs": [
+          {
+            "sport": "NHL",
+            "event_id": "13c3edd2c9dc19cce0a916e9db43cc44",
+            "start": "2026-11-29T00:10:00Z",
+            "team": "St. Louis Blues",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -260,
+            "probability": 0.82229,
+            "decimal": 1.3846153846153846
           },
           {
             "sport": "NHL",
-            "event_id": "94344b740781b59e4e387c487269635a",
-            "start": "2026-11-29T03:10:00Z",
-            "team": "Seattle Kraken",
+            "event_id": "5b55930ad4bc2fc98ab0d37fa53d7a59",
+            "start": "2026-11-29T00:10:00Z",
+            "team": "Detroit Red Wings",
             "market": "spreads",
             "line": 1.5,
-            "odds": -176,
-            "probability": 0.703138,
-            "decimal": 1.5681818181818183
+            "odds": -290,
+            "probability": 0.74618,
+            "decimal": 1.3448275862068966
           }
         ],
-        "probability": 0.555627382118,
-        "estimated_decimal_odds": 2.1954545454545453,
-        "estimated_ev": 0.21985466164997258
+        "probability": 0.6135763522,
+        "estimated_decimal_odds": 1.8620689655172413,
+        "estimated_ev": 0.1425214834068964
       },
       {
         "book": "draftkings",
         "legs": [
           {
             "sport": "NHL",
+            "event_id": "13c3edd2c9dc19cce0a916e9db43cc44",
+            "start": "2026-11-29T00:10:00Z",
+            "team": "St. Louis Blues",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -230,
+            "probability": 0.82229,
+            "decimal": 1.434782608695652
+          },
+          {
+            "sport": "NHL",
+            "event_id": "5b55930ad4bc2fc98ab0d37fa53d7a59",
+            "start": "2026-11-29T00:10:00Z",
+            "team": "Nashville Predators",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -285,
+            "probability": 0.741875,
+            "decimal": 1.3508771929824561
+          }
+        ],
+        "probability": 0.61003639375,
+        "estimated_decimal_odds": 1.9382151029748282,
+        "estimated_ev": 0.18238175173054905
+      },
+      {
+        "book": "fanduel",
+        "legs": [
+          {
+            "sport": "NHL",
+            "event_id": "5b55930ad4bc2fc98ab0d37fa53d7a59",
+            "start": "2026-11-29T00:10:00Z",
+            "team": "Detroit Red Wings",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -290,
+            "probability": 0.74618,
+            "decimal": 1.3448275862068966
+          },
+          {
+            "sport": "NHL",
             "event_id": "b23cbb8c5378e792e7ac624fec34b7f5",
             "start": "2026-11-29T02:10:00Z",
             "team": "Colorado Avalanche",
             "market": "h2h",
             "line": null,
-            "odds": -258,
-            "probability": 0.790211,
-            "decimal": 1.3875968992248062
-          },
-          {
-            "sport": "NHL",
-            "event_id": "94344b740781b59e4e387c487269635a",
-            "start": "2026-11-29T03:10:00Z",
-            "team": "Seattle Kraken",
-            "market": "spreads",
-            "line": 1.5,
-            "odds": -175,
-            "probability": 0.703138,
-            "decimal": 1.5714285714285714
+            "odds": -245,
+            "probability": 0.78987,
+            "decimal": 1.4081632653061225
           }
         ],
-        "probability": 0.555627382118,
-        "estimated_decimal_odds": 2.1805094130675524,
-        "estimated_ev": 0.21155073686638093
+        "probability": 0.5893851965999999,
+        "estimated_decimal_odds": 1.8937368050668544,
+        "estimated_ev": 0.11614043916298367
       },
       {
         "book": "draftkings",
@@ -170,88 +170,39 @@
             "market": "spreads",
             "line": 1.5,
             "odds": -285,
-            "probability": 0.741991,
+            "probability": 0.741875,
             "decimal": 1.3508771929824561
           },
           {
             "sport": "NHL",
-            "event_id": "181ab785c9c2ca31d695c5e51238f74e",
-            "start": "2026-11-29T22:10:00Z",
-            "team": "Boston Bruins",
+            "event_id": "b23cbb8c5378e792e7ac624fec34b7f5",
+            "start": "2026-11-29T02:10:00Z",
+            "team": "Colorado Avalanche",
             "market": "h2h",
             "line": null,
-            "odds": -265,
-            "probability": 0.735591,
-            "decimal": 1.3773584905660377
-          }
-        ],
-        "probability": 0.545801901681,
-        "estimated_decimal_odds": 1.8606421714664017,
-        "estimated_ev": 0.015542035534227283
-      },
-      {
-        "book": "draftkings",
-        "legs": [
-          {
-            "sport": "NHL",
-            "event_id": "2eb8dba3fd1115cc292ba861af377253",
-            "start": "2026-11-29T00:10:00Z",
-            "team": "Toronto Maple Leafs",
-            "market": "spreads",
-            "line": 1.5,
             "odds": -238,
-            "probability": 0.70908,
+            "probability": 0.78987,
             "decimal": 1.4201680672268908
-          },
-          {
-            "sport": "NHL",
-            "event_id": "5b55930ad4bc2fc98ab0d37fa53d7a59",
-            "start": "2026-11-29T00:10:00Z",
-            "team": "Nashville Predators",
-            "market": "spreads",
-            "line": 1.5,
-            "odds": -285,
-            "probability": 0.741991,
-            "decimal": 1.3508771929824561
           }
         ],
-        "probability": 0.52613097828,
+        "probability": 0.5859848062499999,
         "estimated_decimal_odds": 1.9184726522187823,
-        "estimated_ev": 0.009367893315294085
+        "estimated_ev": 0.12419582540634666
       },
       {
         "book": "draftkings",
         "legs": [
           {
             "sport": "NHL",
-            "event_id": "5b55930ad4bc2fc98ab0d37fa53d7a59",
+            "event_id": "13c3edd2c9dc19cce0a916e9db43cc44",
             "start": "2026-11-29T00:10:00Z",
-            "team": "Nashville Predators",
+            "team": "St. Louis Blues",
             "market": "spreads",
             "line": 1.5,
-            "odds": -285,
-            "probability": 0.741991,
-            "decimal": 1.3508771929824561
+            "odds": -230,
+            "probability": 0.82229,
+            "decimal": 1.434782608695652
           },
-          {
-            "sport": "NHL",
-            "event_id": "94344b740781b59e4e387c487269635a",
-            "start": "2026-11-29T03:10:00Z",
-            "team": "Seattle Kraken",
-            "market": "spreads",
-            "line": 1.5,
-            "odds": -175,
-            "probability": 0.703138,
-            "decimal": 1.5714285714285714
-          }
-        ],
-        "probability": 0.521722067758,
-        "estimated_decimal_odds": 2.1228070175438596,
-        "estimated_ev": 0.10751526664417543
-      },
-      {
-        "book": "draftkings",
-        "legs": [
           {
             "sport": "NHL",
             "event_id": "2eb8dba3fd1115cc292ba861af377253",
@@ -259,29 +210,59 @@
             "team": "Toronto Maple Leafs",
             "market": "spreads",
             "line": 1.5,
-            "odds": -238,
-            "probability": 0.70908,
-            "decimal": 1.4201680672268908
+            "odds": -225,
+            "probability": 0.709043,
+            "decimal": 1.4444444444444444
+          }
+        ],
+        "probability": 0.5830389684699999,
+        "estimated_decimal_odds": 2.072463768115942,
+        "estimated_ev": 0.20832713755376786
+      },
+      {
+        "book": "fanduel",
+        "legs": [
+          {
+            "sport": "NHL",
+            "event_id": "13c3edd2c9dc19cce0a916e9db43cc44",
+            "start": "2026-11-29T00:10:00Z",
+            "team": "St. Louis Blues",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -260,
+            "probability": 0.82229,
+            "decimal": 1.3846153846153846
           },
           {
             "sport": "NHL",
-            "event_id": "181ab785c9c2ca31d695c5e51238f74e",
-            "start": "2026-11-29T22:10:00Z",
-            "team": "Boston Bruins",
-            "market": "h2h",
-            "line": null,
-            "odds": -265,
-            "probability": 0.735591,
-            "decimal": 1.3773584905660377
+            "event_id": "2eb8dba3fd1115cc292ba861af377253",
+            "start": "2026-11-29T00:10:00Z",
+            "team": "Toronto Maple Leafs",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -210,
+            "probability": 0.709043,
+            "decimal": 1.4761904761904763
           }
         ],
-        "probability": 0.52159286628,
-        "estimated_decimal_odds": 1.9560805454257175,
-        "estimated_ev": 0.020277658363145656
+        "probability": 0.5830389684699999,
+        "estimated_decimal_odds": 2.0439560439560442,
+        "estimated_ev": 0.19170602346615384
       },
       {
         "book": "draftkings",
         "legs": [
+          {
+            "sport": "NHL",
+            "event_id": "13c3edd2c9dc19cce0a916e9db43cc44",
+            "start": "2026-11-29T00:10:00Z",
+            "team": "St. Louis Blues",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -230,
+            "probability": 0.82229,
+            "decimal": 1.434782608695652
+          },
           {
             "sport": "NHL",
             "event_id": "94344b740781b59e4e387c487269635a",
@@ -290,24 +271,43 @@
             "market": "spreads",
             "line": 1.5,
             "odds": -175,
-            "probability": 0.703138,
+            "probability": 0.703265,
             "decimal": 1.5714285714285714
+          }
+        ],
+        "probability": 0.57828777685,
+        "estimated_decimal_odds": 2.2546583850931676,
+        "estimated_ev": 0.30384138507173897
+      },
+      {
+        "book": "fanduel",
+        "legs": [
+          {
+            "sport": "NHL",
+            "event_id": "13c3edd2c9dc19cce0a916e9db43cc44",
+            "start": "2026-11-29T00:10:00Z",
+            "team": "St. Louis Blues",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -260,
+            "probability": 0.82229,
+            "decimal": 1.3846153846153846
           },
           {
             "sport": "NHL",
-            "event_id": "181ab785c9c2ca31d695c5e51238f74e",
-            "start": "2026-11-29T22:10:00Z",
-            "team": "Boston Bruins",
-            "market": "h2h",
-            "line": null,
-            "odds": -265,
-            "probability": 0.735591,
-            "decimal": 1.3773584905660377
+            "event_id": "94344b740781b59e4e387c487269635a",
+            "start": "2026-11-29T03:10:00Z",
+            "team": "Seattle Kraken",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -184,
+            "probability": 0.703265,
+            "decimal": 1.5434782608695652
           }
         ],
-        "probability": 0.5172219845580001,
-        "estimated_decimal_odds": 2.164420485175202,
-        "estimated_ev": 0.11948585876030737
+        "probability": 0.57828777685,
+        "estimated_decimal_odds": 2.1371237458193977,
+        "estimated_ev": 0.23587253982324397
       }
     ],
     "3": []
