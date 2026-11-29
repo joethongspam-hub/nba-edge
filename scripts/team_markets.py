@@ -19,6 +19,7 @@ import team_tracker
 import team_analysis_export
 import team_rankings
 import nba_team_reliability
+import nba_injury_shadow
 import team_backtest
 import os
 from datetime import datetime, timezone
@@ -256,6 +257,15 @@ def main():
     except Exception as exc:
         snapshot["nhl_goalie_changes"] = {"error": type(exc).__name__}
     snapshot["nba_reliability_health"] = nba_team_reliability.annotate(snapshot["sports"]["NBA"])
+    try:
+        if "NBA" in histories:
+            snapshot["nba_injury_shadow_health"] = nba_injury_shadow.run(snapshot["sports"]["NBA"], histories["NBA"], datetime.now(timezone.utc))
+    except Exception as exc:
+        snapshot["nba_injury_shadow_health"] = {"status": "unavailable", "error": type(exc).__name__}
+        for row in snapshot["sports"]["NBA"]:
+            for key in tuple(row):
+                if key.startswith("injury_shadow_"):
+                    row.pop(key)
     snapshot["rankings"] = team_rankings.rankings(snapshot)
     previous_path = Path("docs/team_markets.json")
     if previous_path.exists():
