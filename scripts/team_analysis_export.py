@@ -16,7 +16,7 @@ def build(snapshot, tracker):
         for row in rows:
             if parse_time(row["start"])<=now:
                 continue
-            quote={k:row.get(k) for k in ("book","market","team","line","odds","market_probability","model_probability","push_probability","projected_margin","model_status","history_games","shadow_probability",ADVANCED[sport],"reliability")}
+            quote={k:row.get(k) for k in ("book","market","team","line","odds","market_probability","model_probability","push_probability","projected_margin","model_status","history_games","shadow_probability",ADVANCED[sport],"reliability","injury_shadow_status","injury_shadow_margin","injury_shadow_probability","injury_shadow_adjustment","injury_shadow_home","injury_shadow_away")}
             p=quote["model_probability"]
             m=quote["market_probability"]
             price=quote["odds"]
@@ -51,7 +51,7 @@ def build(snapshot, tracker):
             recent_seven_day_paper=[dict(market=m,book=b,**record(rs)) for (m,b),rs in sorted(recent.items())],
             lifetime_paper=[r for r in tracker.get("benchmark",[]) if r["sport"]==sport],
             line_movement=[r for r in tracker.get("line_movement",[]) if r["sport"]==sport])
-    return dict(schema_version=1,updated=snapshot["updated"],tracker_updated=tracker.get("updated"),
+    return dict(schema_version=1,nba_injury_shadow_health=snapshot.get("nba_injury_shadow_health"),updated=snapshot["updated"],tracker_updated=tracker.get("updated"),
         odds_credits_remaining=snapshot.get("odds_credits_remaining"),
         limitations=["Experimental uncalibrated forecasts; not validated betting recommendations.",
             "Only future games at snapshot generation; includes later dates. Recheck odds and start times.",

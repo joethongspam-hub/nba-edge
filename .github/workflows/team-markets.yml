@@ -15,6 +15,7 @@ on:
       - 'scripts/team_markets.py'
       - 'scripts/injury_review.py'
       - 'scripts/nba_team_reliability.py'
+      - 'scripts/nba_injury_shadow.py'
       - 'scripts/nhl_*.py'
       - 'scripts/espn_starters.py'
       - 'scripts/propline_starters.py'
@@ -61,6 +62,7 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add docs/team_markets.json docs/team_tracker.json docs/team_backtest.json docs/team_daily_analysis.json docs/paper_parlay_analysis.json docs/paper_parlay_tracker.json
+          if [ -f docs/nba_injury_shadow_tracker.json ]; then git add docs/nba_injury_shadow_tracker.json; fi
           if [ -f docs/nba_efficiency_cache.json ]; then git add docs/nba_efficiency_cache.json; fi
           if [ -f docs/team_context_analysis.json ]; then git add docs/team_context_analysis.json; fi
           if [ -f docs/team_context_refresh.json ]; then git add docs/team_context_refresh.json; fi
