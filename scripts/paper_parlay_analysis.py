@@ -19,6 +19,8 @@ def analyze(snapshot):
             if datetime.fromisoformat(game["start"].replace("Z", "+00:00")) <= asof:
                 continue
             for q in game.get("quotes", []):
+                if sport == "NBA" and (q.get("reliability") or {}).get("parlay_eligible") is not True:
+                    continue
                 p = q.get("model_probability")
                 if not isinstance(p, (int, float)) or not .70 <= p <= 1:
                     continue
