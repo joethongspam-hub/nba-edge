@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T20:59:52.134330+00:00",
+  "updated": "2026-11-29T23:57:08.772930+00:00",
   "status": "Experimental paper analysis; uncalibrated",
   "limitations": [
     "Assumes independent outcomes; distinct games do not guarantee independence.",
@@ -14,133 +14,13 @@
         "legs": [
           {
             "sport": "NBA",
-            "event_id": "5aeadcadff3284becae4c7279bd252ec",
-            "start": "2026-11-29T23:10:00Z",
-            "team": "Portland Trail Blazers",
-            "market": "h2h",
-            "line": null,
-            "odds": -430,
-            "probability": 0.904691,
-            "decimal": 1.2325581395348837
-          },
-          {
-            "sport": "NBA",
-            "event_id": "7410d74e93358cbc8124db3fb9af2e53",
-            "start": "2026-11-29T23:10:00Z",
-            "team": "Detroit Pistons",
-            "market": "h2h",
-            "line": null,
-            "odds": -180,
-            "probability": 0.748613,
-            "decimal": 1.5555555555555556
-          }
-        ],
-        "probability": 0.677263443583,
-        "estimated_decimal_odds": 1.917312661498708,
-        "estimated_ev": 0.29852577555190174
-      },
-      {
-        "book": "draftkings",
-        "legs": [
-          {
-            "sport": "NBA",
-            "event_id": "5aeadcadff3284becae4c7279bd252ec",
-            "start": "2026-11-29T23:10:00Z",
-            "team": "Portland Trail Blazers",
-            "market": "h2h",
-            "line": null,
-            "odds": -438,
-            "probability": 0.904691,
-            "decimal": 1.228310502283105
-          },
-          {
-            "sport": "NBA",
-            "event_id": "7410d74e93358cbc8124db3fb9af2e53",
-            "start": "2026-11-29T23:10:00Z",
-            "team": "Detroit Pistons",
-            "market": "h2h",
-            "line": null,
-            "odds": -185,
-            "probability": 0.748613,
-            "decimal": 1.5405405405405406
-          }
-        ],
-        "probability": 0.677263443583,
-        "estimated_decimal_odds": 1.8922621251388374,
-        "estimated_ev": 0.2815599630332146
-      },
-      {
-        "book": "fanduel",
-        "legs": [
-          {
-            "sport": "NBA",
-            "event_id": "5aeadcadff3284becae4c7279bd252ec",
-            "start": "2026-11-29T23:10:00Z",
-            "team": "Portland Trail Blazers",
-            "market": "h2h",
-            "line": null,
-            "odds": -430,
-            "probability": 0.904691,
-            "decimal": 1.2325581395348837
-          },
-          {
-            "sport": "NFL",
-            "event_id": "d68dced0b26726890b9c79bd19a5ffe5",
-            "start": "2026-11-29T21:25:00Z",
-            "team": "San Francisco 49ers",
-            "market": "spreads",
-            "line": 1.5,
-            "odds": -112,
-            "probability": 0.709487,
-            "decimal": 1.8928571428571428
-          }
-        ],
-        "probability": 0.641866503517,
-        "estimated_decimal_odds": 2.3330564784053154,
-        "estimated_ev": 0.49751080430170513
-      },
-      {
-        "book": "draftkings",
-        "legs": [
-          {
-            "sport": "NBA",
-            "event_id": "5aeadcadff3284becae4c7279bd252ec",
-            "start": "2026-11-29T23:10:00Z",
-            "team": "Portland Trail Blazers",
-            "market": "h2h",
-            "line": null,
-            "odds": -438,
-            "probability": 0.904691,
-            "decimal": 1.228310502283105
-          },
-          {
-            "sport": "NFL",
-            "event_id": "d68dced0b26726890b9c79bd19a5ffe5",
-            "start": "2026-11-29T21:25:00Z",
-            "team": "San Francisco 49ers",
-            "market": "spreads",
-            "line": 1.5,
-            "odds": -115,
-            "probability": 0.709487,
-            "decimal": 1.8695652173913042
-          }
-        ],
-        "probability": 0.641866503517,
-        "estimated_decimal_odds": 2.296406591224935,
-        "estimated_ev": 0.47398646936294186
-      },
-      {
-        "book": "fanduel",
-        "legs": [
-          {
-            "sport": "NBA",
             "event_id": "99e180a053ac5458a110ad902fa0dd6e",
             "start": "2026-11-30T02:10:00Z",
             "team": "Minnesota Timberwolves",
             "market": "h2h",
             "line": null,
             "odds": -375,
-            "probability": 0.832934,
+            "probability": 0.828704,
             "decimal": 1.2666666666666666
           },
           {
@@ -151,13 +31,13 @@
             "market": "spreads",
             "line": 1.5,
             "odds": -225,
-            "probability": 0.754954,
+            "probability": 0.754191,
             "decimal": 1.4444444444444444
           }
         ],
-        "probability": 0.628826855036,
+        "probability": 0.625001098464,
         "estimated_decimal_odds": 1.8296296296296295,
-        "estimated_ev": 0.15052024588068136
+        "estimated_ev": 0.14352052830079987
       },
       {
         "book": "draftkings",
@@ -170,7 +50,7 @@
             "market": "h2h",
             "line": null,
             "odds": -380,
-            "probability": 0.832934,
+            "probability": 0.828704,
             "decimal": 1.263157894736842
           },
           {
@@ -181,43 +61,13 @@
             "market": "spreads",
             "line": 1.5,
             "odds": -230,
-            "probability": 0.754954,
+            "probability": 0.754191,
             "decimal": 1.434782608695652
           }
         ],
-        "probability": 0.628826855036,
+        "probability": 0.625001098464,
         "estimated_decimal_odds": 1.812356979405034,
-        "estimated_ev": 0.13965873956181207
-      },
-      {
-        "book": "draftkings",
-        "legs": [
-          {
-            "sport": "NBA",
-            "event_id": "077041bb6b66ea722682979bcf86f66e",
-            "start": "2026-11-30T01:40:00Z",
-            "team": "Golden State Warriors",
-            "market": "h2h",
-            "line": null,
-            "odds": -148,
-            "probability": 0.72393,
-            "decimal": 1.6756756756756757
-          },
-          {
-            "sport": "NBA",
-            "event_id": "99e180a053ac5458a110ad902fa0dd6e",
-            "start": "2026-11-30T02:10:00Z",
-            "team": "Minnesota Timberwolves",
-            "market": "h2h",
-            "line": null,
-            "odds": -380,
-            "probability": 0.832934,
-            "decimal": 1.263157894736842
-          }
-        ],
-        "probability": 0.60298591062,
-        "estimated_decimal_odds": 2.116642958748222,
-        "estimated_ev": 0.2763058819382076
+        "estimated_ev": 0.13272510293704332
       },
       {
         "book": "fanduel",
@@ -230,7 +80,7 @@
             "market": "h2h",
             "line": null,
             "odds": -152,
-            "probability": 0.72393,
+            "probability": 0.721957,
             "decimal": 1.6578947368421053
           },
           {
@@ -241,13 +91,13 @@
             "market": "h2h",
             "line": null,
             "odds": -375,
-            "probability": 0.832934,
+            "probability": 0.828704,
             "decimal": 1.2666666666666666
           }
         ],
-        "probability": 0.60298591062,
+        "probability": 0.598288653728,
         "estimated_decimal_odds": 2.1,
-        "estimated_ev": 0.2662704123019999
+        "estimated_ev": 0.25640617282880007
       },
       {
         "book": "draftkings",
@@ -259,25 +109,25 @@
             "team": "Golden State Warriors",
             "market": "h2h",
             "line": null,
-            "odds": -148,
-            "probability": 0.72393,
-            "decimal": 1.6756756756756757
+            "odds": -154,
+            "probability": 0.721957,
+            "decimal": 1.6493506493506493
           },
           {
-            "sport": "NHL",
-            "event_id": "ca5adb5a5f74083e71eef04bfd6315bc",
-            "start": "2026-11-30T18:00:00Z",
-            "team": "Nashville Predators",
-            "market": "spreads",
-            "line": 1.5,
-            "odds": -230,
-            "probability": 0.754954,
-            "decimal": 1.434782608695652
+            "sport": "NBA",
+            "event_id": "99e180a053ac5458a110ad902fa0dd6e",
+            "start": "2026-11-30T02:10:00Z",
+            "team": "Minnesota Timberwolves",
+            "market": "h2h",
+            "line": null,
+            "odds": -380,
+            "probability": 0.828704,
+            "decimal": 1.263157894736842
           }
         ],
-        "probability": 0.54653384922,
-        "estimated_decimal_odds": 2.4042303172737953,
-        "estimated_ev": 0.31399324971106934
+        "probability": 0.598288653728,
+        "estimated_decimal_odds": 2.08339029391661,
+        "estimated_ev": 0.2464687741373508
       },
       {
         "book": "fanduel",
@@ -290,7 +140,7 @@
             "market": "h2h",
             "line": null,
             "odds": -152,
-            "probability": 0.72393,
+            "probability": 0.721957,
             "decimal": 1.6578947368421053
           },
           {
@@ -301,13 +151,43 @@
             "market": "spreads",
             "line": 1.5,
             "odds": -225,
-            "probability": 0.754954,
+            "probability": 0.754191,
             "decimal": 1.4444444444444444
           }
         ],
-        "probability": 0.54653384922,
+        "probability": 0.5444934717869999,
         "estimated_decimal_odds": 2.3947368421052633,
-        "estimated_ev": 0.308804744184737
+        "estimated_ev": 0.3039185771741315
+      },
+      {
+        "book": "draftkings",
+        "legs": [
+          {
+            "sport": "NBA",
+            "event_id": "077041bb6b66ea722682979bcf86f66e",
+            "start": "2026-11-30T01:40:00Z",
+            "team": "Golden State Warriors",
+            "market": "h2h",
+            "line": null,
+            "odds": -154,
+            "probability": 0.721957,
+            "decimal": 1.6493506493506493
+          },
+          {
+            "sport": "NHL",
+            "event_id": "ca5adb5a5f74083e71eef04bfd6315bc",
+            "start": "2026-11-30T18:00:00Z",
+            "team": "Nashville Predators",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -230,
+            "probability": 0.754191,
+            "decimal": 1.434782608695652
+          }
+        ],
+        "probability": 0.5444934717869999,
+        "estimated_decimal_odds": 2.3664596273291925,
+        "estimated_ev": 0.2885218183282421
       }
     ],
     "3": []
