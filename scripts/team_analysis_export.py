@@ -16,7 +16,7 @@ def build(snapshot, tracker):
         for row in rows:
             if parse_time(row["start"])<=now:
                 continue
-            quote={k:row.get(k) for k in ("book","market","team","line","odds","market_probability","model_probability","push_probability","projected_margin","model_status","history_games","shadow_probability",ADVANCED[sport])}
+            quote={k:row.get(k) for k in ("book","market","team","line","odds","market_probability","model_probability","push_probability","projected_margin","model_status","history_games","shadow_probability",ADVANCED[sport],"reliability")}
             p=quote["model_probability"]
             m=quote["market_probability"]
             price=quote["odds"]
