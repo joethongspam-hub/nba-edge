@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T15:57:16.975673+00:00",
+  "updated": "2026-11-29T20:59:52.134330+00:00",
   "forecasts": [
     {
       "book": "draftkings",
@@ -1763,12 +1763,156 @@
         "pending",
         "pending"
       ]
+    },
+    {
+      "book": "fanduel",
+      "legs": [
+        {
+          "sport": "NBA",
+          "event_id": "99e180a053ac5458a110ad902fa0dd6e",
+          "start": "2026-11-30T02:10:00Z",
+          "team": "Minnesota Timberwolves",
+          "market": "h2h",
+          "line": null,
+          "odds": -375,
+          "probability": 0.832934,
+          "decimal": 1.2666666666666666
+        },
+        {
+          "sport": "NHL",
+          "event_id": "ca5adb5a5f74083e71eef04bfd6315bc",
+          "start": "2026-11-30T18:00:00Z",
+          "team": "Nashville Predators",
+          "market": "spreads",
+          "line": 1.5,
+          "odds": -225,
+          "probability": 0.754954,
+          "decimal": 1.4444444444444444
+        }
+      ],
+      "probability": 0.628826855036,
+      "estimated_decimal_odds": 1.8296296296296295,
+      "estimated_ev": 0.15052024588068136,
+      "captured": "2026-11-29T20:59:52.134330+00:00",
+      "result": "pending",
+      "leg_results": [
+        "pending",
+        "pending"
+      ]
+    },
+    {
+      "book": "draftkings",
+      "legs": [
+        {
+          "sport": "NBA",
+          "event_id": "99e180a053ac5458a110ad902fa0dd6e",
+          "start": "2026-11-30T02:10:00Z",
+          "team": "Minnesota Timberwolves",
+          "market": "h2h",
+          "line": null,
+          "odds": -380,
+          "probability": 0.832934,
+          "decimal": 1.263157894736842
+        },
+        {
+          "sport": "NHL",
+          "event_id": "ca5adb5a5f74083e71eef04bfd6315bc",
+          "start": "2026-11-30T18:00:00Z",
+          "team": "Nashville Predators",
+          "market": "spreads",
+          "line": 1.5,
+          "odds": -230,
+          "probability": 0.754954,
+          "decimal": 1.434782608695652
+        }
+      ],
+      "probability": 0.628826855036,
+      "estimated_decimal_odds": 1.812356979405034,
+      "estimated_ev": 0.13965873956181207,
+      "captured": "2026-11-29T20:59:52.134330+00:00",
+      "result": "pending",
+      "leg_results": [
+        "pending",
+        "pending"
+      ]
+    },
+    {
+      "book": "draftkings",
+      "legs": [
+        {
+          "sport": "NBA",
+          "event_id": "077041bb6b66ea722682979bcf86f66e",
+          "start": "2026-11-30T01:40:00Z",
+          "team": "Golden State Warriors",
+          "market": "h2h",
+          "line": null,
+          "odds": -148,
+          "probability": 0.72393,
+          "decimal": 1.6756756756756757
+        },
+        {
+          "sport": "NHL",
+          "event_id": "ca5adb5a5f74083e71eef04bfd6315bc",
+          "start": "2026-11-30T18:00:00Z",
+          "team": "Nashville Predators",
+          "market": "spreads",
+          "line": 1.5,
+          "odds": -230,
+          "probability": 0.754954,
+          "decimal": 1.434782608695652
+        }
+      ],
+      "probability": 0.54653384922,
+      "estimated_decimal_odds": 2.4042303172737953,
+      "estimated_ev": 0.31399324971106934,
+      "captured": "2026-11-29T20:59:52.134330+00:00",
+      "result": "pending",
+      "leg_results": [
+        "pending",
+        "pending"
+      ]
+    },
+    {
+      "book": "fanduel",
+      "legs": [
+        {
+          "sport": "NBA",
+          "event_id": "077041bb6b66ea722682979bcf86f66e",
+          "start": "2026-11-30T01:40:00Z",
+          "team": "Golden State Warriors",
+          "market": "h2h",
+          "line": null,
+          "odds": -152,
+          "probability": 0.72393,
+          "decimal": 1.6578947368421053
+        },
+        {
+          "sport": "NHL",
+          "event_id": "ca5adb5a5f74083e71eef04bfd6315bc",
+          "start": "2026-11-30T18:00:00Z",
+          "team": "Nashville Predators",
+          "market": "spreads",
+          "line": 1.5,
+          "odds": -225,
+          "probability": 0.754954,
+          "decimal": 1.4444444444444444
+        }
+      ],
+      "probability": 0.54653384922,
+      "estimated_decimal_odds": 2.3947368421052633,
+      "estimated_ev": 0.308804744184737,
+      "captured": "2026-11-29T20:59:52.134330+00:00",
+      "result": "pending",
+      "leg_results": [
+        "pending",
+        "pending"
+      ]
     }
   ],
   "summary": {
     "2": {
-      "archived": 48,
-      "pending": 13,
+      "archived": 52,
+      "pending": 17,
       "settled": 35,
       "wins": 18,
       "losses": 17,
