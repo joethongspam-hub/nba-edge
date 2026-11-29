@@ -35,6 +35,22 @@ def get_status(item):
     return str(status).strip() if status else "reported_injury_status_unknown"
 
 
+NBA_TEAM_IDS = {"1":"Atlanta Hawks","2":"Boston Celtics","3":"New Orleans Pelicans","4":"Chicago Bulls","5":"Cleveland Cavaliers","6":"Dallas Mavericks","7":"Denver Nuggets","8":"Detroit Pistons","9":"Golden State Warriors","10":"Houston Rockets","11":"Indiana Pacers","12":"Los Angeles Clippers","13":"Los Angeles Lakers","14":"Miami Heat","15":"Milwaukee Bucks","16":"Minnesota Timberwolves","17":"Brooklyn Nets","18":"New York Knicks","19":"Orlando Magic","20":"Philadelphia 76ers","21":"Phoenix Suns","22":"Portland Trail Blazers","23":"Sacramento Kings","24":"San Antonio Spurs","25":"Oklahoma City Thunder","26":"Utah Jazz","27":"Washington Wizards","28":"Toronto Raptors","29":"Memphis Grizzlies","30":"Charlotte Hornets"}
+
+
+def resolve_team(group, entry):
+    for obj in (group.get("team"), entry.get("team"), (entry.get("athlete") or {}).get("team"), group):
+        if not isinstance(obj, dict):
+            continue
+        name = obj.get("displayName") or obj.get("name")
+        if name and obj is not group:
+            return name
+        team_id = obj.get("id") or obj.get("teamId")
+        if str(team_id) in NBA_TEAM_IDS:
+            return NBA_TEAM_IDS[str(team_id)]
+    return None
+
+
 def extract_injuries(payload):
     """Accept ESPN team-grouped or flat injury lists; reject unknown shapes."""
     groups = payload.get("injuries") if isinstance(payload, dict) else None
@@ -59,7 +75,7 @@ def extract_injuries(payload):
                 continue
             candidates.append({
                 "player": name,
-                "team": team.get("displayName") or team.get("name"),
+                "team": resolve_team(group, entry),
                 "status": get_status(entry),
             })
     return candidates, True

@@ -266,6 +266,9 @@ def main():
         temp = target.with_suffix(".tmp")
         temp.write_text(json.dumps(snapshot, indent=2) + "\n", encoding="utf-8")
         temp.replace(target)
+        # Publish a separate context export without changing archived quotes or results.
+        tracker = json.loads(Path("docs/team_tracker.json").read_text(encoding="utf-8"))
+        team_analysis_export.write(snapshot, tracker, Path("docs/team_context_analysis.json"))
         return
     tracker = team_tracker.update(snapshot, histories)
     team_analysis_export.write(snapshot, tracker)

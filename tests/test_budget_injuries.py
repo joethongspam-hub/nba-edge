@@ -43,6 +43,15 @@ class InjuryReviewTests(unittest.TestCase):
         self.assertEqual(items[0]["player"], "Test Player")
         self.assertEqual(items[0]["status"], "Questionable")
 
+    def test_team_id_group(self):
+        items, ok = extract_injuries({"injuries":[{"id":"29","injuries":[{"athlete":{"displayName":"Test"},"status":"Out"}]}]})
+        self.assertTrue(ok)
+        self.assertEqual(items[0]["team"], "Memphis Grizzlies")
+
+    def test_athlete_team_id(self):
+        items, ok = extract_injuries({"injuries":[{"athlete":{"displayName":"Test","team":{"id":"13"}},"status":"Out"}]})
+        self.assertEqual(items[0]["team"], "Los Angeles Lakers")
+
     def test_not_listed_not_assumed_healthy(self):
         result = review([{"player": "Unknown Player", "market": "player_points"}],
                         [], True, "2026-11-20T00:00:00Z")
