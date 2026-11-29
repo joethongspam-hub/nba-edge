@@ -18,6 +18,7 @@ import nhl_goalie_changes
 import team_tracker
 import team_analysis_export
 import team_rankings
+import nba_team_reliability
 import team_backtest
 import os
 from datetime import datetime, timezone
@@ -254,6 +255,7 @@ def main():
             snapshot["sports"]["NHL"], datetime.now(timezone.utc))
     except Exception as exc:
         snapshot["nhl_goalie_changes"] = {"error": type(exc).__name__}
+    snapshot["nba_reliability_health"] = nba_team_reliability.annotate(snapshot["sports"]["NBA"])
     snapshot["rankings"] = team_rankings.rankings(snapshot)
     previous_path = Path("docs/team_markets.json")
     if previous_path.exists():
