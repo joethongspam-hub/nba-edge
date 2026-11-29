@@ -55,6 +55,7 @@ def rankings(snapshot):
             gap=lower-.5
             if gap<=0:continue
             entry={k:r.get(k) for k in ("event_id","market","book","home","away","team","start","line","odds","projected_margin","model_probability","market_probability")}
+            entry["reliability"] = r.get("reliability")
             entry.update(models=len(available),agreement=votes,lower_probability=round(lower,6),
                          probability_range=[round(lower,6),round(max(r[k] for k in available),6)],
                          line_gap=round(r["projected_margin"]+(r.get("line") or 0),2))
