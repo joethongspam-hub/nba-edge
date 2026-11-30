@@ -1081,11 +1081,42 @@
         "home_goals": 3,
         "away_goals": 2
       }
+    },
+    "Nashville Predators|Ottawa Senators|2026-11-30T18:10:00+00:00": {
+      "home": "Nashville Predators",
+      "away": "Ottawa Senators",
+      "start": "2026-11-30T18:10:00+00:00",
+      "observed_at": "2026-11-30T16:17:10.941314+00:00",
+      "home_goalie": "Juuse Saros",
+      "away_goalie": "Linus Ullmark",
+      "both_confirmed": false,
+      "forecasts": {
+        "0.0": {
+          "probability": 0.5252608862856311,
+          "margin": 0.16008898127609564
+        },
+        "0.25": {
+          "probability": 0.5214912372261123,
+          "margin": 0.13633898127609587
+        },
+        "0.5": {
+          "probability": 0.5177288763168048,
+          "margin": 0.11258898127609501
+        },
+        "0.75": {
+          "probability": 0.5139740604199481,
+          "margin": 0.08883898127609566
+        },
+        "1.0": {
+          "probability": 0.5102270431609748,
+          "margin": 0.06508898127609591
+        }
+      }
     }
   },
-  "updated": "2026-11-29T23:57:08.772934+00:00",
+  "updated": "2026-11-30T16:17:10.941314+00:00",
   "summary": {
-    "recorded": 30,
+    "recorded": 31,
     "settled": 30,
     "all": {
       "0.0": {

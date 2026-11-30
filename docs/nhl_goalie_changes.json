@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T23:57:08.785255+00:00",
+  "updated": "2026-11-30T16:17:10.958130+00:00",
   "games": {
     "Nashville Predators|Ottawa Senators|2026-11-30T18:00:00+00:00": {
       "start": "2026-11-30T18:00:00+00:00",
@@ -77,6 +77,84 @@
       "away": {},
       "probability": null,
       "checked_at": "2026-11-29T23:57:08.785255+00:00",
+      "effect": null
+    },
+    "Nashville Predators|Ottawa Senators|2026-11-30T18:10:00+00:00": {
+      "start": "2026-11-30T18:10:00+00:00",
+      "home": {
+        "name": "Juuse Saros",
+        "status": "projected"
+      },
+      "away": {
+        "name": "Linus Ullmark",
+        "status": "projected"
+      },
+      "probability": 0.517729,
+      "checked_at": "2026-11-30T16:17:10.958130+00:00",
+      "effect": -0.007532
+    },
+    "New York Rangers|Carolina Hurricanes|2026-12-01T00:09:00+00:00": {
+      "start": "2026-12-01T00:09:00+00:00",
+      "home": {
+        "name": "Dylan Garand",
+        "status": "projected"
+      },
+      "away": {
+        "name": "Pyotr Kochetkov",
+        "status": "projected"
+      },
+      "probability": 0.297061,
+      "checked_at": "2026-11-30T16:17:10.958130+00:00",
+      "effect": -0.002807
+    },
+    "Pittsburgh Penguins|Columbus Blue Jackets|2026-12-01T00:10:00+00:00": {
+      "start": "2026-12-01T00:10:00+00:00",
+      "home": {
+        "name": "Arturs Silovs",
+        "status": "projected"
+      },
+      "away": {
+        "name": "Cam Talbot",
+        "status": "projected"
+      },
+      "probability": 0.553869,
+      "checked_at": "2026-11-30T16:17:10.958130+00:00",
+      "effect": 0.000779
+    },
+    "Toronto Maple Leafs|Philadelphia Flyers|2026-12-01T00:39:00+00:00": {
+      "start": "2026-12-01T00:39:00+00:00",
+      "home": {
+        "name": "Anthony Stolarz",
+        "status": "projected"
+      },
+      "away": {
+        "name": "Dan Vladar",
+        "status": "projected"
+      },
+      "probability": 0.534461,
+      "checked_at": "2026-11-30T16:17:10.958130+00:00",
+      "effect": -0.006007
+    },
+    "Winnipeg Jets|Chicago Blackhawks|2026-12-01T00:40:00+00:00": {
+      "start": "2026-12-01T00:40:00+00:00",
+      "home": {
+        "name": "Stuart Skinner",
+        "status": "confirmed"
+      },
+      "away": {
+        "name": "Drew Commesso",
+        "status": "projected"
+      },
+      "probability": null,
+      "checked_at": "2026-11-30T16:17:10.958130+00:00",
+      "effect": null
+    },
+    "Utah Mammoth|Montr\u00e9al Canadiens|2026-12-01T02:40:00+00:00": {
+      "start": "2026-12-01T02:40:00+00:00",
+      "home": {},
+      "away": {},
+      "probability": null,
+      "checked_at": "2026-11-30T16:17:10.958130+00:00",
       "effect": null
     }
   },

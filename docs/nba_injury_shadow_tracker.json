@@ -1,9 +1,22 @@
 {
-  "updated": "2026-11-29T23:57:08.968052+00:00",
-  "forecasts": [],
+  "updated": "2026-11-30T16:17:11.006091+00:00",
+  "forecasts": [
+    {
+      "event_id": "d9f21ab3a43255f67dd938ca8cb7fed9",
+      "home": "Houston Rockets",
+      "away": "Los Angeles Lakers",
+      "start": "2026-12-01T00:40:00Z",
+      "projected_margin": 5.76,
+      "model_probability": 0.684288,
+      "injury_shadow_margin": 5.76,
+      "injury_shadow_probability": 0.684386,
+      "captured": "2026-11-30T16:17:11.006091+00:00",
+      "actual_margin": null
+    }
+  ],
   "summary": {
     "settled": 0,
-    "pending": 0,
+    "pending": 1,
     "baseline_mae": null,
     "baseline_brier": null,
     "baseline_accuracy": null,
