@@ -1,0 +1,46 @@
+name: Historical NBA efficiency research
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/nba_efficiency_history.py
+      - .github/workflows/nba-efficiency-history.yml
+permissions:
+  contents: read
+concurrency:
+  group: nba-efficiency-history-research
+  cancel-in-progress: false
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s tests -p test_nba_efficiency_history.py -v
+      - uses: actions/cache/restore@v4
+        with:
+          path: .research-cache/nba-seasons-v1
+          key: nba-seasons-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            nba-seasons-v1-
+      - uses: actions/cache/restore@v4
+        with:
+          path: .research-cache/nba-efficiency-v1
+          key: nba-efficiency-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            nba-efficiency-v1-
+      - run: python scripts/nba_efficiency_history.py
+      - uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: .research-cache/nba-efficiency-v1
+          key: nba-efficiency-v1-${{ github.run_id }}-${{ github.run_attempt }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: nba-efficiency-history-research
+          path: docs/nba_efficiency_history_research.json
+          if-no-files-found: error
