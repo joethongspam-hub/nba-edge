@@ -280,6 +280,8 @@ def main():
         tracker = json.loads(Path("docs/team_tracker.json").read_text(encoding="utf-8"))
         team_analysis_export.write(snapshot, tracker, Path("docs/team_context_analysis.json"))
         return
+    import nba_ranking_tracker
+    nba_ranking_tracker.update(snapshot, histories)
     tracker = team_tracker.update(snapshot, histories)
     team_analysis_export.write(snapshot, tracker)
     audit_path = Path('docs/team_backtest.json')
