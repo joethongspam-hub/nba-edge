@@ -1,0 +1,38 @@
+name: NBA ensemble calibration research
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/nba_ensemble_research.py
+      - .github/workflows/nba-ensemble-research.yml
+permissions:
+  contents: read
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s tests -p test_nba_ensemble_research.py -v
+      - uses: actions/cache/restore@v4
+        with:
+          path: .research-cache/nba-seasons-v1
+          key: nba-seasons-v1-${{ github.run_id }}
+          restore-keys: |
+            nba-seasons-v1-
+      - uses: actions/cache/restore@v4
+        with:
+          path: .research-cache/nba-efficiency-v1
+          key: nba-efficiency-v1-${{ github.run_id }}
+          restore-keys: |
+            nba-efficiency-v1-
+      - run: python scripts/nba_ensemble_research.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: nba-ensemble-research
+          path: docs/nba_ensemble_research.json
+          if-no-files-found: error
