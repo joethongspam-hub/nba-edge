@@ -1116,11 +1116,42 @@
         "home_goals": 2,
         "away_goals": 3
       }
+    },
+    "St. Louis Blues|Pittsburgh Penguins|2026-12-03T01:10:00+00:00": {
+      "home": "St. Louis Blues",
+      "away": "Pittsburgh Penguins",
+      "start": "2026-12-03T01:10:00+00:00",
+      "observed_at": "2026-12-02T19:58:28.004620+00:00",
+      "home_goalie": "Joel Hofer",
+      "away_goalie": "Arturs Silovs",
+      "both_confirmed": true,
+      "forecasts": {
+        "0.0": {
+          "probability": 0.6536180067786187,
+          "margin": 1.0516058292638262
+        },
+        "0.25": {
+          "probability": 0.6648179251444872,
+          "margin": 1.1271058292638259
+        },
+        "0.5": {
+          "probability": 0.6759974375028629,
+          "margin": 1.2026058292638262
+        },
+        "0.75": {
+          "probability": 0.6871473941452567,
+          "margin": 1.2781058292638268
+        },
+        "1.0": {
+          "probability": 0.6982584410355601,
+          "margin": 1.3536058292638262
+        }
+      }
     }
   },
-  "updated": "2026-12-02T13:07:40.998564+00:00",
+  "updated": "2026-12-02T19:58:28.004620+00:00",
   "summary": {
-    "recorded": 31,
+    "recorded": 32,
     "settled": 31,
     "all": {
       "0.0": {
