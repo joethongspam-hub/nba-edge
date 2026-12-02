@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T09:25:00.811944+00:00",
+  "updated": "2026-12-02T13:07:40.998558+00:00",
   "status": "Experimental paper analysis; uncalibrated",
   "limitations": [
     "Assumes independent outcomes; distinct games do not guarantee independence.",
@@ -10,306 +10,471 @@
   "candidates": {
     "2": [
       {
+        "book": "fanduel",
+        "legs": [
+          {
+            "sport": "NBA",
+            "event_id": "5facc89070f97fbf6de9a946d1560265",
+            "start": "2026-12-03T00:40:00Z",
+            "team": "Boston Celtics",
+            "market": "h2h",
+            "line": null,
+            "odds": -590,
+            "probability": 0.876978,
+            "decimal": 1.1694915254237288
+          },
+          {
+            "sport": "NBA",
+            "event_id": "5766d2e354a9bec31d848846edcf899e",
+            "start": "2026-12-03T03:40:00Z",
+            "team": "Minnesota Timberwolves",
+            "market": "h2h",
+            "line": null,
+            "odds": -200,
+            "probability": 0.76331,
+            "decimal": 1.5
+          }
+        ],
+        "probability": 0.6694060771800001,
+        "estimated_decimal_odds": 1.7542372881355932,
+        "estimated_ev": 0.1742971014937289
+      },
+      {
         "book": "draftkings",
         "legs": [
           {
             "sport": "NBA",
-            "event_id": "53f52d3ce935c2d20ea97b9fa1ee197d",
-            "start": "2026-12-02T01:40:00Z",
-            "team": "Houston Rockets",
+            "event_id": "5facc89070f97fbf6de9a946d1560265",
+            "start": "2026-12-03T00:40:00Z",
+            "team": "Boston Celtics",
             "market": "h2h",
             "line": null,
-            "odds": -217,
-            "probability": 0.775346,
-            "decimal": 1.4608294930875576
+            "odds": -610,
+            "probability": 0.876978,
+            "decimal": 1.1639344262295082
           },
           {
-            "sport": "NHL",
-            "event_id": "8cc194f857794535b569d3138dbcb2fe",
-            "start": "2026-12-02T00:10:00Z",
-            "team": "New York Islanders",
-            "market": "spreads",
-            "line": 1.5,
-            "odds": -218,
-            "probability": 0.773592,
-            "decimal": 1.4587155963302751
+            "sport": "NBA",
+            "event_id": "5766d2e354a9bec31d848846edcf899e",
+            "start": "2026-12-03T03:40:00Z",
+            "team": "Minnesota Timberwolves",
+            "market": "h2h",
+            "line": null,
+            "odds": -200,
+            "probability": 0.76331,
+            "decimal": 1.5
           }
         ],
-        "probability": 0.599801462832,
-        "estimated_decimal_odds": 2.13093476514607,
-        "estimated_ev": 0.278137789334177
+        "probability": 0.6694060771800001,
+        "estimated_decimal_odds": 1.7459016393442623,
+        "estimated_ev": 0.1687171675355741
       },
       {
         "book": "fanduel",
         "legs": [
           {
             "sport": "NBA",
-            "event_id": "53f52d3ce935c2d20ea97b9fa1ee197d",
-            "start": "2026-12-02T01:40:00Z",
-            "team": "Houston Rockets",
+            "event_id": "5facc89070f97fbf6de9a946d1560265",
+            "start": "2026-12-03T00:40:00Z",
+            "team": "Boston Celtics",
+            "market": "h2h",
+            "line": null,
+            "odds": -590,
+            "probability": 0.876978,
+            "decimal": 1.1694915254237288
+          },
+          {
+            "sport": "NBA",
+            "event_id": "d89cd439ff435e1db83d44923cf86a8b",
+            "start": "2026-12-03T01:10:00Z",
+            "team": "Atlanta Hawks",
             "market": "h2h",
             "line": null,
             "odds": -220,
-            "probability": 0.775346,
+            "probability": 0.752497,
             "decimal": 1.4545454545454546
-          },
-          {
-            "sport": "NHL",
-            "event_id": "8cc194f857794535b569d3138dbcb2fe",
-            "start": "2026-12-02T00:10:00Z",
-            "team": "New York Islanders",
-            "market": "spreads",
-            "line": 1.5,
-            "odds": -245,
-            "probability": 0.773592,
-            "decimal": 1.4081632653061225
           }
         ],
-        "probability": 0.599801462832,
-        "estimated_decimal_odds": 2.0482374768089056,
-        "estimated_ev": 0.2285358348173061
+        "probability": 0.659923314066,
+        "estimated_decimal_odds": 1.7010785824345147,
+        "estimated_ev": 0.1225814156068783
       },
       {
         "book": "draftkings",
         "legs": [
           {
             "sport": "NBA",
-            "event_id": "53f52d3ce935c2d20ea97b9fa1ee197d",
-            "start": "2026-12-02T01:40:00Z",
-            "team": "Houston Rockets",
+            "event_id": "5facc89070f97fbf6de9a946d1560265",
+            "start": "2026-12-03T00:40:00Z",
+            "team": "Boston Celtics",
             "market": "h2h",
             "line": null,
-            "odds": -217,
-            "probability": 0.775346,
-            "decimal": 1.4608294930875576
+            "odds": -610,
+            "probability": 0.876978,
+            "decimal": 1.1639344262295082
           },
           {
             "sport": "NHL",
-            "event_id": "50ca2b6f2d713f0d49bced9241511f5c",
-            "start": "2026-12-02T03:10:00Z",
-            "team": "Los Angeles Kings",
+            "event_id": "acc75cbc94e4d331aecc8fbaef409406",
+            "start": "2026-12-03T02:40:00Z",
+            "team": "Winnipeg Jets",
             "market": "spreads",
             "line": 1.5,
-            "odds": -238,
-            "probability": 0.748156,
-            "decimal": 1.4201680672268908
+            "odds": -225,
+            "probability": 0.736884,
+            "decimal": 1.4444444444444444
           }
         ],
-        "probability": 0.580079761976,
-        "estimated_decimal_odds": 2.0746233977461954,
-        "estimated_ev": 0.20344704675445335
+        "probability": 0.646231056552,
+        "estimated_decimal_odds": 1.6812386156648451,
+        "estimated_ev": 0.08646860691711478
       },
       {
         "book": "fanduel",
         "legs": [
           {
             "sport": "NBA",
-            "event_id": "53f52d3ce935c2d20ea97b9fa1ee197d",
-            "start": "2026-12-02T01:40:00Z",
-            "team": "Houston Rockets",
+            "event_id": "5facc89070f97fbf6de9a946d1560265",
+            "start": "2026-12-03T00:40:00Z",
+            "team": "Boston Celtics",
+            "market": "h2h",
+            "line": null,
+            "odds": -590,
+            "probability": 0.876978,
+            "decimal": 1.1694915254237288
+          },
+          {
+            "sport": "NHL",
+            "event_id": "acc75cbc94e4d331aecc8fbaef409406",
+            "start": "2026-12-03T02:40:00Z",
+            "team": "Winnipeg Jets",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -235,
+            "probability": 0.736884,
+            "decimal": 1.425531914893617
+          }
+        ],
+        "probability": 0.646231056552,
+        "estimated_decimal_odds": 1.6671474936891453,
+        "estimated_ev": 0.07736248627475506
+      },
+      {
+        "book": "fanduel",
+        "legs": [
+          {
+            "sport": "NBA",
+            "event_id": "be2d10da3652e53c2cbb8a42c29a9e3e",
+            "start": "2026-12-03T02:10:00Z",
+            "team": "Phoenix Suns",
+            "market": "h2h",
+            "line": null,
+            "odds": -340,
+            "probability": 0.782756,
+            "decimal": 1.2941176470588236
+          },
+          {
+            "sport": "NBA",
+            "event_id": "5766d2e354a9bec31d848846edcf899e",
+            "start": "2026-12-03T03:40:00Z",
+            "team": "Minnesota Timberwolves",
+            "market": "h2h",
+            "line": null,
+            "odds": -200,
+            "probability": 0.76331,
+            "decimal": 1.5
+          }
+        ],
+        "probability": 0.59748548236,
+        "estimated_decimal_odds": 1.9411764705882355,
+        "estimated_ev": 0.1598247598752942
+      },
+      {
+        "book": "fanduel",
+        "legs": [
+          {
+            "sport": "NBA",
+            "event_id": "d89cd439ff435e1db83d44923cf86a8b",
+            "start": "2026-12-03T01:10:00Z",
+            "team": "Atlanta Hawks",
             "market": "h2h",
             "line": null,
             "odds": -220,
-            "probability": 0.775346,
+            "probability": 0.752497,
             "decimal": 1.4545454545454546
           },
           {
-            "sport": "NHL",
-            "event_id": "50ca2b6f2d713f0d49bced9241511f5c",
-            "start": "2026-12-02T03:10:00Z",
-            "team": "Los Angeles Kings",
-            "market": "spreads",
-            "line": 1.5,
-            "odds": -250,
-            "probability": 0.748156,
-            "decimal": 1.4
-          }
-        ],
-        "probability": 0.580079761976,
-        "estimated_decimal_odds": 2.036363636363636,
-        "estimated_ev": 0.1812533334783999
-      },
-      {
-        "book": "draftkings",
-        "legs": [
-          {
-            "sport": "NHL",
-            "event_id": "8cc194f857794535b569d3138dbcb2fe",
-            "start": "2026-12-02T00:10:00Z",
-            "team": "New York Islanders",
-            "market": "spreads",
-            "line": 1.5,
-            "odds": -218,
-            "probability": 0.773592,
-            "decimal": 1.4587155963302751
-          },
-          {
-            "sport": "NHL",
-            "event_id": "50ca2b6f2d713f0d49bced9241511f5c",
-            "start": "2026-12-02T03:10:00Z",
-            "team": "Los Angeles Kings",
-            "market": "spreads",
-            "line": 1.5,
-            "odds": -238,
-            "probability": 0.748156,
-            "decimal": 1.4201680672268908
-          }
-        ],
-        "probability": 0.578767496352,
-        "estimated_decimal_odds": 2.0716213090740885,
-        "estimated_ev": 0.19898707844226293
-      },
-      {
-        "book": "fanduel",
-        "legs": [
-          {
-            "sport": "NHL",
-            "event_id": "8cc194f857794535b569d3138dbcb2fe",
-            "start": "2026-12-02T00:10:00Z",
-            "team": "New York Islanders",
-            "market": "spreads",
-            "line": 1.5,
-            "odds": -245,
-            "probability": 0.773592,
-            "decimal": 1.4081632653061225
-          },
-          {
-            "sport": "NHL",
-            "event_id": "50ca2b6f2d713f0d49bced9241511f5c",
-            "start": "2026-12-02T03:10:00Z",
-            "team": "Los Angeles Kings",
-            "market": "spreads",
-            "line": 1.5,
-            "odds": -250,
-            "probability": 0.748156,
-            "decimal": 1.4
-          }
-        ],
-        "probability": 0.578767496352,
-        "estimated_decimal_odds": 1.9714285714285713,
-        "estimated_ev": 0.1409987785225142
-      },
-      {
-        "book": "draftkings",
-        "legs": [
-          {
             "sport": "NBA",
-            "event_id": "53f52d3ce935c2d20ea97b9fa1ee197d",
-            "start": "2026-12-02T01:40:00Z",
-            "team": "Houston Rockets",
+            "event_id": "be2d10da3652e53c2cbb8a42c29a9e3e",
+            "start": "2026-12-03T02:10:00Z",
+            "team": "Phoenix Suns",
             "market": "h2h",
             "line": null,
-            "odds": -217,
-            "probability": 0.775346,
-            "decimal": 1.4608294930875576
-          },
-          {
-            "sport": "NHL",
-            "event_id": "cc139bd079840111d83d62bc353b6f46",
-            "start": "2026-12-02T00:40:00Z",
-            "team": "New Jersey Devils",
-            "market": "h2h",
-            "line": null,
-            "odds": -265,
-            "probability": 0.741131,
-            "decimal": 1.3773584905660377
+            "odds": -340,
+            "probability": 0.782756,
+            "decimal": 1.2941176470588236
           }
         ],
-        "probability": 0.574632956326,
-        "estimated_decimal_odds": 2.012085905573428,
-        "estimated_ev": 0.15621087230153585
+        "probability": 0.5890215417319999,
+        "estimated_decimal_odds": 1.8823529411764708,
+        "estimated_ev": 0.10874643149552932
       },
       {
         "book": "fanduel",
         "legs": [
           {
             "sport": "NBA",
-            "event_id": "53f52d3ce935c2d20ea97b9fa1ee197d",
-            "start": "2026-12-02T01:40:00Z",
-            "team": "Houston Rockets",
+            "event_id": "be2d10da3652e53c2cbb8a42c29a9e3e",
+            "start": "2026-12-03T02:10:00Z",
+            "team": "Phoenix Suns",
+            "market": "h2h",
+            "line": null,
+            "odds": -340,
+            "probability": 0.782756,
+            "decimal": 1.2941176470588236
+          },
+          {
+            "sport": "NHL",
+            "event_id": "acc75cbc94e4d331aecc8fbaef409406",
+            "start": "2026-12-03T02:40:00Z",
+            "team": "Winnipeg Jets",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -235,
+            "probability": 0.736884,
+            "decimal": 1.425531914893617
+          }
+        ],
+        "probability": 0.5768003723039999,
+        "estimated_decimal_odds": 1.8448060075093868,
+        "estimated_ev": 0.06408479196007
+      },
+      {
+        "book": "fanduel",
+        "legs": [
+          {
+            "sport": "NBA",
+            "event_id": "d89cd439ff435e1db83d44923cf86a8b",
+            "start": "2026-12-03T01:10:00Z",
+            "team": "Atlanta Hawks",
             "market": "h2h",
             "line": null,
             "odds": -220,
-            "probability": 0.775346,
+            "probability": 0.752497,
             "decimal": 1.4545454545454546
           },
           {
-            "sport": "NHL",
-            "event_id": "cc139bd079840111d83d62bc353b6f46",
-            "start": "2026-12-02T00:40:00Z",
-            "team": "New Jersey Devils",
+            "sport": "NBA",
+            "event_id": "5766d2e354a9bec31d848846edcf899e",
+            "start": "2026-12-03T03:40:00Z",
+            "team": "Minnesota Timberwolves",
             "market": "h2h",
             "line": null,
-            "odds": -275,
-            "probability": 0.741131,
-            "decimal": 1.3636363636363638
+            "odds": -200,
+            "probability": 0.76331,
+            "decimal": 1.5
           }
         ],
-        "probability": 0.574632956326,
-        "estimated_decimal_odds": 1.9834710743801656,
-        "estimated_ev": 0.13976784725818203
+        "probability": 0.5743884850700001,
+        "estimated_decimal_odds": 2.1818181818181817,
+        "estimated_ev": 0.25321124015272733
       },
       {
         "book": "draftkings",
         "legs": [
           {
-            "sport": "NHL",
-            "event_id": "8cc194f857794535b569d3138dbcb2fe",
-            "start": "2026-12-02T00:10:00Z",
-            "team": "New York Islanders",
-            "market": "spreads",
-            "line": 1.5,
-            "odds": -218,
-            "probability": 0.773592,
-            "decimal": 1.4587155963302751
-          },
-          {
-            "sport": "NHL",
-            "event_id": "cc139bd079840111d83d62bc353b6f46",
-            "start": "2026-12-02T00:40:00Z",
-            "team": "New Jersey Devils",
+            "sport": "NBA",
+            "event_id": "d89cd439ff435e1db83d44923cf86a8b",
+            "start": "2026-12-03T01:10:00Z",
+            "team": "Atlanta Hawks",
             "market": "h2h",
             "line": null,
-            "odds": -265,
-            "probability": 0.741131,
-            "decimal": 1.3773584905660377
-          }
-        ],
-        "probability": 0.573333012552,
-        "estimated_decimal_odds": 2.0091743119266052,
-        "estimated_ev": 0.15192596099897226
-      },
-      {
-        "book": "fanduel",
-        "legs": [
-          {
-            "sport": "NHL",
-            "event_id": "8cc194f857794535b569d3138dbcb2fe",
-            "start": "2026-12-02T00:10:00Z",
-            "team": "New York Islanders",
-            "market": "spreads",
-            "line": 1.5,
-            "odds": -245,
-            "probability": 0.773592,
-            "decimal": 1.4081632653061225
+            "odds": -237,
+            "probability": 0.752497,
+            "decimal": 1.4219409282700421
           },
           {
-            "sport": "NHL",
-            "event_id": "cc139bd079840111d83d62bc353b6f46",
-            "start": "2026-12-02T00:40:00Z",
-            "team": "New Jersey Devils",
+            "sport": "NBA",
+            "event_id": "5766d2e354a9bec31d848846edcf899e",
+            "start": "2026-12-03T03:40:00Z",
+            "team": "Minnesota Timberwolves",
             "market": "h2h",
             "line": null,
-            "odds": -275,
-            "probability": 0.741131,
-            "decimal": 1.3636363636363638
+            "odds": -200,
+            "probability": 0.76331,
+            "decimal": 1.5
           }
         ],
-        "probability": 0.573333012552,
-        "estimated_decimal_odds": 1.920222634508349,
-        "estimated_ev": 0.10092702781320972
+        "probability": 0.5743884850700001,
+        "estimated_decimal_odds": 2.132911392405063,
+        "estimated_ev": 0.22511974347208863
       }
     ],
-    "3": []
+    "3": [
+      {
+        "book": "fanduel",
+        "legs": [
+          {
+            "sport": "NBA",
+            "event_id": "5facc89070f97fbf6de9a946d1560265",
+            "start": "2026-12-03T00:40:00Z",
+            "team": "Boston Celtics",
+            "market": "h2h",
+            "line": null,
+            "odds": -590,
+            "probability": 0.876978,
+            "decimal": 1.1694915254237288
+          },
+          {
+            "sport": "NBA",
+            "event_id": "be2d10da3652e53c2cbb8a42c29a9e3e",
+            "start": "2026-12-03T02:10:00Z",
+            "team": "Phoenix Suns",
+            "market": "h2h",
+            "line": null,
+            "odds": -340,
+            "probability": 0.782756,
+            "decimal": 1.2941176470588236
+          },
+          {
+            "sport": "NBA",
+            "event_id": "5766d2e354a9bec31d848846edcf899e",
+            "start": "2026-12-03T03:40:00Z",
+            "team": "Minnesota Timberwolves",
+            "market": "h2h",
+            "line": null,
+            "odds": -200,
+            "probability": 0.76331,
+            "decimal": 1.5
+          }
+        ],
+        "probability": 0.5239816233491081,
+        "estimated_decimal_odds": 2.2701894317048854,
+        "estimated_ev": 0.1895375437347151
+      },
+      {
+        "book": "fanduel",
+        "legs": [
+          {
+            "sport": "NBA",
+            "event_id": "5facc89070f97fbf6de9a946d1560265",
+            "start": "2026-12-03T00:40:00Z",
+            "team": "Boston Celtics",
+            "market": "h2h",
+            "line": null,
+            "odds": -590,
+            "probability": 0.876978,
+            "decimal": 1.1694915254237288
+          },
+          {
+            "sport": "NBA",
+            "event_id": "d89cd439ff435e1db83d44923cf86a8b",
+            "start": "2026-12-03T01:10:00Z",
+            "team": "Atlanta Hawks",
+            "market": "h2h",
+            "line": null,
+            "odds": -220,
+            "probability": 0.752497,
+            "decimal": 1.4545454545454546
+          },
+          {
+            "sport": "NBA",
+            "event_id": "be2d10da3652e53c2cbb8a42c29a9e3e",
+            "start": "2026-12-03T02:10:00Z",
+            "team": "Phoenix Suns",
+            "market": "h2h",
+            "line": null,
+            "odds": -340,
+            "probability": 0.782756,
+            "decimal": 1.2941176470588236
+          }
+        ],
+        "probability": 0.5165589336250459,
+        "estimated_decimal_odds": 2.201395812562313,
+        "estimated_ev": 0.13715067342382992
+      },
+      {
+        "book": "fanduel",
+        "legs": [
+          {
+            "sport": "NBA",
+            "event_id": "5facc89070f97fbf6de9a946d1560265",
+            "start": "2026-12-03T00:40:00Z",
+            "team": "Boston Celtics",
+            "market": "h2h",
+            "line": null,
+            "odds": -590,
+            "probability": 0.876978,
+            "decimal": 1.1694915254237288
+          },
+          {
+            "sport": "NBA",
+            "event_id": "be2d10da3652e53c2cbb8a42c29a9e3e",
+            "start": "2026-12-03T02:10:00Z",
+            "team": "Phoenix Suns",
+            "market": "h2h",
+            "line": null,
+            "odds": -340,
+            "probability": 0.782756,
+            "decimal": 1.2941176470588236
+          },
+          {
+            "sport": "NHL",
+            "event_id": "acc75cbc94e4d331aecc8fbaef409406",
+            "start": "2026-12-03T02:40:00Z",
+            "team": "Winnipeg Jets",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -235,
+            "probability": 0.736884,
+            "decimal": 1.425531914893617
+          }
+        ],
+        "probability": 0.5058412369024173,
+        "estimated_decimal_odds": 2.1574849918330115,
+        "estimated_ev": 0.09134487686721227
+      },
+      {
+        "book": "draftkings",
+        "legs": [
+          {
+            "sport": "NBA",
+            "event_id": "5facc89070f97fbf6de9a946d1560265",
+            "start": "2026-12-03T00:40:00Z",
+            "team": "Boston Celtics",
+            "market": "h2h",
+            "line": null,
+            "odds": -610,
+            "probability": 0.876978,
+            "decimal": 1.1639344262295082
+          },
+          {
+            "sport": "NBA",
+            "event_id": "d89cd439ff435e1db83d44923cf86a8b",
+            "start": "2026-12-03T01:10:00Z",
+            "team": "Atlanta Hawks",
+            "market": "h2h",
+            "line": null,
+            "odds": -237,
+            "probability": 0.752497,
+            "decimal": 1.4219409282700421
+          },
+          {
+            "sport": "NBA",
+            "event_id": "5766d2e354a9bec31d848846edcf899e",
+            "start": "2026-12-03T03:40:00Z",
+            "team": "Minnesota Timberwolves",
+            "market": "h2h",
+            "line": null,
+            "odds": -200,
+            "probability": 0.76331,
+            "decimal": 1.5
+          }
+        ],
+        "probability": 0.5037260648597185,
+        "estimated_decimal_odds": 2.482568997717369,
+        "estimated_ev": 0.25053471196290555
+      }
+    ]
   }
 }
