@@ -1,0 +1,26 @@
+name: NBA injury validation research
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/nba_injury_validation.py
+      - .github/workflows/nba-injury-validation.yml
+      - docs/nba_injury_shadow_tracker.json
+permissions:
+  contents: read
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s tests -p test_nba_injury_validation.py -v
+      - run: python scripts/nba_injury_validation.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: nba-injury-validation
+          path: docs/nba_injury_validation_research.json
+          if-no-files-found: error
