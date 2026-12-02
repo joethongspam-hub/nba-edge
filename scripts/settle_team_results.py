@@ -34,7 +34,16 @@ def refresh(data, now, fetch=team_history.board):
 
 if __name__ == "__main__":
     path = Path("docs/team_tracker.json")
-    data = refresh(json.loads(path.read_text()), datetime.now(timezone.utc))
+    now = datetime.now(timezone.utc)
+    data = refresh(json.loads(path.read_text()), now)
+    import nba_ranking_tracker as ranking
+    if ranking.PATH.exists():
+        archive = json.loads(ranking.PATH.read_text())
+        graded = refresh(dict(forecasts=archive['forecasts']), now)
+        archive.update(forecasts=graded['forecasts'], summary=ranking.summarize(graded['forecasts']), settlement_updated=now.isoformat())
+        tmp = ranking.PATH.with_suffix('.tmp')
+        tmp.write_text(json.dumps(archive, indent=2, allow_nan=False)+'\n')
+        tmp.replace(ranking.PATH)
     temp = path.with_suffix(".tmp")
     temp.write_text(json.dumps(data, indent=2, allow_nan=False) + "\n")
     temp.replace(path)
