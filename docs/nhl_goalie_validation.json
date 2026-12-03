@@ -1151,11 +1151,166 @@
         "home_goals": 2,
         "away_goals": 3
       }
+    },
+    "Carolina Hurricanes|Columbus Blue Jackets|2026-12-04T00:10:00+00:00": {
+      "home": "Carolina Hurricanes",
+      "away": "Columbus Blue Jackets",
+      "start": "2026-12-04T00:10:00+00:00",
+      "observed_at": "2026-12-03T18:23:00.023822+00:00",
+      "home_goalie": "Pyotr Kochetkov",
+      "away_goalie": "Jet Greaves",
+      "both_confirmed": false,
+      "forecasts": {
+        "0.0": {
+          "probability": 0.8143295918387906,
+          "margin": 2.1621393229843786
+        },
+        "0.25": {
+          "probability": 0.8142053088736113,
+          "margin": 2.162389322984379
+        },
+        "0.5": {
+          "probability": 0.8140812383886504,
+          "margin": 2.1626393229843788
+        },
+        "0.75": {
+          "probability": 0.8139573798099564,
+          "margin": 2.1628893229843786
+        },
+        "1.0": {
+          "probability": 0.8138337325657725,
+          "margin": 2.163139322984379
+        }
+      }
+    },
+    "Detroit Red Wings|Colorado Avalanche|2026-12-04T00:10:00+00:00": {
+      "home": "Detroit Red Wings",
+      "away": "Colorado Avalanche",
+      "start": "2026-12-04T00:10:00+00:00",
+      "observed_at": "2026-12-03T18:23:00.023822+00:00",
+      "home_goalie": "Daniil Tarasov",
+      "away_goalie": "Scott Wedgewood",
+      "both_confirmed": true,
+      "forecasts": {
+        "0.0": {
+          "probability": 0.33790275642675255,
+          "margin": -1.041946770399174
+        },
+        "0.25": {
+          "probability": 0.3326242883998778,
+          "margin": -1.0709467703991733
+        },
+        "0.5": {
+          "probability": 0.327299963982901,
+          "margin": -1.0999467703991734
+        },
+        "0.75": {
+          "probability": 0.32192947381382137,
+          "margin": -1.1289467703991736
+        },
+        "1.0": {
+          "probability": 0.3165125163277594,
+          "margin": -1.157946770399173
+        }
+      }
+    },
+    "Toronto Maple Leafs|Florida Panthers|2026-12-04T00:10:00+00:00": {
+      "home": "Toronto Maple Leafs",
+      "away": "Florida Panthers",
+      "start": "2026-12-04T00:10:00+00:00",
+      "observed_at": "2026-12-03T18:23:00.023822+00:00",
+      "home_goalie": "Sergei Bobrovsky",
+      "away_goalie": "Jacob Markstrom",
+      "both_confirmed": true,
+      "forecasts": {
+        "0.0": {
+          "probability": 0.4290796062181063,
+          "margin": -0.4536754245972081
+        },
+        "0.25": {
+          "probability": 0.4289544911923216,
+          "margin": -0.4566754245972082
+        },
+        "0.5": {
+          "probability": 0.42882899490455706,
+          "margin": -0.45967542459720806
+        },
+        "0.75": {
+          "probability": 0.4287031361593144,
+          "margin": -0.4626754245972083
+        },
+        "1.0": {
+          "probability": 0.42857693303719213,
+          "margin": -0.4656754245972084
+        }
+      }
+    },
+    "Ottawa Senators|New Jersey Devils|2026-12-04T00:10:00+00:00": {
+      "home": "Ottawa Senators",
+      "away": "New Jersey Devils",
+      "start": "2026-12-04T00:10:00+00:00",
+      "observed_at": "2026-12-03T18:23:00.023822+00:00",
+      "home_goalie": "Linus Ullmark",
+      "away_goalie": "Connor Hellebuyck",
+      "both_confirmed": true,
+      "forecasts": {
+        "0.0": {
+          "probability": 0.5241707830505323,
+          "margin": 0.15795992180483523
+        },
+        "0.25": {
+          "probability": 0.5155383377206483,
+          "margin": 0.10095992180483487
+        },
+        "0.5": {
+          "probability": 0.5068044066059815,
+          "margin": 0.04395992180483493
+        },
+        "0.75": {
+          "probability": 0.4979701862520673,
+          "margin": -0.01304007819516471
+        },
+        "1.0": {
+          "probability": 0.48903701349726525,
+          "margin": -0.07004007819516525
+        }
+      }
+    },
+    "New York Rangers|San Jose Sharks|2026-12-04T00:10:00+00:00": {
+      "home": "New York Rangers",
+      "away": "San Jose Sharks",
+      "start": "2026-12-04T00:10:00+00:00",
+      "observed_at": "2026-12-03T18:23:00.023822+00:00",
+      "home_goalie": "Dylan Garand",
+      "away_goalie": "Alex Nedeljkovic",
+      "both_confirmed": true,
+      "forecasts": {
+        "0.0": {
+          "probability": 0.6324506480447221,
+          "margin": 0.8204038284713601
+        },
+        "0.25": {
+          "probability": 0.6331257567633738,
+          "margin": 0.8264038284713607
+        },
+        "0.5": {
+          "probability": 0.6337982698801108,
+          "margin": 0.8324038284713604
+        },
+        "0.75": {
+          "probability": 0.634468207505438,
+          "margin": 0.83840382847136
+        },
+        "1.0": {
+          "probability": 0.6351355895059182,
+          "margin": 0.8444038284713604
+        }
+      }
     }
   },
-  "updated": "2026-12-03T17:19:37.903549+00:00",
+  "updated": "2026-12-03T18:23:00.023822+00:00",
   "summary": {
-    "recorded": 32,
+    "recorded": 37,
     "settled": 32,
     "all": {
       "0.0": {
