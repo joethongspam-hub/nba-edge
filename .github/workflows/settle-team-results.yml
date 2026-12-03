@@ -25,11 +25,14 @@ jobs:
         run: python -m unittest discover -s tests -v
       - name: Retrieve final scores only
         run: python scripts/settle_team_results.py
+      - name: Build offline quant diagnostics
+        continue-on-error: true
+        run: python scripts/quant_performance.py
       - name: Publish settlement
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add docs/team_tracker.json
+          git add docs/team_tracker.json docs/quant_performance.json
           if [ -f docs/weighted_wheel_tracker.json ]; then git add docs/weighted_wheel_tracker.json; fi
           if [ -f docs/nba_ranking_tracker.json ]; then git add docs/nba_ranking_tracker.json; fi
           if ! git diff --cached --quiet; then
