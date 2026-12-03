@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T17:19:37.903547+00:00",
+  "updated": "2026-12-03T18:25:04.109652+00:00",
   "forecasts": [
     {
       "event_id": "8710b631f69438db26a552b01d05929e",
@@ -396,6 +396,28 @@
       "break_even": 0.6503496503496503,
       "edge": -0.05085598368298361,
       "result": "pending"
+    },
+    {
+      "event_id": "c2d0bca6e7481862bbe33b6af92850ed",
+      "market": "h2h",
+      "book": "fanduel",
+      "home": "Portland Trail Blazers",
+      "away": "Utah Jazz",
+      "team": "Portland Trail Blazers",
+      "start": "2026-12-04T03:10:00Z",
+      "line": null,
+      "odds": -405,
+      "market_probability": 0.768958,
+      "version": "nba-ranking-v1",
+      "method": "published",
+      "rank": 1,
+      "sport": "NBA",
+      "captured": "2026-12-03T18:25:04.109652+00:00",
+      "model_probability": 0.807465,
+      "disagreement": 0.017436000000000007,
+      "break_even": 0.801980198019802,
+      "edge": 0.005484801980197962,
+      "result": "pending"
     }
   ],
   "summary": [
@@ -600,11 +622,11 @@
       "method": "published",
       "market": "h2h",
       "bucket": "all",
-      "selections": 3,
+      "selections": 4,
       "wins": 0,
       "losses": 0,
       "pushes": 0,
-      "pending": 3,
+      "pending": 4,
       "accuracy": null,
       "roi": null,
       "units": 0
@@ -628,11 +650,11 @@
       "method": "published",
       "market": "h2h",
       "bucket": "positive_raw_edge",
-      "selections": 1,
+      "selections": 2,
       "wins": 0,
       "losses": 0,
       "pushes": 0,
-      "pending": 1,
+      "pending": 2,
       "accuracy": null,
       "roi": null,
       "units": 0
@@ -642,11 +664,11 @@
       "method": "published",
       "market": "h2h",
       "bucket": "probability_70_plus",
-      "selections": 1,
+      "selections": 2,
       "wins": 0,
       "losses": 0,
       "pushes": 0,
-      "pending": 1,
+      "pending": 2,
       "accuracy": null,
       "roi": null,
       "units": 0
@@ -661,6 +683,20 @@
       "losses": 0,
       "pushes": 0,
       "pending": 2,
+      "accuracy": null,
+      "roi": null,
+      "units": 0
+    },
+    {
+      "version": "nba-ranking-v1",
+      "method": "published",
+      "market": "h2h",
+      "bucket": "rank_1",
+      "selections": 1,
+      "wins": 0,
+      "losses": 0,
+      "pushes": 0,
+      "pending": 1,
       "accuracy": null,
       "roi": null,
       "units": 0
@@ -712,11 +748,11 @@
       "method": "published",
       "market": "h2h",
       "bucket": "spread_under_5pp",
-      "selections": 3,
+      "selections": 4,
       "wins": 0,
       "losses": 0,
       "pushes": 0,
-      "pending": 3,
+      "pending": 4,
       "accuracy": null,
       "roi": null,
       "units": 0

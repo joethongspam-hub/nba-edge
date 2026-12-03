@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T17:19:37.903547+00:00",
+  "updated": "2026-12-03T18:25:04.109652+00:00",
   "forecasts": [
     {
       "book": "draftkings",
@@ -3220,12 +3220,120 @@
         "pending",
         "pending"
       ]
+    },
+    {
+      "book": "fanduel",
+      "legs": [
+        {
+          "sport": "NBA",
+          "event_id": "c2d0bca6e7481862bbe33b6af92850ed",
+          "start": "2026-12-04T03:10:00Z",
+          "team": "Portland Trail Blazers",
+          "market": "h2h",
+          "line": null,
+          "odds": -405,
+          "probability": 0.807465,
+          "decimal": 1.2469135802469136
+        },
+        {
+          "sport": "NHL",
+          "event_id": "74a492badcfb5a143c15071563f351b9",
+          "start": "2026-12-04T00:10:00Z",
+          "team": "Carolina Hurricanes",
+          "market": "h2h",
+          "line": null,
+          "odds": -295,
+          "probability": 0.814328,
+          "decimal": 1.3389830508474576
+        }
+      ],
+      "probability": 0.6575413585200001,
+      "estimated_decimal_odds": 1.6695961498221386,
+      "estimated_ev": 0.09782852053381053,
+      "captured": "2026-12-03T18:25:04.109652+00:00",
+      "result": "pending",
+      "leg_results": [
+        "pending",
+        "pending"
+      ]
+    },
+    {
+      "book": "fanduel",
+      "legs": [
+        {
+          "sport": "NBA",
+          "event_id": "c2d0bca6e7481862bbe33b6af92850ed",
+          "start": "2026-12-04T03:10:00Z",
+          "team": "Portland Trail Blazers",
+          "market": "h2h",
+          "line": null,
+          "odds": -405,
+          "probability": 0.807465,
+          "decimal": 1.2469135802469136
+        },
+        {
+          "sport": "NHL",
+          "event_id": "b41e3393a8af7e5ec563d7c3022020ad",
+          "start": "2026-12-04T01:10:00Z",
+          "team": "Calgary Flames",
+          "market": "spreads",
+          "line": 1.5,
+          "odds": -192,
+          "probability": 0.751087,
+          "decimal": 1.5208333333333335
+        }
+      ],
+      "probability": 0.6064764644549999,
+      "estimated_decimal_odds": 1.8963477366255146,
+      "estimated_ev": 0.15009027068588354,
+      "captured": "2026-12-03T18:25:04.109652+00:00",
+      "result": "pending",
+      "leg_results": [
+        "pending",
+        "pending"
+      ]
+    },
+    {
+      "book": "fanduel",
+      "legs": [
+        {
+          "sport": "NBA",
+          "event_id": "c2d0bca6e7481862bbe33b6af92850ed",
+          "start": "2026-12-04T03:10:00Z",
+          "team": "Portland Trail Blazers",
+          "market": "h2h",
+          "line": null,
+          "odds": -405,
+          "probability": 0.807465,
+          "decimal": 1.2469135802469136
+        },
+        {
+          "sport": "NHL",
+          "event_id": "0375b6f5d1e52ad15dad40ecb78c8fa1",
+          "start": "2026-12-04T00:10:00Z",
+          "team": "New Jersey Devils",
+          "market": "spreads",
+          "line": 1.5,
+          "odds": -215,
+          "probability": 0.705472,
+          "decimal": 1.4651162790697674
+        }
+      ],
+      "probability": 0.56964394848,
+      "estimated_decimal_odds": 1.8268733850129197,
+      "estimated_ev": 0.04066736841178287,
+      "captured": "2026-12-03T18:25:04.109652+00:00",
+      "result": "pending",
+      "leg_results": [
+        "pending",
+        "pending"
+      ]
     }
   ],
   "summary": {
     "2": {
-      "archived": 82,
-      "pending": 10,
+      "archived": 85,
+      "pending": 13,
       "settled": 72,
       "wins": 40,
       "losses": 32,
