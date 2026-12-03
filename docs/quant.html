@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Sports Edge | Quant</title>
+<style>
+:root{--bg:#101722;--panel:#182334;--stroke:#344860;--ink:#edf4fd;--muted:#b4c5db;--model:#66dcc3;--market:#ffc785}
+*{box-sizing:border-box}body{background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,sans-serif;margin:0}
+main{max-width:1000px;margin:auto;padding:clamp(16px,4vw,36px)}a{color:#a9d3ff}h1,h2,p{margin:0 0 .65rem}h1{font-size:clamp(2rem,5vw,2.8rem);line-height:1.15}h2{font-size:1.15rem}
+nav{display:flex;flex-wrap:wrap;gap:1rem;margin:1rem 0}nav [aria-current]{font-weight:bold;color:var(--ink)}
+.controls{display:flex;flex-wrap:wrap;gap:.8rem;margin:1rem 0}label{display:grid;gap:.25rem;font-weight:600}
+select{font:inherit;background:var(--panel);color:var(--ink);border:1px solid var(--stroke);border-radius:6px;padding:.5rem}
+section{background:var(--panel);border:1px solid var(--stroke);border-radius:10px;padding:clamp(12px,3vw,20px);margin:1rem 0}.muted{color:var(--muted)}
+.scroll{overflow:auto}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}th,td{text-align:right;padding:.45rem .55rem;border-bottom:1px solid var(--stroke);white-space:nowrap}th:first-child,td:first-child{text-align:left}th[scope=row]{font-weight:500}
+.chart{display:block;width:100%;height:auto;max-height:280px}.model{color:var(--model)}.market{color:var(--market)}summary{cursor:pointer}.range{font-size:.9rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:.9rem}.grid section{margin:0}
+</style>
+<script src="quant-dashboard.js" defer></script>
+</head>
+<body>
+<main>
+<header><p class="muted">SPORTS EDGE · RESEARCH</p><h1>Quant performance</h1>
+<p>Compare Sports Edge with the FanDuel no-vig market using the same archived pregame forecasts.</p>
+<nav aria-label="Sports Edge"><a href="team-markets.html">Team markets</a><span aria-current="page">Quant</span><a href="quant_performance.json">Data (JSON)</a></nav></header>
+<div class="controls"><label>Sport<select id="sport"><option>NBA</option><option>NFL</option><option>NHL</option></select></label>
+<label>Market<select id="market"><option value="h2h">Moneyline</option><option value="spreads">Spread / puck line</option></select></label></div>
+<p id="status" class="muted" role="status">Loading archived results…</p>
+<div id="report" hidden>
+<section><h2>Forecast accuracy and paper performance</h2><p id="coverage" class="muted"></p>
+<div class="scroll"><table><thead><tr><th scope="col">Metric</th><th scope="col">Sports Edge</th><th scope="col">FanDuel baseline</th></tr></thead><tbody id="summary"></tbody></table></div>
+<p id="uncertainty" class="muted range"></p></section>
+<section><h2>Probability calibration</h2><p class="muted">A calibrated 60% forecast should win about 60% of the time. Check the sample size in each bin.</p>
+<div class="grid">
+<div><h3 class="model">Sports Edge</h3><div class="scroll"><table><thead><tr><th>Range</th><th>Games</th><th>Forecast</th><th>Won</th></tr></thead><tbody id="modelBins"></tbody></table></div></div>
+<div><h3 class="market">FanDuel no-vig</h3><div class="scroll"><table><thead><tr><th>Range</th><th>Games</th><th>Forecast</th><th>Won</th></tr></thead><tbody id="marketBins"></tbody></table></div></div>
+</div></section>
+<section><h2>Cumulative paper units by game date</h2>
+<p><span class="model">● Sports Edge side</span> &nbsp; <span class="market">● Market favorite</span></p>
+<div id="curve"></div><details><summary>Daily totals table</summary><div class="scroll"><table><thead><tr><th>Date (CT)</th><th>Sports Edge</th><th>Market favorite</th></tr></thead><tbody id="daily"></tbody></table></div></details></section>
+<section><h2>How to read this</h2><p>Lower Brier and log loss are better. Both score the same side and exclude pushes. The comparison uses push-adjusted model probabilities, without retraining or reusing later odds.</p>
+<p>Paper returns use one hypothetical unit per matched game at each strategy’s archived price. The market strategy takes the higher no-vig side, which may be the same as Sports Edge. Drawdown is measured from the high-water mark after each Central game date. These are not actual bets or a historical backtest.</p>
+<p>Intervals resample whole game dates to preserve within-day dependence. They are exploratory, may miss dependence across dates, and do not prove a tradable edge. Do not combine moneyline and spread samples as if independent.</p></section>
+</div>
+</main>
+</body></html>
