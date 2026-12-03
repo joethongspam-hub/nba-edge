@@ -282,6 +282,8 @@ def main():
         return
     import nba_ranking_tracker
     nba_ranking_tracker.update(snapshot, histories)
+    import weighted_wheel_tracker
+    weighted_wheel_tracker.update(snapshot, histories)
     tracker = team_tracker.update(snapshot, histories)
     team_analysis_export.write(snapshot, tracker)
     audit_path = Path('docs/team_backtest.json')

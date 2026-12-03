@@ -44,6 +44,11 @@ if __name__ == "__main__":
         tmp = ranking.PATH.with_suffix('.tmp')
         tmp.write_text(json.dumps(archive, indent=2, allow_nan=False)+'\n')
         tmp.replace(ranking.PATH)
+    import weighted_wheel_tracker as wheel
+    if wheel.PATH.exists():
+        records = json.loads(wheel.PATH.read_text())["forecasts"]
+        graded = refresh(dict(forecasts=records), now)
+        wheel.write(graded["forecasts"], now)
     temp = path.with_suffix(".tmp")
     temp.write_text(json.dumps(data, indent=2, allow_nan=False) + "\n")
     temp.replace(path)
