@@ -2,7 +2,7 @@ import sys
 import unittest
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"scripts"))
-from team_benchmark import profit,record,benchmark
+from team_benchmark import profit,record,benchmark,paired_brier
 from team_tracker import archive
 
 class BenchmarkTest(unittest.TestCase):
@@ -58,3 +58,50 @@ class BenchmarkTest(unittest.TestCase):
         a["efficiency_probability"]=.9
         archive(tracked,snapshot)
         self.assertEqual(tracked[0]["archived_agreement"],"Mixed or tied")
+
+
+
+class PairedBenchmarkTest(unittest.TestCase):
+    def setUp(self):
+        base = dict(event_id="1", home="A", away="B", market="spreads", book="fanduel",
+                    start="2026-12-03T01:00:00Z", push_probability=.1)
+        pair = [dict(base, team="A", line=-3, odds=-105, model_probability=.63, market_probability=.49),
+                dict(base, team="B", line=3, odds=-115, model_probability=.27, market_probability=.51)]
+        self.row = archive([], dict(updated="2026-12-03T00:00:00Z", sports={"NFL": pair}))[0]
+
+    def test_matched_pair_uses_same_side_and_conditions_on_no_push(self):
+        row = dict(self.row, result="win", actual_margin=7)
+        results = benchmark([row])[0]
+        self.assertEqual(results["matched_model"]["wins"], 1)
+        self.assertEqual(results["market_reference"]["losses"], 1)
+        paired = results["paired_brier"]
+        self.assertEqual(paired["scored"], 1)
+        self.assertAlmostEqual(paired["model_brier"], .09)  # (.63/.9 - 1)^2
+        self.assertAlmostEqual(paired["market_brier"], .2601)  # (.49 - 1)^2
+        self.assertAlmostEqual(paired["improvement"], .1701)
+
+    def test_push_pending_and_unmatched_games_are_not_scored(self):
+        rows = [self.row, dict(self.row, result="push"), dict(self.row, result="loss", market_reference=None),
+                dict(self.row, result="loss", captured=self.row["start"]),
+                dict(self.row, result="loss", captured="2026-12-04T01:00:00Z"),
+                dict(self.row, result="loss", push_probability=None),
+                dict(self.row, result="loss", market_probability=.6),
+                dict(self.row, result="loss", market_reference=dict(self.row["market_reference"], line=2.5))]
+        paired = paired_brier(rows)
+        self.assertEqual(paired["scored"], 0)
+        self.assertEqual(paired["excluded_pushes"], 1)
+        self.assertEqual(paired["unmatched_settled"], 6)
+        self.assertIsNone(paired["model_brier"])
+        self.assertIsNone(paired["market_brier"])
+        self.assertIsNone(paired["improvement"])
+
+    def test_same_side_moneyline_and_market_improvement(self):
+        row = dict(self.row, market="h2h", line=None, result="loss", actual_margin=-5,
+                   odds=-120, market_probability=.53, push_probability=0)
+        row["market_reference"] = dict(team="A", line=None, odds=-120, market_probability=.53)
+        result = benchmark([row])[0]["paired_brier"]
+        self.assertEqual(result["scored"], 1)
+        self.assertAlmostEqual(result["model_brier"], .63**2)
+        self.assertAlmostEqual(result["market_brier"], .53**2)
+        self.assertLess(result["improvement"], 0)
+        self.assertNotIn("paired_brier", benchmark([dict(row, book="draftkings")])[0])

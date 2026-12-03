@@ -52,6 +52,7 @@ def build(snapshot, tracker):
             lifetime_paper=[r for r in tracker.get("benchmark",[]) if r["sport"]==sport],
             line_movement=[r for r in tracker.get("line_movement",[]) if r["sport"]==sport])
     return dict(schema_version=1,nba_injury_shadow_health=snapshot.get("nba_injury_shadow_health"),updated=snapshot["updated"],tracker_updated=tracker.get("updated"),
+        odds_updated=snapshot.get("odds_updated"),odds_mode=snapshot.get("odds_mode"),
         odds_credits_remaining=snapshot.get("odds_credits_remaining"),
         limitations=["Experimental uncalibrated forecasts; not validated betting recommendations.",
             "Only future games at snapshot generation; includes later dates. Recheck odds and start times.",
