@@ -12,9 +12,16 @@ class TeamAnalysisExportTest(unittest.TestCase):
         b=dict(base,team="B",odds=-150,model_probability=.4,market_probability=.6,shadow_probability=.55)
         past=dict(a,event_id="2",start="2026-11-25T00:00:00Z")
         snapshot=dict(updated="2026-11-26T00:00:00Z",sports={"NBA":[a,b,past],"NHL":[],"NFL":[]})
-        tracker=dict(updated=snapshot["updated"],forecasts=[dict(past,sport="NBA",result="win")])
+        snapshot.update(odds_mode="cached", odds_updated="2026-11-25T20:00:00Z")
+        paired=dict(scored=4, model_brier=.21, market_brier=.23)
+        benchmark=dict(sport="NBA", market="h2h", book="fanduel", paired_brier=paired)
+        tracker=dict(updated=snapshot["updated"],forecasts=[dict(past,sport="NBA",result="win")],
+                     benchmark=[benchmark])
         export=build(snapshot,tracker)
+        self.assertEqual(export["odds_mode"], "cached")
+        self.assertEqual(export["odds_updated"], "2026-11-25T20:00:00Z")
         nba=export["sports"]["NBA"]
+        self.assertEqual(nba["lifetime_paper"][0]["paired_brier"], paired)
         self.assertEqual(len(nba["games"]),1)
         game=nba["games"][0]
         self.assertEqual(game["quotes"][0]["model_minus_market_pp"],20)
