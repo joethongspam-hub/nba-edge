@@ -1,174 +1,6 @@
 {
-  "updated": "2026-12-03T18:25:04.120326+00:00",
+  "updated": "2026-12-04T10:16:20.308663+00:00",
   "games": {
-    "Carolina Hurricanes|Columbus Blue Jackets|2026-12-04T00:10:00+00:00": {
-      "start": "2026-12-04T00:10:00+00:00",
-      "home": {
-        "name": "Pyotr Kochetkov",
-        "status": "projected"
-      },
-      "away": {
-        "name": "Jet Greaves",
-        "status": "confirmed"
-      },
-      "probability": 0.814079,
-      "checked_at": "2026-12-03T18:25:04.120326+00:00",
-      "effect": -0.000248
-    },
-    "Detroit Red Wings|Colorado Avalanche|2026-12-04T00:10:00+00:00": {
-      "start": "2026-12-04T00:10:00+00:00",
-      "home": {
-        "name": "Daniil Tarasov",
-        "status": "confirmed"
-      },
-      "away": {
-        "name": "Scott Wedgewood",
-        "status": "confirmed"
-      },
-      "probability": 0.327302,
-      "checked_at": "2026-12-03T18:25:04.120326+00:00",
-      "effect": -0.010603
-    },
-    "Toronto Maple Leafs|Florida Panthers|2026-12-04T00:10:00+00:00": {
-      "start": "2026-12-04T00:10:00+00:00",
-      "home": {
-        "name": "Sergei Bobrovsky",
-        "status": "confirmed"
-      },
-      "away": {
-        "name": "Jacob Markstrom",
-        "status": "confirmed"
-      },
-      "probability": 0.42883,
-      "checked_at": "2026-12-03T18:25:04.120326+00:00",
-      "effect": -0.000251
-    },
-    "Ottawa Senators|New Jersey Devils|2026-12-04T00:10:00+00:00": {
-      "start": "2026-12-04T00:10:00+00:00",
-      "home": {
-        "name": "Linus Ullmark",
-        "status": "confirmed"
-      },
-      "away": {
-        "name": "Connor Hellebuyck",
-        "status": "confirmed"
-      },
-      "probability": 0.506804,
-      "checked_at": "2026-12-03T18:25:04.120326+00:00",
-      "effect": -0.017366
-    },
-    "New York Rangers|San Jose Sharks|2026-12-04T00:10:00+00:00": {
-      "start": "2026-12-04T00:10:00+00:00",
-      "home": {
-        "name": "Dylan Garand",
-        "status": "confirmed"
-      },
-      "away": {
-        "name": "Alex Nedeljkovic",
-        "status": "confirmed"
-      },
-      "probability": 0.633797,
-      "checked_at": "2026-12-03T18:25:04.120326+00:00",
-      "effect": 0.001348
-    },
-    "Philadelphia Flyers|New York Islanders|2026-12-04T00:40:00+00:00": {
-      "start": "2026-12-04T00:40:00+00:00",
-      "home": {
-        "name": "Joseph Woll",
-        "status": "confirmed"
-      },
-      "away": {
-        "name": "Ilya Sorokin",
-        "status": "confirmed"
-      },
-      "probability": 0.491336,
-      "checked_at": "2026-12-03T18:25:04.120326+00:00",
-      "effect": 0.00349
-    },
-    "Calgary Flames|Buffalo Sabres|2026-12-04T01:10:00+00:00": {
-      "start": "2026-12-04T01:10:00+00:00",
-      "home": {
-        "name": "Dustin Wolf",
-        "status": "confirmed"
-      },
-      "away": {
-        "name": "Ukko-Pekka Luukkonen",
-        "status": "projected"
-      },
-      "probability": 0.503861,
-      "checked_at": "2026-12-03T18:25:04.120326+00:00",
-      "effect": -0.014344
-    },
-    "Nashville Predators|Chicago Blackhawks|2026-12-04T01:10:00+00:00": {
-      "start": "2026-12-04T01:10:00+00:00",
-      "home": {
-        "name": "Juuse Saros",
-        "status": "confirmed"
-      },
-      "away": {
-        "name": "Spencer Knight",
-        "status": "projected"
-      },
-      "probability": 0.600093,
-      "checked_at": "2026-12-03T18:25:04.120326+00:00",
-      "effect": -0.017818
-    },
-    "Edmonton Oilers|Washington Capitals|2026-12-04T01:10:00+00:00": {
-      "start": "2026-12-04T01:10:00+00:00",
-      "home": {
-        "name": "Devon Levi",
-        "status": "projected"
-      },
-      "away": {
-        "name": "Logan Thompson",
-        "status": "projected"
-      },
-      "probability": 0.571466,
-      "checked_at": "2026-12-03T18:25:04.120326+00:00",
-      "effect": -0.016035
-    },
-    "Seattle Kraken|Dallas Stars|2026-12-04T03:10:00+00:00": {
-      "start": "2026-12-04T03:10:00+00:00",
-      "home": {
-        "name": "Joey Daccord",
-        "status": "projected"
-      },
-      "away": {
-        "name": "Jake Oettinger",
-        "status": "projected"
-      },
-      "probability": 0.458771,
-      "checked_at": "2026-12-03T18:25:04.120326+00:00",
-      "effect": -0.001371
-    },
-    "Los Angeles Kings|Minnesota Wild|2026-12-04T03:10:00+00:00": {
-      "start": "2026-12-04T03:10:00+00:00",
-      "home": {
-        "name": "Darcy Kuemper",
-        "status": "projected"
-      },
-      "away": {
-        "name": "Jesper Wallstedt",
-        "status": "projected"
-      },
-      "probability": 0.424851,
-      "checked_at": "2026-12-03T18:25:04.120326+00:00",
-      "effect": -0.001242
-    },
-    "Vegas Golden Knights|Utah Mammoth|2026-12-04T03:10:00+00:00": {
-      "start": "2026-12-04T03:10:00+00:00",
-      "home": {
-        "name": "Carter Hart",
-        "status": "projected"
-      },
-      "away": {
-        "name": "Sebastian Cossa",
-        "status": "projected"
-      },
-      "probability": 0.565562,
-      "checked_at": "2026-12-03T18:25:04.120326+00:00",
-      "effect": -0.005532
-    },
     "New York Islanders|San Jose Sharks|2026-12-05T00:10:00+00:00": {
       "start": "2026-12-05T00:10:00+00:00",
       "home": {
@@ -179,9 +11,9 @@
         "name": "Yaroslav Askarov",
         "status": "projected"
       },
-      "probability": 0.677275,
-      "checked_at": "2026-12-03T18:25:04.120326+00:00",
-      "effect": -0.001256
+      "probability": 0.710206,
+      "checked_at": "2026-12-04T10:16:20.308663+00:00",
+      "effect": -0.008078
     },
     "St. Louis Blues|Chicago Blackhawks|2026-12-05T01:10:00+00:00": {
       "start": "2026-12-05T01:10:00+00:00",
@@ -194,7 +26,7 @@
         "status": "projected"
       },
       "probability": null,
-      "checked_at": "2026-12-03T18:25:04.120326+00:00",
+      "checked_at": "2026-12-04T10:16:20.308663+00:00",
       "effect": null
     },
     "Vancouver Canucks|Buffalo Sabres|2026-12-05T02:10:00+00:00": {
@@ -208,25 +40,60 @@
         "status": "projected"
       },
       "probability": null,
-      "checked_at": "2026-12-03T18:25:04.120326+00:00",
+      "checked_at": "2026-12-04T10:16:20.308663+00:00",
       "effect": null
     },
     "Anaheim Ducks|Seattle Kraken|2026-12-05T03:10:00+00:00": {
       "start": "2026-12-05T03:10:00+00:00",
       "home": {
-        "name": "Laurent Brossoit",
+        "name": "Lukas Dostal",
         "status": "projected"
       },
       "away": {
+        "name": "Joey Daccord",
+        "status": "projected"
+      },
+      "probability": 0.578242,
+      "checked_at": "2026-12-04T10:16:20.308663+00:00",
+      "effect": 0.00691
+    }
+  },
+  "changes": [
+    {
+      "team": "Anaheim Ducks",
+      "home": "Anaheim Ducks",
+      "away": "Seattle Kraken",
+      "start": "2026-12-05T03:10:00+00:00",
+      "before": {
+        "name": "Laurent Brossoit",
+        "status": "projected"
+      },
+      "after": {
+        "name": "Lukas Dostal",
+        "status": "projected"
+      },
+      "type": "replacement",
+      "home_probability_effect_change": null,
+      "alert": false
+    },
+    {
+      "team": "Seattle Kraken",
+      "home": "Anaheim Ducks",
+      "away": "Seattle Kraken",
+      "start": "2026-12-05T03:10:00+00:00",
+      "before": {
         "name": "Nikke Kokko",
         "status": "projected"
       },
-      "probability": null,
-      "checked_at": "2026-12-03T18:25:04.120326+00:00",
-      "effect": null
+      "after": {
+        "name": "Joey Daccord",
+        "status": "projected"
+      },
+      "type": "replacement",
+      "home_probability_effect_change": null,
+      "alert": false
     }
-  },
-  "changes": [],
+  ],
   "alerts": 0,
   "research_only": true
 }
