@@ -1326,11 +1326,73 @@
         "home_goals": 10,
         "away_goals": 3
       }
+    },
+    "New York Islanders|San Jose Sharks|2026-12-05T00:10:00+00:00": {
+      "home": "New York Islanders",
+      "away": "San Jose Sharks",
+      "start": "2026-12-05T00:10:00+00:00",
+      "observed_at": "2026-12-04T22:31:08.749040+00:00",
+      "home_goalie": "Semyon Varlamov",
+      "away_goalie": "Yaroslav Askarov",
+      "both_confirmed": true,
+      "forecasts": {
+        "0.0": {
+          "probability": 0.7177440311523946,
+          "margin": 1.491208897109076
+        },
+        "0.25": {
+          "probability": 0.7149096600370021,
+          "margin": 1.4759588971090762
+        },
+        "0.5": {
+          "probability": 0.7120908312819024,
+          "margin": 1.4607088971090767
+        },
+        "0.75": {
+          "probability": 0.7092874375978303,
+          "margin": 1.4454588971090758
+        },
+        "1.0": {
+          "probability": 0.706499372037597,
+          "margin": 1.4302088971090758
+        }
+      }
+    },
+    "Anaheim Ducks|Seattle Kraken|2026-12-05T03:10:00+00:00": {
+      "home": "Anaheim Ducks",
+      "away": "Seattle Kraken",
+      "start": "2026-12-05T03:10:00+00:00",
+      "observed_at": "2026-12-04T22:31:08.749040+00:00",
+      "home_goalie": "Lukas Dostal",
+      "away_goalie": "Joey Daccord",
+      "both_confirmed": false,
+      "forecasts": {
+        "0.0": {
+          "probability": 0.5712507744169119,
+          "margin": 0.4895643225326412
+        },
+        "0.25": {
+          "probability": 0.5770179229721958,
+          "margin": 0.5288143225326412
+        },
+        "0.5": {
+          "probability": 0.5827881504804526,
+          "margin": 0.5680643225326412
+        },
+        "0.75": {
+          "probability": 0.5885603634936444,
+          "margin": 0.6073143225326408
+        },
+        "1.0": {
+          "probability": 0.5943334575443094,
+          "margin": 0.6465643225326412
+        }
+      }
     }
   },
-  "updated": "2026-12-04T10:16:20.292498+00:00",
+  "updated": "2026-12-04T22:31:08.749040+00:00",
   "summary": {
-    "recorded": 37,
+    "recorded": 39,
     "settled": 37,
     "all": {
       "0.0": {
