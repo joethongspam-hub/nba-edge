@@ -2,30 +2,30 @@
   "schema_version": 1,
   "book": "fanduel",
   "timezone": "America/Chicago",
-  "archive_updated": "2026-12-03T18:25:04.109652+00:00",
-  "settled_updated": null,
+  "archive_updated": "2026-12-04T10:16:20.292489+00:00",
+  "settled_updated": "2026-12-04T17:48:10.536691+00:00",
   "min_bootstrap_dates": 10,
   "resamples": 2000,
   "reports": {
     "NBA": {
       "h2h": {
         "archived": 59,
-        "unsettled": 7,
-        "settled": 52,
+        "unsettled": 4,
+        "settled": 55,
         "unmatched": 11,
         "matched_pushes": 0,
-        "scored": 41,
-        "scored_dates": 5,
+        "scored": 44,
+        "scored_dates": 6,
         "model": {
-          "brier": 0.26432266749914635,
-          "log_loss": 0.7248682819961554,
+          "brier": 0.2558948058114318,
+          "log_loss": 0.7054608982537395,
           "calibration": [
             {
               "low": 0.5,
               "high": 0.6,
-              "n": 14,
-              "expected": 0.5481637142857142,
-              "observed": 0.42857142857142855
+              "n": 15,
+              "expected": 0.5508684,
+              "observed": 0.4
             },
             {
               "low": 0.6,
@@ -44,9 +44,9 @@
             {
               "low": 0.8,
               "high": 0.9,
-              "n": 3,
-              "expected": 0.849706,
-              "observed": 0.6666666666666666
+              "n": 5,
+              "expected": 0.832092,
+              "observed": 0.8
             },
             {
               "low": 0.9,
@@ -57,19 +57,19 @@
             }
           ],
           "paper": {
-            "games": 41,
-            "wins": 21,
-            "losses": 20,
+            "games": 44,
+            "wins": 23,
+            "losses": 21,
             "pushes": 0,
-            "win_rate": 0.5121951219512195,
-            "units": -8.262018939273801,
-            "roi": -0.20151265705545857,
-            "max_drawdown_units": 8.262018939273801
+            "win_rate": 0.5227272727272727,
+            "units": -8.812069495391091,
+            "roi": -0.20027430671343388,
+            "max_drawdown_units": 8.812069495391091
           }
         },
         "market": {
-          "brier": 0.2639572757862683,
-          "log_loss": 0.730051431836251,
+          "brier": 0.25180169581568185,
+          "log_loss": 0.7030863785647917,
           "calibration": [
             {
               "low": 0.3,
@@ -81,9 +81,9 @@
             {
               "low": 0.4,
               "high": 0.5,
-              "n": 2,
-              "expected": 0.41306350000000003,
-              "observed": 0.5
+              "n": 3,
+              "expected": 0.410919,
+              "observed": 0.3333333333333333
             },
             {
               "low": 0.5,
@@ -102,9 +102,9 @@
             {
               "low": 0.7,
               "high": 0.8,
-              "n": 7,
-              "expected": 0.7478051428571428,
-              "observed": 0.7142857142857143
+              "n": 9,
+              "expected": 0.7562823333333334,
+              "observed": 0.7777777777777778
             },
             {
               "low": 0.8,
@@ -115,19 +115,19 @@
             }
           ],
           "paper": {
-            "games": 41,
-            "wins": 23,
+            "games": 44,
+            "wins": 26,
             "losses": 18,
             "pushes": 0,
-            "win_rate": 0.5609756097560976,
-            "units": -7.418270186315631,
-            "roi": -0.18093341917843003,
+            "win_rate": 0.5909090909090909,
+            "units": -6.351036791815638,
+            "roi": -0.1443417452685372,
             "max_drawdown_units": 7.418270186315631
           }
         },
         "improvement": {
-          "brier": -0.0003653917128780271,
-          "log_loss": 0.005183149840095602
+          "brier": -0.004093109995749966,
+          "log_loss": -0.0023745196889477516
         },
         "interval95": null,
         "daily_curve": [
@@ -155,34 +155,39 @@
             "date": "2026-12-02",
             "model_units": -8.262018939273801,
             "market_units": -7.418270186315631
+          },
+          {
+            "date": "2026-12-03",
+            "model_units": -8.812069495391091,
+            "market_units": -6.351036791815638
           }
         ]
       },
       "spreads": {
         "archived": 59,
-        "unsettled": 7,
-        "settled": 52,
+        "unsettled": 4,
+        "settled": 55,
         "unmatched": 11,
         "matched_pushes": 0,
-        "scored": 41,
-        "scored_dates": 5,
+        "scored": 44,
+        "scored_dates": 6,
         "model": {
-          "brier": 0.2766399534835122,
-          "log_loss": 0.7518755883344308,
+          "brier": 0.27995179875677273,
+          "log_loss": 0.758793362837893,
           "calibration": [
             {
               "low": 0.5,
               "high": 0.6,
-              "n": 22,
-              "expected": 0.5532779090909091,
-              "observed": 0.36363636363636365
+              "n": 24,
+              "expected": 0.549267875,
+              "observed": 0.4166666666666667
             },
             {
               "low": 0.6,
               "high": 0.7,
-              "n": 15,
-              "expected": 0.6412584,
-              "observed": 0.6
+              "n": 16,
+              "expected": 0.6447458125,
+              "observed": 0.5625
             },
             {
               "low": 0.7,
@@ -193,49 +198,49 @@
             }
           ],
           "paper": {
-            "games": 41,
-            "wins": 18,
-            "losses": 23,
+            "games": 44,
+            "wins": 20,
+            "losses": 24,
             "pushes": 0,
-            "win_rate": 0.43902439024390244,
-            "units": -6.550747861550503,
-            "roi": -0.15977433808659763,
+            "win_rate": 0.45454545454545453,
+            "units": -5.77209173506829,
+            "roi": -0.13118390306973388,
             "max_drawdown_units": 6.550747861550503
           }
         },
         "market": {
-          "brier": 0.2504356345769268,
-          "log_loss": 0.6940191102853702,
+          "brier": 0.2500643895934091,
+          "log_loss": 0.6932764945525641,
           "calibration": [
             {
               "low": 0.4,
               "high": 0.5,
-              "n": 17,
-              "expected": 0.489733705882353,
-              "observed": 0.35294117647058826
+              "n": 18,
+              "expected": 0.4900635,
+              "observed": 0.3333333333333333
             },
             {
               "low": 0.5,
               "high": 0.6,
-              "n": 24,
-              "expected": 0.5057691249999999,
-              "observed": 0.5
+              "n": 26,
+              "expected": 0.5057420384615384,
+              "observed": 0.5384615384615384
             }
           ],
           "paper": {
-            "games": 41,
-            "wins": 23,
+            "games": 44,
+            "wins": 26,
             "losses": 18,
             "pushes": 0,
-            "win_rate": 0.5609756097560976,
-            "units": 2.3543894824486684,
-            "roi": 0.057424133718260204,
+            "win_rate": 0.5909090909090909,
+            "units": 5.025902751788024,
+            "roi": 0.11422506254063691,
             "max_drawdown_units": 2.4193958215697347
           }
         },
         "improvement": {
-          "brier": -0.026204318906585422,
-          "log_loss": -0.05785647804906058
+          "brier": -0.029887409163363632,
+          "log_loss": -0.06551686828532888
         },
         "interval95": null,
         "daily_curve": [
@@ -263,6 +268,11 @@
             "date": "2026-12-02",
             "model_units": -6.550747861550503,
             "market_units": 2.3543894824486684
+          },
+          {
+            "date": "2026-12-03",
+            "model_units": -5.77209173506829,
+            "market_units": 5.025902751788024
           }
         ]
       }
@@ -270,121 +280,165 @@
     "NFL": {
       "h2h": {
         "archived": 41,
-        "unsettled": 29,
-        "settled": 12,
+        "unsettled": 28,
+        "settled": 13,
         "unmatched": 12,
         "matched_pushes": 0,
-        "scored": 0,
-        "scored_dates": 0,
+        "scored": 1,
+        "scored_dates": 1,
         "model": {
-          "brier": null,
-          "log_loss": null,
-          "calibration": [],
-          "paper": {
-            "games": 0,
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "win_rate": null,
-            "units": null,
-            "roi": null,
-            "max_drawdown_units": null
-          }
-        },
-        "market": {
-          "brier": null,
-          "log_loss": null,
-          "calibration": [],
-          "paper": {
-            "games": 0,
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "win_rate": null,
-            "units": null,
-            "roi": null,
-            "max_drawdown_units": null
-          }
-        },
-        "improvement": {
-          "brier": null,
-          "log_loss": null
-        },
-        "interval95": null,
-        "daily_curve": []
-      },
-      "spreads": {
-        "archived": 41,
-        "unsettled": 29,
-        "settled": 12,
-        "unmatched": 12,
-        "matched_pushes": 0,
-        "scored": 0,
-        "scored_dates": 0,
-        "model": {
-          "brier": null,
-          "log_loss": null,
-          "calibration": [],
-          "paper": {
-            "games": 0,
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "win_rate": null,
-            "units": null,
-            "roi": null,
-            "max_drawdown_units": null
-          }
-        },
-        "market": {
-          "brier": null,
-          "log_loss": null,
-          "calibration": [],
-          "paper": {
-            "games": 0,
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "win_rate": null,
-            "units": null,
-            "roi": null,
-            "max_drawdown_units": null
-          }
-        },
-        "improvement": {
-          "brier": null,
-          "log_loss": null
-        },
-        "interval95": null,
-        "daily_curve": []
-      }
-    },
-    "NHL": {
-      "h2h": {
-        "archived": 57,
-        "unsettled": 12,
-        "settled": 45,
-        "unmatched": 15,
-        "matched_pushes": 0,
-        "scored": 30,
-        "scored_dates": 5,
-        "model": {
-          "brier": 0.22548072937226668,
-          "log_loss": 0.6400440974406028,
+          "brier": 0.2738652999230985,
+          "log_loss": 0.7409128342482142,
           "calibration": [
             {
               "low": 0.5,
               "high": 0.6,
-              "n": 17,
-              "expected": 0.5455708235294118,
-              "observed": 0.6470588235294118
+              "n": 1,
+              "expected": 0.5233214116803349,
+              "observed": 0.0
+            }
+          ],
+          "paper": {
+            "games": 1,
+            "wins": 0,
+            "losses": 1,
+            "pushes": 0,
+            "win_rate": 0.0,
+            "units": -1.0,
+            "roi": -1.0,
+            "max_drawdown_units": 1.0
+          }
+        },
+        "market": {
+          "brier": 0.241170370281,
+          "log_loss": 0.6754860603403515,
+          "calibration": [
+            {
+              "low": 0.4,
+              "high": 0.5,
+              "n": 1,
+              "expected": 0.491091,
+              "observed": 0.0
+            }
+          ],
+          "paper": {
+            "games": 1,
+            "wins": 1,
+            "losses": 0,
+            "pushes": 0,
+            "win_rate": 1.0,
+            "units": 0.8928571428571429,
+            "roi": 0.8928571428571429,
+            "max_drawdown_units": 0.0
+          }
+        },
+        "improvement": {
+          "brier": -0.0326949296420985,
+          "log_loss": -0.06542677390786267
+        },
+        "interval95": null,
+        "daily_curve": [
+          {
+            "date": "2026-12-03",
+            "model_units": -1.0,
+            "market_units": 0.8928571428571429
+          }
+        ]
+      },
+      "spreads": {
+        "archived": 41,
+        "unsettled": 28,
+        "settled": 13,
+        "unmatched": 12,
+        "matched_pushes": 0,
+        "scored": 1,
+        "scored_dates": 1,
+        "model": {
+          "brier": 0.321119422276,
+          "log_loss": 0.8362649474207386,
+          "calibration": [
+            {
+              "low": 0.5,
+              "high": 0.6,
+              "n": 1,
+              "expected": 0.566674,
+              "observed": 0.0
+            }
+          ],
+          "paper": {
+            "games": 1,
+            "wins": 0,
+            "losses": 1,
+            "pushes": 0,
+            "win_rate": 0.0,
+            "units": -1.0,
+            "roi": -1.0,
+            "max_drawdown_units": 1.0
+          }
+        },
+        "market": {
+          "brier": 0.263176182049,
+          "log_loss": 0.7195055297194826,
+          "calibration": [
+            {
+              "low": 0.5,
+              "high": 0.6,
+              "n": 1,
+              "expected": 0.513007,
+              "observed": 0.0
+            }
+          ],
+          "paper": {
+            "games": 1,
+            "wins": 0,
+            "losses": 1,
+            "pushes": 0,
+            "win_rate": 0.0,
+            "units": -1.0,
+            "roi": -1.0,
+            "max_drawdown_units": 1.0
+          }
+        },
+        "improvement": {
+          "brier": -0.05794324022699998,
+          "log_loss": -0.11675941770125609
+        },
+        "interval95": null,
+        "daily_curve": [
+          {
+            "date": "2026-12-03",
+            "model_units": -1.0,
+            "market_units": -1.0
+          }
+        ]
+      }
+    },
+    "NHL": {
+      "h2h": {
+        "archived": 61,
+        "unsettled": 4,
+        "settled": 57,
+        "unmatched": 15,
+        "matched_pushes": 0,
+        "scored": 42,
+        "scored_dates": 6,
+        "model": {
+          "brier": 0.2289353378117619,
+          "log_loss": 0.6515053534267865,
+          "calibration": [
+            {
+              "low": 0.5,
+              "high": 0.6,
+              "n": 25,
+              "expected": 0.54690624,
+              "observed": 0.64
             },
             {
               "low": 0.6,
               "high": 0.7,
-              "n": 8,
-              "expected": 0.638729375,
-              "observed": 0.375
+              "n": 11,
+              "expected": 0.6384021818181819,
+              "observed": 0.5454545454545454
             },
             {
               "low": 0.7,
@@ -396,69 +450,69 @@
             {
               "low": 0.8,
               "high": 0.9,
-              "n": 1,
-              "expected": 0.803532,
-              "observed": 1.0
+              "n": 2,
+              "expected": 0.8089705,
+              "observed": 0.5
             }
           ],
           "paper": {
-            "games": 30,
-            "wins": 19,
-            "losses": 11,
+            "games": 42,
+            "wins": 27,
+            "losses": 15,
             "pushes": 0,
-            "win_rate": 0.6333333333333333,
-            "units": 0.3674915829765397,
-            "roi": 0.012249719432551324,
+            "win_rate": 0.6428571428571429,
+            "units": 1.6281138116407332,
+            "roi": 0.0387646145628746,
             "max_drawdown_units": 2.4087836080919445
           }
         },
         "market": {
-          "brier": 0.2095847402826,
-          "log_loss": 0.6102882967866834,
+          "brier": 0.21735452622678572,
+          "log_loss": 0.6271599935471837,
           "calibration": [
             {
               "low": 0.4,
               "high": 0.5,
-              "n": 6,
-              "expected": 0.45978066666666667,
-              "observed": 0.3333333333333333
+              "n": 7,
+              "expected": 0.4529425714285714,
+              "observed": 0.2857142857142857
             },
             {
               "low": 0.5,
               "high": 0.6,
-              "n": 13,
-              "expected": 0.5543421538461538,
-              "observed": 0.6153846153846154
+              "n": 19,
+              "expected": 0.5543478947368421,
+              "observed": 0.6842105263157895
             },
             {
               "low": 0.6,
               "high": 0.7,
-              "n": 4,
-              "expected": 0.6436345,
-              "observed": 1.0
+              "n": 8,
+              "expected": 0.63847575,
+              "observed": 0.875
             },
             {
               "low": 0.7,
               "high": 0.8,
-              "n": 7,
-              "expected": 0.7066725714285714,
-              "observed": 0.7142857142857143
+              "n": 8,
+              "expected": 0.707643625,
+              "observed": 0.625
             }
           ],
           "paper": {
-            "games": 30,
-            "wins": 20,
-            "losses": 10,
+            "games": 42,
+            "wins": 29,
+            "losses": 13,
             "pushes": 0,
-            "win_rate": 0.6666666666666666,
-            "units": 1.415369414831544,
-            "roi": 0.047178980494384806,
+            "win_rate": 0.6904761904761905,
+            "units": 4.300991643495738,
+            "roi": 0.10240456294037473,
             "max_drawdown_units": 0.6944978938062301
           }
         },
         "improvement": {
-          "brier": -0.01589598908966669,
-          "log_loss": -0.029755800653919362
+          "brier": -0.011580811584976175,
+          "log_loss": -0.024345359879602846
         },
         "interval95": null,
         "daily_curve": [
@@ -486,57 +540,62 @@
             "date": "2026-12-02",
             "model_units": 0.3674915829765397,
             "market_units": 1.415369414831544
+          },
+          {
+            "date": "2026-12-03",
+            "model_units": 1.6281138116407332,
+            "market_units": 4.300991643495738
           }
         ]
       },
       "spreads": {
-        "archived": 57,
-        "unsettled": 12,
-        "settled": 45,
+        "archived": 61,
+        "unsettled": 4,
+        "settled": 57,
         "unmatched": 15,
         "matched_pushes": 0,
-        "scored": 30,
-        "scored_dates": 5,
+        "scored": 42,
+        "scored_dates": 6,
         "model": {
-          "brier": 0.19096800242839998,
-          "log_loss": 0.5713469245020182,
+          "brier": 0.2240325717962381,
+          "log_loss": 0.6398974194234173,
           "calibration": [
             {
               "low": 0.5,
               "high": 0.6,
-              "n": 9,
-              "expected": 0.5486552222222222,
-              "observed": 0.5555555555555556
+              "n": 10,
+              "expected": 0.5519208,
+              "observed": 0.5
             },
             {
               "low": 0.6,
               "high": 0.7,
-              "n": 12,
-              "expected": 0.65321975,
-              "observed": 0.8333333333333334
+              "n": 19,
+              "expected": 0.6481374736842106,
+              "observed": 0.5789473684210527
             },
             {
               "low": 0.7,
               "high": 0.8,
-              "n": 9,
-              "expected": 0.7495355555555556,
-              "observed": 0.7777777777777778
+              "n": 13,
+              "expected": 0.7408670769230769,
+              "observed": 0.7692307692307693
             }
           ],
           "paper": {
-            "games": 30,
-            "wins": 22,
-            "losses": 8,
+            "games": 42,
+            "wins": 26,
+            "losses": 16,
             "pushes": 0,
-            "win_rate": 0.7333333333333333,
-            "units": 4.048367960372827,
-            "roi": 0.13494559867909425,
-            "max_drawdown_units": 1.1945096729209776
+            "win_rate": 0.6190476190476191,
+            "units": -1.994625022984037,
+            "roi": -0.04749107197581041,
+            "max_drawdown_units": 6.346854462314457
           }
         },
         "market": {
-          "brier": 0.19852660550883333,
-          "log_loss": 0.5868019854192833,
+          "brier": 0.22510709161216666,
+          "log_loss": 0.641579380218553,
           "calibration": [
             {
               "low": 0.4,
@@ -548,16 +607,16 @@
             {
               "low": 0.5,
               "high": 0.6,
-              "n": 9,
-              "expected": 0.5368947777777778,
-              "observed": 0.5555555555555556
+              "n": 14,
+              "expected": 0.5486835714285714,
+              "observed": 0.42857142857142855
             },
             {
               "low": 0.6,
               "high": 0.7,
-              "n": 17,
-              "expected": 0.6560721176470589,
-              "observed": 0.8235294117647058
+              "n": 24,
+              "expected": 0.6557582083333333,
+              "observed": 0.7083333333333334
             },
             {
               "low": 0.7,
@@ -568,19 +627,19 @@
             }
           ],
           "paper": {
-            "games": 30,
-            "wins": 22,
-            "losses": 8,
+            "games": 42,
+            "wins": 26,
+            "losses": 16,
             "pushes": 0,
-            "win_rate": 0.7333333333333333,
-            "units": 3.8862217339577327,
-            "roi": 0.12954072446525774,
-            "max_drawdown_units": 2.20138868138897
+            "win_rate": 0.6190476190476191,
+            "units": -2.1567712493991316,
+            "roi": -0.051351696414265034,
+            "max_drawdown_units": 7.3537334707824495
           }
         },
         "improvement": {
-          "brier": 0.0075586030804333515,
-          "log_loss": 0.015455060917265118
+          "brier": 0.0010745198159285707,
+          "log_loss": 0.0016819607951357174
         },
         "interval95": null,
         "daily_curve": [
@@ -608,6 +667,11 @@
             "date": "2026-12-02",
             "model_units": 4.048367960372827,
             "market_units": 3.8862217339577327
+          },
+          {
+            "date": "2026-12-03",
+            "model_units": -1.994625022984037,
+            "market_units": -2.1567712493991316
           }
         ]
       }
