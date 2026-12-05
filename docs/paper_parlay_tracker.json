@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T22:31:08.749036+00:00",
+  "updated": "2026-12-05T04:23:39.408641+00:00",
   "forecasts": [
     {
       "book": "draftkings",
@@ -3518,7 +3518,7 @@
       "captured": "2026-12-04T22:31:08.749036+00:00",
       "result": "pending",
       "leg_results": [
-        "pending",
+        "loss",
         "pending"
       ]
     },
@@ -3554,6 +3554,114 @@
       "captured": "2026-12-04T22:31:08.749036+00:00",
       "result": "pending",
       "leg_results": [
+        "loss",
+        "pending"
+      ]
+    },
+    {
+      "book": "draftkings",
+      "legs": [
+        {
+          "sport": "NBA",
+          "event_id": "028e5ee425462599c489905e1781f155",
+          "start": "2026-12-06T20:40:00Z",
+          "team": "Houston Rockets",
+          "market": "h2h",
+          "line": null,
+          "odds": -378,
+          "probability": 0.804793,
+          "decimal": 1.2645502645502646
+        },
+        {
+          "sport": "NHL",
+          "event_id": "61e8f0aa571c9388ce40cbe7af43b54b",
+          "start": "2026-12-06T00:10:00Z",
+          "team": "Carolina Hurricanes",
+          "market": "h2h",
+          "line": null,
+          "odds": -298,
+          "probability": 0.793192,
+          "decimal": 1.3355704697986577
+        }
+      ],
+      "probability": 0.638355369256,
+      "estimated_decimal_odds": 1.688895990909414,
+      "estimated_ev": 0.07811582391195704,
+      "captured": "2026-12-05T04:23:39.408641+00:00",
+      "result": "pending",
+      "leg_results": [
+        "pending",
+        "pending"
+      ]
+    },
+    {
+      "book": "fanduel",
+      "legs": [
+        {
+          "sport": "NBA",
+          "event_id": "028e5ee425462599c489905e1781f155",
+          "start": "2026-12-06T20:40:00Z",
+          "team": "Houston Rockets",
+          "market": "h2h",
+          "line": null,
+          "odds": -400,
+          "probability": 0.804793,
+          "decimal": 1.25
+        },
+        {
+          "sport": "NFL",
+          "event_id": "9a55467e1cd6310ae2af20d8154612e1",
+          "start": "2026-12-06T21:05:00Z",
+          "team": "Miami Dolphins",
+          "market": "spreads",
+          "line": 16.5,
+          "odds": 100,
+          "probability": 0.745217,
+          "decimal": 2.0
+        }
+      ],
+      "probability": 0.599745425081,
+      "estimated_decimal_odds": 2.5,
+      "estimated_ev": 0.49936356270250015,
+      "captured": "2026-12-05T04:23:39.408641+00:00",
+      "result": "pending",
+      "leg_results": [
+        "pending",
+        "pending"
+      ]
+    },
+    {
+      "book": "draftkings",
+      "legs": [
+        {
+          "sport": "NBA",
+          "event_id": "028e5ee425462599c489905e1781f155",
+          "start": "2026-12-06T20:40:00Z",
+          "team": "Houston Rockets",
+          "market": "h2h",
+          "line": null,
+          "odds": -378,
+          "probability": 0.804793,
+          "decimal": 1.2645502645502646
+        },
+        {
+          "sport": "NHL",
+          "event_id": "445739ead4aa8b65c0b90c9f6d47b0c6",
+          "start": "2026-12-06T01:10:00Z",
+          "team": "Minnesota Wild",
+          "market": "h2h",
+          "line": null,
+          "odds": -230,
+          "probability": 0.727825,
+          "decimal": 1.434782608695652
+        }
+      ],
+      "probability": 0.585748465225,
+      "estimated_decimal_odds": 1.8143547273982057,
+      "estimated_ev": 0.06275549694722238,
+      "captured": "2026-12-05T04:23:39.408641+00:00",
+      "result": "pending",
+      "leg_results": [
         "pending",
         "pending"
       ]
@@ -3561,8 +3669,8 @@
   ],
   "summary": {
     "2": {
-      "archived": 91,
-      "pending": 6,
+      "archived": 94,
+      "pending": 9,
       "settled": 85,
       "wins": 41,
       "losses": 44,
