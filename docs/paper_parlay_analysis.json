@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T04:23:39.408641+00:00",
+  "updated": "2026-12-05T22:19:48.952562+00:00",
   "status": "Experimental paper analysis; uncalibrated",
   "limitations": [
     "Assumes independent outcomes; distinct games do not guarantee independence.",
@@ -10,7 +10,7 @@
   "candidates": {
     "2": [
       {
-        "book": "draftkings",
+        "book": "fanduel",
         "legs": [
           {
             "sport": "NBA",
@@ -19,9 +19,9 @@
             "team": "Houston Rockets",
             "market": "h2h",
             "line": null,
-            "odds": -378,
-            "probability": 0.804793,
-            "decimal": 1.2645502645502646
+            "odds": -390,
+            "probability": 0.803682,
+            "decimal": 1.2564102564102564
           },
           {
             "sport": "NHL",
@@ -30,14 +30,14 @@
             "team": "Carolina Hurricanes",
             "market": "h2h",
             "line": null,
-            "odds": -298,
-            "probability": 0.793192,
-            "decimal": 1.3355704697986577
+            "odds": -280,
+            "probability": 0.791412,
+            "decimal": 1.3571428571428572
           }
         ],
-        "probability": 0.638355369256,
-        "estimated_decimal_odds": 1.688895990909414,
-        "estimated_ev": 0.07811582391195704
+        "probability": 0.636043578984,
+        "estimated_decimal_odds": 1.7051282051282053,
+        "estimated_ev": 0.08453584621630772
       },
       {
         "book": "fanduel",
@@ -49,25 +49,25 @@
             "team": "Houston Rockets",
             "market": "h2h",
             "line": null,
-            "odds": -400,
-            "probability": 0.804793,
-            "decimal": 1.25
+            "odds": -390,
+            "probability": 0.803682,
+            "decimal": 1.2564102564102564
           },
           {
             "sport": "NHL",
-            "event_id": "61e8f0aa571c9388ce40cbe7af43b54b",
-            "start": "2026-12-06T00:10:00Z",
-            "team": "Carolina Hurricanes",
+            "event_id": "445739ead4aa8b65c0b90c9f6d47b0c6",
+            "start": "2026-12-06T01:10:00Z",
+            "team": "Minnesota Wild",
             "market": "h2h",
             "line": null,
-            "odds": -295,
-            "probability": 0.793192,
-            "decimal": 1.3389830508474576
+            "odds": -200,
+            "probability": 0.727345,
+            "decimal": 1.5
           }
         ],
-        "probability": 0.638355369256,
-        "estimated_decimal_odds": 1.673728813559322,
-        "estimated_ev": 0.06843377481406776
+        "probability": 0.58455408429,
+        "estimated_decimal_odds": 1.8846153846153846,
+        "estimated_ev": 0.10165962039269227
       },
       {
         "book": "fanduel",
@@ -79,85 +79,25 @@
             "team": "Houston Rockets",
             "market": "h2h",
             "line": null,
-            "odds": -400,
-            "probability": 0.804793,
-            "decimal": 1.25
+            "odds": -390,
+            "probability": 0.803682,
+            "decimal": 1.2564102564102564
           },
           {
-            "sport": "NFL",
-            "event_id": "9a55467e1cd6310ae2af20d8154612e1",
-            "start": "2026-12-06T21:05:00Z",
-            "team": "Miami Dolphins",
+            "sport": "NHL",
+            "event_id": "255113db19ec8c1f5e1c45d16b7e2469",
+            "start": "2026-12-06T22:10:00Z",
+            "team": "Nashville Predators",
             "market": "spreads",
-            "line": 16.5,
-            "odds": 100,
-            "probability": 0.745217,
-            "decimal": 2.0
+            "line": 1.5,
+            "odds": -178,
+            "probability": 0.716847,
+            "decimal": 1.5617977528089888
           }
         ],
-        "probability": 0.599745425081,
-        "estimated_decimal_odds": 2.5,
-        "estimated_ev": 0.49936356270250015
-      },
-      {
-        "book": "draftkings",
-        "legs": [
-          {
-            "sport": "NBA",
-            "event_id": "028e5ee425462599c489905e1781f155",
-            "start": "2026-12-06T20:40:00Z",
-            "team": "Houston Rockets",
-            "market": "h2h",
-            "line": null,
-            "odds": -378,
-            "probability": 0.804793,
-            "decimal": 1.2645502645502646
-          },
-          {
-            "sport": "NHL",
-            "event_id": "445739ead4aa8b65c0b90c9f6d47b0c6",
-            "start": "2026-12-06T01:10:00Z",
-            "team": "Minnesota Wild",
-            "market": "h2h",
-            "line": null,
-            "odds": -230,
-            "probability": 0.727825,
-            "decimal": 1.434782608695652
-          }
-        ],
-        "probability": 0.585748465225,
-        "estimated_decimal_odds": 1.8143547273982057,
-        "estimated_ev": 0.06275549694722238
-      },
-      {
-        "book": "fanduel",
-        "legs": [
-          {
-            "sport": "NBA",
-            "event_id": "028e5ee425462599c489905e1781f155",
-            "start": "2026-12-06T20:40:00Z",
-            "team": "Houston Rockets",
-            "market": "h2h",
-            "line": null,
-            "odds": -400,
-            "probability": 0.804793,
-            "decimal": 1.25
-          },
-          {
-            "sport": "NHL",
-            "event_id": "445739ead4aa8b65c0b90c9f6d47b0c6",
-            "start": "2026-12-06T01:10:00Z",
-            "team": "Minnesota Wild",
-            "market": "h2h",
-            "line": null,
-            "odds": -235,
-            "probability": 0.727825,
-            "decimal": 1.425531914893617
-          }
-        ],
-        "probability": 0.585748465225,
-        "estimated_decimal_odds": 1.7819148936170213,
-        "estimated_ev": 0.04375391409773943
+        "probability": 0.576117030654,
+        "estimated_decimal_odds": 1.9622587150677038,
+        "estimated_ev": 0.130490664299739
       },
       {
         "book": "draftkings",
@@ -169,9 +109,9 @@
             "team": "Carolina Hurricanes",
             "market": "h2h",
             "line": null,
-            "odds": -298,
-            "probability": 0.793192,
-            "decimal": 1.3355704697986577
+            "odds": -270,
+            "probability": 0.791412,
+            "decimal": 1.3703703703703702
           },
           {
             "sport": "NHL",
@@ -180,14 +120,14 @@
             "team": "Minnesota Wild",
             "market": "h2h",
             "line": null,
-            "odds": -230,
-            "probability": 0.727825,
-            "decimal": 1.434782608695652
+            "odds": -198,
+            "probability": 0.727345,
+            "decimal": 1.5050505050505052
           }
         ],
-        "probability": 0.5773049674,
-        "estimated_decimal_odds": 1.9162532827545957,
-        "estimated_ev": 0.10626253893078497
+        "probability": 0.57562956114,
+        "estimated_decimal_odds": 2.0624766180321736,
+        "estimated_ev": 0.18722251049937144
       },
       {
         "book": "fanduel",
@@ -199,9 +139,9 @@
             "team": "Carolina Hurricanes",
             "market": "h2h",
             "line": null,
-            "odds": -295,
-            "probability": 0.793192,
-            "decimal": 1.3389830508474576
+            "odds": -280,
+            "probability": 0.791412,
+            "decimal": 1.3571428571428572
           },
           {
             "sport": "NHL",
@@ -210,14 +150,134 @@
             "team": "Minnesota Wild",
             "market": "h2h",
             "line": null,
-            "odds": -235,
-            "probability": 0.727825,
-            "decimal": 1.425531914893617
+            "odds": -200,
+            "probability": 0.727345,
+            "decimal": 1.5
           }
         ],
-        "probability": 0.5773049674,
-        "estimated_decimal_odds": 1.9087630724846736,
-        "estimated_ev": 0.1019384033350883
+        "probability": 0.57562956114,
+        "estimated_decimal_odds": 2.0357142857142856,
+        "estimated_ev": 0.17181732089214274
+      },
+      {
+        "book": "fanduel",
+        "legs": [
+          {
+            "sport": "NHL",
+            "event_id": "61e8f0aa571c9388ce40cbe7af43b54b",
+            "start": "2026-12-06T00:10:00Z",
+            "team": "Carolina Hurricanes",
+            "market": "h2h",
+            "line": null,
+            "odds": -280,
+            "probability": 0.791412,
+            "decimal": 1.3571428571428572
+          },
+          {
+            "sport": "NHL",
+            "event_id": "255113db19ec8c1f5e1c45d16b7e2469",
+            "start": "2026-12-06T22:10:00Z",
+            "team": "Nashville Predators",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -178,
+            "probability": 0.716847,
+            "decimal": 1.5617977528089888
+          }
+        ],
+        "probability": 0.567321317964,
+        "estimated_decimal_odds": 2.119582664526485,
+        "estimated_ev": 0.2024844307728122
+      },
+      {
+        "book": "draftkings",
+        "legs": [
+          {
+            "sport": "NHL",
+            "event_id": "61e8f0aa571c9388ce40cbe7af43b54b",
+            "start": "2026-12-06T00:10:00Z",
+            "team": "Carolina Hurricanes",
+            "market": "h2h",
+            "line": null,
+            "odds": -270,
+            "probability": 0.791412,
+            "decimal": 1.3703703703703702
+          },
+          {
+            "sport": "NHL",
+            "event_id": "255113db19ec8c1f5e1c45d16b7e2469",
+            "start": "2026-12-06T22:10:00Z",
+            "team": "Nashville Predators",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -192,
+            "probability": 0.716847,
+            "decimal": 1.5208333333333335
+          }
+        ],
+        "probability": 0.567321317964,
+        "estimated_decimal_odds": 2.084104938271605,
+        "estimated_ev": 0.18235716035552763
+      },
+      {
+        "book": "fanduel",
+        "legs": [
+          {
+            "sport": "NHL",
+            "event_id": "445739ead4aa8b65c0b90c9f6d47b0c6",
+            "start": "2026-12-06T01:10:00Z",
+            "team": "Minnesota Wild",
+            "market": "h2h",
+            "line": null,
+            "odds": -200,
+            "probability": 0.727345,
+            "decimal": 1.5
+          },
+          {
+            "sport": "NHL",
+            "event_id": "255113db19ec8c1f5e1c45d16b7e2469",
+            "start": "2026-12-06T22:10:00Z",
+            "team": "Nashville Predators",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -178,
+            "probability": 0.716847,
+            "decimal": 1.5617977528089888
+          }
+        ],
+        "probability": 0.521395081215,
+        "estimated_decimal_odds": 2.342696629213483,
+        "estimated_ev": 0.22147049925087092
+      },
+      {
+        "book": "draftkings",
+        "legs": [
+          {
+            "sport": "NHL",
+            "event_id": "445739ead4aa8b65c0b90c9f6d47b0c6",
+            "start": "2026-12-06T01:10:00Z",
+            "team": "Minnesota Wild",
+            "market": "h2h",
+            "line": null,
+            "odds": -198,
+            "probability": 0.727345,
+            "decimal": 1.5050505050505052
+          },
+          {
+            "sport": "NHL",
+            "event_id": "255113db19ec8c1f5e1c45d16b7e2469",
+            "start": "2026-12-06T22:10:00Z",
+            "team": "Nashville Predators",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -192,
+            "probability": 0.716847,
+            "decimal": 1.5208333333333335
+          }
+        ],
+        "probability": 0.521395081215,
+        "estimated_decimal_odds": 2.288930976430977,
+        "estimated_ev": 0.19343735235175852
       }
     ],
     "3": []
