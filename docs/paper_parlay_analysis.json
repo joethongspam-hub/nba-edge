@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T03:57:07.374695+00:00",
+  "updated": "2026-12-06T22:23:40.931774+00:00",
   "status": "Experimental paper analysis; uncalibrated",
   "limitations": [
     "Assumes independent outcomes; distinct games do not guarantee independence.",
@@ -8,68 +8,7 @@
     "Only zero-push quotes included; integer spreads excluded."
   ],
   "candidates": {
-    "2": [
-      {
-        "book": "fanduel",
-        "legs": [
-          {
-            "sport": "NBA",
-            "event_id": "028e5ee425462599c489905e1781f155",
-            "start": "2026-12-06T20:40:00Z",
-            "team": "Houston Rockets",
-            "market": "h2h",
-            "line": null,
-            "odds": -400,
-            "probability": 0.803617,
-            "decimal": 1.25
-          },
-          {
-            "sport": "NFL",
-            "event_id": "9a55467e1cd6310ae2af20d8154612e1",
-            "start": "2026-12-06T21:05:00Z",
-            "team": "Miami Dolphins",
-            "market": "spreads",
-            "line": 16.5,
-            "odds": 100,
-            "probability": 0.746112,
-            "decimal": 2.0
-          }
-        ],
-        "probability": 0.599588287104,
-        "estimated_decimal_odds": 2.5,
-        "estimated_ev": 0.49897071776
-      },
-      {
-        "book": "fanduel",
-        "legs": [
-          {
-            "sport": "NBA",
-            "event_id": "028e5ee425462599c489905e1781f155",
-            "start": "2026-12-06T20:40:00Z",
-            "team": "Houston Rockets",
-            "market": "h2h",
-            "line": null,
-            "odds": -400,
-            "probability": 0.803617,
-            "decimal": 1.25
-          },
-          {
-            "sport": "NHL",
-            "event_id": "255113db19ec8c1f5e1c45d16b7e2469",
-            "start": "2026-12-06T22:10:00Z",
-            "team": "Nashville Predators",
-            "market": "spreads",
-            "line": 1.5,
-            "odds": -205,
-            "probability": 0.716127,
-            "decimal": 1.4878048780487805
-          }
-        ],
-        "probability": 0.575491831359,
-        "estimated_decimal_odds": 1.8597560975609757,
-        "estimated_ev": 0.070274442466433
-      }
-    ],
+    "2": [],
     "3": []
   }
 }

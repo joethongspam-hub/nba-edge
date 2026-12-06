@@ -1601,6 +1601,10 @@
           "probability": 0.3159146985895501,
           "margin": -1.226195686159086
         }
+      },
+      "result": {
+        "home_goals": 2,
+        "away_goals": 5
       }
     },
     "Los Angeles Kings|Utah Mammoth|2026-12-06T03:10:00+00:00": {
@@ -1632,107 +1636,173 @@
           "probability": 0.5731607767969822,
           "margin": 0.46654792248712
         }
+      },
+      "result": {
+        "home_goals": 4,
+        "away_goals": 1
+      }
+    },
+    "Chicago Blackhawks|Edmonton Oilers|2026-12-07T00:10:00+00:00": {
+      "home": "Chicago Blackhawks",
+      "away": "Edmonton Oilers",
+      "start": "2026-12-07T00:10:00+00:00",
+      "observed_at": "2026-12-06T22:23:40.931781+00:00",
+      "home_goalie": "Spencer Knight",
+      "away_goalie": "Devon Levi",
+      "both_confirmed": false,
+      "forecasts": {
+        "0.0": {
+          "probability": 0.39590181788222173,
+          "margin": -0.6636986472111334
+        },
+        "0.25": {
+          "probability": 0.3985340971984804,
+          "margin": -0.6458236472111334
+        },
+        "0.5": {
+          "probability": 0.4011765464359312,
+          "margin": -0.6279486472111329
+        },
+        "0.75": {
+          "probability": 0.40382911861434523,
+          "margin": -0.6100736472111328
+        },
+        "1.0": {
+          "probability": 0.40649176546195503,
+          "margin": -0.5921986472111332
+        }
+      }
+    },
+    "Anaheim Ducks|Winnipeg Jets|2026-12-07T01:10:00+00:00": {
+      "home": "Anaheim Ducks",
+      "away": "Winnipeg Jets",
+      "start": "2026-12-07T01:10:00+00:00",
+      "observed_at": "2026-12-06T22:23:40.931781+00:00",
+      "home_goalie": "Lukas Dostal",
+      "away_goalie": "Stuart Skinner",
+      "both_confirmed": false,
+      "forecasts": {
+        "0.0": {
+          "probability": 0.5252733000364156,
+          "margin": 0.17614684910525522
+        },
+        "0.25": {
+          "probability": 0.5257687717753508,
+          "margin": 0.17927184910525484
+        },
+        "0.5": {
+          "probability": 0.5262661394491039,
+          "margin": 0.18239684910525536
+        },
+        "0.75": {
+          "probability": 0.5267654184136588,
+          "margin": 0.18552184910525485
+        },
+        "1.0": {
+          "probability": 0.5272666242101615,
+          "margin": 0.1886468491052548
+        }
       }
     }
   },
-  "updated": "2026-12-06T03:57:07.374700+00:00",
+  "updated": "2026-12-06T22:23:40.931781+00:00",
   "summary": {
-    "recorded": 46,
-    "settled": 44,
+    "recorded": 48,
+    "settled": 46,
     "all": {
       "0.0": {
-        "games": 44,
-        "brier": 0.2731214024976025,
-        "accuracy": 0.4772727272727273,
-        "margin_mae": 2.0475689388521623
+        "games": 46,
+        "brier": 0.26740043334834507,
+        "accuracy": 0.5,
+        "margin_mae": 2.0523867326271508
       },
       "0.25": {
-        "games": 44,
-        "brier": 0.2714418290088934,
-        "accuracy": 0.4772727272727273,
-        "margin_mae": 2.035327284105138
+        "games": 46,
+        "brier": 0.26578629111002544,
+        "accuracy": 0.5,
+        "margin_mae": 2.04062569330391
       },
       "0.5": {
-        "games": 44,
-        "brier": 0.26985228885492124,
-        "accuracy": 0.4772727272727273,
-        "margin_mae": 2.0246511477415017
+        "games": 46,
+        "brier": 0.26425938155668216,
+        "accuracy": 0.5,
+        "margin_mae": 2.030362106347389
       },
       "0.75": {
-        "games": 44,
-        "brier": 0.2683541848987217,
-        "accuracy": 0.5,
-        "margin_mae": 2.0139750113778656
+        "games": 46,
+        "brier": 0.26282107545488065,
+        "accuracy": 0.5217391304347826,
+        "margin_mae": 2.020098519390867
       },
       "1.0": {
-        "games": 44,
-        "brier": 0.26708155978271586,
-        "accuracy": 0.5227272727272727,
-        "margin_mae": 2.004139784105138
+        "games": 46,
+        "brier": 0.2615996184714996,
+        "accuracy": 0.5434782608695652,
+        "margin_mae": 2.0106392802604316
       }
     },
     "both_confirmed": {
       "0.0": {
-        "games": 20,
-        "brier": 0.27853201748074224,
-        "accuracy": 0.5,
-        "margin_mae": 2.255470292237716
+        "games": 21,
+        "brier": 0.2736595239871953,
+        "accuracy": 0.5238095238095238,
+        "margin_mae": 2.265469424869867
       },
       "0.25": {
-        "games": 20,
-        "brier": 0.27662817038725607,
-        "accuracy": 0.5,
-        "margin_mae": 2.2360886517942626
+        "games": 21,
+        "brier": 0.2719152816218121,
+        "accuracy": 0.5238095238095238,
+        "margin_mae": 2.2478202434951493
       },
       "0.5": {
-        "games": 20,
-        "brier": 0.27481378836849996,
-        "accuracy": 0.5,
-        "margin_mae": 2.220151151794263
+        "games": 21,
+        "brier": 0.27025771255687503,
+        "accuracy": 0.5238095238095238,
+        "margin_mae": 2.233451195876102
       },
       "0.75": {
-        "games": 20,
-        "brier": 0.2730900252076488,
-        "accuracy": 0.55,
-        "margin_mae": 2.2042136517942623
+        "games": 21,
+        "brier": 0.2686879815221283,
+        "accuracy": 0.5714285714285714,
+        "margin_mae": 2.2190821482570535
       },
       "1.0": {
-        "games": 20,
-        "brier": 0.2714578209927553,
-        "accuracy": 0.55,
-        "margin_mae": 2.188276151794263
+        "games": 21,
+        "brier": 0.26720705439617437,
+        "accuracy": 0.5714285714285714,
+        "margin_mae": 2.2047131006380067
       }
     },
     "projected": {
       "0.0": {
-        "games": 25,
-        "brier": 0.26705840627159755,
-        "accuracy": 0.48,
-        "margin_mae": 1.833929576101883
+        "games": 26,
+        "brier": 0.26089725872319414,
+        "accuracy": 0.5,
+        "margin_mae": 1.8345978352456918
       },
       "0.25": {
-        "games": 25,
-        "brier": 0.26554495898361885,
-        "accuracy": 0.48,
-        "margin_mae": 1.8273195761018828
+        "games": 26,
+        "brier": 0.2593728993441308,
+        "accuracy": 0.5,
+        "margin_mae": 1.8274968737072304
       },
       "0.5": {
-        "games": 25,
-        "brier": 0.2641192547494871,
-        "accuracy": 0.48,
-        "margin_mae": 1.8207095761018828
+        "games": 26,
+        "brier": 0.2579336928616786,
+        "accuracy": 0.5,
+        "margin_mae": 1.8203959121687687
       },
       "0.75": {
-        "games": 25,
-        "brier": 0.2627828280446178,
-        "accuracy": 0.48,
-        "margin_mae": 1.8140995761018828
+        "games": 26,
+        "brier": 0.25658111264171074,
+        "accuracy": 0.5,
+        "margin_mae": 1.8132949506303073
       },
       "1.0": {
-        "games": 25,
-        "brier": 0.26177083051153266,
-        "accuracy": 0.52,
-        "margin_mae": 1.8089695761018831
+        "games": 26,
+        "brier": 0.2555412638297401,
+        "accuracy": 0.5384615384615384,
+        "margin_mae": 1.8076170660149227
       }
     }
   }
