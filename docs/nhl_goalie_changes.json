@@ -1,56 +1,6 @@
 {
-  "updated": "2026-12-06T22:23:40.952503+00:00",
+  "updated": "2026-12-07T04:17:14.915079+00:00",
   "games": {
-    "Chicago Blackhawks|Edmonton Oilers|2026-12-07T00:10:00+00:00": {
-      "start": "2026-12-07T00:10:00+00:00",
-      "home": {
-        "name": "Spencer Knight",
-        "status": "projected"
-      },
-      "away": {
-        "name": "Devon Levi",
-        "status": "confirmed"
-      },
-      "probability": 0.401177,
-      "checked_at": "2026-12-06T22:23:40.952503+00:00",
-      "effect": 0.005275
-    },
-    "Montr\u00e9al Canadiens|Ottawa Senators|2026-12-07T00:10:00+00:00": {
-      "start": "2026-12-07T00:10:00+00:00",
-      "home": {},
-      "away": {},
-      "probability": null,
-      "checked_at": "2026-12-06T22:23:40.952503+00:00",
-      "effect": null
-    },
-    "Anaheim Ducks|Winnipeg Jets|2026-12-07T01:10:00+00:00": {
-      "start": "2026-12-07T01:10:00+00:00",
-      "home": {
-        "name": "Lukas Dostal",
-        "status": "projected"
-      },
-      "away": {
-        "name": "Stuart Skinner",
-        "status": "confirmed"
-      },
-      "probability": 0.526266,
-      "checked_at": "2026-12-06T22:23:40.952503+00:00",
-      "effect": 0.000993
-    },
-    "Seattle Kraken|Buffalo Sabres|2026-12-07T01:10:00+00:00": {
-      "start": "2026-12-07T01:10:00+00:00",
-      "home": {
-        "name": "Nikke Kokko",
-        "status": "projected"
-      },
-      "away": {
-        "name": "Ukko-Pekka Luukkonen",
-        "status": "projected"
-      },
-      "probability": null,
-      "checked_at": "2026-12-06T22:23:40.952503+00:00",
-      "effect": null
-    },
     "New York Islanders|Colorado Avalanche|2026-12-07T18:10:00+00:00": {
       "start": "2026-12-07T18:10:00+00:00",
       "home": {
@@ -61,9 +11,9 @@
         "name": "Scott Wedgewood",
         "status": "projected"
       },
-      "probability": 0.342086,
-      "checked_at": "2026-12-06T22:23:40.952503+00:00",
-      "effect": -0.008902
+      "probability": 0.343194,
+      "checked_at": "2026-12-07T04:17:14.915079+00:00",
+      "effect": -0.008899
     },
     "Tampa Bay Lightning|Columbus Blue Jackets|2026-12-08T00:10:00+00:00": {
       "start": "2026-12-08T00:10:00+00:00",
@@ -75,9 +25,9 @@
         "name": "Cam Talbot",
         "status": "projected"
       },
-      "probability": 0.591328,
-      "checked_at": "2026-12-06T22:23:40.952503+00:00",
-      "effect": 0.01794
+      "probability": 0.591271,
+      "checked_at": "2026-12-07T04:17:14.915079+00:00",
+      "effect": 0.017933
     },
     "New York Rangers|New Jersey Devils|2026-12-08T00:10:00+00:00": {
       "start": "2026-12-08T00:10:00+00:00",
@@ -89,9 +39,9 @@
         "name": "Connor Hellebuyck",
         "status": "projected"
       },
-      "probability": 0.377162,
-      "checked_at": "2026-12-06T22:23:40.952503+00:00",
-      "effect": -0.011633
+      "probability": 0.377354,
+      "checked_at": "2026-12-07T04:17:14.915079+00:00",
+      "effect": -0.011619
     },
     "Vancouver Canucks|Washington Capitals|2026-12-08T02:10:00+00:00": {
       "start": "2026-12-08T02:10:00+00:00",
@@ -104,46 +54,11 @@
         "status": "projected"
       },
       "probability": null,
-      "checked_at": "2026-12-06T22:23:40.952503+00:00",
+      "checked_at": "2026-12-07T04:17:14.915079+00:00",
       "effect": null
     }
   },
-  "changes": [
-    {
-      "team": "Edmonton Oilers",
-      "home": "Chicago Blackhawks",
-      "away": "Edmonton Oilers",
-      "start": "2026-12-07T00:10:00+00:00",
-      "before": {
-        "name": "Devon Levi",
-        "status": "projected"
-      },
-      "after": {
-        "name": "Devon Levi",
-        "status": "confirmed"
-      },
-      "type": "confirmation",
-      "home_probability_effect_change": 0.00025100000000000035,
-      "alert": false
-    },
-    {
-      "team": "Seattle Kraken",
-      "home": "Seattle Kraken",
-      "away": "Buffalo Sabres",
-      "start": "2026-12-07T01:10:00+00:00",
-      "before": {
-        "name": "Joey Daccord",
-        "status": "projected"
-      },
-      "after": {
-        "name": "Nikke Kokko",
-        "status": "projected"
-      },
-      "type": "replacement",
-      "home_probability_effect_change": null,
-      "alert": false
-    }
-  ],
+  "changes": [],
   "alerts": 0,
   "research_only": true
 }
