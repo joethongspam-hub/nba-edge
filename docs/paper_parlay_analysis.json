@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T04:17:14.899008+00:00",
+  "updated": "2026-12-08T04:24:30.309747+00:00",
   "status": "Experimental paper analysis; uncalibrated",
   "limitations": [
     "Assumes independent outcomes; distinct games do not guarantee independence.",
@@ -8,7 +8,68 @@
     "Only zero-push quotes included; integer spreads excluded."
   ],
   "candidates": {
-    "2": [],
+    "2": [
+      {
+        "book": "draftkings",
+        "legs": [
+          {
+            "sport": "NHL",
+            "event_id": "682ca3a3a3b46db5ab6ffa4da19bf056",
+            "start": "2026-12-09T00:00:00Z",
+            "team": "Carolina Hurricanes",
+            "market": "h2h",
+            "line": null,
+            "odds": -310,
+            "probability": 0.780836,
+            "decimal": 1.3225806451612903
+          },
+          {
+            "sport": "NHL",
+            "event_id": "5a63a7925601135e1eca6f91ec27cda6",
+            "start": "2026-12-09T03:00:00Z",
+            "team": "Seattle Kraken",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -218,
+            "probability": 0.768598,
+            "decimal": 1.4587155963302751
+          }
+        ],
+        "probability": 0.600148987928,
+        "estimated_decimal_odds": 1.9292690145013316,
+        "estimated_ev": 0.15784884649382414
+      },
+      {
+        "book": "fanduel",
+        "legs": [
+          {
+            "sport": "NHL",
+            "event_id": "682ca3a3a3b46db5ab6ffa4da19bf056",
+            "start": "2026-12-09T00:00:00Z",
+            "team": "Carolina Hurricanes",
+            "market": "h2h",
+            "line": null,
+            "odds": -330,
+            "probability": 0.780836,
+            "decimal": 1.303030303030303
+          },
+          {
+            "sport": "NHL",
+            "event_id": "5a63a7925601135e1eca6f91ec27cda6",
+            "start": "2026-12-09T03:00:00Z",
+            "team": "Seattle Kraken",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -240,
+            "probability": 0.768598,
+            "decimal": 1.4166666666666667
+          }
+        ],
+        "probability": 0.600148987928,
+        "estimated_decimal_odds": 1.845959595959596,
+        "estimated_ev": 0.10785078327113129
+      }
+    ],
     "3": []
   }
 }
