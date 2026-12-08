@@ -1337,7 +1337,7 @@
       "break_even": 0.6825396825396826,
       "edge": 0.04099031746031745,
       "result": "win",
-      "settlement_status": "upcoming",
+      "settlement_status": "settled",
       "actual_margin": 6
     },
     {
@@ -1361,7 +1361,7 @@
       "break_even": 0.5238095238095238,
       "edge": 0.03359647619047612,
       "result": "win",
-      "settlement_status": "upcoming",
+      "settlement_status": "settled",
       "actual_margin": -1
     },
     {
@@ -1385,7 +1385,7 @@
       "break_even": 0.5283018867924528,
       "edge": 0.02540211320754715,
       "result": "win",
-      "settlement_status": "upcoming",
+      "settlement_status": "settled",
       "actual_margin": 6
     },
     {
@@ -1409,7 +1409,7 @@
       "break_even": 0.5121951219512195,
       "edge": 0.02965587804878045,
       "result": "loss",
-      "settlement_status": "upcoming",
+      "settlement_status": "settled",
       "actual_margin": -27
     },
     {
@@ -1433,7 +1433,7 @@
       "break_even": 0.5098039215686274,
       "edge": 0.01726707843137254,
       "result": "loss",
-      "settlement_status": "upcoming",
+      "settlement_status": "settled",
       "actual_margin": -28
     },
     {
@@ -1457,7 +1457,7 @@
       "break_even": 0.5098039215686274,
       "edge": 0.024454411764705863,
       "result": "loss",
-      "settlement_status": "upcoming",
+      "settlement_status": "settled",
       "actual_margin": -28
     },
     {
@@ -1481,7 +1481,7 @@
       "break_even": 0.6825396825396826,
       "edge": 0.06153131746031748,
       "result": "win",
-      "settlement_status": "upcoming",
+      "settlement_status": "settled",
       "actual_margin": 6
     },
     {
@@ -1505,7 +1505,7 @@
       "break_even": 0.6825396825396826,
       "edge": 0.061481317460317486,
       "result": "win",
-      "settlement_status": "upcoming",
+      "settlement_status": "settled",
       "actual_margin": 6
     },
     {
@@ -1529,7 +1529,7 @@
       "break_even": 0.5934959349593496,
       "edge": 0.06459706504065044,
       "result": "loss",
-      "settlement_status": "upcoming",
+      "settlement_status": "settled",
       "actual_margin": -27
     },
     {
@@ -1553,7 +1553,7 @@
       "break_even": 0.5934959349593496,
       "edge": 0.0752993983739837,
       "result": "loss",
-      "settlement_status": "upcoming",
+      "settlement_status": "settled",
       "actual_margin": -27
     },
     {
@@ -1577,7 +1577,7 @@
       "break_even": 0.609375,
       "edge": -0.07090099999999999,
       "result": "win",
-      "settlement_status": "upcoming",
+      "settlement_status": "settled",
       "actual_margin": 1
     },
     {
@@ -1601,7 +1601,7 @@
       "break_even": 0.609375,
       "edge": -0.067751,
       "result": "win",
-      "settlement_status": "upcoming",
+      "settlement_status": "settled",
       "actual_margin": 1
     },
     {
@@ -1624,7 +1624,8 @@
       "disagreement": 0.02411299999999994,
       "break_even": 0.5145631067961165,
       "edge": 0.23781589320388352,
-      "result": "pending"
+      "result": "pending",
+      "settlement_status": "upcoming"
     }
   ],
   "summary": [
@@ -2231,5 +2232,6 @@
       "units": 2.274057365428636
     }
   ],
-  "note": "First observed live FanDuel published ranking per event/market; rank is position in original cross-book list. Primary and ensemble are paired ML directional forecasts, not recommendations. Raw probability edge is not validated EV; spread pushes affect break-even. Paper ROI includes pushes in stake denominator. No historical reconstruction."
+  "note": "First observed live FanDuel published ranking per event/market; rank is position in original cross-book list. Primary and ensemble are paired ML directional forecasts, not recommendations. Raw probability edge is not validated EV; spread pushes affect break-even. Paper ROI includes pushes in stake denominator. No historical reconstruction.",
+  "settlement_updated": "2026-12-08T21:13:33.669317+00:00"
 }
