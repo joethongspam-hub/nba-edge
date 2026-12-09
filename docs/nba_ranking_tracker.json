@@ -1197,8 +1197,9 @@
       "disagreement": 0.010394000000000014,
       "break_even": 0.6062992125984252,
       "edge": -0.08464421259842525,
-      "result": "pending",
-      "settlement_status": "upcoming"
+      "result": "win",
+      "settlement_status": "settled",
+      "actual_margin": 14
     },
     {
       "event_id": "c7bd9abc529347daa96b4268f0fa8c77",
@@ -1244,8 +1245,9 @@
       "disagreement": 0.010394000000000014,
       "break_even": 0.6062992125984252,
       "edge": -0.08464421259842525,
-      "result": "pending",
-      "settlement_status": "upcoming"
+      "result": "win",
+      "settlement_status": "settled",
+      "actual_margin": 14
     },
     {
       "event_id": "d227a4aed470de9d15141e0e5fd3191e",
@@ -1267,8 +1269,9 @@
       "disagreement": 0.010394000000000014,
       "break_even": 0.6062992125984252,
       "edge": -0.0808445459317586,
-      "result": "pending",
-      "settlement_status": "upcoming"
+      "result": "win",
+      "settlement_status": "settled",
+      "actual_margin": 14
     },
     {
       "event_id": "c3b57d1696c9a70238a581ec77f73205",
@@ -1290,8 +1293,9 @@
       "disagreement": 0.028223000000000054,
       "break_even": 0.2857142857142857,
       "edge": 0.23118971428571433,
-      "result": "pending",
-      "settlement_status": "upcoming"
+      "result": "loss",
+      "settlement_status": "settled",
+      "actual_margin": -18
     },
     {
       "event_id": "c3b57d1696c9a70238a581ec77f73205",
@@ -1313,8 +1317,9 @@
       "disagreement": 0.028223000000000054,
       "break_even": 0.2857142857142857,
       "edge": 0.22005304761904765,
-      "result": "pending",
-      "settlement_status": "upcoming"
+      "result": "loss",
+      "settlement_status": "settled",
+      "actual_margin": -18
     },
     {
       "event_id": "59ebce97464775b69a51777d9647b2e8",
@@ -1624,8 +1629,9 @@
       "disagreement": 0.02411299999999994,
       "break_even": 0.5145631067961165,
       "edge": 0.23781589320388352,
-      "result": "pending",
-      "settlement_status": "upcoming"
+      "result": "loss",
+      "settlement_status": "settled",
+      "actual_margin": -18
     }
   ],
   "summary": [
@@ -1635,13 +1641,13 @@
       "market": "h2h",
       "bucket": "all",
       "selections": 20,
-      "wins": 11,
-      "losses": 7,
+      "wins": 12,
+      "losses": 8,
       "pushes": 0,
-      "pending": 2,
-      "accuracy": 0.6111111111111112,
-      "roi": -0.11286755340979254,
-      "units": -2.0316159613762657
+      "pending": 0,
+      "accuracy": 0.6,
+      "roi": -0.11911326560128081,
+      "units": -2.3822653120256163
     },
     {
       "version": "nba-ranking-v1",
@@ -1649,13 +1655,13 @@
       "market": "h2h",
       "bucket": "nonpositive_raw_edge",
       "selections": 9,
-      "wins": 5,
+      "wins": 6,
       "losses": 3,
       "pushes": 0,
-      "pending": 1,
-      "accuracy": 0.625,
-      "roi": -0.12483012866644579,
-      "units": -0.9986410293315663
+      "pending": 0,
+      "accuracy": 0.6666666666666666,
+      "roi": -0.038810042220101884,
+      "units": -0.34929037998091694
     },
     {
       "version": "nba-ranking-v1",
@@ -1664,12 +1670,12 @@
       "bucket": "positive_raw_edge",
       "selections": 11,
       "wins": 6,
-      "losses": 4,
+      "losses": 5,
       "pushes": 0,
-      "pending": 1,
-      "accuracy": 0.6,
-      "roi": -0.10329749320446995,
-      "units": -1.0329749320446995
+      "pending": 0,
+      "accuracy": 0.5454545454545454,
+      "roi": -0.1848159029131545,
+      "units": -2.0329749320446995
     },
     {
       "version": "nba-ranking-v1",
@@ -1705,13 +1711,13 @@
       "market": "h2h",
       "bucket": "probability_under_60",
       "selections": 9,
-      "wins": 2,
-      "losses": 5,
+      "wins": 3,
+      "losses": 6,
       "pushes": 0,
-      "pending": 2,
-      "accuracy": 0.2857142857142857,
-      "roi": -0.5176686059039001,
-      "units": -3.6236802413273
+      "pending": 0,
+      "accuracy": 0.3333333333333333,
+      "roi": -0.4415921768862946,
+      "units": -3.9743295919766513
     },
     {
       "version": "nba-ranking-v1",
@@ -1719,13 +1725,13 @@
       "market": "h2h",
       "bucket": "spread_under_5pp",
       "selections": 20,
-      "wins": 11,
-      "losses": 7,
+      "wins": 12,
+      "losses": 8,
       "pushes": 0,
-      "pending": 2,
-      "accuracy": 0.6111111111111112,
-      "roi": -0.11286755340979254,
-      "units": -2.0316159613762657
+      "pending": 0,
+      "accuracy": 0.6,
+      "roi": -0.11911326560128081,
+      "units": -2.3822653120256163
     },
     {
       "version": "nba-ranking-v1",
@@ -1733,13 +1739,13 @@
       "market": "h2h",
       "bucket": "all",
       "selections": 20,
-      "wins": 11,
-      "losses": 7,
+      "wins": 12,
+      "losses": 8,
       "pushes": 0,
-      "pending": 2,
-      "accuracy": 0.6111111111111112,
-      "roi": -0.11286755340979254,
-      "units": -2.0316159613762657
+      "pending": 0,
+      "accuracy": 0.6,
+      "roi": -0.11911326560128081,
+      "units": -2.3822653120256163
     },
     {
       "version": "nba-ranking-v1",
@@ -1747,13 +1753,13 @@
       "market": "h2h",
       "bucket": "nonpositive_raw_edge",
       "selections": 10,
-      "wins": 6,
+      "wins": 7,
       "losses": 3,
       "pushes": 0,
-      "pending": 1,
-      "accuracy": 0.6666666666666666,
-      "roi": -0.08512032108852029,
-      "units": -0.7660828897966826
+      "pending": 0,
+      "accuracy": 0.7,
+      "roi": -0.011673224044603326,
+      "units": -0.11673224044603325
     },
     {
       "version": "nba-ranking-v1",
@@ -1762,12 +1768,12 @@
       "bucket": "positive_raw_edge",
       "selections": 10,
       "wins": 5,
-      "losses": 4,
+      "losses": 5,
       "pushes": 0,
-      "pending": 1,
-      "accuracy": 0.5555555555555556,
-      "roi": -0.1406147857310648,
-      "units": -1.2655330715795834
+      "pending": 0,
+      "accuracy": 0.5,
+      "roi": -0.22655330715795835,
+      "units": -2.2655330715795836
     },
     {
       "version": "nba-ranking-v1",
@@ -1803,13 +1809,13 @@
       "market": "h2h",
       "bucket": "probability_under_60",
       "selections": 8,
-      "wins": 2,
-      "losses": 4,
+      "wins": 3,
+      "losses": 5,
       "pushes": 0,
-      "pending": 2,
-      "accuracy": 0.3333333333333333,
-      "roi": -0.4372800402212167,
-      "units": -2.6236802413273
+      "pending": 0,
+      "accuracy": 0.375,
+      "roi": -0.37179119899708135,
+      "units": -2.974329591976651
     },
     {
       "version": "nba-ranking-v1",
@@ -1817,13 +1823,13 @@
       "market": "h2h",
       "bucket": "spread_under_5pp",
       "selections": 20,
-      "wins": 11,
-      "losses": 7,
+      "wins": 12,
+      "losses": 8,
       "pushes": 0,
-      "pending": 2,
-      "accuracy": 0.6111111111111112,
-      "roi": -0.11286755340979254,
-      "units": -2.0316159613762657
+      "pending": 0,
+      "accuracy": 0.6,
+      "roi": -0.11911326560128081,
+      "units": -2.3822653120256163
     },
     {
       "version": "nba-ranking-v1",
@@ -1831,13 +1837,13 @@
       "market": "h2h",
       "bucket": "all",
       "selections": 14,
-      "wins": 8,
+      "wins": 9,
       "losses": 5,
       "pushes": 0,
-      "pending": 1,
-      "accuracy": 0.6153846153846154,
-      "roi": -0.15003186322719464,
-      "units": -1.9504142219535303
+      "pending": 0,
+      "accuracy": 0.6428571428571429,
+      "roi": -0.09293311232877721,
+      "units": -1.301063572602881
     },
     {
       "version": "nba-ranking-v1",
@@ -1845,13 +1851,13 @@
       "market": "h2h",
       "bucket": "nonpositive_raw_edge",
       "selections": 7,
-      "wins": 3,
+      "wins": 4,
       "losses": 3,
       "pushes": 0,
-      "pending": 1,
-      "accuracy": 0.5,
-      "roi": -0.31957407468916416,
-      "units": -1.917444448134985
+      "pending": 0,
+      "accuracy": 0.5714285714285714,
+      "roi": -0.18115625696919083,
+      "units": -1.2680937987843357
     },
     {
       "version": "nba-ranking-v1",
@@ -1901,13 +1907,13 @@
       "market": "h2h",
       "bucket": "probability_under_60",
       "selections": 6,
-      "wins": 1,
+      "wins": 2,
       "losses": 4,
       "pushes": 0,
-      "pending": 1,
-      "accuracy": 0.2,
-      "roi": -0.6529411764705882,
-      "units": -3.264705882352941
+      "pending": 0,
+      "accuracy": 0.3333333333333333,
+      "roi": -0.4358925388337153,
+      "units": -2.615355233002292
     },
     {
       "version": "nba-ranking-v1",
@@ -1929,13 +1935,13 @@
       "market": "h2h",
       "bucket": "rank_10",
       "selections": 1,
-      "wins": 0,
+      "wins": 1,
       "losses": 0,
       "pushes": 0,
-      "pending": 1,
-      "accuracy": null,
-      "roi": null,
-      "units": 0
+      "pending": 0,
+      "accuracy": 1.0,
+      "roi": 0.6493506493506493,
+      "units": 0.6493506493506493
     },
     {
       "version": "nba-ranking-v1",
@@ -2013,13 +2019,13 @@
       "market": "h2h",
       "bucket": "spread_under_5pp",
       "selections": 14,
-      "wins": 8,
+      "wins": 9,
       "losses": 5,
       "pushes": 0,
-      "pending": 1,
-      "accuracy": 0.6153846153846154,
-      "roi": -0.15003186322719464,
-      "units": -1.9504142219535303
+      "pending": 0,
+      "accuracy": 0.6428571428571429,
+      "roi": -0.09293311232877721,
+      "units": -1.301063572602881
     },
     {
       "version": "nba-ranking-v1",
@@ -2028,12 +2034,12 @@
       "bucket": "all",
       "selections": 14,
       "wins": 8,
-      "losses": 5,
+      "losses": 6,
       "pushes": 0,
-      "pending": 1,
-      "accuracy": 0.6153846153846154,
-      "roi": 0.1749274896483566,
-      "units": 2.274057365428636
+      "pending": 0,
+      "accuracy": 0.5714285714285714,
+      "roi": 0.09100409753061685,
+      "units": 1.2740573654286358
     },
     {
       "version": "nba-ranking-v1",
@@ -2056,12 +2062,12 @@
       "bucket": "positive_raw_edge",
       "selections": 11,
       "wins": 5,
-      "losses": 5,
+      "losses": 6,
       "pushes": 0,
-      "pending": 1,
-      "accuracy": 0.5,
-      "roi": -0.042508178679976104,
-      "units": -0.42508178679976105
+      "pending": 0,
+      "accuracy": 0.45454545454545453,
+      "roi": -0.12955288970906917,
+      "units": -1.425081786799761
     },
     {
       "version": "nba-ranking-v1",
@@ -2084,12 +2090,12 @@
       "bucket": "probability_70_plus",
       "selections": 1,
       "wins": 0,
-      "losses": 0,
+      "losses": 1,
       "pushes": 0,
-      "pending": 1,
-      "accuracy": null,
-      "roi": null,
-      "units": 0
+      "pending": 0,
+      "accuracy": 0.0,
+      "roi": -1.0,
+      "units": -1
     },
     {
       "version": "nba-ranking-v1",
@@ -2112,12 +2118,12 @@
       "bucket": "rank_1",
       "selections": 1,
       "wins": 0,
-      "losses": 0,
+      "losses": 1,
       "pushes": 0,
-      "pending": 1,
-      "accuracy": null,
-      "roi": null,
-      "units": 0
+      "pending": 0,
+      "accuracy": 0.0,
+      "roi": -1.0,
+      "units": -1
     },
     {
       "version": "nba-ranking-v1",
@@ -2224,13 +2230,14 @@
       "bucket": "spread_under_5pp",
       "selections": 14,
       "wins": 8,
-      "losses": 5,
+      "losses": 6,
       "pushes": 0,
-      "pending": 1,
-      "accuracy": 0.6153846153846154,
-      "roi": 0.1749274896483566,
-      "units": 2.274057365428636
+      "pending": 0,
+      "accuracy": 0.5714285714285714,
+      "roi": 0.09100409753061685,
+      "units": 1.2740573654286358
     }
   ],
-  "note": "First observed live FanDuel published ranking per event/market; rank is position in original cross-book list. Primary and ensemble are paired ML directional forecasts, not recommendations. Raw probability edge is not validated EV; spread pushes affect break-even. Paper ROI includes pushes in stake denominator. No historical reconstruction."
+  "note": "First observed live FanDuel published ranking per event/market; rank is position in original cross-book list. Primary and ensemble are paired ML directional forecasts, not recommendations. Raw probability edge is not validated EV; spread pushes affect break-even. Paper ROI includes pushes in stake denominator. No historical reconstruction.",
+  "settlement_updated": "2026-12-09T23:57:21.113609+00:00"
 }
