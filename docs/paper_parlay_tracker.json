@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T04:24:30.309747+00:00",
+  "updated": "2026-12-09T01:19:50.167747+00:00",
   "forecasts": [
     {
       "book": "draftkings",
@@ -3930,12 +3930,84 @@
         "pending",
         "pending"
       ]
+    },
+    {
+      "book": "draftkings",
+      "legs": [
+        {
+          "sport": "NHL",
+          "event_id": "1d1338a5a4c07d81b0447543512eebc0",
+          "start": "2026-12-10T00:10:00Z",
+          "team": "New Jersey Devils",
+          "market": "h2h",
+          "line": null,
+          "odds": -218,
+          "probability": 0.7936,
+          "decimal": 1.4587155963302751
+        },
+        {
+          "sport": "NHL",
+          "event_id": "9d1fd3f54c81ab258ef6e2ffb752b346",
+          "start": "2026-12-10T02:40:00Z",
+          "team": "Los Angeles Kings",
+          "market": "h2h",
+          "line": null,
+          "odds": -205,
+          "probability": 0.707084,
+          "decimal": 1.4878048780487805
+        }
+      ],
+      "probability": 0.5611418624,
+      "estimated_decimal_odds": 2.170284179906019,
+      "estimated_ev": 0.21783730664972012,
+      "captured": "2026-12-09T01:19:50.167747+00:00",
+      "result": "pending",
+      "leg_results": [
+        "pending",
+        "pending"
+      ]
+    },
+    {
+      "book": "fanduel",
+      "legs": [
+        {
+          "sport": "NHL",
+          "event_id": "1d1338a5a4c07d81b0447543512eebc0",
+          "start": "2026-12-10T00:10:00Z",
+          "team": "New Jersey Devils",
+          "market": "h2h",
+          "line": null,
+          "odds": -220,
+          "probability": 0.7936,
+          "decimal": 1.4545454545454546
+        },
+        {
+          "sport": "NHL",
+          "event_id": "9d1fd3f54c81ab258ef6e2ffb752b346",
+          "start": "2026-12-10T02:40:00Z",
+          "team": "Los Angeles Kings",
+          "market": "h2h",
+          "line": null,
+          "odds": -210,
+          "probability": 0.707084,
+          "decimal": 1.4761904761904763
+        }
+      ],
+      "probability": 0.5611418624,
+      "estimated_decimal_odds": 2.1471861471861473,
+      "estimated_ev": 0.20487603355151518,
+      "captured": "2026-12-09T01:19:50.167747+00:00",
+      "result": "pending",
+      "leg_results": [
+        "pending",
+        "pending"
+      ]
     }
   ],
   "summary": {
     "2": {
-      "archived": 101,
-      "pending": 3,
+      "archived": 103,
+      "pending": 5,
       "settled": 98,
       "wins": 52,
       "losses": 46,
