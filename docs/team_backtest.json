@@ -1,28 +1,28 @@
 {
-  "updated": "2026-12-09T01:19:50.167747+00:00",
+  "updated": "2026-12-10T05:44:15.169593+00:00",
   "sports": [
     {
       "sport": "NBA",
-      "games": 216,
-      "available_games": 340,
-      "decisive": 216,
-      "accuracy": 0.6296296296296297,
-      "brier": 0.44100443491446295,
-      "margin_mae": 11.266759259259258,
+      "games": 218,
+      "available_games": 342,
+      "decisive": 218,
+      "accuracy": 0.6284403669724771,
+      "brier": 0.4415408372478807,
+      "margin_mae": 11.31,
       "calibration": [
         {
           "low": 0,
           "high": 0.5,
-          "n": 78,
-          "predicted": 0.34723294871794874,
-          "observed": 0.3333333333333333
+          "n": 79,
+          "predicted": 0.348880835443038,
+          "observed": 0.3291139240506329
         },
         {
           "low": 0.5,
           "high": 0.6,
-          "n": 35,
-          "predicted": 0.5488312571428572,
-          "observed": 0.45714285714285713
+          "n": 36,
+          "predicted": 0.5480609722222222,
+          "observed": 0.4444444444444444
         },
         {
           "low": 0.6,
@@ -2422,6 +2422,28 @@
           "correct": true,
           "brier": 0.4276774606579999,
           "margin_error": 0.1299999999999999
+        },
+        {
+          "time": "2026-12-09T00:00:00+00:00",
+          "home": "Atlanta Hawks",
+          "away": "Boston Celtics",
+          "home_probability": 0.477416,
+          "tie_probability": 0.0,
+          "actual": "loss",
+          "correct": true,
+          "brier": 0.45585207411200007,
+          "margin_error": 13.32
+        },
+        {
+          "time": "2026-12-09T02:30:00+00:00",
+          "home": "Memphis Grizzlies",
+          "away": "San Antonio Spurs",
+          "home_probability": 0.521101,
+          "tie_probability": 0.0,
+          "actual": "loss",
+          "correct": false,
+          "brier": 0.5430925044020001,
+          "margin_error": 18.64
         }
       ],
       "calibration_holdout": {
@@ -2430,28 +2452,28 @@
         "split": "2026-11-24",
         "training_games": 124,
         "baseline": {
-          "games": 92,
-          "brier": 0.4597081379622608,
-          "log_loss": 0.6466683644097696,
-          "accuracy": 0.5869565217391305
+          "games": 94,
+          "brier": 0.46055418373448925,
+          "log_loss": 0.6476460066805052,
+          "accuracy": 0.5851063829787234
         },
         "challenger": {
-          "games": 92,
-          "brier": 0.45436593629942407,
-          "log_loss": 0.6436081184163217,
-          "accuracy": 0.5869565217391305
+          "games": 94,
+          "brier": 0.45532464191448024,
+          "log_loss": 0.6446498898403553,
+          "accuracy": 0.5851063829787234
         },
         "coin_flip": {
-          "games": 92,
+          "games": 94,
           "brier": 0.5,
-          "log_loss": 0.6931471805599457,
-          "accuracy": 0.5
+          "log_loss": 0.6931471805599458,
+          "accuracy": 0.48936170212765956
         },
-        "home_only_accuracy": 0.5
+        "home_only_accuracy": 0.48936170212765956
       },
       "parameter_holdout": {
         "status": "Experimental holdout",
-        "games": 216,
+        "games": 218,
         "training_games": 124,
         "split": "2026-11-24",
         "tested": 11,
@@ -2470,16 +2492,16 @@
           "margin_sd": 12
         },
         "baseline": {
-          "games": 92,
-          "brier": 0.4597081598015797,
-          "mae": 10.357769985997416,
-          "accuracy": 0.5869565217391305
+          "games": 94,
+          "brier": 0.4605542103919694,
+          "mae": 10.477342253893427,
+          "accuracy": 0.5851063829787234
         },
         "challenger": {
-          "games": 92,
-          "brier": 0.4454757487811105,
-          "mae": 10.229776937587715,
-          "accuracy": 0.6195652173913043
+          "games": 94,
+          "brier": 0.4432705130217257,
+          "mae": 10.296670215230103,
+          "accuracy": 0.6276595744680851
         },
         "training": [
           {
@@ -4113,40 +4135,40 @@
     },
     {
       "sport": "NHL",
-      "games": 348,
-      "available_games": 485,
-      "decisive": 348,
-      "accuracy": 0.5517241379310345,
-      "brier": 0.49016472215317813,
-      "margin_mae": 2.109425287356322,
+      "games": 361,
+      "available_games": 498,
+      "decisive": 361,
+      "accuracy": 0.556786703601108,
+      "brier": 0.486960381376554,
+      "margin_mae": 2.1290581717451524,
       "calibration": [
         {
           "low": 0,
           "high": 0.5,
-          "n": 112,
-          "predicted": 0.4193708571428571,
-          "observed": 0.41964285714285715
+          "n": 116,
+          "predicted": 0.419380448275862,
+          "observed": 0.43103448275862066
         },
         {
           "low": 0.5,
           "high": 0.6,
-          "n": 121,
-          "predicted": 0.5460051487603306,
-          "observed": 0.47107438016528924
+          "n": 123,
+          "predicted": 0.5465616178861789,
+          "observed": 0.4796747967479675
         },
         {
           "low": 0.6,
           "high": 0.7,
-          "n": 89,
-          "predicted": 0.6423278876404495,
-          "observed": 0.5955056179775281
+          "n": 94,
+          "predicted": 0.6417696276595745,
+          "observed": 0.6063829787234043
         },
         {
           "low": 0.7,
           "high": 0.8,
-          "n": 23,
-          "predicted": 0.7408929565217391,
-          "observed": 0.6521739130434783
+          "n": 25,
+          "predicted": 0.74465808,
+          "observed": 0.68
         },
         {
           "low": 0.8,
@@ -7984,38 +8006,181 @@
           "correct": true,
           "brier": 0.19265162499199998,
           "margin_error": 0.6299999999999999
+        },
+        {
+          "time": "2026-12-09T00:00:00+00:00",
+          "home": "Carolina Hurricanes",
+          "away": "New York Rangers",
+          "home_probability": 0.77957,
+          "tie_probability": 0,
+          "actual": "win",
+          "correct": true,
+          "brier": 0.09717876980000001,
+          "margin_error": 4.07
+        },
+        {
+          "time": "2026-12-09T00:00:00+00:00",
+          "home": "Florida Panthers",
+          "away": "Boston Bruins",
+          "home_probability": 0.582831,
+          "tie_probability": 0,
+          "actual": "win",
+          "correct": true,
+          "brier": 0.348059949122,
+          "margin_error": 3.46
+        },
+        {
+          "time": "2026-12-09T00:00:00+00:00",
+          "home": "Montreal Canadiens",
+          "away": "Vegas Golden Knights",
+          "home_probability": 0.462328,
+          "tie_probability": 0,
+          "actual": "loss",
+          "correct": true,
+          "brier": 0.4274943591680001,
+          "margin_error": 1.77
+        },
+        {
+          "time": "2026-12-09T00:00:00+00:00",
+          "home": "Ottawa Senators",
+          "away": "Anaheim Ducks",
+          "home_probability": 0.61029,
+          "tie_probability": 0,
+          "actual": "win",
+          "correct": true,
+          "brier": 0.3037477682,
+          "margin_error": 4.25
+        },
+        {
+          "time": "2026-12-09T00:00:00+00:00",
+          "home": "Winnipeg Jets",
+          "away": "Philadelphia Flyers",
+          "home_probability": 0.614057,
+          "tie_probability": 0,
+          "actual": "win",
+          "correct": true,
+          "brier": 0.29790399849800003,
+          "margin_error": 0.27
+        },
+        {
+          "time": "2026-12-09T00:30:00+00:00",
+          "home": "Pittsburgh Penguins",
+          "away": "Chicago Blackhawks",
+          "home_probability": 0.577625,
+          "tie_probability": 0,
+          "actual": "win",
+          "correct": true,
+          "brier": 0.3568012812499999,
+          "margin_error": 1.5
+        },
+        {
+          "time": "2026-12-09T01:00:00+00:00",
+          "home": "Calgary Flames",
+          "away": "Nashville Predators",
+          "home_probability": 0.365365,
+          "tie_probability": 0,
+          "actual": "win",
+          "correct": false,
+          "brier": 0.8055231664500001,
+          "margin_error": 1.85
+        },
+        {
+          "time": "2026-12-09T01:00:00+00:00",
+          "home": "Minnesota Wild",
+          "away": "Edmonton Oilers",
+          "home_probability": 0.602065,
+          "tie_probability": 0,
+          "actual": "loss",
+          "correct": false,
+          "brier": 0.7249645284499999,
+          "margin_error": 4.65
+        },
+        {
+          "time": "2026-12-09T01:00:00+00:00",
+          "home": "St. Louis Blues",
+          "away": "Colorado Avalanche",
+          "home_probability": 0.406358,
+          "tie_probability": 0,
+          "actual": "win",
+          "correct": false,
+          "brier": 0.704821648328,
+          "margin_error": 3.62
+        },
+        {
+          "time": "2026-12-09T03:00:00+00:00",
+          "home": "San Jose Sharks",
+          "away": "Seattle Kraken",
+          "home_probability": 0.444545,
+          "tie_probability": 0,
+          "actual": "win",
+          "correct": false,
+          "brier": 0.6170605140500001,
+          "margin_error": 1.37
+        },
+        {
+          "time": "2026-12-10T00:00:00+00:00",
+          "home": "New Jersey Devils",
+          "away": "Detroit Red Wings",
+          "home_probability": 0.796344,
+          "tie_probability": 0,
+          "actual": "win",
+          "correct": true,
+          "brier": 0.08295153267199996,
+          "margin_error": 3.89
+        },
+        {
+          "time": "2026-12-10T00:30:00+00:00",
+          "home": "Dallas Stars",
+          "away": "Toronto Maple Leafs",
+          "home_probability": 0.636186,
+          "tie_probability": 0,
+          "actual": "win",
+          "correct": true,
+          "brier": 0.26472125319199996,
+          "margin_error": 2.14
+        },
+        {
+          "time": "2026-12-10T02:30:00+00:00",
+          "home": "Los Angeles Kings",
+          "away": "San Jose Sharks",
+          "home_probability": 0.696565,
+          "tie_probability": 0,
+          "actual": "win",
+          "correct": true,
+          "brier": 0.18414559845,
+          "margin_error": 1.67
         }
       ],
       "calibration_holdout": {
         "status": "Experimental holdout",
         "scale": 0.75,
-        "split": "2026-11-19",
-        "training_games": 206,
+        "split": "2026-11-20",
+        "training_games": 209,
         "baseline": {
-          "games": 142,
-          "brier": 0.49119481360304235,
-          "log_loss": 0.6860672572272963,
-          "accuracy": 0.5915492957746479
+          "games": 152,
+          "brier": 0.4792573006039079,
+          "log_loss": 0.6732011935352917,
+          "accuracy": 0.6052631578947368
         },
         "challenger": {
-          "games": 142,
-          "brier": 0.48761126046861236,
-          "log_loss": 0.6811207171350857,
-          "accuracy": 0.5915492957746479
+          "games": 152,
+          "brier": 0.478384924846277,
+          "log_loss": 0.6715042180293249,
+          "accuracy": 0.6052631578947368
         },
         "coin_flip": {
-          "games": 142,
+          "games": 152,
           "brier": 0.5,
           "log_loss": 0.6931471805599463,
-          "accuracy": 0.47183098591549294
+          "accuracy": 0.506578947368421
         },
-        "home_only_accuracy": 0.47183098591549294
+        "home_only_accuracy": 0.506578947368421
       },
       "parameter_holdout": {
         "status": "Experimental holdout",
-        "games": 348,
-        "training_games": 206,
-        "split": "2026-11-19",
+        "games": 361,
+        "training_games": 209,
+        "split": "2026-11-20",
         "tested": 9,
         "baseline_params": {
           "lookback": 84,
@@ -8032,16 +8197,16 @@
           "margin_sd": null
         },
         "baseline": {
-          "games": 142,
-          "brier": 0.4911948019674214,
-          "mae": 2.043795452897324,
-          "accuracy": 0.5915492957746479
+          "games": 152,
+          "brier": 0.4792573126255236,
+          "mae": 2.07829079021205,
+          "accuracy": 0.6052631578947368
         },
         "challenger": {
-          "games": 142,
-          "brier": 0.4903736538864143,
-          "mae": 2.0502016812620494,
-          "accuracy": 0.5915492957746479
+          "games": 152,
+          "brier": 0.47953098622106577,
+          "mae": 2.092357330015442,
+          "accuracy": 0.6118421052631579
         },
         "training": [
           {
@@ -8052,10 +8217,10 @@
               "home_advantage": 0.15,
               "margin_sd": null
             },
-            "games": 206,
-            "brier": 0.4894546700138512,
-            "mae": 2.1547124139586935,
-            "accuracy": 0.5242718446601942
+            "games": 209,
+            "brier": 0.4925626298358876,
+            "mae": 2.166021768004542,
+            "accuracy": 0.5215311004784688
           },
           {
             "params": {
@@ -8065,10 +8230,10 @@
               "home_advantage": 0.15,
               "margin_sd": null
             },
-            "games": 206,
-            "brier": 0.48865189164901185,
-            "mae": 2.150672894425368,
-            "accuracy": 0.5194174757281553
+            "games": 209,
+            "brier": 0.49228806106924494,
+            "mae": 2.1633704514035985,
+            "accuracy": 0.5167464114832536
           },
           {
             "params": {
@@ -8078,10 +8243,10 @@
               "home_advantage": 0.15,
               "margin_sd": null
             },
-            "games": 206,
-            "brier": 0.4894546700138512,
-            "mae": 2.1547124139586935,
-            "accuracy": 0.5242718446601942
+            "games": 209,
+            "brier": 0.4925626298358876,
+            "mae": 2.166021768004542,
+            "accuracy": 0.5215311004784688
           },
           {
             "params": {
@@ -8091,10 +8256,10 @@
               "home_advantage": 0.15,
               "margin_sd": null
             },
-            "games": 206,
-            "brier": 0.4874489950974739,
-            "mae": 2.1534393538651084,
-            "accuracy": 0.5242718446601942
+            "games": 209,
+            "brier": 0.49153764154275964,
+            "mae": 2.1673743181723535,
+            "accuracy": 0.5167464114832536
           },
           {
             "params": {
@@ -8104,10 +8269,10 @@
               "home_advantage": 0.15,
               "margin_sd": null
             },
-            "games": 206,
-            "brier": 0.4905895589118324,
-            "mae": 2.1561274080397013,
-            "accuracy": 0.5242718446601942
+            "games": 209,
+            "brier": 0.49324656452309235,
+            "mae": 2.166135660271149,
+            "accuracy": 0.5215311004784688
           },
           {
             "params": {
@@ -8117,10 +8282,10 @@
               "home_advantage": 0.15,
               "margin_sd": null
             },
-            "games": 206,
-            "brier": 0.49481446452871236,
-            "mae": 2.1617303224680606,
-            "accuracy": 0.529126213592233
+            "games": 209,
+            "brier": 0.49837635750729775,
+            "mae": 2.174448410303499,
+            "accuracy": 0.5263157894736842
           },
           {
             "params": {
@@ -8130,10 +8295,10 @@
               "home_advantage": 0.15,
               "margin_sd": null
             },
-            "games": 206,
-            "brier": 0.48643361022413384,
-            "mae": 2.165108044923559,
-            "accuracy": 0.5145631067961165
+            "games": 209,
+            "brier": 0.48894247585041134,
+            "mae": 2.1744248539334867,
+            "accuracy": 0.507177033492823
           },
           {
             "params": {
@@ -8143,10 +8308,10 @@
               "home_advantage": 0,
               "margin_sd": null
             },
-            "games": 206,
-            "brier": 0.4891234950287497,
-            "mae": 2.1586331332067017,
-            "accuracy": 0.5970873786407767
+            "games": 209,
+            "brier": 0.49158574458505283,
+            "mae": 2.167833346179874,
+            "accuracy": 0.5933014354066986
           },
           {
             "params": {
@@ -8156,10 +8321,10 @@
               "home_advantage": 0.22499999999999998,
               "margin_sd": null
             },
-            "games": 206,
-            "brier": 0.49298900584773486,
-            "mae": 2.1622558872409465,
-            "accuracy": 0.5
+            "games": 209,
+            "brier": 0.49641758255682616,
+            "mae": 2.174483393168977,
+            "accuracy": 0.49282296650717705
           }
         ]
       }

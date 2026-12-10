@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T01:19:50.306873+00:00",
+  "updated": "2026-12-10T05:44:15.424727+00:00",
   "forecasts": [
     {
       "event_id": "d9f21ab3a43255f67dd938ca8cb7fed9",
@@ -36,11 +36,23 @@
       "injury_shadow_probability": 0.619849,
       "captured": "2026-12-06T03:57:07.593157+00:00",
       "actual_margin": 27
+    },
+    {
+      "event_id": "90fc937b955e4c01e41b871f73b867df",
+      "home": "Milwaukee Bucks",
+      "away": "Toronto Raptors",
+      "start": "2026-12-11T01:10:00Z",
+      "projected_margin": -3.13,
+      "model_probability": 0.39717,
+      "injury_shadow_margin": -0.39,
+      "injury_shadow_probability": 0.486904,
+      "captured": "2026-12-10T05:44:15.424727+00:00",
+      "actual_margin": null
     }
   ],
   "summary": {
     "settled": 3,
-    "pending": 0,
+    "pending": 1,
     "baseline_mae": 13.196666666666667,
     "baseline_brier": 0.181626662651,
     "baseline_accuracy": 0.6666666666666666,
