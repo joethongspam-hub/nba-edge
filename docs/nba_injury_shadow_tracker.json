@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T05:44:15.424727+00:00",
+  "updated": "2026-12-11T07:38:11.450477+00:00",
   "forecasts": [
     {
       "event_id": "d9f21ab3a43255f67dd938ca8cb7fed9",
@@ -47,17 +47,17 @@
       "injury_shadow_margin": -0.39,
       "injury_shadow_probability": 0.486904,
       "captured": "2026-12-10T05:44:15.424727+00:00",
-      "actual_margin": null
+      "actual_margin": -11
     }
   ],
   "summary": {
-    "settled": 3,
-    "pending": 1,
-    "baseline_mae": 13.196666666666667,
-    "baseline_brier": 0.181626662651,
-    "baseline_accuracy": 0.6666666666666666,
-    "injury_shadow_mae": 12.013333333333334,
-    "injury_shadow_brier": 0.14350275825266667,
+    "settled": 4,
+    "pending": 0,
+    "baseline_mae": 11.865,
+    "baseline_brier": 0.17565599921325,
+    "baseline_accuracy": 0.75,
+    "injury_shadow_mae": 11.6625,
+    "injury_shadow_brier": 0.1668959449935,
     "injury_shadow_accuracy": 1.0
   },
   "note": "First complete pregame forecast per game; matched baseline; partial forecasts excluded. Binary Brier. No retrospective injury labels."
