@@ -1653,7 +1653,8 @@
       "disagreement": 0.028151000000000037,
       "break_even": 0.7894736842105263,
       "edge": 0.042241315789473655,
-      "result": "pending"
+      "result": "pending",
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "478c873076947541deaa246014de6935",
@@ -1675,7 +1676,8 @@
       "disagreement": 0.01937500000000003,
       "break_even": 0.6923076923076923,
       "edge": 0.04771230769230772,
-      "result": "pending"
+      "result": "pending",
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "34ff61dda661c447d568b9cfa765c26d",
@@ -1697,7 +1699,8 @@
       "disagreement": 0.04439700000000002,
       "break_even": 0.7959183673469388,
       "edge": -0.08137436734693881,
-      "result": "pending"
+      "result": "pending",
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "08522dc3db2b639b91f104d6bfb17fc4",
@@ -1719,7 +1722,8 @@
       "disagreement": 0.03647900000000004,
       "break_even": 0.75,
       "edge": -0.03940200000000005,
-      "result": "pending"
+      "result": "pending",
+      "settlement_status": "awaiting_verification"
     },
     {
       "event_id": "8f37fc98874409376b3906a21cdd96fe",
@@ -1741,7 +1745,8 @@
       "disagreement": 0.011249999999999982,
       "break_even": 0.5412844036697247,
       "edge": 0.10569459633027523,
-      "result": "pending"
+      "result": "pending",
+      "settlement_status": "awaiting_verification"
     },
     {
       "event_id": "b7805ab7469f9b223ebcc6617187b894",
@@ -1763,7 +1768,8 @@
       "disagreement": 0.010882999999999976,
       "break_even": 0.5283018867924528,
       "edge": 0.09860511320754717,
-      "result": "pending"
+      "result": "pending",
+      "settlement_status": "awaiting_verification"
     },
     {
       "event_id": "90fc937b955e4c01e41b871f73b867df",
@@ -1785,7 +1791,8 @@
       "disagreement": 0.024958000000000036,
       "break_even": 0.7222222222222222,
       "edge": -0.11939222222222223,
-      "result": "pending"
+      "result": "pending",
+      "settlement_status": "awaiting_verification"
     },
     {
       "event_id": "97c753cd144d320869fe16855811442c",
@@ -1807,7 +1814,8 @@
       "disagreement": 0.023036000000000056,
       "break_even": 0.6598639455782312,
       "edge": -0.09705994557823128,
-      "result": "pending"
+      "result": "pending",
+      "settlement_status": "awaiting_verification"
     },
     {
       "event_id": "0127f11f2b5ec6f56a381eb4782930f2",
@@ -1829,7 +1837,9 @@
       "disagreement": 0.009396999999999989,
       "break_even": 0.5283018867924528,
       "edge": 0.13631011320754716,
-      "result": "pending"
+      "result": "win",
+      "actual_margin": 17,
+      "settlement_status": "settled"
     },
     {
       "event_id": "dbacd94b21acb42d8ed42a76ed0f7a73",
@@ -1851,7 +1861,8 @@
       "disagreement": 0.01038299999999992,
       "break_even": 0.5121951219512195,
       "edge": 0.09391887804878052,
-      "result": "pending"
+      "result": "pending",
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "8f37fc98874409376b3906a21cdd96fe",
@@ -1873,7 +1884,8 @@
       "disagreement": 0.011724000000000068,
       "break_even": 0.5238095238095238,
       "edge": 0.07573847619047613,
-      "result": "pending"
+      "result": "pending",
+      "settlement_status": "awaiting_verification"
     },
     {
       "event_id": "97c753cd144d320869fe16855811442c",
@@ -1895,7 +1907,8 @@
       "disagreement": 0.022599999999999953,
       "break_even": 0.5348837209302325,
       "edge": 0.06052327906976751,
-      "result": "pending"
+      "result": "pending",
+      "settlement_status": "awaiting_verification"
     },
     {
       "event_id": "90fc937b955e4c01e41b871f73b867df",
@@ -1917,7 +1930,8 @@
       "disagreement": 0.025263999999999953,
       "break_even": 0.5121951219512195,
       "edge": 0.07318087804878048,
-      "result": "pending"
+      "result": "pending",
+      "settlement_status": "awaiting_verification"
     },
     {
       "event_id": "b7805ab7469f9b223ebcc6617187b894",
@@ -1939,7 +1953,8 @@
       "disagreement": 0.011264000000000052,
       "break_even": 0.5098039215686274,
       "edge": 0.06893707843137253,
-      "result": "pending"
+      "result": "pending",
+      "settlement_status": "awaiting_verification"
     },
     {
       "event_id": "ab300cf206757206cdec046fb0c4c002",
@@ -1961,7 +1976,8 @@
       "disagreement": 0.04612699999999992,
       "break_even": 0.5238095238095238,
       "edge": 0.04340947619047619,
-      "result": "pending"
+      "result": "pending",
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "9cfc9baa9752f981c0113b26b79b944b",
@@ -1983,7 +1999,8 @@
       "disagreement": 0.035572999999999966,
       "break_even": 0.6644295302013423,
       "edge": -0.08754753020134232,
-      "result": "pending"
+      "result": "pending",
+      "settlement_status": "awaiting_verification"
     },
     {
       "event_id": "9cfc9baa9752f981c0113b26b79b944b",
@@ -2005,7 +2022,8 @@
       "disagreement": 0.035572999999999966,
       "break_even": 0.6644295302013423,
       "edge": -0.06501119686800905,
-      "result": "pending"
+      "result": "pending",
+      "settlement_status": "awaiting_verification"
     },
     {
       "event_id": "08522dc3db2b639b91f104d6bfb17fc4",
@@ -2027,7 +2045,8 @@
       "disagreement": 0.03647900000000004,
       "break_even": 0.75,
       "edge": -0.004785999999999957,
-      "result": "pending"
+      "result": "pending",
+      "settlement_status": "awaiting_verification"
     },
     {
       "event_id": "08522dc3db2b639b91f104d6bfb17fc4",
@@ -2049,7 +2068,8 @@
       "disagreement": 0.03647900000000004,
       "break_even": 0.75,
       "edge": -0.01570366666666667,
-      "result": "pending"
+      "result": "pending",
+      "settlement_status": "awaiting_verification"
     },
     {
       "event_id": "0127f11f2b5ec6f56a381eb4782930f2",
@@ -2071,7 +2091,9 @@
       "disagreement": 0.010341000000000045,
       "break_even": 0.6644295302013423,
       "edge": -0.15116753020134233,
-      "result": "pending"
+      "result": "loss",
+      "actual_margin": -17,
+      "settlement_status": "settled"
     },
     {
       "event_id": "0127f11f2b5ec6f56a381eb4782930f2",
@@ -2093,7 +2115,9 @@
       "disagreement": 0.010341000000000045,
       "break_even": 0.6644295302013423,
       "edge": -0.15637886353467567,
-      "result": "pending"
+      "result": "loss",
+      "actual_margin": -17,
+      "settlement_status": "settled"
     },
     {
       "event_id": "97c753cd144d320869fe16855811442c",
@@ -2115,7 +2139,8 @@
       "disagreement": 0.023036000000000056,
       "break_even": 0.6598639455782312,
       "edge": -0.09705994557823128,
-      "result": "pending"
+      "result": "pending",
+      "settlement_status": "awaiting_verification"
     },
     {
       "event_id": "97c753cd144d320869fe16855811442c",
@@ -2137,7 +2162,8 @@
       "disagreement": 0.023036000000000056,
       "break_even": 0.6598639455782312,
       "edge": -0.08887561224489793,
-      "result": "pending"
+      "result": "pending",
+      "settlement_status": "awaiting_verification"
     },
     {
       "event_id": "b7805ab7469f9b223ebcc6617187b894",
@@ -2159,7 +2185,8 @@
       "disagreement": 0.010882999999999976,
       "break_even": 0.5283018867924528,
       "edge": 0.10948811320754714,
-      "result": "pending"
+      "result": "pending",
+      "settlement_status": "awaiting_verification"
     },
     {
       "event_id": "b7805ab7469f9b223ebcc6617187b894",
@@ -2181,7 +2208,8 @@
       "disagreement": 0.010882999999999976,
       "break_even": 0.5283018867924528,
       "edge": 0.1044321132075472,
-      "result": "pending"
+      "result": "pending",
+      "settlement_status": "awaiting_verification"
     },
     {
       "event_id": "8f37fc98874409376b3906a21cdd96fe",
@@ -2203,7 +2231,8 @@
       "disagreement": 0.011249999999999982,
       "break_even": 0.5412844036697247,
       "edge": 0.11694459633027521,
-      "result": "pending"
+      "result": "pending",
+      "settlement_status": "awaiting_verification"
     },
     {
       "event_id": "8f37fc98874409376b3906a21cdd96fe",
@@ -2225,7 +2254,8 @@
       "disagreement": 0.011249999999999982,
       "break_even": 0.5412844036697247,
       "edge": 0.11152792966360858,
-      "result": "pending"
+      "result": "pending",
+      "settlement_status": "awaiting_verification"
     },
     {
       "event_id": "947a00c94af0d88d060932f54c5feddc",
@@ -2247,7 +2277,8 @@
       "disagreement": 0.012054999999999927,
       "break_even": 0.5,
       "edge": 0.04899600000000004,
-      "result": "pending"
+      "result": "pending",
+      "settlement_status": "awaiting_verification"
     },
     {
       "event_id": "947a00c94af0d88d060932f54c5feddc",
@@ -2269,7 +2300,8 @@
       "disagreement": 0.012054999999999927,
       "break_even": 0.5,
       "edge": 0.05663000000000007,
-      "result": "pending"
+      "result": "pending",
+      "settlement_status": "awaiting_verification"
     },
     {
       "event_id": "90fc937b955e4c01e41b871f73b867df",
@@ -2291,7 +2323,8 @@
       "disagreement": 0.024958000000000036,
       "break_even": 0.7222222222222222,
       "edge": -0.11939222222222223,
-      "result": "pending"
+      "result": "pending",
+      "settlement_status": "awaiting_verification"
     },
     {
       "event_id": "90fc937b955e4c01e41b871f73b867df",
@@ -2313,7 +2346,8 @@
       "disagreement": 0.024958000000000036,
       "break_even": 0.7222222222222222,
       "edge": -0.10346655555555562,
-      "result": "pending"
+      "result": "pending",
+      "settlement_status": "awaiting_verification"
     },
     {
       "event_id": "88c22bc043ecfdd25c812ef826078964",
@@ -2335,7 +2369,8 @@
       "disagreement": 0.01940799999999998,
       "break_even": 0.43478260869565216,
       "edge": 0.11305339130434783,
-      "result": "pending"
+      "result": "pending",
+      "settlement_status": "awaiting_verification"
     },
     {
       "event_id": "88c22bc043ecfdd25c812ef826078964",
@@ -2357,7 +2392,8 @@
       "disagreement": 0.01940799999999998,
       "break_even": 0.43478260869565216,
       "edge": 0.10871605797101452,
-      "result": "pending"
+      "result": "pending",
+      "settlement_status": "awaiting_verification"
     },
     {
       "event_id": "082229b34046755cce9df8b6652744d5",
@@ -2379,7 +2415,8 @@
       "disagreement": 0.009315000000000073,
       "break_even": 0.5098039215686274,
       "edge": 0.04108907843137255,
-      "result": "pending"
+      "result": "pending",
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "082229b34046755cce9df8b6652744d5",
@@ -2401,7 +2438,8 @@
       "disagreement": 0.009315000000000073,
       "break_even": 0.5098039215686274,
       "edge": 0.04637941176470595,
-      "result": "pending"
+      "result": "pending",
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "478c873076947541deaa246014de6935",
@@ -2423,7 +2461,8 @@
       "disagreement": 0.01937500000000003,
       "break_even": 0.6923076923076923,
       "edge": 0.04771230769230772,
-      "result": "pending"
+      "result": "pending",
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "478c873076947541deaa246014de6935",
@@ -2445,7 +2484,8 @@
       "disagreement": 0.01937500000000003,
       "break_even": 0.6923076923076923,
       "edge": 0.05857130769230767,
-      "result": "pending"
+      "result": "pending",
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "ab300cf206757206cdec046fb0c4c002",
@@ -2467,7 +2507,8 @@
       "disagreement": 0.028151000000000037,
       "break_even": 0.7894736842105263,
       "edge": 0.042241315789473655,
-      "result": "pending"
+      "result": "pending",
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "ab300cf206757206cdec046fb0c4c002",
@@ -2489,7 +2530,8 @@
       "disagreement": 0.028151000000000037,
       "break_even": 0.7894736842105263,
       "edge": 0.05920331578947369,
-      "result": "pending"
+      "result": "pending",
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "34ff61dda661c447d568b9cfa765c26d",
@@ -2511,7 +2553,8 @@
       "disagreement": 0.04439700000000002,
       "break_even": 0.7959183673469388,
       "edge": -0.08137436734693881,
-      "result": "pending"
+      "result": "pending",
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "34ff61dda661c447d568b9cfa765c26d",
@@ -2533,7 +2576,8 @@
       "disagreement": 0.04439700000000002,
       "break_even": 0.7959183673469388,
       "edge": -0.05881603401360558,
-      "result": "pending"
+      "result": "pending",
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "dbacd94b21acb42d8ed42a76ed0f7a73",
@@ -2555,7 +2599,8 @@
       "disagreement": 0.010777000000000037,
       "break_even": 0.44642857142857145,
       "edge": 0.08861742857142857,
-      "result": "pending"
+      "result": "pending",
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "dbacd94b21acb42d8ed42a76ed0f7a73",
@@ -2577,7 +2622,8 @@
       "disagreement": 0.010777000000000037,
       "break_even": 0.44642857142857145,
       "edge": 0.08451609523809517,
-      "result": "pending"
+      "result": "pending",
+      "settlement_status": "upcoming"
     }
   ],
   "summary": [
@@ -2588,12 +2634,12 @@
       "bucket": "all",
       "selections": 34,
       "wins": 12,
-      "losses": 8,
+      "losses": 9,
       "pushes": 0,
-      "pending": 14,
-      "accuracy": 0.6,
-      "roi": -0.11911326560128081,
-      "units": -2.3822653120256163
+      "pending": 13,
+      "accuracy": 0.5714285714285714,
+      "roi": -0.16106025295360077,
+      "units": -3.3822653120256163
     },
     {
       "version": "nba-ranking-v1",
@@ -2602,12 +2648,12 @@
       "bucket": "nonpositive_raw_edge",
       "selections": 15,
       "wins": 6,
-      "losses": 3,
+      "losses": 4,
       "pushes": 0,
-      "pending": 6,
-      "accuracy": 0.6666666666666666,
-      "roi": -0.038810042220101884,
-      "units": -0.34929037998091694
+      "pending": 5,
+      "accuracy": 0.6,
+      "roi": -0.1349290379980917,
+      "units": -1.3492903799809168
     },
     {
       "version": "nba-ranking-v1",
@@ -2658,12 +2704,12 @@
       "bucket": "probability_under_60",
       "selections": 16,
       "wins": 3,
-      "losses": 6,
+      "losses": 7,
       "pushes": 0,
-      "pending": 7,
-      "accuracy": 0.3333333333333333,
-      "roi": -0.4415921768862946,
-      "units": -3.9743295919766513
+      "pending": 6,
+      "accuracy": 0.3,
+      "roi": -0.49743295919766517,
+      "units": -4.974329591976652
     },
     {
       "version": "nba-ranking-v1",
@@ -2672,12 +2718,12 @@
       "bucket": "spread_under_5pp",
       "selections": 34,
       "wins": 12,
-      "losses": 8,
+      "losses": 9,
       "pushes": 0,
-      "pending": 14,
-      "accuracy": 0.6,
-      "roi": -0.11911326560128081,
-      "units": -2.3822653120256163
+      "pending": 13,
+      "accuracy": 0.5714285714285714,
+      "roi": -0.16106025295360077,
+      "units": -3.3822653120256163
     },
     {
       "version": "nba-ranking-v1",
@@ -2686,12 +2732,12 @@
       "bucket": "all",
       "selections": 34,
       "wins": 12,
-      "losses": 8,
+      "losses": 9,
       "pushes": 0,
-      "pending": 14,
-      "accuracy": 0.6,
-      "roi": -0.11911326560128081,
-      "units": -2.3822653120256163
+      "pending": 13,
+      "accuracy": 0.5714285714285714,
+      "roi": -0.16106025295360077,
+      "units": -3.3822653120256163
     },
     {
       "version": "nba-ranking-v1",
@@ -2700,12 +2746,12 @@
       "bucket": "nonpositive_raw_edge",
       "selections": 16,
       "wins": 7,
-      "losses": 3,
+      "losses": 4,
       "pushes": 0,
-      "pending": 6,
-      "accuracy": 0.7,
-      "roi": -0.011673224044603326,
-      "units": -0.11673224044603325
+      "pending": 5,
+      "accuracy": 0.6363636363636364,
+      "roi": -0.10152111276782119,
+      "units": -1.1167322404460331
     },
     {
       "version": "nba-ranking-v1",
@@ -2756,12 +2802,12 @@
       "bucket": "probability_under_60",
       "selections": 15,
       "wins": 3,
-      "losses": 5,
+      "losses": 6,
       "pushes": 0,
-      "pending": 7,
-      "accuracy": 0.375,
-      "roi": -0.37179119899708135,
-      "units": -2.974329591976651
+      "pending": 6,
+      "accuracy": 0.3333333333333333,
+      "roi": -0.44159217688629454,
+      "units": -3.974329591976651
     },
     {
       "version": "nba-ranking-v1",
@@ -2770,12 +2816,12 @@
       "bucket": "spread_under_5pp",
       "selections": 34,
       "wins": 12,
-      "losses": 8,
+      "losses": 9,
       "pushes": 0,
-      "pending": 14,
-      "accuracy": 0.6,
-      "roi": -0.11911326560128081,
-      "units": -2.3822653120256163
+      "pending": 13,
+      "accuracy": 0.5714285714285714,
+      "roi": -0.16106025295360077,
+      "units": -3.3822653120256163
     },
     {
       "version": "nba-ranking-v1",
@@ -3021,13 +3067,13 @@
       "market": "spreads",
       "bucket": "all",
       "selections": 21,
-      "wins": 8,
+      "wins": 9,
       "losses": 6,
       "pushes": 0,
-      "pending": 7,
-      "accuracy": 0.5714285714285714,
-      "roi": 0.09100409753061685,
-      "units": 1.2740573654286358
+      "pending": 6,
+      "accuracy": 0.6,
+      "roi": 0.14446096721905194,
+      "units": 2.166914508285779
     },
     {
       "version": "nba-ranking-v1",
@@ -3049,13 +3095,13 @@
       "market": "spreads",
       "bucket": "positive_raw_edge",
       "selections": 18,
-      "wins": 5,
+      "wins": 6,
       "losses": 6,
       "pushes": 0,
-      "pending": 7,
-      "accuracy": 0.45454545454545453,
-      "roi": -0.12955288970906917,
-      "units": -1.425081786799761
+      "pending": 6,
+      "accuracy": 0.5,
+      "roi": -0.04435205366188485,
+      "units": -0.5322246439426181
     },
     {
       "version": "nba-ranking-v1",
@@ -3063,13 +3109,13 @@
       "market": "spreads",
       "bucket": "probability_60_to_70",
       "selections": 6,
-      "wins": 1,
+      "wins": 2,
       "losses": 3,
       "pushes": 0,
-      "pending": 2,
-      "accuracy": 0.25,
-      "roi": -0.5307017543859649,
-      "units": -2.1228070175438596
+      "pending": 1,
+      "accuracy": 0.4,
+      "roi": -0.24598997493734337,
+      "units": -1.2299498746867168
     },
     {
       "version": "nba-ranking-v1",
@@ -3105,13 +3151,13 @@
       "market": "spreads",
       "bucket": "rank_1",
       "selections": 2,
-      "wins": 0,
+      "wins": 1,
       "losses": 1,
       "pushes": 0,
-      "pending": 1,
-      "accuracy": 0.0,
-      "roi": -1.0,
-      "units": -1
+      "pending": 0,
+      "accuracy": 0.5,
+      "roi": -0.05357142857142855,
+      "units": -0.1071428571428571
     },
     {
       "version": "nba-ranking-v1",
@@ -3231,14 +3277,15 @@
       "market": "spreads",
       "bucket": "spread_under_5pp",
       "selections": 21,
-      "wins": 8,
+      "wins": 9,
       "losses": 6,
       "pushes": 0,
-      "pending": 7,
-      "accuracy": 0.5714285714285714,
-      "roi": 0.09100409753061685,
-      "units": 1.2740573654286358
+      "pending": 6,
+      "accuracy": 0.6,
+      "roi": 0.14446096721905194,
+      "units": 2.166914508285779
     }
   ],
-  "note": "First observed live FanDuel published ranking per event/market; rank is position in original cross-book list. Primary and ensemble are paired ML directional forecasts, not recommendations. Raw probability edge is not validated EV; spread pushes affect break-even. Paper ROI includes pushes in stake denominator. No historical reconstruction."
+  "note": "First observed live FanDuel published ranking per event/market; rank is position in original cross-book list. Primary and ensemble are paired ML directional forecasts, not recommendations. Raw probability edge is not validated EV; spread pushes affect break-even. Paper ROI includes pushes in stake denominator. No historical reconstruction.",
+  "settlement_updated": "2026-12-11T02:25:21.454297+00:00"
 }
