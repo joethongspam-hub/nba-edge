@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T07:44:55.667853+00:00",
+  "updated": "2026-12-13T05:58:44.861577+00:00",
   "forecasts": [
     {
       "book": "draftkings",
@@ -4376,12 +4376,228 @@
         "loss"
       ],
       "units": -1
+    },
+    {
+      "book": "draftkings",
+      "legs": [
+        {
+          "sport": "NBA",
+          "event_id": "ad23131e87eabaccf5cc629e9f93d8e3",
+          "start": "2026-12-14T00:10:00Z",
+          "team": "San Antonio Spurs",
+          "market": "h2h",
+          "line": null,
+          "odds": -237,
+          "probability": 0.857462,
+          "decimal": 1.4219409282700421
+        },
+        {
+          "sport": "NHL",
+          "event_id": "276ad6717232798cfd35865859193bef",
+          "start": "2026-12-14T01:10:00Z",
+          "team": "St. Louis Blues",
+          "market": "spreads",
+          "line": 1.5,
+          "odds": -230,
+          "probability": 0.824307,
+          "decimal": 1.434782608695652
+        }
+      ],
+      "probability": 0.706811928834,
+      "estimated_decimal_odds": 2.0401761144744084,
+      "estimated_ev": 0.44202081463271226,
+      "captured": "2026-12-13T05:58:44.861577+00:00",
+      "result": "pending",
+      "leg_results": [
+        "pending",
+        "pending"
+      ]
+    },
+    {
+      "book": "fanduel",
+      "legs": [
+        {
+          "sport": "NBA",
+          "event_id": "ad23131e87eabaccf5cc629e9f93d8e3",
+          "start": "2026-12-14T00:10:00Z",
+          "team": "San Antonio Spurs",
+          "market": "h2h",
+          "line": null,
+          "odds": -235,
+          "probability": 0.857462,
+          "decimal": 1.425531914893617
+        },
+        {
+          "sport": "NHL",
+          "event_id": "276ad6717232798cfd35865859193bef",
+          "start": "2026-12-14T01:10:00Z",
+          "team": "St. Louis Blues",
+          "market": "spreads",
+          "line": 1.5,
+          "odds": -260,
+          "probability": 0.824307,
+          "decimal": 1.3846153846153846
+        }
+      ],
+      "probability": 0.706811928834,
+      "estimated_decimal_odds": 1.973813420621931,
+      "estimated_ev": 0.3951148709882224,
+      "captured": "2026-12-13T05:58:44.861577+00:00",
+      "result": "pending",
+      "leg_results": [
+        "pending",
+        "pending"
+      ]
+    },
+    {
+      "book": "draftkings",
+      "legs": [
+        {
+          "sport": "NBA",
+          "event_id": "ad23131e87eabaccf5cc629e9f93d8e3",
+          "start": "2026-12-14T00:10:00Z",
+          "team": "San Antonio Spurs",
+          "market": "h2h",
+          "line": null,
+          "odds": -237,
+          "probability": 0.857462,
+          "decimal": 1.4219409282700421
+        },
+        {
+          "sport": "NHL",
+          "event_id": "40386ec9a74f06ef333feb616ce2e470",
+          "start": "2026-12-14T00:10:00Z",
+          "team": "Anaheim Ducks",
+          "market": "spreads",
+          "line": 1.5,
+          "odds": -218,
+          "probability": 0.70039,
+          "decimal": 1.4587155963302751
+        }
+      ],
+      "probability": 0.6005578101799999,
+      "estimated_decimal_odds": 2.0742074091278595,
+      "estimated_ev": 0.24568145948495834,
+      "captured": "2026-12-13T05:58:44.861577+00:00",
+      "result": "pending",
+      "leg_results": [
+        "pending",
+        "pending"
+      ]
+    },
+    {
+      "book": "fanduel",
+      "legs": [
+        {
+          "sport": "NBA",
+          "event_id": "ad23131e87eabaccf5cc629e9f93d8e3",
+          "start": "2026-12-14T00:10:00Z",
+          "team": "San Antonio Spurs",
+          "market": "h2h",
+          "line": null,
+          "odds": -235,
+          "probability": 0.857462,
+          "decimal": 1.425531914893617
+        },
+        {
+          "sport": "NHL",
+          "event_id": "40386ec9a74f06ef333feb616ce2e470",
+          "start": "2026-12-14T00:10:00Z",
+          "team": "Anaheim Ducks",
+          "market": "spreads",
+          "line": 1.5,
+          "odds": -220,
+          "probability": 0.70039,
+          "decimal": 1.4545454545454546
+        }
+      ],
+      "probability": 0.6005578101799999,
+      "estimated_decimal_odds": 2.0735009671179885,
+      "estimated_ev": 0.24525720021849118,
+      "captured": "2026-12-13T05:58:44.861577+00:00",
+      "result": "pending",
+      "leg_results": [
+        "pending",
+        "pending"
+      ]
+    },
+    {
+      "book": "draftkings",
+      "legs": [
+        {
+          "sport": "NHL",
+          "event_id": "40386ec9a74f06ef333feb616ce2e470",
+          "start": "2026-12-14T00:10:00Z",
+          "team": "Anaheim Ducks",
+          "market": "spreads",
+          "line": 1.5,
+          "odds": -218,
+          "probability": 0.70039,
+          "decimal": 1.4587155963302751
+        },
+        {
+          "sport": "NHL",
+          "event_id": "276ad6717232798cfd35865859193bef",
+          "start": "2026-12-14T01:10:00Z",
+          "team": "St. Louis Blues",
+          "market": "spreads",
+          "line": 1.5,
+          "odds": -230,
+          "probability": 0.824307,
+          "decimal": 1.434782608695652
+        }
+      ],
+      "probability": 0.57733637973,
+      "estimated_decimal_odds": 2.092939768647786,
+      "estimated_ev": 0.2083302690240565,
+      "captured": "2026-12-13T05:58:44.861577+00:00",
+      "result": "pending",
+      "leg_results": [
+        "pending",
+        "pending"
+      ]
+    },
+    {
+      "book": "fanduel",
+      "legs": [
+        {
+          "sport": "NHL",
+          "event_id": "40386ec9a74f06ef333feb616ce2e470",
+          "start": "2026-12-14T00:10:00Z",
+          "team": "Anaheim Ducks",
+          "market": "spreads",
+          "line": 1.5,
+          "odds": -220,
+          "probability": 0.70039,
+          "decimal": 1.4545454545454546
+        },
+        {
+          "sport": "NHL",
+          "event_id": "276ad6717232798cfd35865859193bef",
+          "start": "2026-12-14T01:10:00Z",
+          "team": "St. Louis Blues",
+          "market": "spreads",
+          "line": 1.5,
+          "odds": -260,
+          "probability": 0.824307,
+          "decimal": 1.3846153846153846
+        }
+      ],
+      "probability": 0.57733637973,
+      "estimated_decimal_odds": 2.013986013986014,
+      "estimated_ev": 0.1627473941415385,
+      "captured": "2026-12-13T05:58:44.861577+00:00",
+      "result": "pending",
+      "leg_results": [
+        "pending",
+        "pending"
+      ]
     }
   ],
   "summary": {
     "2": {
-      "archived": 113,
-      "pending": 1,
+      "archived": 119,
+      "pending": 7,
       "settled": 112,
       "wins": 56,
       "losses": 56,
