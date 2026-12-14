@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T05:58:44.981630+00:00",
+  "updated": "2026-12-14T05:41:32.155228+00:00",
   "forecasts": [
     {
       "event_id": "d9f21ab3a43255f67dd938ca8cb7fed9",
@@ -48,11 +48,35 @@
       "injury_shadow_probability": 0.486904,
       "captured": "2026-12-10T05:44:15.424727+00:00",
       "actual_margin": -11
+    },
+    {
+      "event_id": "f4d948ed327d7ce30cc713731b47fee0",
+      "home": "Detroit Pistons",
+      "away": "Brooklyn Nets",
+      "start": "2026-12-15T00:10:00Z",
+      "projected_margin": 8.46,
+      "model_probability": 0.759672,
+      "injury_shadow_margin": 7.27,
+      "injury_shadow_probability": 0.72766,
+      "captured": "2026-12-14T05:41:32.155228+00:00",
+      "actual_margin": null
+    },
+    {
+      "event_id": "d14b3874b13c4a8222d11b881936eb0f",
+      "home": "Los Angeles Lakers",
+      "away": "New Orleans Pelicans",
+      "start": "2026-12-15T03:10:00Z",
+      "projected_margin": 9.66,
+      "model_probability": 0.789573,
+      "injury_shadow_margin": 5.66,
+      "injury_shadow_probability": 0.681418,
+      "captured": "2026-12-14T05:41:32.155228+00:00",
+      "actual_margin": null
     }
   ],
   "summary": {
     "settled": 4,
-    "pending": 0,
+    "pending": 2,
     "baseline_mae": 11.865,
     "baseline_brier": 0.17565599921325,
     "baseline_accuracy": 0.75,

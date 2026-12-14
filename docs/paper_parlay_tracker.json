@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T05:58:44.861577+00:00",
+  "updated": "2026-12-14T05:41:32.023084+00:00",
   "forecasts": [
     {
       "book": "draftkings",
@@ -4407,11 +4407,12 @@
       "estimated_decimal_odds": 2.0401761144744084,
       "estimated_ev": 0.44202081463271226,
       "captured": "2026-12-13T05:58:44.861577+00:00",
-      "result": "pending",
+      "result": "loss",
       "leg_results": [
-        "pending",
-        "pending"
-      ]
+        "win",
+        "loss"
+      ],
+      "units": -1
     },
     {
       "book": "fanduel",
@@ -4443,11 +4444,12 @@
       "estimated_decimal_odds": 1.973813420621931,
       "estimated_ev": 0.3951148709882224,
       "captured": "2026-12-13T05:58:44.861577+00:00",
-      "result": "pending",
+      "result": "loss",
       "leg_results": [
-        "pending",
-        "pending"
-      ]
+        "win",
+        "loss"
+      ],
+      "units": -1
     },
     {
       "book": "draftkings",
@@ -4479,11 +4481,12 @@
       "estimated_decimal_odds": 2.0742074091278595,
       "estimated_ev": 0.24568145948495834,
       "captured": "2026-12-13T05:58:44.861577+00:00",
-      "result": "pending",
+      "result": "win",
       "leg_results": [
-        "pending",
-        "pending"
-      ]
+        "win",
+        "win"
+      ],
+      "units": 1.0742074091278595
     },
     {
       "book": "fanduel",
@@ -4515,11 +4518,12 @@
       "estimated_decimal_odds": 2.0735009671179885,
       "estimated_ev": 0.24525720021849118,
       "captured": "2026-12-13T05:58:44.861577+00:00",
-      "result": "pending",
+      "result": "win",
       "leg_results": [
-        "pending",
-        "pending"
-      ]
+        "win",
+        "win"
+      ],
+      "units": 1.0735009671179885
     },
     {
       "book": "draftkings",
@@ -4551,11 +4555,12 @@
       "estimated_decimal_odds": 2.092939768647786,
       "estimated_ev": 0.2083302690240565,
       "captured": "2026-12-13T05:58:44.861577+00:00",
-      "result": "pending",
+      "result": "loss",
       "leg_results": [
-        "pending",
-        "pending"
-      ]
+        "win",
+        "loss"
+      ],
+      "units": -1
     },
     {
       "book": "fanduel",
@@ -4587,8 +4592,429 @@
       "estimated_decimal_odds": 2.013986013986014,
       "estimated_ev": 0.1627473941415385,
       "captured": "2026-12-13T05:58:44.861577+00:00",
+      "result": "loss",
+      "leg_results": [
+        "win",
+        "loss"
+      ],
+      "units": -1
+    },
+    {
+      "book": "draftkings",
+      "legs": [
+        {
+          "sport": "NBA",
+          "event_id": "d046e964a12354295244efb4fedeff55",
+          "start": "2026-12-15T00:40:00Z",
+          "team": "Boston Celtics",
+          "market": "h2h",
+          "line": null,
+          "odds": -452,
+          "probability": 0.878436,
+          "decimal": 1.2212389380530975
+        },
+        {
+          "sport": "NBA",
+          "event_id": "d14b3874b13c4a8222d11b881936eb0f",
+          "start": "2026-12-15T03:10:00Z",
+          "team": "Los Angeles Lakers",
+          "market": "h2h",
+          "line": null,
+          "odds": -253,
+          "probability": 0.789573,
+          "decimal": 1.3952569169960474
+        }
+      ],
+      "probability": 0.693589347828,
+      "estimated_decimal_odds": 1.7039420756234918,
+      "estimated_ev": 0.18183607296838633,
+      "captured": "2026-12-14T05:41:32.023084+00:00",
       "result": "pending",
       "leg_results": [
+        "pending",
+        "pending"
+      ]
+    },
+    {
+      "book": "draftkings",
+      "legs": [
+        {
+          "sport": "NBA",
+          "event_id": "d046e964a12354295244efb4fedeff55",
+          "start": "2026-12-15T00:40:00Z",
+          "team": "Boston Celtics",
+          "market": "h2h",
+          "line": null,
+          "odds": -452,
+          "probability": 0.878436,
+          "decimal": 1.2212389380530975
+        },
+        {
+          "sport": "NBA",
+          "event_id": "ed41f375a2f17a48806f9238016f5ff9",
+          "start": "2026-12-15T01:40:00Z",
+          "team": "Houston Rockets",
+          "market": "h2h",
+          "line": null,
+          "odds": -179,
+          "probability": 0.739329,
+          "decimal": 1.558659217877095
+        }
+      ],
+      "probability": 0.649453209444,
+      "estimated_decimal_odds": 1.9034953280268951,
+      "estimated_ev": 0.23623114994872663,
+      "captured": "2026-12-14T05:41:32.023084+00:00",
+      "result": "pending",
+      "leg_results": [
+        "pending",
+        "pending"
+      ]
+    },
+    {
+      "book": "fanduel",
+      "legs": [
+        {
+          "sport": "NBA",
+          "event_id": "d046e964a12354295244efb4fedeff55",
+          "start": "2026-12-15T00:40:00Z",
+          "team": "Boston Celtics",
+          "market": "h2h",
+          "line": null,
+          "odds": -480,
+          "probability": 0.878436,
+          "decimal": 1.2083333333333333
+        },
+        {
+          "sport": "NBA",
+          "event_id": "ed41f375a2f17a48806f9238016f5ff9",
+          "start": "2026-12-15T01:40:00Z",
+          "team": "Houston Rockets",
+          "market": "h2h",
+          "line": null,
+          "odds": -180,
+          "probability": 0.739329,
+          "decimal": 1.5555555555555556
+        }
+      ],
+      "probability": 0.649453209444,
+      "estimated_decimal_odds": 1.8796296296296295,
+      "estimated_ev": 0.22073149552899984,
+      "captured": "2026-12-14T05:41:32.023084+00:00",
+      "result": "pending",
+      "leg_results": [
+        "pending",
+        "pending"
+      ]
+    },
+    {
+      "book": "draftkings",
+      "legs": [
+        {
+          "sport": "NBA",
+          "event_id": "c1a10c3775ac149135effcb2e95d48e8",
+          "start": "2026-12-15T01:10:00Z",
+          "team": "Dallas Mavericks",
+          "market": "h2h",
+          "line": null,
+          "odds": -283,
+          "probability": 0.819931,
+          "decimal": 1.353356890459364
+        },
+        {
+          "sport": "NBA",
+          "event_id": "d14b3874b13c4a8222d11b881936eb0f",
+          "start": "2026-12-15T03:10:00Z",
+          "team": "Los Angeles Lakers",
+          "market": "h2h",
+          "line": null,
+          "odds": -253,
+          "probability": 0.789573,
+          "decimal": 1.3952569169960474
+        }
+      ],
+      "probability": 0.647395379463,
+      "estimated_decimal_odds": 1.8882805625776897,
+      "estimated_ev": 0.22246411134259048,
+      "captured": "2026-12-14T05:41:32.023084+00:00",
+      "result": "pending",
+      "leg_results": [
+        "pending",
+        "pending"
+      ]
+    },
+    {
+      "book": "fanduel",
+      "legs": [
+        {
+          "sport": "NBA",
+          "event_id": "c1a10c3775ac149135effcb2e95d48e8",
+          "start": "2026-12-15T01:10:00Z",
+          "team": "Dallas Mavericks",
+          "market": "h2h",
+          "line": null,
+          "odds": -290,
+          "probability": 0.819931,
+          "decimal": 1.3448275862068966
+        },
+        {
+          "sport": "NBA",
+          "event_id": "d14b3874b13c4a8222d11b881936eb0f",
+          "start": "2026-12-15T03:10:00Z",
+          "team": "Los Angeles Lakers",
+          "market": "h2h",
+          "line": null,
+          "odds": -270,
+          "probability": 0.789573,
+          "decimal": 1.3703703703703702
+        }
+      ],
+      "probability": 0.647395379463,
+      "estimated_decimal_odds": 1.8429118773946358,
+      "estimated_ev": 0.1930926341827699,
+      "captured": "2026-12-14T05:41:32.023084+00:00",
+      "result": "pending",
+      "leg_results": [
+        "pending",
+        "pending"
+      ]
+    },
+    {
+      "book": "draftkings",
+      "legs": [
+        {
+          "sport": "NBA",
+          "event_id": "c1a10c3775ac149135effcb2e95d48e8",
+          "start": "2026-12-15T01:10:00Z",
+          "team": "Dallas Mavericks",
+          "market": "h2h",
+          "line": null,
+          "odds": -283,
+          "probability": 0.819931,
+          "decimal": 1.353356890459364
+        },
+        {
+          "sport": "NBA",
+          "event_id": "ed41f375a2f17a48806f9238016f5ff9",
+          "start": "2026-12-15T01:40:00Z",
+          "team": "Houston Rockets",
+          "market": "h2h",
+          "line": null,
+          "odds": -179,
+          "probability": 0.739329,
+          "decimal": 1.558659217877095
+        }
+      ],
+      "probability": 0.6061987662989999,
+      "estimated_decimal_odds": 2.10942219239197,
+      "estimated_ev": 0.27872913063174387,
+      "captured": "2026-12-14T05:41:32.023084+00:00",
+      "result": "pending",
+      "leg_results": [
+        "pending",
+        "pending"
+      ]
+    },
+    {
+      "book": "fanduel",
+      "legs": [
+        {
+          "sport": "NBA",
+          "event_id": "c1a10c3775ac149135effcb2e95d48e8",
+          "start": "2026-12-15T01:10:00Z",
+          "team": "Dallas Mavericks",
+          "market": "h2h",
+          "line": null,
+          "odds": -290,
+          "probability": 0.819931,
+          "decimal": 1.3448275862068966
+        },
+        {
+          "sport": "NBA",
+          "event_id": "ed41f375a2f17a48806f9238016f5ff9",
+          "start": "2026-12-15T01:40:00Z",
+          "team": "Houston Rockets",
+          "market": "h2h",
+          "line": null,
+          "odds": -180,
+          "probability": 0.739329,
+          "decimal": 1.5555555555555556
+        }
+      ],
+      "probability": 0.6061987662989999,
+      "estimated_decimal_odds": 2.0919540229885056,
+      "estimated_ev": 0.26813994788986184,
+      "captured": "2026-12-14T05:41:32.023084+00:00",
+      "result": "pending",
+      "leg_results": [
+        "pending",
+        "pending"
+      ]
+    },
+    {
+      "book": "draftkings",
+      "legs": [
+        {
+          "sport": "NBA",
+          "event_id": "ed41f375a2f17a48806f9238016f5ff9",
+          "start": "2026-12-15T01:40:00Z",
+          "team": "Houston Rockets",
+          "market": "h2h",
+          "line": null,
+          "odds": -179,
+          "probability": 0.739329,
+          "decimal": 1.558659217877095
+        },
+        {
+          "sport": "NBA",
+          "event_id": "d14b3874b13c4a8222d11b881936eb0f",
+          "start": "2026-12-15T03:10:00Z",
+          "team": "Los Angeles Lakers",
+          "market": "h2h",
+          "line": null,
+          "odds": -253,
+          "probability": 0.789573,
+          "decimal": 1.3952569169960474
+        }
+      ],
+      "probability": 0.583754216517,
+      "estimated_decimal_odds": 2.1747300549826662,
+      "estimated_ev": 0.26950783938237866,
+      "captured": "2026-12-14T05:41:32.023084+00:00",
+      "result": "pending",
+      "leg_results": [
+        "pending",
+        "pending"
+      ]
+    },
+    {
+      "book": "fanduel",
+      "legs": [
+        {
+          "sport": "NBA",
+          "event_id": "ed41f375a2f17a48806f9238016f5ff9",
+          "start": "2026-12-15T01:40:00Z",
+          "team": "Houston Rockets",
+          "market": "h2h",
+          "line": null,
+          "odds": -180,
+          "probability": 0.739329,
+          "decimal": 1.5555555555555556
+        },
+        {
+          "sport": "NBA",
+          "event_id": "d14b3874b13c4a8222d11b881936eb0f",
+          "start": "2026-12-15T03:10:00Z",
+          "team": "Los Angeles Lakers",
+          "market": "h2h",
+          "line": null,
+          "odds": -270,
+          "probability": 0.789573,
+          "decimal": 1.3703703703703702
+        }
+      ],
+      "probability": 0.583754216517,
+      "estimated_decimal_odds": 2.1316872427983538,
+      "estimated_ev": 0.24438141627903698,
+      "captured": "2026-12-14T05:41:32.023084+00:00",
+      "result": "pending",
+      "leg_results": [
+        "pending",
+        "pending"
+      ]
+    },
+    {
+      "book": "draftkings",
+      "legs": [
+        {
+          "sport": "NBA",
+          "event_id": "d046e964a12354295244efb4fedeff55",
+          "start": "2026-12-15T00:40:00Z",
+          "team": "Boston Celtics",
+          "market": "h2h",
+          "line": null,
+          "odds": -452,
+          "probability": 0.878436,
+          "decimal": 1.2212389380530975
+        },
+        {
+          "sport": "NBA",
+          "event_id": "c1a10c3775ac149135effcb2e95d48e8",
+          "start": "2026-12-15T01:10:00Z",
+          "team": "Dallas Mavericks",
+          "market": "h2h",
+          "line": null,
+          "odds": -283,
+          "probability": 0.819931,
+          "decimal": 1.353356890459364
+        },
+        {
+          "sport": "NBA",
+          "event_id": "d14b3874b13c4a8222d11b881936eb0f",
+          "start": "2026-12-15T03:10:00Z",
+          "team": "Los Angeles Lakers",
+          "market": "h2h",
+          "line": null,
+          "odds": -253,
+          "probability": 0.789573,
+          "decimal": 1.3952569169960474
+        }
+      ],
+      "probability": 0.5686954075539598,
+      "estimated_decimal_odds": 2.306041748988683,
+      "estimated_ev": 0.31143535227756525,
+      "captured": "2026-12-14T05:41:32.023084+00:00",
+      "result": "pending",
+      "leg_results": [
+        "pending",
+        "pending",
+        "pending"
+      ]
+    },
+    {
+      "book": "fanduel",
+      "legs": [
+        {
+          "sport": "NBA",
+          "event_id": "d046e964a12354295244efb4fedeff55",
+          "start": "2026-12-15T00:40:00Z",
+          "team": "Boston Celtics",
+          "market": "h2h",
+          "line": null,
+          "odds": -480,
+          "probability": 0.878436,
+          "decimal": 1.2083333333333333
+        },
+        {
+          "sport": "NBA",
+          "event_id": "c1a10c3775ac149135effcb2e95d48e8",
+          "start": "2026-12-15T01:10:00Z",
+          "team": "Dallas Mavericks",
+          "market": "h2h",
+          "line": null,
+          "odds": -290,
+          "probability": 0.819931,
+          "decimal": 1.3448275862068966
+        },
+        {
+          "sport": "NBA",
+          "event_id": "d14b3874b13c4a8222d11b881936eb0f",
+          "start": "2026-12-15T03:10:00Z",
+          "team": "Los Angeles Lakers",
+          "market": "h2h",
+          "line": null,
+          "odds": -270,
+          "probability": 0.789573,
+          "decimal": 1.3703703703703702
+        }
+      ],
+      "probability": 0.5686954075539598,
+      "estimated_decimal_odds": 2.2268518518518516,
+      "estimated_ev": 0.2664004214511788,
+      "captured": "2026-12-14T05:41:32.023084+00:00",
+      "result": "pending",
+      "leg_results": [
+        "pending",
         "pending",
         "pending"
       ]
@@ -4596,20 +5022,20 @@
   ],
   "summary": {
     "2": {
-      "archived": 119,
-      "pending": 7,
-      "settled": 112,
-      "wins": 56,
-      "losses": 56,
+      "archived": 128,
+      "pending": 10,
+      "settled": 118,
+      "wins": 58,
+      "losses": 60,
       "reduced": 0,
-      "win_rate": 0.5,
-      "average_probability": 0.6008029594612767,
-      "brier": 0.2705060896549784,
-      "paper_roi": -0.013996321975272114
+      "win_rate": 0.4915254237288136,
+      "average_probability": 0.6021978279419575,
+      "brier": 0.2735728047760808,
+      "paper_roi": -0.028982031228683296
     },
     "3": {
-      "archived": 4,
-      "pending": 0,
+      "archived": 6,
+      "pending": 2,
       "settled": 4,
       "wins": 2,
       "losses": 2,
