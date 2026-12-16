@@ -1711,11 +1711,73 @@
         "home_goals": 4,
         "away_goals": 3
       }
+    },
+    "Philadelphia Flyers|New York Rangers|2026-12-17T00:40:00+00:00": {
+      "home": "Philadelphia Flyers",
+      "away": "New York Rangers",
+      "start": "2026-12-17T00:40:00+00:00",
+      "observed_at": "2026-12-16T22:39:07.205453+00:00",
+      "home_goalie": "Joseph Woll",
+      "away_goalie": "Dylan Garand",
+      "both_confirmed": true,
+      "forecasts": {
+        "0.0": {
+          "probability": 0.5749139710446047,
+          "margin": 0.4697154212432156
+        },
+        "0.25": {
+          "probability": 0.573557824763791,
+          "margin": 0.46046542124321543
+        },
+        "0.5": {
+          "probability": 0.5721971528695813,
+          "margin": 0.45121542124321584
+        },
+        "0.75": {
+          "probability": 0.5708319399089732,
+          "margin": 0.44196542124321575
+        },
+        "1.0": {
+          "probability": 0.5694621703827694,
+          "margin": 0.43271542124321594
+        }
+      }
+    },
+    "Vegas Golden Knights|San Jose Sharks|2026-12-17T03:10:00+00:00": {
+      "home": "Vegas Golden Knights",
+      "away": "San Jose Sharks",
+      "start": "2026-12-17T03:10:00+00:00",
+      "observed_at": "2026-12-16T22:39:07.205453+00:00",
+      "home_goalie": "Adin Hill",
+      "away_goalie": "Yaroslav Askarov",
+      "both_confirmed": false,
+      "forecasts": {
+        "0.0": {
+          "probability": 0.6803749410943453,
+          "margin": 1.2715763666242457
+        },
+        "0.25": {
+          "probability": 0.6808716488599554,
+          "margin": 1.278201366624245
+        },
+        "0.5": {
+          "probability": 0.6813666483018154,
+          "margin": 1.2848263666242457
+        },
+        "0.75": {
+          "probability": 0.6818599524907539,
+          "margin": 1.2914513666242446
+        },
+        "1.0": {
+          "probability": 0.6823515743310903,
+          "margin": 1.2980763666242445
+        }
+      }
     }
   },
-  "updated": "2026-12-16T07:23:55.182165+00:00",
+  "updated": "2026-12-16T22:39:07.205453+00:00",
   "summary": {
-    "recorded": 48,
+    "recorded": 50,
     "settled": 48,
     "all": {
       "0.0": {
