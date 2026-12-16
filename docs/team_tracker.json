@@ -99299,7 +99299,7 @@
         "odds": -121,
         "market_probability": 0.52516
       },
-      "settlement_status": "awaiting_verification",
+      "settlement_status": "settled",
       "actual_margin": -9
     },
     {
@@ -99428,7 +99428,7 @@
         "odds": -112,
         "market_probability": 0.50433
       },
-      "settlement_status": "awaiting_verification",
+      "settlement_status": "settled",
       "actual_margin": -9
     },
     {
@@ -99557,7 +99557,7 @@
         "odds": -126,
         "market_probability": 0.536961
       },
-      "settlement_status": "awaiting_verification",
+      "settlement_status": "settled",
       "actual_margin": -9
     },
     {
@@ -99686,7 +99686,7 @@
         "odds": -114,
         "market_probability": 0.508664
       },
-      "settlement_status": "awaiting_verification",
+      "settlement_status": "settled",
       "actual_margin": -9
     },
     {
@@ -103312,7 +103312,7 @@
         "odds": -125,
         "market_probability": 0.532468
       },
-      "settlement_status": "awaiting_verification",
+      "settlement_status": "settled",
       "actual_margin": -1
     },
     {
@@ -103410,7 +103410,7 @@
         "odds": -230,
         "market_probability": 0.669007
       },
-      "settlement_status": "awaiting_verification",
+      "settlement_status": "settled",
       "actual_margin": 1
     },
     {
@@ -103508,7 +103508,7 @@
         "odds": -128,
         "market_probability": 0.536284
       },
-      "settlement_status": "awaiting_verification",
+      "settlement_status": "settled",
       "actual_margin": -1
     },
     {
@@ -103606,7 +103606,7 @@
         "odds": -245,
         "market_probability": 0.676148
       },
-      "settlement_status": "awaiting_verification",
+      "settlement_status": "settled",
       "actual_margin": 1
     },
     {
@@ -103704,7 +103704,7 @@
         "odds": -122,
         "market_probability": 0.526087
       },
-      "settlement_status": "awaiting_verification",
+      "settlement_status": "settled",
       "actual_margin": -2
     },
     {
@@ -103802,7 +103802,7 @@
         "odds": -245,
         "market_probability": 0.680556
       },
-      "settlement_status": "awaiting_verification",
+      "settlement_status": "settled",
       "actual_margin": 2
     },
     {
@@ -103900,7 +103900,7 @@
         "odds": -130,
         "market_probability": 0.540368
       },
-      "settlement_status": "awaiting_verification",
+      "settlement_status": "settled",
       "actual_margin": -2
     },
     {
@@ -103998,7 +103998,7 @@
         "odds": -245,
         "market_probability": 0.676148
       },
-      "settlement_status": "awaiting_verification",
+      "settlement_status": "settled",
       "actual_margin": 2
     },
     {
@@ -104108,7 +104108,8 @@
         "line": null,
         "odds": -590,
         "market_probability": 0.81923
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "049474ab261099ef149b8dd94d7668fa",
@@ -104217,7 +104218,8 @@
         "line": -11.5,
         "odds": -112,
         "market_probability": 0.50433
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "049474ab261099ef149b8dd94d7668fa",
@@ -104326,7 +104328,8 @@
         "line": null,
         "odds": -610,
         "market_probability": 0.824548
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "049474ab261099ef149b8dd94d7668fa",
@@ -104435,7 +104438,8 @@
         "line": -11.5,
         "odds": -116,
         "market_probability": 0.511838
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "7cf4e4adc40a4d2ac7eeaae1ef52e091",
@@ -104504,7 +104508,8 @@
         "line": null,
         "odds": -142,
         "market_probability": 0.563492
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "7cf4e4adc40a4d2ac7eeaae1ef52e091",
@@ -104573,7 +104578,8 @@
         "line": -2.5,
         "odds": -114,
         "market_probability": 0.508664
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "7cf4e4adc40a4d2ac7eeaae1ef52e091",
@@ -104642,7 +104648,8 @@
         "line": null,
         "odds": -154,
         "market_probability": 0.582374
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "7cf4e4adc40a4d2ac7eeaae1ef52e091",
@@ -104711,7 +104718,8 @@
         "line": 3.5,
         "odds": -115,
         "market_probability": 0.510834
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "f1c980f857dd11d640f972dc5a5f09e3",
@@ -104832,7 +104840,8 @@
         "line": null,
         "odds": -161,
         "market_probability": 0.591773
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "f1c980f857dd11d640f972dc5a5f09e3",
@@ -104953,7 +104962,8 @@
         "line": 3.5,
         "odds": -112,
         "market_probability": 0.50433
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "f1c980f857dd11d640f972dc5a5f09e3",
@@ -105074,7 +105084,8 @@
         "line": null,
         "odds": -146,
         "market_probability": 0.570711
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "f1c980f857dd11d640f972dc5a5f09e3",
@@ -105195,7 +105206,8 @@
         "line": -2.5,
         "odds": -115,
         "market_probability": 0.510834
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "2d35573021ca035b35bd0414818bedd9",
@@ -105364,7 +105376,8 @@
         "line": null,
         "odds": -190,
         "market_probability": 0.6283
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "2d35573021ca035b35bd0414818bedd9",
@@ -105533,7 +105546,8 @@
         "line": -4.5,
         "odds": -112,
         "market_probability": 0.50433
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "2d35573021ca035b35bd0414818bedd9",
@@ -105702,7 +105716,8 @@
         "line": null,
         "odds": -195,
         "market_probability": 0.634833
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "2d35573021ca035b35bd0414818bedd9",
@@ -105871,7 +105886,8 @@
         "line": -4.5,
         "odds": -113,
         "market_probability": 0.506496
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "acd153129308ebf0636ee9f5f501fb72",
@@ -105998,7 +106014,8 @@
         "line": null,
         "odds": -124,
         "market_probability": 0.532788
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "acd153129308ebf0636ee9f5f501fb72",
@@ -106125,7 +106142,8 @@
         "line": -1.5,
         "odds": -110,
         "market_probability": 0.5
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "acd153129308ebf0636ee9f5f501fb72",
@@ -106252,7 +106270,8 @@
         "line": null,
         "odds": -121,
         "market_probability": 0.52516
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "acd153129308ebf0636ee9f5f501fb72",
@@ -106379,7 +106398,8 @@
         "line": 1.5,
         "odds": -114,
         "market_probability": 0.508664
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "2b68e7dbac365b07cf0f50bb3b6ae033",
@@ -106525,7 +106545,8 @@
         "line": null,
         "odds": -148,
         "market_probability": 0.574234
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "2b68e7dbac365b07cf0f50bb3b6ae033",
@@ -106671,7 +106692,8 @@
         "line": 3.5,
         "odds": -114,
         "market_probability": 0.508664
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "2b68e7dbac365b07cf0f50bb3b6ae033",
@@ -106817,7 +106839,8 @@
         "line": null,
         "odds": -161,
         "market_probability": 0.592798
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "2b68e7dbac365b07cf0f50bb3b6ae033",
@@ -106963,7 +106986,8 @@
         "line": -3.5,
         "odds": -110,
         "market_probability": 0.50109
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "8f086ea69c49c3442192198a95bc79e8",
@@ -107115,7 +107139,8 @@
         "line": null,
         "odds": -120,
         "market_probability": 0.524221
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "8f086ea69c49c3442192198a95bc79e8",
@@ -107267,7 +107292,8 @@
         "line": -1.5,
         "odds": -114,
         "market_probability": 0.508664
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "8f086ea69c49c3442192198a95bc79e8",
@@ -107419,7 +107445,8 @@
         "line": null,
         "odds": -119,
         "market_probability": 0.520788
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "8f086ea69c49c3442192198a95bc79e8",
@@ -107571,7 +107598,8 @@
         "line": 1.5,
         "odds": -111,
         "market_probability": 0.502165
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "e746cc4d682ab4de0e5f5f8d43e995c2",
@@ -107685,7 +107713,8 @@
         "line": null,
         "odds": -134,
         "market_probability": 0.550657
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "e746cc4d682ab4de0e5f5f8d43e995c2",
@@ -107799,7 +107828,8 @@
         "line": -1.5,
         "odds": -115,
         "market_probability": 0.510834
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "e746cc4d682ab4de0e5f5f8d43e995c2",
@@ -107913,7 +107943,8 @@
         "line": null,
         "odds": -130,
         "market_probability": 0.542744
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "e746cc4d682ab4de0e5f5f8d43e995c2",
@@ -108027,7 +108058,8 @@
         "line": 2.5,
         "odds": -114,
         "market_probability": 0.508664
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "22473e82c56f0132a1d7b7f6a17369b2",
@@ -108160,7 +108192,8 @@
         "line": null,
         "odds": -134,
         "market_probability": 0.550657
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "22473e82c56f0132a1d7b7f6a17369b2",
@@ -108293,7 +108326,8 @@
         "line": 2.5,
         "odds": -114,
         "market_probability": 0.508664
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "22473e82c56f0132a1d7b7f6a17369b2",
@@ -108426,7 +108460,8 @@
         "line": null,
         "odds": -134,
         "market_probability": 0.549498
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "22473e82c56f0132a1d7b7f6a17369b2",
@@ -108559,7 +108594,8 @@
         "line": -1.5,
         "odds": -113,
         "market_probability": 0.506496
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "70168519507adc9713c8efb4db3d0947",
@@ -108685,7 +108721,8 @@
         "line": null,
         "odds": -250,
         "market_probability": 0.685393
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "70168519507adc9713c8efb4db3d0947",
@@ -108811,7 +108848,8 @@
         "line": -6.5,
         "odds": -114,
         "market_probability": 0.508664
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "70168519507adc9713c8efb4db3d0947",
@@ -108937,7 +108975,8 @@
         "line": null,
         "odds": -242,
         "market_probability": 0.679048
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "70168519507adc9713c8efb4db3d0947",
@@ -109063,7 +109102,8 @@
         "line": 6.5,
         "odds": -118,
         "market_probability": 0.516161
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "17d31bfbbb6873458ab165e698b20714",
@@ -109190,7 +109230,8 @@
         "line": null,
         "odds": -750,
         "market_probability": 0.847534
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "17d31bfbbb6873458ab165e698b20714",
@@ -109317,7 +109358,8 @@
         "line": 14.5,
         "odds": -118,
         "market_probability": 0.514975
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "17d31bfbbb6873458ab165e698b20714",
@@ -109444,7 +109486,8 @@
         "line": null,
         "odds": -790,
         "market_probability": 0.852861
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "17d31bfbbb6873458ab165e698b20714",
@@ -109571,7 +109614,8 @@
         "line": 14.5,
         "odds": -110,
         "market_probability": 0.5
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "7e166451c3b8a399a026860b1dd00ab6",
@@ -109680,7 +109724,8 @@
         "line": null,
         "odds": -950,
         "market_probability": 0.87005
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "7e166451c3b8a399a026860b1dd00ab6",
@@ -109789,7 +109834,8 @@
         "line": -14.5,
         "odds": -114,
         "market_probability": 0.508664
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "7e166451c3b8a399a026860b1dd00ab6",
@@ -109898,7 +109944,8 @@
         "line": null,
         "odds": -920,
         "market_probability": 0.866562
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "7e166451c3b8a399a026860b1dd00ab6",
@@ -110007,7 +110054,8 @@
         "line": -14.5,
         "odds": -115,
         "market_probability": 0.510834
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "16f867fb5d297f5c60361395cdce6950",
@@ -110135,7 +110183,8 @@
         "line": null,
         "odds": -138,
         "market_probability": 0.55831
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "16f867fb5d297f5c60361395cdce6950",
@@ -110263,7 +110312,8 @@
         "line": -2.5,
         "odds": -115,
         "market_probability": 0.510834
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "16f867fb5d297f5c60361395cdce6950",
@@ -110391,7 +110441,8 @@
         "line": null,
         "odds": -147,
         "market_probability": 0.571389
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "16f867fb5d297f5c60361395cdce6950",
@@ -110519,7 +110570,8 @@
         "line": -2.5,
         "odds": -115,
         "market_probability": 0.510834
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "3f226ec5402c6ec4d84a59be80c2fa67",
@@ -110557,7 +110609,8 @@
         "line": null,
         "odds": -310,
         "market_probability": 0.72632
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "3f226ec5402c6ec4d84a59be80c2fa67",
@@ -110595,7 +110648,8 @@
         "line": -6.5,
         "odds": -115,
         "market_probability": 0.512003
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "3f226ec5402c6ec4d84a59be80c2fa67",
@@ -110633,7 +110687,8 @@
         "line": null,
         "odds": -300,
         "market_probability": 0.721254
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "3f226ec5402c6ec4d84a59be80c2fa67",
@@ -110671,7 +110726,8 @@
         "line": 6.5,
         "odds": -110,
         "market_probability": 0.5
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "2828c07018dfafbe96aba205809cc7ac",
@@ -110709,7 +110765,8 @@
         "line": null,
         "odds": -241,
         "market_probability": 0.678784
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "2828c07018dfafbe96aba205809cc7ac",
@@ -110747,7 +110804,8 @@
         "line": 4.5,
         "odds": -110,
         "market_probability": 0.5
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "2828c07018dfafbe96aba205809cc7ac",
@@ -110785,7 +110843,8 @@
         "line": null,
         "odds": -250,
         "market_probability": 0.685393
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "2828c07018dfafbe96aba205809cc7ac",
@@ -110823,7 +110882,8 @@
         "line": 5.5,
         "odds": -115,
         "market_probability": 0.510834
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "126f27c71e8130ef87de0d137e833d9b",
@@ -110861,7 +110921,8 @@
         "line": null,
         "odds": -152,
         "market_probability": 0.57899
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "126f27c71e8130ef87de0d137e833d9b",
@@ -110899,7 +110960,8 @@
         "line": -2.5,
         "odds": -118,
         "market_probability": 0.518585
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "126f27c71e8130ef87de0d137e833d9b",
@@ -110937,7 +110999,8 @@
         "line": null,
         "odds": -152,
         "market_probability": 0.57899
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "126f27c71e8130ef87de0d137e833d9b",
@@ -110975,7 +111038,8 @@
         "line": -2.5,
         "odds": -120,
         "market_probability": 0.521739
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "f1af9705dbd2bbe4f1555f080ad06ba2",
@@ -111013,7 +111077,8 @@
         "line": null,
         "odds": -232,
         "market_probability": 0.671105
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "f1af9705dbd2bbe4f1555f080ad06ba2",
@@ -111051,7 +111116,8 @@
         "line": 4.5,
         "odds": -111,
         "market_probability": 0.50327
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "f1af9705dbd2bbe4f1555f080ad06ba2",
@@ -111089,7 +111155,8 @@
         "line": null,
         "odds": -210,
         "market_probability": 0.651529
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "f1af9705dbd2bbe4f1555f080ad06ba2",
@@ -111127,7 +111194,8 @@
         "line": -4.5,
         "odds": -110,
         "market_probability": 0.5
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "ca8982dccb6c3ae01525800317287f02",
@@ -111165,7 +111233,8 @@
         "line": null,
         "odds": -476,
         "market_probability": 0.794556
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "ca8982dccb6c3ae01525800317287f02",
@@ -111203,7 +111272,8 @@
         "line": -7.5,
         "odds": -114,
         "market_probability": 0.509817
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "ca8982dccb6c3ae01525800317287f02",
@@ -111241,7 +111311,8 @@
         "line": null,
         "odds": -550,
         "market_probability": 0.811867
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "ca8982dccb6c3ae01525800317287f02",
@@ -111279,7 +111350,8 @@
         "line": 8.5,
         "odds": -110,
         "market_probability": 0.5
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "cf5cefa5556bcd0156bd394171ef6c8e",
@@ -111317,7 +111389,8 @@
         "line": null,
         "odds": -292,
         "market_probability": 0.716328
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "cf5cefa5556bcd0156bd394171ef6c8e",
@@ -111355,7 +111428,8 @@
         "line": 6.5,
         "odds": -110,
         "market_probability": 0.50109
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "cf5cefa5556bcd0156bd394171ef6c8e",
@@ -111393,7 +111467,8 @@
         "line": null,
         "odds": -255,
         "market_probability": 0.690092
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "cf5cefa5556bcd0156bd394171ef6c8e",
@@ -111431,7 +111506,8 @@
         "line": -5.5,
         "odds": -115,
         "market_probability": 0.510834
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "8fd00347b6d77ce384d83cba814430d7",
@@ -111469,7 +111545,8 @@
         "line": null,
         "odds": -177,
         "market_probability": 0.614061
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "8fd00347b6d77ce384d83cba814430d7",
@@ -111507,7 +111584,8 @@
         "line": 3.5,
         "odds": -117,
         "market_probability": 0.515184
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "8fd00347b6d77ce384d83cba814430d7",
@@ -111545,7 +111623,8 @@
         "line": null,
         "odds": -164,
         "market_probability": 0.594495
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "8fd00347b6d77ce384d83cba814430d7",
@@ -111583,7 +111662,8 @@
         "line": -3.0,
         "odds": -110,
         "market_probability": 0.5
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "bd13d00f06ad222b0a1b6ea4d0add763",
@@ -111621,7 +111701,8 @@
         "line": null,
         "odds": -192,
         "market_probability": 0.631834
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "bd13d00f06ad222b0a1b6ea4d0add763",
@@ -111659,7 +111740,8 @@
         "line": -3.5,
         "odds": -110,
         "market_probability": 0.5
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "bd13d00f06ad222b0a1b6ea4d0add763",
@@ -111697,7 +111779,8 @@
         "line": null,
         "odds": -200,
         "market_probability": 0.641148
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "bd13d00f06ad222b0a1b6ea4d0add763",
@@ -111735,7 +111818,8 @@
         "line": -3.5,
         "odds": -115,
         "market_probability": 0.510834
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "0f23afce92c2f0af28973c0a7533763e",
@@ -111773,7 +111857,8 @@
         "line": null,
         "odds": -128,
         "market_probability": 0.538686
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "0f23afce92c2f0af28973c0a7533763e",
@@ -111811,7 +111896,8 @@
         "line": 2.5,
         "odds": -114,
         "market_probability": 0.509817
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "0f23afce92c2f0af28973c0a7533763e",
@@ -111849,7 +111935,8 @@
         "line": null,
         "odds": -122,
         "market_probability": 0.528542
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "0f23afce92c2f0af28973c0a7533763e",
@@ -111887,7 +111974,8 @@
         "line": 1.5,
         "odds": -110,
         "market_probability": 0.5
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "74cb0e112d069cdbda1671ae85531f43",
@@ -111925,7 +112013,8 @@
         "line": null,
         "odds": -130,
         "market_probability": 0.542744
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "74cb0e112d069cdbda1671ae85531f43",
@@ -111963,7 +112052,8 @@
         "line": -1.5,
         "odds": -115,
         "market_probability": 0.512003
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "74cb0e112d069cdbda1671ae85531f43",
@@ -112001,7 +112091,8 @@
         "line": null,
         "odds": -130,
         "market_probability": 0.542744
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "74cb0e112d069cdbda1671ae85531f43",
@@ -112039,7 +112130,8 @@
         "line": 2.5,
         "odds": -115,
         "market_probability": 0.510834
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "29425f5c68826d615277cf9be2b82e00",
@@ -112077,7 +112169,8 @@
         "line": null,
         "odds": -147,
         "market_probability": 0.571389
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "29425f5c68826d615277cf9be2b82e00",
@@ -112115,7 +112208,8 @@
         "line": -2.5,
         "odds": -115,
         "market_probability": 0.512003
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "29425f5c68826d615277cf9be2b82e00",
@@ -112153,7 +112247,8 @@
         "line": null,
         "odds": -144,
         "market_probability": 0.56713
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "29425f5c68826d615277cf9be2b82e00",
@@ -112191,7 +112286,8 @@
         "line": -2.5,
         "odds": -115,
         "market_probability": 0.510834
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "fe2eb511d4c2da3a8e88b85b4f4e9f7e",
@@ -112229,7 +112325,8 @@
         "line": null,
         "odds": -178,
         "market_probability": 0.614542
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "fe2eb511d4c2da3a8e88b85b4f4e9f7e",
@@ -112267,7 +112364,8 @@
         "line": 3.5,
         "odds": -115,
         "market_probability": 0.512003
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "fe2eb511d4c2da3a8e88b85b4f4e9f7e",
@@ -112305,7 +112403,8 @@
         "line": null,
         "odds": -180,
         "market_probability": 0.618321
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "fe2eb511d4c2da3a8e88b85b4f4e9f7e",
@@ -112343,7 +112442,8 @@
         "line": 3.5,
         "odds": -115,
         "market_probability": 0.510834
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "669a7b568c2a64f9a136dadb0eda1da8",
@@ -112381,7 +112481,8 @@
         "line": null,
         "odds": -138,
         "market_probability": 0.557176
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "669a7b568c2a64f9a136dadb0eda1da8",
@@ -112419,7 +112520,8 @@
         "line": -2.5,
         "odds": -110,
         "market_probability": 0.50109
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "669a7b568c2a64f9a136dadb0eda1da8",
@@ -112457,7 +112559,8 @@
         "line": null,
         "odds": -142,
         "market_probability": 0.561244
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "669a7b568c2a64f9a136dadb0eda1da8",
@@ -112495,7 +112598,8 @@
         "line": -2.5,
         "odds": -110,
         "market_probability": 0.5
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "fc7cce3ae7c73cc7151357829e11b6d5",
@@ -112533,7 +112637,8 @@
         "line": null,
         "odds": -139,
         "market_probability": 0.559057
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "fc7cce3ae7c73cc7151357829e11b6d5",
@@ -112571,7 +112676,8 @@
         "line": -2.5,
         "odds": -110,
         "market_probability": 0.5
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "fc7cce3ae7c73cc7151357829e11b6d5",
@@ -112609,7 +112715,8 @@
         "line": null,
         "odds": -148,
         "market_probability": 0.574234
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "fc7cce3ae7c73cc7151357829e11b6d5",
@@ -112647,7 +112754,8 @@
         "line": -2.5,
         "odds": -120,
         "market_probability": 0.521739
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "b1c4ec04c3398a9efa25492000858384",
@@ -112685,7 +112793,8 @@
         "line": null,
         "odds": -182,
         "market_probability": 0.620182
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "b1c4ec04c3398a9efa25492000858384",
@@ -112723,7 +112832,8 @@
         "line": 3.5,
         "odds": -115,
         "market_probability": 0.512003
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "b1c4ec04c3398a9efa25492000858384",
@@ -112761,7 +112871,8 @@
         "line": null,
         "odds": -184,
         "market_probability": 0.622019
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "b1c4ec04c3398a9efa25492000858384",
@@ -112799,7 +112910,8 @@
         "line": 3.5,
         "odds": -115,
         "market_probability": 0.510834
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "ca92c191ebf7361ea56f9bbc09a5f51b",
@@ -112837,7 +112949,8 @@
         "line": null,
         "odds": -281,
         "market_probability": 0.708782
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "ca92c191ebf7361ea56f9bbc09a5f51b",
@@ -112875,7 +112988,8 @@
         "line": 6.5,
         "odds": -110,
         "market_probability": 0.5
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "ca92c191ebf7361ea56f9bbc09a5f51b",
@@ -112913,7 +113027,8 @@
         "line": null,
         "odds": -300,
         "market_probability": 0.721254
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "ca92c191ebf7361ea56f9bbc09a5f51b",
@@ -112951,7 +113066,8 @@
         "line": 6.5,
         "odds": -110,
         "market_probability": 0.5
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "eca1b2343384636713f0f0e21860024e",
@@ -113047,7 +113163,8 @@
         "line": null,
         "odds": -148,
         "market_probability": 0.57206
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "eca1b2343384636713f0f0e21860024e",
@@ -113143,7 +113260,8 @@
         "line": 1.5,
         "odds": -205,
         "market_probability": 0.644729
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "eca1b2343384636713f0f0e21860024e",
@@ -113239,7 +113357,8 @@
         "line": null,
         "odds": -154,
         "market_probability": 0.580249
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "eca1b2343384636713f0f0e21860024e",
@@ -113335,7 +113454,8 @@
         "line": 1.5,
         "odds": -205,
         "market_probability": 0.639565
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "a49a0cb4d2d6fcae0b51bc1552a1bd5b",
@@ -113405,7 +113525,8 @@
         "line": null,
         "odds": -265,
         "market_probability": 0.69577
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "a49a0cb4d2d6fcae0b51bc1552a1bd5b",
@@ -113475,7 +113596,8 @@
         "line": -1.5,
         "odds": -115,
         "market_probability": 0.510834
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "a49a0cb4d2d6fcae0b51bc1552a1bd5b",
@@ -113545,7 +113667,8 @@
         "line": null,
         "odds": -275,
         "market_probability": 0.701195
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "a49a0cb4d2d6fcae0b51bc1552a1bd5b",
@@ -113615,7 +113738,8 @@
         "line": -1.5,
         "odds": -114,
         "market_probability": 0.508664
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "7271b9962406c9e10dd72674d962e942",
@@ -113711,7 +113835,8 @@
         "line": null,
         "odds": -265,
         "market_probability": 0.69577
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "7271b9962406c9e10dd72674d962e942",
@@ -113807,7 +113932,8 @@
         "line": 1.5,
         "odds": -122,
         "market_probability": 0.526087
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "7271b9962406c9e10dd72674d962e942",
@@ -113903,7 +114029,8 @@
         "line": null,
         "odds": -260,
         "market_probability": 0.691252
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "7271b9962406c9e10dd72674d962e942",
@@ -113999,7 +114126,8 @@
         "line": 1.5,
         "odds": -115,
         "market_probability": 0.510834
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "8c681e403be2a64a5d683474c05c3487",
@@ -114095,7 +114223,8 @@
         "line": null,
         "odds": -230,
         "market_probability": 0.669007
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "8c681e403be2a64a5d683474c05c3487",
@@ -114191,7 +114320,8 @@
         "line": 1.5,
         "odds": -122,
         "market_probability": 0.526087
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "8c681e403be2a64a5d683474c05c3487",
@@ -114287,7 +114417,8 @@
         "line": null,
         "odds": -235,
         "market_probability": 0.670438
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "8c681e403be2a64a5d683474c05c3487",
@@ -114383,7 +114514,8 @@
         "line": 1.5,
         "odds": -124,
         "market_probability": 0.527904
-      }
+      },
+      "settlement_status": "upcoming"
     }
   ],
   "summary": [
@@ -118415,5 +118547,6 @@
       "positive_rate": 0.44285714285714284,
       "avg_minutes_before_start": 406.4029317316667
     }
-  ]
+  ],
+  "settlement_updated": "2026-12-16T19:21:18.415332+00:00"
 }
