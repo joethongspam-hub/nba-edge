@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T22:39:07.499726+00:00",
+  "updated": "2026-12-17T03:16:05.280096+00:00",
   "forecasts": [
     {
       "event_id": "8710b631f69438db26a552b01d05929e",
@@ -4581,8 +4581,9 @@
       "away_probability": 0.09747300000000003,
       "draw": 0.8278723368411992,
       "favorite": "Boston Celtics",
-      "result": "pending",
-      "settlement_status": "upcoming"
+      "result": "win",
+      "settlement_status": "upcoming",
+      "actual_margin": 5
     },
     {
       "event_id": "7cf4e4adc40a4d2ac7eeaae1ef52e091",
@@ -4603,8 +4604,9 @@
       "away_probability": 0.44802699999999995,
       "draw": 0.4840946976741741,
       "favorite": "Charlotte Hornets",
-      "result": "pending",
-      "settlement_status": "upcoming"
+      "result": "win",
+      "settlement_status": "upcoming",
+      "actual_margin": 23
     },
     {
       "event_id": "f1c980f857dd11d640f972dc5a5f09e3",
@@ -4625,8 +4627,9 @@
       "away_probability": 0.20944799999999997,
       "draw": 0.08134606499373986,
       "favorite": "Orlando Magic",
-      "result": "pending",
-      "settlement_status": "upcoming"
+      "result": "loss",
+      "settlement_status": "upcoming",
+      "actual_margin": -18
     },
     {
       "event_id": "2d35573021ca035b35bd0414818bedd9",
@@ -4647,8 +4650,9 @@
       "away_probability": 0.29962599999999995,
       "draw": 0.9669864714726537,
       "favorite": "Detroit Pistons",
-      "result": "pending",
-      "settlement_status": "upcoming"
+      "result": "win",
+      "settlement_status": "upcoming",
+      "actual_margin": 12
     },
     {
       "event_id": "acd153129308ebf0636ee9f5f501fb72",
@@ -4669,8 +4673,9 @@
       "away_probability": 0.422848,
       "draw": 0.8795909333230114,
       "favorite": "Indiana Pacers",
-      "result": "pending",
-      "settlement_status": "upcoming"
+      "result": "loss",
+      "settlement_status": "upcoming",
+      "actual_margin": -23
     },
     {
       "event_id": "2b68e7dbac365b07cf0f50bb3b6ae033",
@@ -4691,8 +4696,9 @@
       "away_probability": 0.559544,
       "draw": 0.25344399113993665,
       "favorite": "Dallas Mavericks",
-      "result": "pending",
-      "settlement_status": "upcoming"
+      "result": "loss",
+      "settlement_status": "upcoming",
+      "actual_margin": -6
     },
     {
       "event_id": "8f086ea69c49c3442192198a95bc79e8",
@@ -4713,8 +4719,9 @@
       "away_probability": 0.635111,
       "draw": 0.09171431241760519,
       "favorite": "San Antonio Spurs",
-      "result": "pending",
-      "settlement_status": "upcoming"
+      "result": "loss",
+      "settlement_status": "upcoming",
+      "actual_margin": -13
     },
     {
       "event_id": "e746cc4d682ab4de0e5f5f8d43e995c2",
@@ -5219,8 +5226,9 @@
       "away_probability": 0.42506299999999997,
       "draw": 0.6272022584843964,
       "favorite": "Philadelphia Flyers",
-      "result": "pending",
-      "settlement_status": "upcoming"
+      "result": "loss",
+      "settlement_status": "upcoming",
+      "actual_margin": -2
     },
     {
       "event_id": "a49a0cb4d2d6fcae0b51bc1552a1bd5b",
@@ -5455,30 +5463,72 @@
       "draw": 0.6936688921497381,
       "favorite": "Carolina Hurricanes",
       "result": "pending"
+    },
+    {
+      "event_id": "bbac99a30df5c40cf51a325fe9bc2847",
+      "home": "Philadelphia 76ers",
+      "away": "Dallas Mavericks",
+      "start": "2026-12-18T00:10:00Z",
+      "book": "fanduel",
+      "market": "h2h",
+      "team": "Dallas Mavericks",
+      "odds": 240,
+      "sport": "NBA",
+      "version": "weighted-wheel-v1",
+      "captured": "2026-12-17T03:16:05.280096+00:00",
+      "line": null,
+      "model_probability": 0.585886,
+      "push_probability": 0.0,
+      "home_probability": 0.414114,
+      "away_probability": 0.585886,
+      "draw": 0.4580101683186447,
+      "favorite": "Dallas Mavericks",
+      "result": "pending"
+    },
+    {
+      "event_id": "1dd29cca19d34e7c3ce46c2f17be593f",
+      "home": "Denver Nuggets",
+      "away": "Atlanta Hawks",
+      "start": "2026-12-18T02:10:00Z",
+      "book": "fanduel",
+      "market": "h2h",
+      "team": "Atlanta Hawks",
+      "odds": 194,
+      "sport": "NBA",
+      "version": "weighted-wheel-v1",
+      "captured": "2026-12-17T03:16:05.280096+00:00",
+      "line": null,
+      "model_probability": 0.467506,
+      "push_probability": 0.0,
+      "home_probability": 0.532494,
+      "away_probability": 0.467506,
+      "draw": 0.586737428244381,
+      "favorite": "Denver Nuggets",
+      "result": "pending"
     }
   ],
   "summary": [
     {
       "sport": "All",
-      "wins": 93,
-      "losses": 90,
+      "wins": 96,
+      "losses": 95,
       "pushes": 0,
-      "pending": 57,
-      "accuracy": 0.5081967213114754,
-      "favorite_wins": 110,
-      "favorite_losses": 73,
-      "favorite_accuracy": 0.6010928961748634
+      "pending": 51,
+      "accuracy": 0.5026178010471204,
+      "favorite_wins": 116,
+      "favorite_losses": 75,
+      "favorite_accuracy": 0.6073298429319371
     },
     {
       "sport": "NBA",
-      "wins": 28,
-      "losses": 33,
+      "wins": 31,
+      "losses": 37,
       "pushes": 0,
-      "pending": 13,
-      "accuracy": 0.45901639344262296,
-      "favorite_wins": 35,
-      "favorite_losses": 26,
-      "favorite_accuracy": 0.5737704918032787
+      "pending": 8,
+      "accuracy": 0.45588235294117646,
+      "favorite_wins": 40,
+      "favorite_losses": 28,
+      "favorite_accuracy": 0.5882352941176471
     },
     {
       "sport": "NFL",
@@ -5494,13 +5544,13 @@
     {
       "sport": "NHL",
       "wins": 50,
-      "losses": 43,
+      "losses": 44,
       "pushes": 0,
-      "pending": 12,
-      "accuracy": 0.5376344086021505,
-      "favorite_wins": 56,
+      "pending": 11,
+      "accuracy": 0.5319148936170213,
+      "favorite_wins": 57,
       "favorite_losses": 37,
-      "favorite_accuracy": 0.6021505376344086
+      "favorite_accuracy": 0.6063829787234043
     }
   ],
   "note": "Research only. One fixed weighted draw per live FanDuel moneyline event; probabilities conditional on a winner. No historical reconstruction or real bets."
