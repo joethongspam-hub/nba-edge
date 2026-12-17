@@ -1842,6 +1842,37 @@
           "probability": 0.5590616226798236,
           "margin": 0.39341216574894033
         }
+      },
+      "confirmed_snapshot": {
+        "home": "Boston Bruins",
+        "away": "St. Louis Blues",
+        "start": "2026-12-18T00:10:00+00:00",
+        "observed_at": "2026-12-17T23:38:50.180474+00:00",
+        "home_goalie": "Jeremy Swayman",
+        "away_goalie": "Joel Hofer",
+        "both_confirmed": true,
+        "forecasts": {
+          "0.0": {
+            "probability": 0.5769865110513448,
+            "margin": 0.5216061359140163
+          },
+          "0.25": {
+            "probability": 0.5665233776319651,
+            "margin": 0.44710613591401643
+          },
+          "0.5": {
+            "probability": 0.5558800958247204,
+            "margin": 0.372606135914016
+          },
+          "0.75": {
+            "probability": 0.5450579052664551,
+            "margin": 0.29810613591401636
+          },
+          "1.0": {
+            "probability": 0.5340583674778437,
+            "margin": 0.22360613591401635
+          }
+        }
       }
     },
     "Columbus Blue Jackets|Seattle Kraken|2026-12-18T00:10:00+00:00": {
@@ -1967,11 +1998,42 @@
           "margin": 0.6465202448853552
         }
       }
+    },
+    "Utah Mammoth|Carolina Hurricanes|2026-12-18T02:10:00+00:00": {
+      "home": "Utah Mammoth",
+      "away": "Carolina Hurricanes",
+      "start": "2026-12-18T02:10:00+00:00",
+      "observed_at": "2026-12-17T23:38:50.180474+00:00",
+      "home_goalie": "Karel Vejmelka",
+      "away_goalie": "Brandon Bussi",
+      "both_confirmed": true,
+      "forecasts": {
+        "0.0": {
+          "probability": 0.3012544197647398,
+          "margin": -1.3500828547286177
+        },
+        "0.25": {
+          "probability": 0.31711792352849916,
+          "margin": -1.2325828547286173
+        },
+        "0.5": {
+          "probability": 0.33333370313696453,
+          "margin": -1.1150828547286171
+        },
+        "0.75": {
+          "probability": 0.349880007402999,
+          "margin": -0.9975828547286175
+        },
+        "1.0": {
+          "probability": 0.3667334526883919,
+          "margin": -0.880082854728618
+        }
+      }
     }
   },
-  "updated": "2026-12-17T19:45:38.914855+00:00",
+  "updated": "2026-12-17T23:38:50.180474+00:00",
   "summary": {
-    "recorded": 56,
+    "recorded": 57,
     "settled": 50,
     "all": {
       "0.0": {
