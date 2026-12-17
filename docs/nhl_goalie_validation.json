@@ -1776,43 +1776,233 @@
           "probability": 0.6823515743310903,
           "margin": 1.2980763666242445
         }
+      },
+      "result": {
+        "home_goals": 3,
+        "away_goals": 4
+      }
+    },
+    "Tampa Bay Lightning|Calgary Flames|2026-12-18T00:00:00+00:00": {
+      "home": "Tampa Bay Lightning",
+      "away": "Calgary Flames",
+      "start": "2026-12-18T00:00:00+00:00",
+      "observed_at": "2026-12-17T19:45:38.914855+00:00",
+      "home_goalie": "Dennis Hildeby",
+      "away_goalie": "Dustin Wolf",
+      "both_confirmed": true,
+      "forecasts": {
+        "0.0": {
+          "probability": 0.6281307533718467,
+          "margin": 0.8100658480209469
+        },
+        "0.25": {
+          "probability": 0.6302243325491074,
+          "margin": 0.8233158480209466
+        },
+        "0.5": {
+          "probability": 0.6323167134472044,
+          "margin": 0.836565848020947
+        },
+        "0.75": {
+          "probability": 0.6344078405433761,
+          "margin": 0.8498158480209465
+        },
+        "1.0": {
+          "probability": 0.6364976582314397,
+          "margin": 0.8630658480209469
+        }
+      }
+    },
+    "Boston Bruins|St. Louis Blues|2026-12-18T00:10:00+00:00": {
+      "home": "Boston Bruins",
+      "away": "St. Louis Blues",
+      "start": "2026-12-18T00:10:00+00:00",
+      "observed_at": "2026-12-17T19:45:38.914855+00:00",
+      "home_goalie": "Jeremy Swayman",
+      "away_goalie": "Joel Hofer",
+      "both_confirmed": false,
+      "forecasts": {
+        "0.0": {
+          "probability": 0.5770256794576881,
+          "margin": 0.5219121657489408
+        },
+        "0.25": {
+          "probability": 0.5725948275074162,
+          "margin": 0.48978716574894093
+        },
+        "0.5": {
+          "probability": 0.5681239806278399,
+          "margin": 0.45766216574894075
+        },
+        "0.75": {
+          "probability": 0.5636129674615391,
+          "margin": 0.4255371657489404
+        },
+        "1.0": {
+          "probability": 0.5590616226798236,
+          "margin": 0.39341216574894033
+        }
+      }
+    },
+    "Columbus Blue Jackets|Seattle Kraken|2026-12-18T00:10:00+00:00": {
+      "home": "Columbus Blue Jackets",
+      "away": "Seattle Kraken",
+      "start": "2026-12-18T00:10:00+00:00",
+      "observed_at": "2026-12-17T19:45:38.914855+00:00",
+      "home_goalie": "Cam Talbot",
+      "away_goalie": "Philipp Grubauer",
+      "both_confirmed": false,
+      "forecasts": {
+        "0.0": {
+          "probability": 0.5201714436130602,
+          "margin": 0.13178959610191304
+        },
+        "0.25": {
+          "probability": 0.5120432855864909,
+          "margin": 0.07866459610191301
+        },
+        "0.5": {
+          "probability": 0.5039105341758483,
+          "margin": 0.025539596101913465
+        },
+        "0.75": {
+          "probability": 0.49577619007106133,
+          "margin": -0.02758540389808671
+        },
+        "1.0": {
+          "probability": 0.4876432556342955,
+          "margin": -0.08071040389808674
+        }
+      }
+    },
+    "Pittsburgh Penguins|Los Angeles Kings|2026-12-18T00:10:00+00:00": {
+      "home": "Pittsburgh Penguins",
+      "away": "Los Angeles Kings",
+      "start": "2026-12-18T00:10:00+00:00",
+      "observed_at": "2026-12-17T19:45:38.914855+00:00",
+      "home_goalie": "Sergei Murashov",
+      "away_goalie": "Darcy Kuemper",
+      "both_confirmed": true,
+      "forecasts": {
+        "0.0": {
+          "probability": 0.5670944335744112,
+          "margin": 0.423308523132556
+        },
+        "0.25": {
+          "probability": 0.5674565989124076,
+          "margin": 0.4253085231325565
+        },
+        "0.5": {
+          "probability": 0.5678192681807153,
+          "margin": 0.427308523132556
+        },
+        "0.75": {
+          "probability": 0.5681824427316129,
+          "margin": 0.42930852313255585
+        },
+        "1.0": {
+          "probability": 0.5685461239229228,
+          "margin": 0.43130852313255585
+        }
+      }
+    },
+    "New Jersey Devils|Toronto Maple Leafs|2026-12-18T00:40:00+00:00": {
+      "home": "New Jersey Devils",
+      "away": "Toronto Maple Leafs",
+      "start": "2026-12-18T00:40:00+00:00",
+      "observed_at": "2026-12-17T19:45:38.914855+00:00",
+      "home_goalie": "Connor Hellebuyck",
+      "away_goalie": "Anthony Stolarz",
+      "both_confirmed": false,
+      "forecasts": {
+        "0.0": {
+          "probability": 0.7694003093218252,
+          "margin": 1.9261902192942966
+        },
+        "0.25": {
+          "probability": 0.7728185657027049,
+          "margin": 1.9500652192942958
+        },
+        "0.5": {
+          "probability": 0.7762311100794397,
+          "margin": 1.9739402192942959
+        },
+        "0.75": {
+          "probability": 0.7796375761510217,
+          "margin": 1.9978152192942962
+        },
+        "1.0": {
+          "probability": 0.7830375930545579,
+          "margin": 2.021690219294297
+        }
+      }
+    },
+    "Edmonton Oilers|Dallas Stars|2026-12-18T01:10:00+00:00": {
+      "home": "Edmonton Oilers",
+      "away": "Dallas Stars",
+      "start": "2026-12-18T01:10:00+00:00",
+      "observed_at": "2026-12-17T19:45:38.914855+00:00",
+      "home_goalie": "Devon Levi",
+      "away_goalie": "Casey DeSmith",
+      "both_confirmed": true,
+      "forecasts": {
+        "0.0": {
+          "probability": 0.5799870381432646,
+          "margin": 0.4885202448853555
+        },
+        "0.25": {
+          "probability": 0.5859553449442408,
+          "margin": 0.5280202448853555
+        },
+        "0.5": {
+          "probability": 0.5918508247016927,
+          "margin": 0.5675202448853555
+        },
+        "0.75": {
+          "probability": 0.59767393866067,
+          "margin": 0.6070202448853556
+        },
+        "1.0": {
+          "probability": 0.6034251634810923,
+          "margin": 0.6465202448853552
+        }
       }
     }
   },
-  "updated": "2026-12-17T03:16:04.879713+00:00",
+  "updated": "2026-12-17T19:45:38.914855+00:00",
   "summary": {
-    "recorded": 50,
-    "settled": 49,
+    "recorded": 56,
+    "settled": 50,
     "all": {
       "0.0": {
-        "games": 49,
-        "brier": 0.2625147296958715,
-        "accuracy": 0.5306122448979592,
-        "margin_mae": 2.0020454853732517
+        "games": 50,
+        "brier": 0.26652263631133677,
+        "accuracy": 0.52,
+        "margin_mae": 2.0074361029982715
       },
       "0.25": {
-        "games": 49,
-        "brier": 0.26105606131295156,
-        "accuracy": 0.5306122448979592,
-        "margin_mae": 1.991494305600414
+        "games": 50,
+        "brier": 0.26510666413111805,
+        "accuracy": 0.52,
+        "margin_mae": 1.9972284468208905
       },
       "0.5": {
-        "games": 49,
-        "brier": 0.2596798616257752,
-        "accuracy": 0.5306122448979592,
-        "margin_mae": 1.9823488974371486
+        "games": 50,
+        "brier": 0.26377147458162076,
+        "accuracy": 0.52,
+        "margin_mae": 1.9883984468208906
       },
       "0.75": {
-        "games": 49,
-        "brier": 0.2583874208362621,
-        "accuracy": 0.5510204081632653,
-        "margin_mae": 1.9732034892738832
+        "games": 50,
+        "brier": 0.2625183323157507,
+        "accuracy": 0.54,
+        "margin_mae": 1.9795684468208905
       },
       "1.0": {
-        "games": 49,
-        "brier": 0.25729913617131694,
-        "accuracy": 0.5714285714285714,
-        "margin_mae": 1.9648131831514337
+        "games": 50,
+        "brier": 0.26146522686773294,
+        "accuracy": 0.56,
+        "margin_mae": 1.97147844682089
       }
     },
     "both_confirmed": {
@@ -1849,34 +2039,34 @@
     },
     "projected": {
       "0.0": {
-        "games": 28,
-        "brier": 0.25590830056656466,
-        "accuracy": 0.5357142857142857,
-        "margin_mae": 1.7807035078596998
+        "games": 29,
+        "brier": 0.26304629228734294,
+        "accuracy": 0.5172413793103449,
+        "margin_mae": 1.7976301581619254
       },
       "0.25": {
-        "games": 28,
-        "brier": 0.25455071669288104,
-        "accuracy": 0.5357142857142857,
-        "margin_mae": 1.7746365435739857
+        "games": 29,
+        "brier": 0.2617588368835153,
+        "accuracy": 0.5172413793103449,
+        "margin_mae": 1.7920008478170981
       },
       "0.5": {
-        "games": 28,
-        "brier": 0.25327294308737003,
-        "accuracy": 0.5357142857142857,
-        "margin_mae": 1.7685695792882714
+        "games": 29,
+        "brier": 0.2605483764091176,
+        "accuracy": 0.5172413793103449,
+        "margin_mae": 1.7863715374722704
       },
       "0.75": {
-        "games": 28,
-        "brier": 0.25207635196194705,
-        "accuracy": 0.5357142857142857,
-        "margin_mae": 1.7625026150025571
+        "games": 29,
+        "brier": 0.2594162361981108,
+        "accuracy": 0.5172413793103449,
+        "margin_mae": 1.780742227127443
       },
       "1.0": {
-        "games": 28,
-        "brier": 0.2511709021266884,
-        "accuracy": 0.5714285714285714,
-        "margin_mae": 1.7577570792882715
+        "games": 29,
+        "brier": 0.25856513553584115,
+        "accuracy": 0.5517241379310345,
+        "margin_mae": 1.7763887788515809
       }
     }
   }

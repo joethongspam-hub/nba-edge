@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T03:16:04.879705+00:00",
+  "updated": "2026-12-17T19:45:38.914847+00:00",
   "status": "Experimental paper analysis; uncalibrated",
   "limitations": [
     "Assumes independent outcomes; distinct games do not guarantee independence.",
@@ -14,120 +14,30 @@
         "legs": [
           {
             "sport": "NHL",
-            "event_id": "1ff4f5e390985f6c07a0829fa5ff616e",
-            "start": "2026-12-18T00:10:00Z",
-            "team": "Washington Capitals",
-            "market": "h2h",
-            "line": null,
-            "odds": -192,
-            "probability": 0.747259,
-            "decimal": 1.5208333333333335
-          },
-          {
-            "sport": "NHL",
             "event_id": "c6153628c4406ad7018a23bf1708dc15",
             "start": "2026-12-18T00:40:00Z",
             "team": "New Jersey Devils",
             "market": "h2h",
             "line": null,
-            "odds": -230,
-            "probability": 0.769338,
-            "decimal": 1.434782608695652
-          }
-        ],
-        "probability": 0.574894744542,
-        "estimated_decimal_odds": 2.1820652173913047,
-        "estimated_ev": 0.2544578257261576
-      },
-      {
-        "book": "draftkings",
-        "legs": [
-          {
-            "sport": "NHL",
-            "event_id": "1ff4f5e390985f6c07a0829fa5ff616e",
-            "start": "2026-12-18T00:10:00Z",
-            "team": "Washington Capitals",
-            "market": "h2h",
-            "line": null,
-            "odds": -198,
-            "probability": 0.747259,
-            "decimal": 1.5050505050505052
+            "odds": -225,
+            "probability": 0.769401,
+            "decimal": 1.4444444444444444
           },
           {
             "sport": "NHL",
-            "event_id": "c6153628c4406ad7018a23bf1708dc15",
-            "start": "2026-12-18T00:40:00Z",
-            "team": "New Jersey Devils",
+            "event_id": "13b9f369bd9bb3474c7e82785b930ab7",
+            "start": "2026-12-18T18:10:00Z",
+            "team": "Ottawa Senators",
             "market": "h2h",
             "line": null,
-            "odds": -230,
-            "probability": 0.769338,
-            "decimal": 1.434782608695652
+            "odds": -330,
+            "probability": 0.791431,
+            "decimal": 1.303030303030303
           }
         ],
-        "probability": 0.574894744542,
-        "estimated_decimal_odds": 2.1594202898550727,
-        "estimated_ev": 0.2414393758950435
-      },
-      {
-        "book": "draftkings",
-        "legs": [
-          {
-            "sport": "NHL",
-            "event_id": "f36d84cfb242735cb3fb2b8cdf3befea",
-            "start": "2026-12-18T00:10:00Z",
-            "team": "Seattle Kraken",
-            "market": "spreads",
-            "line": 1.5,
-            "odds": -170,
-            "probability": 0.70785,
-            "decimal": 1.5882352941176472
-          },
-          {
-            "sport": "NHL",
-            "event_id": "c6153628c4406ad7018a23bf1708dc15",
-            "start": "2026-12-18T00:40:00Z",
-            "team": "New Jersey Devils",
-            "market": "h2h",
-            "line": null,
-            "odds": -230,
-            "probability": 0.769338,
-            "decimal": 1.434782608695652
-          }
-        ],
-        "probability": 0.5445759032999999,
-        "estimated_decimal_odds": 2.2787723785166243,
-        "estimated_ev": 0.24096452644578004
-      },
-      {
-        "book": "fanduel",
-        "legs": [
-          {
-            "sport": "NHL",
-            "event_id": "f36d84cfb242735cb3fb2b8cdf3befea",
-            "start": "2026-12-18T00:10:00Z",
-            "team": "Seattle Kraken",
-            "market": "spreads",
-            "line": 1.5,
-            "odds": -176,
-            "probability": 0.70785,
-            "decimal": 1.5681818181818183
-          },
-          {
-            "sport": "NHL",
-            "event_id": "c6153628c4406ad7018a23bf1708dc15",
-            "start": "2026-12-18T00:40:00Z",
-            "team": "New Jersey Devils",
-            "market": "h2h",
-            "line": null,
-            "odds": -230,
-            "probability": 0.769338,
-            "decimal": 1.434782608695652
-          }
-        ],
-        "probability": 0.5445759032999999,
-        "estimated_decimal_odds": 2.25,
-        "estimated_ev": 0.22529578242499992
+        "probability": 0.608927802831,
+        "estimated_decimal_odds": 1.8821548821548821,
+        "estimated_ev": 0.14609643697821206
       },
       {
         "book": "draftkings",
@@ -140,84 +50,24 @@
             "market": "h2h",
             "line": null,
             "odds": -230,
-            "probability": 0.769338,
+            "probability": 0.769401,
             "decimal": 1.434782608695652
           },
           {
             "sport": "NHL",
-            "event_id": "3bf64a67ae15fbffa53486b06dcd0ffc",
-            "start": "2026-12-18T02:10:00Z",
-            "team": "Carolina Hurricanes",
+            "event_id": "13b9f369bd9bb3474c7e82785b930ab7",
+            "start": "2026-12-18T18:10:00Z",
+            "team": "Ottawa Senators",
             "market": "h2h",
             "line": null,
-            "odds": -192,
-            "probability": 0.700046,
-            "decimal": 1.5208333333333335
+            "odds": -355,
+            "probability": 0.791431,
+            "decimal": 1.2816901408450705
           }
         ],
-        "probability": 0.5385719895479999,
-        "estimated_decimal_odds": 2.1820652173913047,
-        "estimated_ev": 0.17519920545392376
-      },
-      {
-        "book": "fanduel",
-        "legs": [
-          {
-            "sport": "NHL",
-            "event_id": "c6153628c4406ad7018a23bf1708dc15",
-            "start": "2026-12-18T00:40:00Z",
-            "team": "New Jersey Devils",
-            "market": "h2h",
-            "line": null,
-            "odds": -230,
-            "probability": 0.769338,
-            "decimal": 1.434782608695652
-          },
-          {
-            "sport": "NHL",
-            "event_id": "3bf64a67ae15fbffa53486b06dcd0ffc",
-            "start": "2026-12-18T02:10:00Z",
-            "team": "Carolina Hurricanes",
-            "market": "h2h",
-            "line": null,
-            "odds": -192,
-            "probability": 0.700046,
-            "decimal": 1.5208333333333335
-          }
-        ],
-        "probability": 0.5385719895479999,
-        "estimated_decimal_odds": 2.1820652173913047,
-        "estimated_ev": 0.17519920545392376
-      },
-      {
-        "book": "draftkings",
-        "legs": [
-          {
-            "sport": "NHL",
-            "event_id": "1ff4f5e390985f6c07a0829fa5ff616e",
-            "start": "2026-12-18T00:10:00Z",
-            "team": "Washington Capitals",
-            "market": "h2h",
-            "line": null,
-            "odds": -198,
-            "probability": 0.747259,
-            "decimal": 1.5050505050505052
-          },
-          {
-            "sport": "NHL",
-            "event_id": "f36d84cfb242735cb3fb2b8cdf3befea",
-            "start": "2026-12-18T00:10:00Z",
-            "team": "Seattle Kraken",
-            "market": "spreads",
-            "line": 1.5,
-            "odds": -170,
-            "probability": 0.70785,
-            "decimal": 1.5882352941176472
-          }
-        ],
-        "probability": 0.52894728315,
-        "estimated_decimal_odds": 2.3903743315508024,
-        "estimated_ev": 0.26438200838529413
+        "probability": 0.608927802831,
+        "estimated_decimal_odds": 1.838946723821188,
+        "estimated_ev": 0.11978578805970175
       },
       {
         "book": "fanduel",
@@ -229,55 +79,25 @@
             "team": "Washington Capitals",
             "market": "h2h",
             "line": null,
-            "odds": -192,
-            "probability": 0.747259,
-            "decimal": 1.5208333333333335
+            "odds": -188,
+            "probability": 0.746458,
+            "decimal": 1.5319148936170213
           },
           {
             "sport": "NHL",
-            "event_id": "f36d84cfb242735cb3fb2b8cdf3befea",
-            "start": "2026-12-18T00:10:00Z",
-            "team": "Seattle Kraken",
-            "market": "spreads",
-            "line": 1.5,
-            "odds": -176,
-            "probability": 0.70785,
-            "decimal": 1.5681818181818183
-          }
-        ],
-        "probability": 0.52894728315,
-        "estimated_decimal_odds": 2.384943181818182,
-        "estimated_ev": 0.2615092164898438
-      },
-      {
-        "book": "fanduel",
-        "legs": [
-          {
-            "sport": "NHL",
-            "event_id": "1ff4f5e390985f6c07a0829fa5ff616e",
-            "start": "2026-12-18T00:10:00Z",
-            "team": "Washington Capitals",
+            "event_id": "13b9f369bd9bb3474c7e82785b930ab7",
+            "start": "2026-12-18T18:10:00Z",
+            "team": "Ottawa Senators",
             "market": "h2h",
             "line": null,
-            "odds": -192,
-            "probability": 0.747259,
-            "decimal": 1.5208333333333335
-          },
-          {
-            "sport": "NHL",
-            "event_id": "3bf64a67ae15fbffa53486b06dcd0ffc",
-            "start": "2026-12-18T02:10:00Z",
-            "team": "Carolina Hurricanes",
-            "market": "h2h",
-            "line": null,
-            "odds": -192,
-            "probability": 0.700046,
-            "decimal": 1.5208333333333335
+            "odds": -330,
+            "probability": 0.791431,
+            "decimal": 1.303030303030303
           }
         ],
-        "probability": 0.5231156739139999,
-        "estimated_decimal_odds": 2.312934027777778,
-        "estimated_ev": 0.20993204265959475
+        "probability": 0.590770001398,
+        "estimated_decimal_odds": 1.9961315280464216,
+        "estimated_ev": 0.17925462561457617
       },
       {
         "book": "draftkings",
@@ -289,25 +109,205 @@
             "team": "Washington Capitals",
             "market": "h2h",
             "line": null,
-            "odds": -198,
-            "probability": 0.747259,
-            "decimal": 1.5050505050505052
+            "odds": -185,
+            "probability": 0.746458,
+            "decimal": 1.5405405405405406
           },
           {
             "sport": "NHL",
-            "event_id": "3bf64a67ae15fbffa53486b06dcd0ffc",
-            "start": "2026-12-18T02:10:00Z",
-            "team": "Carolina Hurricanes",
+            "event_id": "13b9f369bd9bb3474c7e82785b930ab7",
+            "start": "2026-12-18T18:10:00Z",
+            "team": "Ottawa Senators",
             "market": "h2h",
             "line": null,
-            "odds": -192,
-            "probability": 0.700046,
-            "decimal": 1.5208333333333335
+            "odds": -355,
+            "probability": 0.791431,
+            "decimal": 1.2816901408450705
           }
         ],
-        "probability": 0.5231156739139999,
-        "estimated_decimal_odds": 2.288930976430977,
-        "estimated_ev": 0.19737567027832048
+        "probability": 0.590770001398,
+        "estimated_decimal_odds": 1.9744956223829464,
+        "estimated_ev": 0.16647278159551804
+      },
+      {
+        "book": "fanduel",
+        "legs": [
+          {
+            "sport": "NHL",
+            "event_id": "1ff4f5e390985f6c07a0829fa5ff616e",
+            "start": "2026-12-18T00:10:00Z",
+            "team": "Washington Capitals",
+            "market": "h2h",
+            "line": null,
+            "odds": -188,
+            "probability": 0.746458,
+            "decimal": 1.5319148936170213
+          },
+          {
+            "sport": "NHL",
+            "event_id": "c6153628c4406ad7018a23bf1708dc15",
+            "start": "2026-12-18T00:40:00Z",
+            "team": "New Jersey Devils",
+            "market": "h2h",
+            "line": null,
+            "odds": -225,
+            "probability": 0.769401,
+            "decimal": 1.4444444444444444
+          }
+        ],
+        "probability": 0.5743255316579999,
+        "estimated_decimal_odds": 2.2127659574468086,
+        "estimated_ev": 0.27084798494536155
+      },
+      {
+        "book": "draftkings",
+        "legs": [
+          {
+            "sport": "NHL",
+            "event_id": "1ff4f5e390985f6c07a0829fa5ff616e",
+            "start": "2026-12-18T00:10:00Z",
+            "team": "Washington Capitals",
+            "market": "h2h",
+            "line": null,
+            "odds": -185,
+            "probability": 0.746458,
+            "decimal": 1.5405405405405406
+          },
+          {
+            "sport": "NHL",
+            "event_id": "c6153628c4406ad7018a23bf1708dc15",
+            "start": "2026-12-18T00:40:00Z",
+            "team": "New Jersey Devils",
+            "market": "h2h",
+            "line": null,
+            "odds": -230,
+            "probability": 0.769401,
+            "decimal": 1.434782608695652
+          }
+        ],
+        "probability": 0.5743255316579999,
+        "estimated_decimal_odds": 2.210340775558167,
+        "estimated_ev": 0.2694551410678001
+      },
+      {
+        "book": "fanduel",
+        "legs": [
+          {
+            "sport": "NHL",
+            "event_id": "f36d84cfb242735cb3fb2b8cdf3befea",
+            "start": "2026-12-18T00:10:00Z",
+            "team": "Seattle Kraken",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -158,
+            "probability": 0.709015,
+            "decimal": 1.6329113924050633
+          },
+          {
+            "sport": "NHL",
+            "event_id": "13b9f369bd9bb3474c7e82785b930ab7",
+            "start": "2026-12-18T18:10:00Z",
+            "team": "Ottawa Senators",
+            "market": "h2h",
+            "line": null,
+            "odds": -330,
+            "probability": 0.791431,
+            "decimal": 1.303030303030303
+          }
+        ],
+        "probability": 0.5611364504649999,
+        "estimated_decimal_odds": 2.1277330264672036,
+        "estimated_ev": 0.19394855800895838
+      },
+      {
+        "book": "draftkings",
+        "legs": [
+          {
+            "sport": "NHL",
+            "event_id": "f36d84cfb242735cb3fb2b8cdf3befea",
+            "start": "2026-12-18T00:10:00Z",
+            "team": "Seattle Kraken",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -155,
+            "probability": 0.709015,
+            "decimal": 1.6451612903225805
+          },
+          {
+            "sport": "NHL",
+            "event_id": "13b9f369bd9bb3474c7e82785b930ab7",
+            "start": "2026-12-18T18:10:00Z",
+            "team": "Ottawa Senators",
+            "market": "h2h",
+            "line": null,
+            "odds": -355,
+            "probability": 0.791431,
+            "decimal": 1.2816901408450705
+          }
+        ],
+        "probability": 0.5611364504649999,
+        "estimated_decimal_odds": 2.108587005906406,
+        "estimated_ev": 0.18320502799094252
+      },
+      {
+        "book": "draftkings",
+        "legs": [
+          {
+            "sport": "NHL",
+            "event_id": "f36d84cfb242735cb3fb2b8cdf3befea",
+            "start": "2026-12-18T00:10:00Z",
+            "team": "Seattle Kraken",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -155,
+            "probability": 0.709015,
+            "decimal": 1.6451612903225805
+          },
+          {
+            "sport": "NHL",
+            "event_id": "c6153628c4406ad7018a23bf1708dc15",
+            "start": "2026-12-18T00:40:00Z",
+            "team": "New Jersey Devils",
+            "market": "h2h",
+            "line": null,
+            "odds": -230,
+            "probability": 0.769401,
+            "decimal": 1.434782608695652
+          }
+        ],
+        "probability": 0.5455168500149999,
+        "estimated_decimal_odds": 2.3604488078541372,
+        "estimated_ev": 0.28766459828225077
+      },
+      {
+        "book": "fanduel",
+        "legs": [
+          {
+            "sport": "NHL",
+            "event_id": "f36d84cfb242735cb3fb2b8cdf3befea",
+            "start": "2026-12-18T00:10:00Z",
+            "team": "Seattle Kraken",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -158,
+            "probability": 0.709015,
+            "decimal": 1.6329113924050633
+          },
+          {
+            "sport": "NHL",
+            "event_id": "c6153628c4406ad7018a23bf1708dc15",
+            "start": "2026-12-18T00:40:00Z",
+            "team": "New Jersey Devils",
+            "market": "h2h",
+            "line": null,
+            "odds": -225,
+            "probability": 0.769401,
+            "decimal": 1.4444444444444444
+          }
+        ],
+        "probability": 0.5455168500149999,
+        "estimated_decimal_odds": 2.3586497890295357,
+        "estimated_ev": 0.28668320319993645
       }
     ],
     "3": []
