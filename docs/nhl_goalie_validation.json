@@ -2087,6 +2087,37 @@
           "probability": 0.6085999155159162,
           "margin": 0.6696356246756565
         }
+      },
+      "confirmed_snapshot": {
+        "home": "Philadelphia Flyers",
+        "away": "Detroit Red Wings",
+        "start": "2026-12-19T00:10:00+00:00",
+        "observed_at": "2026-12-18T23:43:35.547822+00:00",
+        "home_goalie": "Joseph Woll",
+        "away_goalie": "John Gibson",
+        "both_confirmed": true,
+        "forecasts": {
+          "0.0": {
+            "probability": 0.6077904110105873,
+            "margin": 0.6668188855063336
+          },
+          "0.25": {
+            "probability": 0.6102839421593403,
+            "margin": 0.6830688855063338
+          },
+          "0.5": {
+            "probability": 0.6127701167160569,
+            "margin": 0.6993188855063343
+          },
+          "0.75": {
+            "probability": 0.6152488736101845,
+            "margin": 0.7155688855063341
+          },
+          "1.0": {
+            "probability": 0.6177201526597846,
+            "margin": 0.7318188855063336
+          }
+        }
       }
     },
     "New York Rangers|Nashville Predators|2026-12-19T00:10:00+00:00": {
@@ -2180,12 +2211,105 @@
           "probability": 0.566328680052811,
           "margin": 0.4569501854356305
         }
+      },
+      "confirmed_snapshot": {
+        "home": "Minnesota Wild",
+        "away": "Anaheim Ducks",
+        "start": "2026-12-19T01:10:00+00:00",
+        "observed_at": "2026-12-18T23:43:35.547822+00:00",
+        "home_goalie": "Filip Gustavsson",
+        "away_goalie": "Ville Husso",
+        "both_confirmed": true,
+        "forecasts": {
+          "0.0": {
+            "probability": 0.6142466358645382,
+            "margin": 0.7880116989552929
+          },
+          "0.25": {
+            "probability": 0.5996479328363861,
+            "margin": 0.6852616989552927
+          },
+          "0.5": {
+            "probability": 0.5849248339809923,
+            "margin": 0.5825116989552935
+          },
+          "0.75": {
+            "probability": 0.5700955112270792,
+            "margin": 0.4797616989552931
+          },
+          "1.0": {
+            "probability": 0.5551784828615779,
+            "margin": 0.37701169895529335
+          }
+        }
+      }
+    },
+    "Colorado Avalanche|Carolina Hurricanes|2026-12-19T02:10:00+00:00": {
+      "home": "Colorado Avalanche",
+      "away": "Carolina Hurricanes",
+      "start": "2026-12-19T02:10:00+00:00",
+      "observed_at": "2026-12-18T23:43:35.547822+00:00",
+      "home_goalie": "Scott Wedgewood",
+      "away_goalie": "Pyotr Kochetkov",
+      "both_confirmed": false,
+      "forecasts": {
+        "0.0": {
+          "probability": 0.420830521687373,
+          "margin": -0.4982831973580177
+        },
+        "0.25": {
+          "probability": 0.42817530443289364,
+          "margin": -0.4502831973580182
+        },
+        "0.5": {
+          "probability": 0.4355843924585156,
+          "margin": -0.4022831973580176
+        },
+        "0.75": {
+          "probability": 0.44305639611211967,
+          "margin": -0.35428319735801794
+        },
+        "1.0": {
+          "probability": 0.45058985484173186,
+          "margin": -0.30628319735801773
+        }
+      }
+    },
+    "Vegas Golden Knights|New York Islanders|2026-12-19T03:10:00+00:00": {
+      "home": "Vegas Golden Knights",
+      "away": "New York Islanders",
+      "start": "2026-12-19T03:10:00+00:00",
+      "observed_at": "2026-12-18T23:43:35.547822+00:00",
+      "home_goalie": "Carter Hart",
+      "away_goalie": "Ilya Sorokin",
+      "both_confirmed": true,
+      "forecasts": {
+        "0.0": {
+          "probability": 0.5764336763157132,
+          "margin": 0.4900446044831615
+        },
+        "0.25": {
+          "probability": 0.5725028406993389,
+          "margin": 0.4662946044831613
+        },
+        "0.5": {
+          "probability": 0.5685953688767168,
+          "margin": 0.4425446044831616
+        },
+        "0.75": {
+          "probability": 0.5647112278557183,
+          "margin": 0.4187946044831615
+        },
+        "1.0": {
+          "probability": 0.5608503809819665,
+          "margin": 0.3950446044831616
+        }
       }
     }
   },
-  "updated": "2026-12-18T19:46:15.965114+00:00",
+  "updated": "2026-12-18T23:43:35.547822+00:00",
   "summary": {
-    "recorded": 61,
+    "recorded": 63,
     "settled": 57,
     "all": {
       "0.0": {

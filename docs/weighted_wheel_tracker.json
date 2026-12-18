@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T19:46:16.381625+00:00",
+  "updated": "2026-12-18T23:43:35.854861+00:00",
   "forecasts": [
     {
       "event_id": "8710b631f69438db26a552b01d05929e",
@@ -5600,8 +5600,9 @@
       "away_probability": 0.208569,
       "draw": 0.40728779428862893,
       "favorite": "Ottawa Senators",
-      "result": "pending",
-      "settlement_status": "upcoming"
+      "result": "loss",
+      "settlement_status": "upcoming",
+      "actual_margin": -4
     },
     {
       "event_id": "1c55164f2393b8fafa0c786b7a6065c6",
@@ -6146,13 +6147,13 @@
     {
       "sport": "All",
       "wins": 108,
-      "losses": 104,
+      "losses": 105,
       "pushes": 0,
-      "pending": 58,
-      "accuracy": 0.5094339622641509,
+      "pending": 57,
+      "accuracy": 0.5070422535211268,
       "favorite_wins": 128,
-      "favorite_losses": 84,
-      "favorite_accuracy": 0.6037735849056604
+      "favorite_losses": 85,
+      "favorite_accuracy": 0.6009389671361502
     },
     {
       "sport": "NBA",
@@ -6179,13 +6180,13 @@
     {
       "sport": "NHL",
       "wins": 57,
-      "losses": 48,
+      "losses": 49,
       "pushes": 0,
-      "pending": 15,
-      "accuracy": 0.5428571428571428,
+      "pending": 14,
+      "accuracy": 0.5377358490566038,
       "favorite_wins": 63,
-      "favorite_losses": 42,
-      "favorite_accuracy": 0.6
+      "favorite_losses": 43,
+      "favorite_accuracy": 0.5943396226415094
     }
   ],
   "note": "Research only. One fixed weighted draw per live FanDuel moneyline event; probabilities conditional on a winner. No historical reconstruction or real bets."
