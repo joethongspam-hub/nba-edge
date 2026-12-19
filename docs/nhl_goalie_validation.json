@@ -2452,6 +2452,37 @@
           "probability": 0.6588405014885537,
           "margin": 1.0515355351877784
         }
+      },
+      "confirmed_snapshot": {
+        "home": "Washington Capitals",
+        "away": "St. Louis Blues",
+        "start": "2026-12-20T00:10:00+00:00",
+        "observed_at": "2026-12-19T23:02:20.875590+00:00",
+        "home_goalie": "Logan Thompson",
+        "away_goalie": "Joel Hofer",
+        "both_confirmed": true,
+        "forecasts": {
+          "0.0": {
+            "probability": 0.6238453043176752,
+            "margin": 0.8446400680967266
+          },
+          "0.25": {
+            "probability": 0.6268312393465137,
+            "margin": 0.8548900680967271
+          },
+          "0.5": {
+            "probability": 0.6299069785414635,
+            "margin": 0.8651400680967273
+          },
+          "0.75": {
+            "probability": 0.6330778642562086,
+            "margin": 0.8753900680967268
+          },
+          "1.0": {
+            "probability": 0.6363497087465606,
+            "margin": 0.8856400680967274
+          }
+        }
       }
     },
     "Toronto Maple Leafs|Tampa Bay Lightning|2026-12-20T00:10:00+00:00": {
@@ -2486,7 +2517,7 @@
       }
     }
   },
-  "updated": "2026-12-19T19:08:00.517635+00:00",
+  "updated": "2026-12-19T23:02:20.875590+00:00",
   "summary": {
     "recorded": 68,
     "settled": 63,

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T19:08:00.696966+00:00",
+  "updated": "2026-12-19T23:02:21.151133+00:00",
   "forecasts": [
     {
       "event_id": "8710b631f69438db26a552b01d05929e",
@@ -6015,8 +6015,9 @@
       "away_probability": 0.276513,
       "draw": 0.8801597938232336,
       "favorite": "New Jersey Devils",
-      "result": "pending",
-      "settlement_status": "upcoming"
+      "result": "loss",
+      "settlement_status": "upcoming",
+      "actual_margin": -3
     },
     {
       "event_id": "a4a55417717b7089683e992491c27877",
@@ -6037,8 +6038,9 @@
       "away_probability": 0.28791900000000004,
       "draw": 0.06282352475673203,
       "favorite": "Florida Panthers",
-      "result": "pending",
-      "settlement_status": "upcoming"
+      "result": "win",
+      "settlement_status": "upcoming",
+      "actual_margin": 3
     },
     {
       "event_id": "0610068b49061396b19528ef8d03a7f7",
@@ -6449,14 +6451,14 @@
   "summary": [
     {
       "sport": "All",
-      "wins": 118,
-      "losses": 113,
+      "wins": 119,
+      "losses": 114,
       "pushes": 0,
-      "pending": 52,
-      "accuracy": 0.5108225108225108,
-      "favorite_wins": 139,
+      "pending": 50,
+      "accuracy": 0.5107296137339056,
+      "favorite_wins": 141,
       "favorite_losses": 92,
-      "favorite_accuracy": 0.6017316017316018
+      "favorite_accuracy": 0.6051502145922747
     },
     {
       "sport": "NBA",
@@ -6482,14 +6484,14 @@
     },
     {
       "sport": "NHL",
-      "wins": 62,
-      "losses": 50,
+      "wins": 63,
+      "losses": 51,
       "pushes": 0,
-      "pending": 17,
-      "accuracy": 0.5535714285714286,
-      "favorite_wins": 68,
+      "pending": 15,
+      "accuracy": 0.5526315789473685,
+      "favorite_wins": 70,
       "favorite_losses": 44,
-      "favorite_accuracy": 0.6071428571428571
+      "favorite_accuracy": 0.6140350877192983
     }
   ],
   "note": "Research only. One fixed weighted draw per live FanDuel moneyline event; probabilities conditional on a winner. No historical reconstruction or real bets."

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T19:08:00.517630+00:00",
+  "updated": "2026-12-19T23:02:20.875588+00:00",
   "status": "Experimental paper analysis; uncalibrated",
   "limitations": [
     "Assumes independent outcomes; distinct games do not guarantee independence.",
@@ -14,134 +14,14 @@
         "legs": [
           {
             "sport": "NHL",
-            "event_id": "2718c7abe48af87a32158f117d72fc5f",
-            "start": "2026-12-20T00:10:00Z",
-            "team": "Winnipeg Jets",
-            "market": "spreads",
-            "line": 1.5,
-            "odds": -218,
-            "probability": 0.770004,
-            "decimal": 1.4587155963302751
-          },
-          {
-            "sport": "NHL",
             "event_id": "8b5e0f0f038018d3a7fa55c2e4ec1227",
             "start": "2026-12-20T00:10:00Z",
             "team": "Columbus Blue Jackets",
             "market": "spreads",
             "line": 1.5,
-            "odds": -285,
-            "probability": 0.774506,
-            "decimal": 1.3508771929824561
-          }
-        ],
-        "probability": 0.596372718024,
-        "estimated_decimal_odds": 1.9705456301303717,
-        "estimated_ev": 0.1751796534311656
-      },
-      {
-        "book": "fanduel",
-        "legs": [
-          {
-            "sport": "NHL",
-            "event_id": "2718c7abe48af87a32158f117d72fc5f",
-            "start": "2026-12-20T00:10:00Z",
-            "team": "Winnipeg Jets",
-            "market": "spreads",
-            "line": 1.5,
-            "odds": -215,
-            "probability": 0.770004,
-            "decimal": 1.4651162790697674
-          },
-          {
-            "sport": "NHL",
-            "event_id": "8b5e0f0f038018d3a7fa55c2e4ec1227",
-            "start": "2026-12-20T00:10:00Z",
-            "team": "Columbus Blue Jackets",
-            "market": "spreads",
-            "line": 1.5,
-            "odds": -290,
-            "probability": 0.774506,
-            "decimal": 1.3448275862068966
-          }
-        ],
-        "probability": 0.596372718024,
-        "estimated_decimal_odds": 1.970328789093825,
-        "estimated_ev": 0.17505033535282122
-      },
-      {
-        "book": "draftkings",
-        "legs": [
-          {
-            "sport": "NHL",
-            "event_id": "8b5e0f0f038018d3a7fa55c2e4ec1227",
-            "start": "2026-12-20T00:10:00Z",
-            "team": "Columbus Blue Jackets",
-            "market": "spreads",
-            "line": 1.5,
-            "odds": -285,
-            "probability": 0.774506,
-            "decimal": 1.3508771929824561
-          },
-          {
-            "sport": "NHL",
-            "event_id": "637f2797c6ca6469791faa1ab511cbee",
-            "start": "2026-12-20T22:10:00Z",
-            "team": "Winnipeg Jets",
-            "market": "spreads",
-            "line": 1.5,
-            "odds": -230,
-            "probability": 0.770004,
-            "decimal": 1.434782608695652
-          }
-        ],
-        "probability": 0.596372718024,
-        "estimated_decimal_odds": 1.9382151029748282,
-        "estimated_ev": 0.15589860907626552
-      },
-      {
-        "book": "fanduel",
-        "legs": [
-          {
-            "sport": "NHL",
-            "event_id": "8b5e0f0f038018d3a7fa55c2e4ec1227",
-            "start": "2026-12-20T00:10:00Z",
-            "team": "Columbus Blue Jackets",
-            "market": "spreads",
-            "line": 1.5,
-            "odds": -290,
-            "probability": 0.774506,
-            "decimal": 1.3448275862068966
-          },
-          {
-            "sport": "NHL",
-            "event_id": "637f2797c6ca6469791faa1ab511cbee",
-            "start": "2026-12-20T22:10:00Z",
-            "team": "Winnipeg Jets",
-            "market": "spreads",
-            "line": 1.5,
-            "odds": -235,
-            "probability": 0.770004,
-            "decimal": 1.425531914893617
-          }
-        ],
-        "probability": 0.596372718024,
-        "estimated_decimal_odds": 1.917094644167278,
-        "estimated_ev": 0.14330294365129292
-      },
-      {
-        "book": "draftkings",
-        "legs": [
-          {
-            "sport": "NHL",
-            "event_id": "8b5e0f0f038018d3a7fa55c2e4ec1227",
-            "start": "2026-12-20T00:10:00Z",
-            "team": "Columbus Blue Jackets",
-            "market": "spreads",
-            "line": 1.5,
-            "odds": -285,
-            "probability": 0.774506,
-            "decimal": 1.3508771929824561
+            "odds": -278,
+            "probability": 0.77533,
+            "decimal": 1.3597122302158273
           },
           {
             "sport": "NHL",
@@ -151,13 +31,13 @@
             "market": "spreads",
             "line": 1.5,
             "odds": -225,
-            "probability": 0.769236,
+            "probability": 0.770071,
             "decimal": 1.4444444444444444
           }
         ],
-        "probability": 0.5957778974160001,
-        "estimated_decimal_odds": 1.9512670565302144,
-        "estimated_ev": 0.1625217842366784
+        "probability": 0.59705914843,
+        "estimated_decimal_odds": 1.9640287769784173,
+        "estimated_ev": 0.17264134907474804
       },
       {
         "book": "fanduel",
@@ -170,7 +50,7 @@
             "market": "spreads",
             "line": 1.5,
             "odds": -290,
-            "probability": 0.774506,
+            "probability": 0.77533,
             "decimal": 1.3448275862068966
           },
           {
@@ -181,13 +61,13 @@
             "market": "spreads",
             "line": 1.5,
             "odds": -225,
-            "probability": 0.769236,
+            "probability": 0.770071,
             "decimal": 1.4444444444444444
           }
         ],
-        "probability": 0.5957778974160001,
+        "probability": 0.59705914843,
         "estimated_decimal_odds": 1.9425287356321839,
-        "estimated_ev": 0.15731568578510347
+        "estimated_ev": 0.15980455269735616
       },
       {
         "book": "draftkings",
@@ -200,8 +80,68 @@
             "market": "spreads",
             "line": 1.5,
             "odds": -218,
-            "probability": 0.770004,
+            "probability": 0.770034,
             "decimal": 1.4587155963302751
+          },
+          {
+            "sport": "NHL",
+            "event_id": "8b5e0f0f038018d3a7fa55c2e4ec1227",
+            "start": "2026-12-20T00:10:00Z",
+            "team": "Columbus Blue Jackets",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -278,
+            "probability": 0.77533,
+            "decimal": 1.3597122302158273
+          }
+        ],
+        "probability": 0.5970304612199999,
+        "estimated_decimal_odds": 1.983433436736849,
+        "estimated_ev": 0.18417017953417036
+      },
+      {
+        "book": "fanduel",
+        "legs": [
+          {
+            "sport": "NHL",
+            "event_id": "2718c7abe48af87a32158f117d72fc5f",
+            "start": "2026-12-20T00:10:00Z",
+            "team": "Winnipeg Jets",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -215,
+            "probability": 0.770034,
+            "decimal": 1.4651162790697674
+          },
+          {
+            "sport": "NHL",
+            "event_id": "8b5e0f0f038018d3a7fa55c2e4ec1227",
+            "start": "2026-12-20T00:10:00Z",
+            "team": "Columbus Blue Jackets",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -290,
+            "probability": 0.77533,
+            "decimal": 1.3448275862068966
+          }
+        ],
+        "probability": 0.5970304612199999,
+        "estimated_decimal_odds": 1.970328789093825,
+        "estimated_ev": 0.17634630570773036
+      },
+      {
+        "book": "draftkings",
+        "legs": [
+          {
+            "sport": "NHL",
+            "event_id": "8b5e0f0f038018d3a7fa55c2e4ec1227",
+            "start": "2026-12-20T00:10:00Z",
+            "team": "Columbus Blue Jackets",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -278,
+            "probability": 0.77533,
+            "decimal": 1.3597122302158273
           },
           {
             "sport": "NHL",
@@ -211,27 +151,27 @@
             "market": "spreads",
             "line": 1.5,
             "odds": -230,
-            "probability": 0.770004,
+            "probability": 0.770034,
             "decimal": 1.434782608695652
           }
         ],
-        "probability": 0.592906160016,
-        "estimated_decimal_odds": 2.092939768647786,
-        "estimated_ev": 0.24091688137373435
+        "probability": 0.5970304612199999,
+        "estimated_decimal_odds": 1.9508914607444479,
+        "estimated_ev": 0.16474162859841712
       },
       {
         "book": "fanduel",
         "legs": [
           {
             "sport": "NHL",
-            "event_id": "2718c7abe48af87a32158f117d72fc5f",
+            "event_id": "8b5e0f0f038018d3a7fa55c2e4ec1227",
             "start": "2026-12-20T00:10:00Z",
-            "team": "Winnipeg Jets",
+            "team": "Columbus Blue Jackets",
             "market": "spreads",
             "line": 1.5,
-            "odds": -215,
-            "probability": 0.770004,
-            "decimal": 1.4651162790697674
+            "odds": -290,
+            "probability": 0.77533,
+            "decimal": 1.3448275862068966
           },
           {
             "sport": "NHL",
@@ -241,13 +181,13 @@
             "market": "spreads",
             "line": 1.5,
             "odds": -235,
-            "probability": 0.770004,
+            "probability": 0.770034,
             "decimal": 1.425531914893617
           }
         ],
-        "probability": 0.592906160016,
-        "estimated_decimal_odds": 2.0885700148441364,
-        "estimated_ev": 0.23832602742579723
+        "probability": 0.5970304612199999,
+        "estimated_decimal_odds": 1.917094644167278,
+        "estimated_ev": 0.14456389960958171
       },
       {
         "book": "fanduel",
@@ -260,7 +200,7 @@
             "market": "spreads",
             "line": 1.5,
             "odds": -215,
-            "probability": 0.770004,
+            "probability": 0.770034,
             "decimal": 1.4651162790697674
           },
           {
@@ -271,13 +211,13 @@
             "market": "spreads",
             "line": 1.5,
             "odds": -225,
-            "probability": 0.769236,
+            "probability": 0.770071,
             "decimal": 1.4444444444444444
           }
         ],
-        "probability": 0.592314796944,
+        "probability": 0.592980852414,
         "estimated_decimal_odds": 2.1162790697674416,
-        "estimated_ev": 0.25350340748613953
+        "estimated_ev": 0.2549129667366046
       },
       {
         "book": "draftkings",
@@ -290,7 +230,7 @@
             "market": "spreads",
             "line": 1.5,
             "odds": -218,
-            "probability": 0.770004,
+            "probability": 0.770034,
             "decimal": 1.4587155963302751
           },
           {
@@ -301,13 +241,73 @@
             "market": "spreads",
             "line": 1.5,
             "odds": -225,
-            "probability": 0.769236,
+            "probability": 0.770071,
             "decimal": 1.4444444444444444
           }
         ],
-        "probability": 0.592314796944,
+        "probability": 0.592980852414,
         "estimated_decimal_odds": 2.1070336391437308,
-        "estimated_ev": 0.2480272021235963
+        "estimated_ev": 0.24943060340442202
+      },
+      {
+        "book": "draftkings",
+        "legs": [
+          {
+            "sport": "NHL",
+            "event_id": "ba7995c240b676a7ac8ac4db60d3b397",
+            "start": "2026-12-20T00:10:00Z",
+            "team": "Toronto Maple Leafs",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -225,
+            "probability": 0.770071,
+            "decimal": 1.4444444444444444
+          },
+          {
+            "sport": "NHL",
+            "event_id": "637f2797c6ca6469791faa1ab511cbee",
+            "start": "2026-12-20T22:10:00Z",
+            "team": "Winnipeg Jets",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -230,
+            "probability": 0.770034,
+            "decimal": 1.434782608695652
+          }
+        ],
+        "probability": 0.592980852414,
+        "estimated_decimal_odds": 2.072463768115942,
+        "estimated_ev": 0.22893133181452163
+      },
+      {
+        "book": "fanduel",
+        "legs": [
+          {
+            "sport": "NHL",
+            "event_id": "ba7995c240b676a7ac8ac4db60d3b397",
+            "start": "2026-12-20T00:10:00Z",
+            "team": "Toronto Maple Leafs",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -225,
+            "probability": 0.770071,
+            "decimal": 1.4444444444444444
+          },
+          {
+            "sport": "NHL",
+            "event_id": "637f2797c6ca6469791faa1ab511cbee",
+            "start": "2026-12-20T22:10:00Z",
+            "team": "Winnipeg Jets",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -235,
+            "probability": 0.770034,
+            "decimal": 1.425531914893617
+          }
+        ],
+        "probability": 0.592980852414,
+        "estimated_decimal_odds": 2.0591016548463354,
+        "estimated_ev": 0.22100785449785798
       }
     ],
     "3": []
