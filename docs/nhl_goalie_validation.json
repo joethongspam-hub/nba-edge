@@ -2658,10 +2658,41 @@
           "probability": 0.613977163900668,
           "margin": 0.6975387863099248
         }
+      },
+      "confirmed_snapshot": {
+        "home": "New York Islanders",
+        "away": "New York Rangers",
+        "start": "2026-12-21T00:10:00+00:00",
+        "observed_at": "2026-12-20T23:34:52.698437+00:00",
+        "home_goalie": "Ilya Sorokin",
+        "away_goalie": "Dylan Garand",
+        "both_confirmed": true,
+        "forecasts": {
+          "0.0": {
+            "probability": 0.6316631975548143,
+            "margin": 0.8140655126019252
+          },
+          "0.25": {
+            "probability": 0.6261526548388799,
+            "margin": 0.7783155126019251
+          },
+          "0.5": {
+            "probability": 0.6206108746008965,
+            "margin": 0.7425655126019253
+          },
+          "0.75": {
+            "probability": 0.6150386851810304,
+            "margin": 0.7068155126019252
+          },
+          "1.0": {
+            "probability": 0.6094369323560974,
+            "margin": 0.6710655126019252
+          }
+        }
       }
     }
   },
-  "updated": "2026-12-20T19:20:27.456907+00:00",
+  "updated": "2026-12-20T23:34:52.698437+00:00",
   "summary": {
     "recorded": 72,
     "settled": 68,
