@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T01:56:42.260935+00:00",
+  "updated": "2026-12-20T19:20:27.456904+00:00",
   "status": "Experimental paper analysis; uncalibrated",
   "limitations": [
     "Assumes independent outcomes; distinct games do not guarantee independence.",
@@ -8,68 +8,7 @@
     "Only zero-push quotes included; integer spreads excluded."
   ],
   "candidates": {
-    "2": [
-      {
-        "book": "draftkings",
-        "legs": [
-          {
-            "sport": "NHL",
-            "event_id": "637f2797c6ca6469791faa1ab511cbee",
-            "start": "2026-12-20T22:10:00Z",
-            "team": "Winnipeg Jets",
-            "market": "spreads",
-            "line": 1.5,
-            "odds": -230,
-            "probability": 0.769913,
-            "decimal": 1.434782608695652
-          },
-          {
-            "sport": "NHL",
-            "event_id": "8656fcbe77822d6ef8d0f33ed0424fda",
-            "start": "2026-12-20T22:10:00Z",
-            "team": "Detroit Red Wings",
-            "market": "spreads",
-            "line": 1.5,
-            "odds": -238,
-            "probability": 0.739654,
-            "decimal": 1.4201680672268908
-          }
-        ],
-        "probability": 0.569469230102,
-        "estimated_decimal_odds": 2.037632444282061,
-        "estimated_ev": 0.16036897927616156
-      },
-      {
-        "book": "fanduel",
-        "legs": [
-          {
-            "sport": "NHL",
-            "event_id": "637f2797c6ca6469791faa1ab511cbee",
-            "start": "2026-12-20T22:10:00Z",
-            "team": "Winnipeg Jets",
-            "market": "spreads",
-            "line": 1.5,
-            "odds": -235,
-            "probability": 0.769913,
-            "decimal": 1.425531914893617
-          },
-          {
-            "sport": "NHL",
-            "event_id": "8656fcbe77822d6ef8d0f33ed0424fda",
-            "start": "2026-12-20T22:10:00Z",
-            "team": "Detroit Red Wings",
-            "market": "spreads",
-            "line": 1.5,
-            "odds": -265,
-            "probability": 0.739654,
-            "decimal": 1.3773584905660377
-          }
-        ],
-        "probability": 0.569469230102,
-        "estimated_decimal_odds": 1.9634684865515855,
-        "estimated_ev": 0.11813488736607058
-      }
-    ],
+    "2": [],
     "3": []
   }
 }

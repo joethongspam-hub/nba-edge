@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T01:56:42.260935+00:00",
+  "updated": "2026-12-20T19:20:27.456904+00:00",
   "forecasts": [
     {
       "book": "draftkings",
@@ -6392,11 +6392,12 @@
       "estimated_decimal_odds": 2.13107822410148,
       "estimated_ev": 0.2551840385488373,
       "captured": "2026-12-18T19:46:15.965111+00:00",
-      "result": "pending",
+      "result": "loss",
       "leg_results": [
-        "pending",
-        "pending"
-      ]
+        "win",
+        "loss"
+      ],
+      "units": -1
     },
     {
       "book": "draftkings",
@@ -6428,11 +6429,12 @@
       "estimated_decimal_odds": 2.12785119097719,
       "estimated_ev": 0.25328334789202933,
       "captured": "2026-12-18T19:46:15.965111+00:00",
-      "result": "pending",
+      "result": "loss",
       "leg_results": [
-        "pending",
-        "pending"
-      ]
+        "win",
+        "loss"
+      ],
+      "units": -1
     },
     {
       "book": "fanduel",
@@ -6649,11 +6651,12 @@
       "estimated_decimal_odds": 1.983433436736849,
       "estimated_ev": 0.18306268356225153,
       "captured": "2026-12-18T23:43:35.547818+00:00",
-      "result": "pending",
+      "result": "win",
       "leg_results": [
-        "pending",
-        "pending"
-      ]
+        "win",
+        "win"
+      ],
+      "units": 0.9834334367368489
     },
     {
       "book": "draftkings",
@@ -6685,11 +6688,12 @@
       "estimated_decimal_odds": 1.983433436736849,
       "estimated_ev": 0.18140525972493982,
       "captured": "2026-12-18T23:43:35.547818+00:00",
-      "result": "pending",
+      "result": "loss",
       "leg_results": [
-        "pending",
-        "pending"
-      ]
+        "win",
+        "loss"
+      ],
+      "units": -1
     },
     {
       "book": "fanduel",
@@ -6721,11 +6725,12 @@
       "estimated_decimal_odds": 1.970328789093825,
       "estimated_ev": 0.17505033535282122,
       "captured": "2026-12-19T19:08:00.517630+00:00",
-      "result": "pending",
+      "result": "win",
       "leg_results": [
-        "pending",
-        "pending"
-      ]
+        "win",
+        "win"
+      ],
+      "units": 0.970328789093825
     },
     {
       "book": "draftkings",
@@ -6759,7 +6764,7 @@
       "captured": "2026-12-19T19:08:00.517630+00:00",
       "result": "pending",
       "leg_results": [
-        "pending",
+        "win",
         "pending"
       ]
     },
@@ -6795,7 +6800,7 @@
       "captured": "2026-12-19T19:08:00.517630+00:00",
       "result": "pending",
       "leg_results": [
-        "pending",
+        "win",
         "pending"
       ]
     },
@@ -6829,11 +6834,12 @@
       "estimated_decimal_odds": 1.9425287356321839,
       "estimated_ev": 0.15731568578510347,
       "captured": "2026-12-19T19:08:00.517630+00:00",
-      "result": "pending",
+      "result": "loss",
       "leg_results": [
-        "pending",
-        "pending"
-      ]
+        "win",
+        "loss"
+      ],
+      "units": -1
     },
     {
       "book": "draftkings",
@@ -6867,7 +6873,7 @@
       "captured": "2026-12-19T19:08:00.517630+00:00",
       "result": "pending",
       "leg_results": [
-        "pending",
+        "win",
         "pending"
       ]
     },
@@ -6903,7 +6909,7 @@
       "captured": "2026-12-19T19:08:00.517630+00:00",
       "result": "pending",
       "leg_results": [
-        "pending",
+        "win",
         "pending"
       ]
     },
@@ -6939,7 +6945,7 @@
       "captured": "2026-12-19T23:02:20.875588+00:00",
       "result": "pending",
       "leg_results": [
-        "pending",
+        "loss",
         "pending"
       ]
     },
@@ -6975,7 +6981,7 @@
       "captured": "2026-12-19T23:02:20.875588+00:00",
       "result": "pending",
       "leg_results": [
-        "pending",
+        "loss",
         "pending"
       ]
     },
@@ -7055,15 +7061,15 @@
   "summary": {
     "2": {
       "archived": 183,
-      "pending": 15,
-      "settled": 168,
-      "wins": 69,
-      "losses": 99,
+      "pending": 9,
+      "settled": 174,
+      "wins": 71,
+      "losses": 103,
       "reduced": 0,
-      "win_rate": 0.4107142857142857,
-      "average_probability": 0.5985061945450655,
-      "brier": 0.2811187380489461,
-      "paper_roi": -0.18690145941644834
+      "win_rate": 0.40804597701149425,
+      "average_probability": 0.5983406902290057,
+      "brier": 0.28136350910396585,
+      "paper_roi": -0.19221656871340603
     },
     "3": {
       "archived": 6,
