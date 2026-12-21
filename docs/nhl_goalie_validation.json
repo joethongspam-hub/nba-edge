@@ -2565,6 +2565,10 @@
           "probability": 0.6001086680848883,
           "margin": 0.6373856787759504
         }
+      },
+      "result": {
+        "home_goals": 3,
+        "away_goals": 5
       }
     },
     "Edmonton Oilers|Anaheim Ducks|2026-12-21T00:10:00+00:00": {
@@ -2596,6 +2600,10 @@
           "probability": 0.6495607108806276,
           "margin": 0.9995597943148802
         }
+      },
+      "result": {
+        "home_goals": 3,
+        "away_goals": 2
       }
     },
     "New Jersey Devils|Nashville Predators|2026-12-21T00:10:00+00:00": {
@@ -2627,6 +2635,10 @@
           "probability": 0.7216800108668985,
           "margin": 1.5495517303324922
         }
+      },
+      "result": {
+        "home_goals": 2,
+        "away_goals": 3
       }
     },
     "New York Islanders|New York Rangers|2026-12-21T00:10:00+00:00": {
@@ -2689,107 +2701,204 @@
             "margin": 0.6710655126019252
           }
         }
+      },
+      "result": {
+        "home_goals": 4,
+        "away_goals": 3
+      }
+    },
+    "Philadelphia Flyers|Columbus Blue Jackets|2026-12-22T00:10:00+00:00": {
+      "home": "Philadelphia Flyers",
+      "away": "Columbus Blue Jackets",
+      "start": "2026-12-22T00:10:00+00:00",
+      "observed_at": "2026-12-21T22:39:10.446101+00:00",
+      "home_goalie": "Joseph Woll",
+      "away_goalie": "Cam Talbot",
+      "both_confirmed": true,
+      "forecasts": {
+        "0.0": {
+          "probability": 0.6142099303618973,
+          "margin": 0.7351933684235172
+        },
+        "0.25": {
+          "probability": 0.6168920074519978,
+          "margin": 0.7544433684235171
+        },
+        "0.5": {
+          "probability": 0.6195586915767449,
+          "margin": 0.7736933684235174
+        },
+        "0.75": {
+          "probability": 0.622210019873295,
+          "margin": 0.7929433684235171
+        },
+        "1.0": {
+          "probability": 0.6248460303753579,
+          "margin": 0.8121933684235174
+        }
+      }
+    },
+    "Florida Panthers|St. Louis Blues|2026-12-22T00:10:00+00:00": {
+      "home": "Florida Panthers",
+      "away": "St. Louis Blues",
+      "start": "2026-12-22T00:10:00+00:00",
+      "observed_at": "2026-12-21T22:39:10.446101+00:00",
+      "home_goalie": "Jacob Markstrom",
+      "away_goalie": "Jordan Binnington",
+      "both_confirmed": true,
+      "forecasts": {
+        "0.0": {
+          "probability": 0.5979623589702961,
+          "margin": 0.6505868385375969
+        },
+        "0.25": {
+          "probability": 0.6144285281255468,
+          "margin": 0.7728368385375963
+        },
+        "0.5": {
+          "probability": 0.6303051925868615,
+          "margin": 0.8950868385375967
+        },
+        "0.75": {
+          "probability": 0.645604877076281,
+          "margin": 1.017336838537596
+        },
+        "1.0": {
+          "probability": 0.6452804553928545,
+          "margin": 1.0195868385375961
+        }
+      }
+    },
+    "Vegas Golden Knights|Carolina Hurricanes|2026-12-22T03:10:00+00:00": {
+      "home": "Vegas Golden Knights",
+      "away": "Carolina Hurricanes",
+      "start": "2026-12-22T03:10:00+00:00",
+      "observed_at": "2026-12-21T22:39:10.446101+00:00",
+      "home_goalie": "Adin Hill",
+      "away_goalie": "Brandon Bussi",
+      "both_confirmed": true,
+      "forecasts": {
+        "0.0": {
+          "probability": 0.32773063810642955,
+          "margin": -1.1417580734104191
+        },
+        "0.25": {
+          "probability": 0.3325009677600357,
+          "margin": -1.114508073410419
+        },
+        "0.5": {
+          "probability": 0.3372367469688883,
+          "margin": -1.0872580734104191
+        },
+        "0.75": {
+          "probability": 0.3419381063442075,
+          "margin": -1.0600080734104191
+        },
+        "1.0": {
+          "probability": 0.3466051840870588,
+          "margin": -1.0327580734104187
+        }
       }
     }
   },
-  "updated": "2026-12-20T23:34:52.698437+00:00",
+  "updated": "2026-12-21T22:39:10.446101+00:00",
   "summary": {
-    "recorded": 72,
-    "settled": 68,
+    "recorded": 75,
+    "settled": 72,
     "all": {
       "0.0": {
-        "games": 68,
-        "brier": 0.2582414641963852,
-        "accuracy": 0.5588235294117647,
-        "margin_mae": 1.9420518961270934
+        "games": 72,
+        "brier": 0.25847605015536823,
+        "accuracy": 0.5555555555555556,
+        "margin_mae": 1.9043192688021628
       },
       "0.25": {
-        "games": 68,
-        "brier": 0.2573702762825424,
-        "accuracy": 0.5588235294117647,
-        "margin_mae": 1.936969060702548
+        "games": 72,
+        "brier": 0.25800673803659335,
+        "accuracy": 0.5555555555555556,
+        "margin_mae": 1.9010379103456485
       },
       "0.5": {
-        "games": 68,
-        "brier": 0.25658484003516024,
-        "accuracy": 0.5588235294117647,
-        "margin_mae": 1.9328992077613716
+        "games": 72,
+        "brier": 0.2576211008569396,
+        "accuracy": 0.5555555555555556,
+        "margin_mae": 1.8987132575678705
       },
       "0.75": {
-        "games": 68,
-        "brier": 0.255887100372042,
-        "accuracy": 0.5588235294117647,
-        "margin_mae": 1.9288293548201954
+        "games": 72,
+        "brier": 0.2573208219162154,
+        "accuracy": 0.5555555555555556,
+        "margin_mae": 1.896388604790093
       },
       "1.0": {
-        "games": 68,
-        "brier": 0.2553648054958237,
-        "accuracy": 0.5735294117647058,
-        "margin_mae": 1.925303619526077
+        "games": 72,
+        "brier": 0.25718861875916865,
+        "accuracy": 0.5694444444444444,
+        "margin_mae": 1.894590068836901
       }
     },
     "both_confirmed": {
       "0.0": {
-        "games": 34,
-        "brier": 0.2668382480599212,
-        "accuracy": 0.5588235294117647,
-        "margin_mae": 2.1594100587571923
+        "games": 36,
+        "brier": 0.2690501000035126,
+        "accuracy": 0.5555555555555556,
+        "margin_mae": 2.10937300598542
       },
       "0.25": {
-        "games": 34,
-        "brier": 0.26514683294993263,
-        "accuracy": 0.5588235294117647,
-        "margin_mae": 2.1456855643786907
+        "games": 36,
+        "brier": 0.2678635837979242,
+        "accuracy": 0.5555555555555556,
+        "margin_mae": 2.0989179279612795
       },
       "0.5": {
-        "games": 34,
-        "brier": 0.2635488665494163,
-        "accuracy": 0.5588235294117647,
-        "margin_mae": 2.1339870349669257
+        "games": 36,
+        "brier": 0.2667695291423219,
+        "accuracy": 0.5555555555555556,
+        "margin_mae": 2.090376261294612
       },
       "0.75": {
-        "games": 34,
-        "brier": 0.26204749859319254,
-        "accuracy": 0.5882352941176471,
-        "margin_mae": 2.1222885055551615
+        "games": 36,
+        "brier": 0.26577074654635635,
+        "accuracy": 0.5833333333333334,
+        "margin_mae": 2.081834594627946
       },
       "1.0": {
-        "games": 34,
-        "brier": 0.26064571534921527,
-        "accuracy": 0.5882352941176471,
-        "margin_mae": 2.1105899761433977
+        "games": 36,
+        "brier": 0.26486988527126615,
+        "accuracy": 0.5833333333333334,
+        "margin_mae": 2.07329292796128
       }
     },
     "projected": {
       "0.0": {
-        "games": 39,
-        "brier": 0.24980534218252912,
-        "accuracy": 0.5641025641025641,
-        "margin_mae": 1.754246525544953
+        "games": 42,
+        "brier": 0.24558650535469906,
+        "accuracy": 0.5714285714285714,
+        "margin_mae": 1.693702885310335
       },
       "0.25": {
-        "games": 39,
-        "brier": 0.2497425614437106,
-        "accuracy": 0.5641025641025641,
-        "margin_mae": 1.7575542178526455
+        "games": 42,
+        "brier": 0.24587931878054792,
+        "accuracy": 0.5714285714285714,
+        "margin_mae": 1.6980808615008112
       },
       "0.5": {
-        "games": 39,
-        "brier": 0.2497662549924238,
-        "accuracy": 0.5641025641025641,
-        "margin_mae": 1.7608619101603376
+        "games": 42,
+        "brier": 0.24625544300097488,
+        "accuracy": 0.5714285714285714,
+        "margin_mae": 1.7024588376912875
       },
       "0.75": {
-        "games": 39,
-        "brier": 0.24987748574064023,
-        "accuracy": 0.5384615384615384,
-        "margin_mae": 1.76416960246803
+        "games": 42,
+        "brier": 0.24671575207048793,
+        "accuracy": 0.5476190476190477,
+        "margin_mae": 1.7068368138817636
       },
       "1.0": {
-        "games": 39,
-        "brier": 0.25022703485982906,
-        "accuracy": 0.5641025641025641,
-        "margin_mae": 1.7684260127244402
+        "games": 42,
+        "brier": 0.24740014519982415,
+        "accuracy": 0.5714285714285714,
+        "margin_mae": 1.7121167046286745
       }
     }
   }

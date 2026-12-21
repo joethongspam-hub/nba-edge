@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T23:34:52.698432+00:00",
+  "updated": "2026-12-21T22:39:10.446097+00:00",
   "status": "Experimental paper analysis; uncalibrated",
   "limitations": [
     "Assumes independent outcomes; distinct games do not guarantee independence.",
@@ -8,7 +8,308 @@
     "Only zero-push quotes included; integer spreads excluded."
   ],
   "candidates": {
-    "2": [],
+    "2": [
+      {
+        "book": "fanduel",
+        "legs": [
+          {
+            "sport": "NBA",
+            "event_id": "ed4c5282f50add2243a234ceedcd6f90",
+            "start": "2026-12-22T01:10:00Z",
+            "team": "San Antonio Spurs",
+            "market": "h2h",
+            "line": null,
+            "odds": -500,
+            "probability": 0.906997,
+            "decimal": 1.2
+          },
+          {
+            "sport": "NHL",
+            "event_id": "6c5e8b60a463205d64e3a5db96319c13",
+            "start": "2026-12-22T00:10:00Z",
+            "team": "Philadelphia Flyers",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -250,
+            "probability": 0.821073,
+            "decimal": 1.4
+          }
+        ],
+        "probability": 0.7447107477810001,
+        "estimated_decimal_odds": 1.68,
+        "estimated_ev": 0.25111405627208017
+      },
+      {
+        "book": "fanduel",
+        "legs": [
+          {
+            "sport": "NHL",
+            "event_id": "61b08628b7c2ab5ac507beb7b2991ff8",
+            "start": "2026-12-23T00:08:00Z",
+            "team": "New York Islanders",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -260,
+            "probability": 0.808178,
+            "decimal": 1.3846153846153846
+          },
+          {
+            "sport": "NHL",
+            "event_id": "98ab16981c6f18cf5ff529680ce03413",
+            "start": "2026-12-23T02:40:00Z",
+            "team": "Seattle Kraken",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -245,
+            "probability": 0.80028,
+            "decimal": 1.4081632653061225
+          }
+        ],
+        "probability": 0.6467686898399999,
+        "estimated_decimal_odds": 1.9497645211930925,
+        "estimated_ev": 0.2610466448685711
+      },
+      {
+        "book": "draftkings",
+        "legs": [
+          {
+            "sport": "NHL",
+            "event_id": "61b08628b7c2ab5ac507beb7b2991ff8",
+            "start": "2026-12-23T00:08:00Z",
+            "team": "New York Islanders",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -278,
+            "probability": 0.808178,
+            "decimal": 1.3597122302158273
+          },
+          {
+            "sport": "NHL",
+            "event_id": "98ab16981c6f18cf5ff529680ce03413",
+            "start": "2026-12-23T02:40:00Z",
+            "team": "Seattle Kraken",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -250,
+            "probability": 0.80028,
+            "decimal": 1.4
+          }
+        ],
+        "probability": 0.6467686898399999,
+        "estimated_decimal_odds": 1.9035971223021582,
+        "estimated_ev": 0.23118701677456088
+      },
+      {
+        "book": "fanduel",
+        "legs": [
+          {
+            "sport": "NHL",
+            "event_id": "61b08628b7c2ab5ac507beb7b2991ff8",
+            "start": "2026-12-23T00:08:00Z",
+            "team": "New York Islanders",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -260,
+            "probability": 0.808178,
+            "decimal": 1.3846153846153846
+          },
+          {
+            "sport": "NHL",
+            "event_id": "939276de7f765940ea4224460b6b93d8",
+            "start": "2026-12-23T02:39:20Z",
+            "team": "Anaheim Ducks",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -245,
+            "probability": 0.739483,
+            "decimal": 1.4081632653061225
+          }
+        ],
+        "probability": 0.597633891974,
+        "estimated_decimal_odds": 1.9497645211930925,
+        "estimated_ev": 0.1652453592334504
+      },
+      {
+        "book": "draftkings",
+        "legs": [
+          {
+            "sport": "NHL",
+            "event_id": "61b08628b7c2ab5ac507beb7b2991ff8",
+            "start": "2026-12-23T00:08:00Z",
+            "team": "New York Islanders",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -278,
+            "probability": 0.808178,
+            "decimal": 1.3597122302158273
+          },
+          {
+            "sport": "NHL",
+            "event_id": "939276de7f765940ea4224460b6b93d8",
+            "start": "2026-12-23T02:39:20Z",
+            "team": "Anaheim Ducks",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -238,
+            "probability": 0.739483,
+            "decimal": 1.4201680672268908
+          }
+        ],
+        "probability": 0.597633891974,
+        "estimated_decimal_odds": 1.9310198899703768,
+        "estimated_ev": 0.15404293232220145
+      },
+      {
+        "book": "draftkings",
+        "legs": [
+          {
+            "sport": "NHL",
+            "event_id": "939276de7f765940ea4224460b6b93d8",
+            "start": "2026-12-23T02:39:20Z",
+            "team": "Anaheim Ducks",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -238,
+            "probability": 0.739483,
+            "decimal": 1.4201680672268908
+          },
+          {
+            "sport": "NHL",
+            "event_id": "98ab16981c6f18cf5ff529680ce03413",
+            "start": "2026-12-23T02:40:00Z",
+            "team": "Seattle Kraken",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -250,
+            "probability": 0.80028,
+            "decimal": 1.4
+          }
+        ],
+        "probability": 0.59179345524,
+        "estimated_decimal_odds": 1.988235294117647,
+        "estimated_ev": 0.17662463453600008
+      },
+      {
+        "book": "fanduel",
+        "legs": [
+          {
+            "sport": "NHL",
+            "event_id": "939276de7f765940ea4224460b6b93d8",
+            "start": "2026-12-23T02:39:20Z",
+            "team": "Anaheim Ducks",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -245,
+            "probability": 0.739483,
+            "decimal": 1.4081632653061225
+          },
+          {
+            "sport": "NHL",
+            "event_id": "98ab16981c6f18cf5ff529680ce03413",
+            "start": "2026-12-23T02:40:00Z",
+            "team": "Seattle Kraken",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -245,
+            "probability": 0.80028,
+            "decimal": 1.4081632653061225
+          }
+        ],
+        "probability": 0.59179345524,
+        "estimated_decimal_odds": 1.982923781757601,
+        "estimated_ev": 0.17348131628389862
+      },
+      {
+        "book": "draftkings",
+        "legs": [
+          {
+            "sport": "NHL",
+            "event_id": "61b08628b7c2ab5ac507beb7b2991ff8",
+            "start": "2026-12-23T00:08:00Z",
+            "team": "New York Islanders",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -278,
+            "probability": 0.808178,
+            "decimal": 1.3597122302158273
+          },
+          {
+            "sport": "NHL",
+            "event_id": "a535413087830f38978dedf89f43dde3",
+            "start": "2026-12-23T00:12:00Z",
+            "team": "St. Louis Blues",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -125,
+            "probability": 0.721062,
+            "decimal": 1.8
+          }
+        ],
+        "probability": 0.5827464450359999,
+        "estimated_decimal_odds": 2.4474820143884894,
+        "estimated_ev": 0.42626144317444026
+      },
+      {
+        "book": "draftkings",
+        "legs": [
+          {
+            "sport": "NHL",
+            "event_id": "61b08628b7c2ab5ac507beb7b2991ff8",
+            "start": "2026-12-23T00:08:00Z",
+            "team": "New York Islanders",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -278,
+            "probability": 0.808178,
+            "decimal": 1.3597122302158273
+          },
+          {
+            "sport": "NHL",
+            "event_id": "afc1846227e47a2697530a805bc28b0f",
+            "start": "2026-12-23T00:10:00Z",
+            "team": "Pittsburgh Penguins",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -245,
+            "probability": 0.711703,
+            "decimal": 1.4081632653061225
+          }
+        ],
+        "probability": 0.575182707134,
+        "estimated_decimal_odds": 1.9146968139773894,
+        "estimated_ev": 0.1013004968043596
+      },
+      {
+        "book": "draftkings",
+        "legs": [
+          {
+            "sport": "NHL",
+            "event_id": "afc1846227e47a2697530a805bc28b0f",
+            "start": "2026-12-23T00:10:00Z",
+            "team": "Pittsburgh Penguins",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -245,
+            "probability": 0.711703,
+            "decimal": 1.4081632653061225
+          },
+          {
+            "sport": "NHL",
+            "event_id": "98ab16981c6f18cf5ff529680ce03413",
+            "start": "2026-12-23T02:40:00Z",
+            "team": "Seattle Kraken",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -250,
+            "probability": 0.80028,
+            "decimal": 1.4
+          }
+        ],
+        "probability": 0.5695616768399999,
+        "estimated_decimal_odds": 1.9714285714285713,
+        "estimated_ev": 0.12285016291314266
+      }
+    ],
     "3": []
   }
 }
