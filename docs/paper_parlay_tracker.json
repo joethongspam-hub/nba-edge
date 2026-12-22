@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T03:56:55.109643+00:00",
+  "updated": "2026-12-22T20:52:16.064824+00:00",
   "forecasts": [
     {
       "book": "draftkings",
@@ -7095,11 +7095,12 @@
       "estimated_decimal_odds": 1.68,
       "estimated_ev": 0.25111405627208017,
       "captured": "2026-12-21T22:39:10.446097+00:00",
-      "result": "pending",
+      "result": "win",
       "leg_results": [
         "win",
-        "pending"
-      ]
+        "win"
+      ],
+      "units": 0.6799999999999999
     },
     {
       "book": "fanduel",
@@ -7424,20 +7425,128 @@
         "pending",
         "pending"
       ]
+    },
+    {
+      "book": "fanduel",
+      "legs": [
+        {
+          "sport": "NHL",
+          "event_id": "61b08628b7c2ab5ac507beb7b2991ff8",
+          "start": "2026-12-23T00:08:00Z",
+          "team": "New York Islanders",
+          "market": "spreads",
+          "line": 1.5,
+          "odds": -280,
+          "probability": 0.809891,
+          "decimal": 1.3571428571428572
+        },
+        {
+          "sport": "NHL",
+          "event_id": "a535413087830f38978dedf89f43dde3",
+          "start": "2026-12-23T00:12:00Z",
+          "team": "St. Louis Blues",
+          "market": "spreads",
+          "line": 1.5,
+          "odds": -138,
+          "probability": 0.731164,
+          "decimal": 1.7246376811594204
+        }
+      ],
+      "probability": 0.5921631431240001,
+      "estimated_decimal_odds": 2.3405797101449277,
+      "estimated_ev": 0.3860050378916815,
+      "captured": "2026-12-22T20:52:16.064824+00:00",
+      "result": "pending",
+      "leg_results": [
+        "pending",
+        "pending"
+      ]
+    },
+    {
+      "book": "draftkings",
+      "legs": [
+        {
+          "sport": "NHL",
+          "event_id": "61b08628b7c2ab5ac507beb7b2991ff8",
+          "start": "2026-12-23T00:08:00Z",
+          "team": "New York Islanders",
+          "market": "spreads",
+          "line": 1.5,
+          "odds": -270,
+          "probability": 0.809891,
+          "decimal": 1.3703703703703702
+        },
+        {
+          "sport": "NHL",
+          "event_id": "e9ce4a9543be82d7b4c60684864c9133",
+          "start": "2026-12-23T01:10:00Z",
+          "team": "Dallas Stars",
+          "market": "h2h",
+          "line": null,
+          "odds": -230,
+          "probability": 0.702257,
+          "decimal": 1.434782608695652
+        }
+      ],
+      "probability": 0.5687516239870001,
+      "estimated_decimal_odds": 1.9661835748792267,
+      "estimated_ev": 0.11827010126912563,
+      "captured": "2026-12-22T20:52:16.064824+00:00",
+      "result": "pending",
+      "leg_results": [
+        "pending",
+        "pending"
+      ]
+    },
+    {
+      "book": "fanduel",
+      "legs": [
+        {
+          "sport": "NHL",
+          "event_id": "61b08628b7c2ab5ac507beb7b2991ff8",
+          "start": "2026-12-23T00:08:00Z",
+          "team": "New York Islanders",
+          "market": "spreads",
+          "line": 1.5,
+          "odds": -280,
+          "probability": 0.809891,
+          "decimal": 1.3571428571428572
+        },
+        {
+          "sport": "NHL",
+          "event_id": "e9ce4a9543be82d7b4c60684864c9133",
+          "start": "2026-12-23T01:10:00Z",
+          "team": "Dallas Stars",
+          "market": "h2h",
+          "line": null,
+          "odds": -235,
+          "probability": 0.702257,
+          "decimal": 1.425531914893617
+        }
+      ],
+      "probability": 0.5687516239870001,
+      "estimated_decimal_odds": 1.9346504559270516,
+      "estimated_ev": 0.10033558865570069,
+      "captured": "2026-12-22T20:52:16.064824+00:00",
+      "result": "pending",
+      "leg_results": [
+        "pending",
+        "pending"
+      ]
     }
   ],
   "summary": {
     "2": {
-      "archived": 193,
-      "pending": 11,
-      "settled": 182,
-      "wins": 71,
+      "archived": 196,
+      "pending": 13,
+      "settled": 183,
+      "wins": 72,
       "losses": 111,
       "reduced": 0,
-      "win_rate": 0.3901098901098901,
-      "average_probability": 0.5978831759393352,
-      "brier": 0.2841949991296251,
-      "paper_roi": -0.22772353272600357
+      "win_rate": 0.39344262295081966,
+      "average_probability": 0.5986855123974864,
+      "brier": 0.2829981554310946,
+      "paper_roi": -0.22276329484225493
     },
     "3": {
       "archived": 6,
