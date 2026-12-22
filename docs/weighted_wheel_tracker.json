@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T22:39:10.666753+00:00",
+  "updated": "2026-12-22T03:56:55.474091+00:00",
   "forecasts": [
     {
       "event_id": "8710b631f69438db26a552b01d05929e",
@@ -6853,7 +6853,8 @@
       "away_probability": 0.40427900000000005,
       "draw": 0.5891329994166774,
       "favorite": "Charlotte Hornets",
-      "result": "pending"
+      "result": "win",
+      "actual_margin": 11
     },
     {
       "event_id": "f8ea204f50d5bb3fef7bea4eed6acd37",
@@ -6874,7 +6875,8 @@
       "away_probability": 0.543702,
       "draw": 0.2655854536543826,
       "favorite": "New York Knicks",
-      "result": "pending"
+      "result": "win",
+      "actual_margin": 7
     },
     {
       "event_id": "cb8922b3ac0e004b0dbf29e5bf98509e",
@@ -6895,7 +6897,8 @@
       "away_probability": 0.19354000000000005,
       "draw": 0.2954794694019952,
       "favorite": "Orlando Magic",
-      "result": "pending"
+      "result": "win",
+      "actual_margin": 33
     },
     {
       "event_id": "5cfb7d965de425be6f221c01d4fd4d36",
@@ -6916,7 +6919,8 @@
       "away_probability": 0.539631,
       "draw": 0.5382427583604612,
       "favorite": "Portland Trail Blazers",
-      "result": "pending"
+      "result": "loss",
+      "actual_margin": -17
     },
     {
       "event_id": "1e66036661055475504803371bc82ec3",
@@ -6937,7 +6941,8 @@
       "away_probability": 0.30601900000000004,
       "draw": 0.5357110197460838,
       "favorite": "Miami Heat",
-      "result": "pending"
+      "result": "win",
+      "actual_margin": 6
     },
     {
       "event_id": "5a32e711737a0a8e2e2e1882a3d375b9",
@@ -6958,7 +6963,8 @@
       "away_probability": 0.646146,
       "draw": 0.10197868580635217,
       "favorite": "Memphis Grizzlies",
-      "result": "pending"
+      "result": "loss",
+      "actual_margin": -12
     },
     {
       "event_id": "ed4c5282f50add2243a234ceedcd6f90",
@@ -6979,7 +6985,8 @@
       "away_probability": 0.09300299999999995,
       "draw": 0.5835800460834388,
       "favorite": "San Antonio Spurs",
-      "result": "pending"
+      "result": "win",
+      "actual_margin": 15
     },
     {
       "event_id": "f5a5219eab1cc44727004fe2bbc4ea22",
@@ -7000,7 +7007,8 @@
       "away_probability": 0.32636699999999996,
       "draw": 0.632801303482219,
       "favorite": "Minnesota Timberwolves",
-      "result": "pending"
+      "result": "loss",
+      "actual_margin": -6
     },
     {
       "event_id": "483be8704eeb3002663fd426b539bc84",
@@ -7258,25 +7266,25 @@
   "summary": [
     {
       "sport": "All",
-      "wins": 139,
-      "losses": 137,
+      "wins": 144,
+      "losses": 140,
       "pushes": 1,
-      "pending": 41,
-      "accuracy": 0.5036231884057971,
-      "favorite_wins": 171,
-      "favorite_losses": 105,
-      "favorite_accuracy": 0.6195652173913043
+      "pending": 33,
+      "accuracy": 0.5070422535211268,
+      "favorite_wins": 176,
+      "favorite_losses": 108,
+      "favorite_accuracy": 0.6197183098591549
     },
     {
       "sport": "NBA",
-      "wins": 46,
-      "losses": 57,
+      "wins": 51,
+      "losses": 60,
       "pushes": 0,
-      "pending": 10,
-      "accuracy": 0.44660194174757284,
-      "favorite_wins": 61,
-      "favorite_losses": 42,
-      "favorite_accuracy": 0.5922330097087378
+      "pending": 2,
+      "accuracy": 0.4594594594594595,
+      "favorite_wins": 66,
+      "favorite_losses": 45,
+      "favorite_accuracy": 0.5945945945945946
     },
     {
       "sport": "NFL",
