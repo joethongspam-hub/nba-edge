@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T03:21:10.723592+00:00",
+  "updated": "2026-12-23T20:42:43.078969+00:00",
   "forecasts": [
     {
       "book": "draftkings",
@@ -7132,11 +7132,12 @@
       "estimated_decimal_odds": 1.9497645211930925,
       "estimated_ev": 0.2610466448685711,
       "captured": "2026-12-21T22:39:10.446097+00:00",
-      "result": "pending",
+      "result": "loss",
       "leg_results": [
         "win",
-        "pending"
-      ]
+        "loss"
+      ],
+      "units": -1
     },
     {
       "book": "draftkings",
@@ -7168,11 +7169,12 @@
       "estimated_decimal_odds": 1.9035971223021582,
       "estimated_ev": 0.23118701677456088,
       "captured": "2026-12-21T22:39:10.446097+00:00",
-      "result": "pending",
+      "result": "loss",
       "leg_results": [
         "win",
-        "pending"
-      ]
+        "loss"
+      ],
+      "units": -1
     },
     {
       "book": "fanduel",
@@ -7204,11 +7206,12 @@
       "estimated_decimal_odds": 1.9497645211930925,
       "estimated_ev": 0.1652453592334504,
       "captured": "2026-12-21T22:39:10.446097+00:00",
-      "result": "pending",
+      "result": "win",
       "leg_results": [
         "win",
-        "pending"
-      ]
+        "win"
+      ],
+      "units": 0.9497645211930925
     },
     {
       "book": "draftkings",
@@ -7240,11 +7243,12 @@
       "estimated_decimal_odds": 1.9310198899703768,
       "estimated_ev": 0.15404293232220145,
       "captured": "2026-12-21T22:39:10.446097+00:00",
-      "result": "pending",
+      "result": "win",
       "leg_results": [
         "win",
-        "pending"
-      ]
+        "win"
+      ],
+      "units": 0.9310198899703768
     },
     {
       "book": "draftkings",
@@ -7276,11 +7280,12 @@
       "estimated_decimal_odds": 1.988235294117647,
       "estimated_ev": 0.17662463453600008,
       "captured": "2026-12-21T22:39:10.446097+00:00",
-      "result": "pending",
+      "result": "loss",
       "leg_results": [
-        "pending",
-        "pending"
-      ]
+        "win",
+        "loss"
+      ],
+      "units": -1
     },
     {
       "book": "fanduel",
@@ -7312,11 +7317,12 @@
       "estimated_decimal_odds": 1.982923781757601,
       "estimated_ev": 0.17348131628389862,
       "captured": "2026-12-21T22:39:10.446097+00:00",
-      "result": "pending",
+      "result": "loss",
       "leg_results": [
-        "pending",
-        "pending"
-      ]
+        "win",
+        "loss"
+      ],
+      "units": -1
     },
     {
       "book": "draftkings",
@@ -7422,11 +7428,12 @@
       "estimated_decimal_odds": 1.9714285714285713,
       "estimated_ev": 0.12285016291314266,
       "captured": "2026-12-21T22:39:10.446097+00:00",
-      "result": "pending",
+      "result": "loss",
       "leg_results": [
         "win",
-        "pending"
-      ]
+        "loss"
+      ],
+      "units": -1
     },
     {
       "book": "fanduel",
@@ -7495,11 +7502,12 @@
       "estimated_decimal_odds": 1.9661835748792267,
       "estimated_ev": 0.11827010126912563,
       "captured": "2026-12-22T20:52:16.064824+00:00",
-      "result": "pending",
+      "result": "win",
       "leg_results": [
         "win",
-        "pending"
-      ]
+        "win"
+      ],
+      "units": 0.9661835748792267
     },
     {
       "book": "fanduel",
@@ -7531,11 +7539,12 @@
       "estimated_decimal_odds": 1.9346504559270516,
       "estimated_ev": 0.10033558865570069,
       "captured": "2026-12-22T20:52:16.064824+00:00",
-      "result": "pending",
+      "result": "win",
       "leg_results": [
         "win",
-        "pending"
-      ]
+        "win"
+      ],
+      "units": 0.9346504559270516
     },
     {
       "book": "fanduel",
@@ -7608,20 +7617,308 @@
         "pending",
         "pending"
       ]
+    },
+    {
+      "book": "draftkings",
+      "legs": [
+        {
+          "sport": "NHL",
+          "event_id": "f691318dc906e602eb3d1a9e565f7923",
+          "start": "2026-12-27T00:00:00Z",
+          "team": "Carolina Hurricanes",
+          "market": "h2h",
+          "line": null,
+          "odds": -325,
+          "probability": 0.766765,
+          "decimal": 1.3076923076923077
+        },
+        {
+          "sport": "NHL",
+          "event_id": "cc30631327306a79d55eefb6e8533254",
+          "start": "2026-12-27T03:00:00Z",
+          "team": "Los Angeles Kings",
+          "market": "spreads",
+          "line": 1.5,
+          "odds": -250,
+          "probability": 0.779633,
+          "decimal": 1.4
+        }
+      ],
+      "probability": 0.597795297245,
+      "estimated_decimal_odds": 1.8307692307692307,
+      "estimated_ev": 0.09442523649469226,
+      "captured": "2026-12-23T20:42:43.078969+00:00",
+      "result": "pending",
+      "leg_results": [
+        "pending",
+        "pending"
+      ]
+    },
+    {
+      "book": "fanduel",
+      "legs": [
+        {
+          "sport": "NHL",
+          "event_id": "f691318dc906e602eb3d1a9e565f7923",
+          "start": "2026-12-27T00:00:00Z",
+          "team": "Carolina Hurricanes",
+          "market": "h2h",
+          "line": null,
+          "odds": -315,
+          "probability": 0.766765,
+          "decimal": 1.3174603174603174
+        },
+        {
+          "sport": "NHL",
+          "event_id": "cc30631327306a79d55eefb6e8533254",
+          "start": "2026-12-27T03:00:00Z",
+          "team": "Los Angeles Kings",
+          "market": "spreads",
+          "line": 1.5,
+          "odds": -265,
+          "probability": 0.779633,
+          "decimal": 1.3773584905660377
+        }
+      ],
+      "probability": 0.597795297245,
+      "estimated_decimal_odds": 1.8146151542377955,
+      "estimated_ev": 0.08476840551286458,
+      "captured": "2026-12-23T20:42:43.078969+00:00",
+      "result": "pending",
+      "leg_results": [
+        "pending",
+        "pending"
+      ]
+    },
+    {
+      "book": "draftkings",
+      "legs": [
+        {
+          "sport": "NHL",
+          "event_id": "93c0f4b947b1a354841affcf8e99b8ae",
+          "start": "2026-12-27T00:00:00Z",
+          "team": "New York Islanders",
+          "market": "spreads",
+          "line": 1.5,
+          "odds": -225,
+          "probability": 0.766332,
+          "decimal": 1.4444444444444444
+        },
+        {
+          "sport": "NHL",
+          "event_id": "cc30631327306a79d55eefb6e8533254",
+          "start": "2026-12-27T03:00:00Z",
+          "team": "Los Angeles Kings",
+          "market": "spreads",
+          "line": 1.5,
+          "odds": -250,
+          "probability": 0.779633,
+          "decimal": 1.4
+        }
+      ],
+      "probability": 0.5974577161560001,
+      "estimated_decimal_odds": 2.022222222222222,
+      "estimated_ev": 0.20819227044880018,
+      "captured": "2026-12-23T20:42:43.078969+00:00",
+      "result": "pending",
+      "leg_results": [
+        "pending",
+        "pending"
+      ]
+    },
+    {
+      "book": "fanduel",
+      "legs": [
+        {
+          "sport": "NHL",
+          "event_id": "93c0f4b947b1a354841affcf8e99b8ae",
+          "start": "2026-12-27T00:00:00Z",
+          "team": "New York Islanders",
+          "market": "spreads",
+          "line": 1.5,
+          "odds": -230,
+          "probability": 0.766332,
+          "decimal": 1.434782608695652
+        },
+        {
+          "sport": "NHL",
+          "event_id": "cc30631327306a79d55eefb6e8533254",
+          "start": "2026-12-27T03:00:00Z",
+          "team": "Los Angeles Kings",
+          "market": "spreads",
+          "line": 1.5,
+          "odds": -265,
+          "probability": 0.779633,
+          "decimal": 1.3773584905660377
+        }
+      ],
+      "probability": 0.5974577161560001,
+      "estimated_decimal_odds": 1.9762100082034453,
+      "estimated_ev": 0.18070191814586067,
+      "captured": "2026-12-23T20:42:43.078969+00:00",
+      "result": "pending",
+      "leg_results": [
+        "pending",
+        "pending"
+      ]
+    },
+    {
+      "book": "fanduel",
+      "legs": [
+        {
+          "sport": "NHL",
+          "event_id": "93c0f4b947b1a354841affcf8e99b8ae",
+          "start": "2026-12-27T00:00:00Z",
+          "team": "New York Islanders",
+          "market": "spreads",
+          "line": 1.5,
+          "odds": -230,
+          "probability": 0.766332,
+          "decimal": 1.434782608695652
+        },
+        {
+          "sport": "NHL",
+          "event_id": "f691318dc906e602eb3d1a9e565f7923",
+          "start": "2026-12-27T00:00:00Z",
+          "team": "Carolina Hurricanes",
+          "market": "h2h",
+          "line": null,
+          "odds": -315,
+          "probability": 0.766765,
+          "decimal": 1.3174603174603174
+        }
+      ],
+      "probability": 0.58759655598,
+      "estimated_decimal_odds": 1.8902691511387162,
+      "estimated_ev": 0.11071564308434789,
+      "captured": "2026-12-23T20:42:43.078969+00:00",
+      "result": "pending",
+      "leg_results": [
+        "pending",
+        "pending"
+      ]
+    },
+    {
+      "book": "draftkings",
+      "legs": [
+        {
+          "sport": "NHL",
+          "event_id": "93c0f4b947b1a354841affcf8e99b8ae",
+          "start": "2026-12-27T00:00:00Z",
+          "team": "New York Islanders",
+          "market": "spreads",
+          "line": 1.5,
+          "odds": -225,
+          "probability": 0.766332,
+          "decimal": 1.4444444444444444
+        },
+        {
+          "sport": "NHL",
+          "event_id": "f691318dc906e602eb3d1a9e565f7923",
+          "start": "2026-12-27T00:00:00Z",
+          "team": "Carolina Hurricanes",
+          "market": "h2h",
+          "line": null,
+          "odds": -325,
+          "probability": 0.766765,
+          "decimal": 1.3076923076923077
+        }
+      ],
+      "probability": 0.58759655598,
+      "estimated_decimal_odds": 1.8888888888888888,
+      "estimated_ev": 0.10990460574000016,
+      "captured": "2026-12-23T20:42:43.078969+00:00",
+      "result": "pending",
+      "leg_results": [
+        "pending",
+        "pending"
+      ]
+    },
+    {
+      "book": "fanduel",
+      "legs": [
+        {
+          "sport": "NHL",
+          "event_id": "7188f7b47ab2edcafc4395f30da31e56",
+          "start": "2026-12-27T00:00:00Z",
+          "team": "Winnipeg Jets",
+          "market": "spreads",
+          "line": 1.5,
+          "odds": -142,
+          "probability": 0.713268,
+          "decimal": 1.704225352112676
+        },
+        {
+          "sport": "NHL",
+          "event_id": "cc30631327306a79d55eefb6e8533254",
+          "start": "2026-12-27T03:00:00Z",
+          "team": "Los Angeles Kings",
+          "market": "spreads",
+          "line": 1.5,
+          "odds": -265,
+          "probability": 0.779633,
+          "decimal": 1.3773584905660377
+        }
+      ],
+      "probability": 0.556087270644,
+      "estimated_decimal_odds": 2.3473292585702894,
+      "estimated_ev": 0.3053199207011563,
+      "captured": "2026-12-23T20:42:43.078969+00:00",
+      "result": "pending",
+      "leg_results": [
+        "pending",
+        "pending"
+      ]
+    },
+    {
+      "book": "draftkings",
+      "legs": [
+        {
+          "sport": "NHL",
+          "event_id": "7188f7b47ab2edcafc4395f30da31e56",
+          "start": "2026-12-27T00:00:00Z",
+          "team": "Winnipeg Jets",
+          "market": "spreads",
+          "line": 1.5,
+          "odds": -155,
+          "probability": 0.713268,
+          "decimal": 1.6451612903225805
+        },
+        {
+          "sport": "NHL",
+          "event_id": "cc30631327306a79d55eefb6e8533254",
+          "start": "2026-12-27T03:00:00Z",
+          "team": "Los Angeles Kings",
+          "market": "spreads",
+          "line": 1.5,
+          "odds": -250,
+          "probability": 0.779633,
+          "decimal": 1.4
+        }
+      ],
+      "probability": 0.556087270644,
+      "estimated_decimal_odds": 2.3032258064516125,
+      "estimated_ev": 0.28079455238650297,
+      "captured": "2026-12-23T20:42:43.078969+00:00",
+      "result": "pending",
+      "leg_results": [
+        "pending",
+        "pending"
+      ]
     }
   ],
   "summary": {
     "2": {
-      "archived": 198,
-      "pending": 12,
-      "settled": 186,
-      "wins": 75,
-      "losses": 111,
+      "archived": 206,
+      "pending": 11,
+      "settled": 195,
+      "wins": 79,
+      "losses": 116,
       "reduced": 0,
-      "win_rate": 0.4032258064516129,
-      "average_probability": 0.5984383928173871,
-      "brier": 0.2812342129417467,
-      "paper_roi": -0.19926303450334323
+      "win_rate": 0.40512820512820513,
+      "average_probability": 0.5984051182715693,
+      "brier": 0.28136805060480957,
+      "paper_roi": -0.19631438961872869
     },
     "3": {
       "archived": 6,
