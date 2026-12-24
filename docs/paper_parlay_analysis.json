@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T20:42:43.078969+00:00",
+  "updated": "2026-12-24T03:16:10.133590+00:00",
   "status": "Experimental paper analysis; uncalibrated",
   "limitations": [
     "Assumes independent outcomes; distinct games do not guarantee independence.",
@@ -9,186 +9,6 @@
   ],
   "candidates": {
     "2": [
-      {
-        "book": "draftkings",
-        "legs": [
-          {
-            "sport": "NHL",
-            "event_id": "f691318dc906e602eb3d1a9e565f7923",
-            "start": "2026-12-27T00:00:00Z",
-            "team": "Carolina Hurricanes",
-            "market": "h2h",
-            "line": null,
-            "odds": -325,
-            "probability": 0.766765,
-            "decimal": 1.3076923076923077
-          },
-          {
-            "sport": "NHL",
-            "event_id": "cc30631327306a79d55eefb6e8533254",
-            "start": "2026-12-27T03:00:00Z",
-            "team": "Los Angeles Kings",
-            "market": "spreads",
-            "line": 1.5,
-            "odds": -250,
-            "probability": 0.779633,
-            "decimal": 1.4
-          }
-        ],
-        "probability": 0.597795297245,
-        "estimated_decimal_odds": 1.8307692307692307,
-        "estimated_ev": 0.09442523649469226
-      },
-      {
-        "book": "fanduel",
-        "legs": [
-          {
-            "sport": "NHL",
-            "event_id": "f691318dc906e602eb3d1a9e565f7923",
-            "start": "2026-12-27T00:00:00Z",
-            "team": "Carolina Hurricanes",
-            "market": "h2h",
-            "line": null,
-            "odds": -315,
-            "probability": 0.766765,
-            "decimal": 1.3174603174603174
-          },
-          {
-            "sport": "NHL",
-            "event_id": "cc30631327306a79d55eefb6e8533254",
-            "start": "2026-12-27T03:00:00Z",
-            "team": "Los Angeles Kings",
-            "market": "spreads",
-            "line": 1.5,
-            "odds": -265,
-            "probability": 0.779633,
-            "decimal": 1.3773584905660377
-          }
-        ],
-        "probability": 0.597795297245,
-        "estimated_decimal_odds": 1.8146151542377955,
-        "estimated_ev": 0.08476840551286458
-      },
-      {
-        "book": "draftkings",
-        "legs": [
-          {
-            "sport": "NHL",
-            "event_id": "93c0f4b947b1a354841affcf8e99b8ae",
-            "start": "2026-12-27T00:00:00Z",
-            "team": "New York Islanders",
-            "market": "spreads",
-            "line": 1.5,
-            "odds": -225,
-            "probability": 0.766332,
-            "decimal": 1.4444444444444444
-          },
-          {
-            "sport": "NHL",
-            "event_id": "cc30631327306a79d55eefb6e8533254",
-            "start": "2026-12-27T03:00:00Z",
-            "team": "Los Angeles Kings",
-            "market": "spreads",
-            "line": 1.5,
-            "odds": -250,
-            "probability": 0.779633,
-            "decimal": 1.4
-          }
-        ],
-        "probability": 0.5974577161560001,
-        "estimated_decimal_odds": 2.022222222222222,
-        "estimated_ev": 0.20819227044880018
-      },
-      {
-        "book": "fanduel",
-        "legs": [
-          {
-            "sport": "NHL",
-            "event_id": "93c0f4b947b1a354841affcf8e99b8ae",
-            "start": "2026-12-27T00:00:00Z",
-            "team": "New York Islanders",
-            "market": "spreads",
-            "line": 1.5,
-            "odds": -230,
-            "probability": 0.766332,
-            "decimal": 1.434782608695652
-          },
-          {
-            "sport": "NHL",
-            "event_id": "cc30631327306a79d55eefb6e8533254",
-            "start": "2026-12-27T03:00:00Z",
-            "team": "Los Angeles Kings",
-            "market": "spreads",
-            "line": 1.5,
-            "odds": -265,
-            "probability": 0.779633,
-            "decimal": 1.3773584905660377
-          }
-        ],
-        "probability": 0.5974577161560001,
-        "estimated_decimal_odds": 1.9762100082034453,
-        "estimated_ev": 0.18070191814586067
-      },
-      {
-        "book": "fanduel",
-        "legs": [
-          {
-            "sport": "NHL",
-            "event_id": "93c0f4b947b1a354841affcf8e99b8ae",
-            "start": "2026-12-27T00:00:00Z",
-            "team": "New York Islanders",
-            "market": "spreads",
-            "line": 1.5,
-            "odds": -230,
-            "probability": 0.766332,
-            "decimal": 1.434782608695652
-          },
-          {
-            "sport": "NHL",
-            "event_id": "f691318dc906e602eb3d1a9e565f7923",
-            "start": "2026-12-27T00:00:00Z",
-            "team": "Carolina Hurricanes",
-            "market": "h2h",
-            "line": null,
-            "odds": -315,
-            "probability": 0.766765,
-            "decimal": 1.3174603174603174
-          }
-        ],
-        "probability": 0.58759655598,
-        "estimated_decimal_odds": 1.8902691511387162,
-        "estimated_ev": 0.11071564308434789
-      },
-      {
-        "book": "draftkings",
-        "legs": [
-          {
-            "sport": "NHL",
-            "event_id": "93c0f4b947b1a354841affcf8e99b8ae",
-            "start": "2026-12-27T00:00:00Z",
-            "team": "New York Islanders",
-            "market": "spreads",
-            "line": 1.5,
-            "odds": -225,
-            "probability": 0.766332,
-            "decimal": 1.4444444444444444
-          },
-          {
-            "sport": "NHL",
-            "event_id": "f691318dc906e602eb3d1a9e565f7923",
-            "start": "2026-12-27T00:00:00Z",
-            "team": "Carolina Hurricanes",
-            "market": "h2h",
-            "line": null,
-            "odds": -325,
-            "probability": 0.766765,
-            "decimal": 1.3076923076923077
-          }
-        ],
-        "probability": 0.58759655598,
-        "estimated_decimal_odds": 1.8888888888888888,
-        "estimated_ev": 0.10990460574000016
-      },
       {
         "book": "fanduel",
         "legs": [
@@ -200,7 +20,7 @@
             "market": "h2h",
             "line": null,
             "odds": -225,
-            "probability": 0.730382,
+            "probability": 0.778103,
             "decimal": 1.4444444444444444
           },
           {
@@ -211,13 +31,13 @@
             "market": "h2h",
             "line": null,
             "odds": -270,
-            "probability": 0.765788,
+            "probability": 0.801184,
             "decimal": 1.3703703703703702
           }
         ],
-        "probability": 0.559317771016,
+        "probability": 0.623403673952,
         "estimated_decimal_odds": 1.979423868312757,
-        "estimated_ev": 0.10712694592055949
+        "estimated_ev": 0.23398011181445266
       },
       {
         "book": "draftkings",
@@ -230,7 +50,7 @@
             "market": "h2h",
             "line": null,
             "odds": -231,
-            "probability": 0.730382,
+            "probability": 0.778103,
             "decimal": 1.432900432900433
           },
           {
@@ -241,13 +61,133 @@
             "market": "h2h",
             "line": null,
             "odds": -305,
-            "probability": 0.765788,
+            "probability": 0.801184,
             "decimal": 1.3278688524590163
           }
         ],
-        "probability": 0.559317771016,
+        "probability": 0.623403673952,
         "estimated_decimal_odds": 1.9027038535235254,
-        "estimated_ev": 0.06421607825633191
+        "estimated_ev": 0.18615257272919394
+      },
+      {
+        "book": "draftkings",
+        "legs": [
+          {
+            "sport": "NHL",
+            "event_id": "93c0f4b947b1a354841affcf8e99b8ae",
+            "start": "2026-12-27T00:00:00Z",
+            "team": "New York Islanders",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -225,
+            "probability": 0.765892,
+            "decimal": 1.4444444444444444
+          },
+          {
+            "sport": "NHL",
+            "event_id": "cc30631327306a79d55eefb6e8533254",
+            "start": "2026-12-27T03:00:00Z",
+            "team": "Los Angeles Kings",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -250,
+            "probability": 0.78214,
+            "decimal": 1.4
+          }
+        ],
+        "probability": 0.59903476888,
+        "estimated_decimal_odds": 2.022222222222222,
+        "estimated_ev": 0.21138142151288886
+      },
+      {
+        "book": "fanduel",
+        "legs": [
+          {
+            "sport": "NHL",
+            "event_id": "93c0f4b947b1a354841affcf8e99b8ae",
+            "start": "2026-12-27T00:00:00Z",
+            "team": "New York Islanders",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -230,
+            "probability": 0.765892,
+            "decimal": 1.434782608695652
+          },
+          {
+            "sport": "NHL",
+            "event_id": "cc30631327306a79d55eefb6e8533254",
+            "start": "2026-12-27T03:00:00Z",
+            "team": "Los Angeles Kings",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -265,
+            "probability": 0.78214,
+            "decimal": 1.3773584905660377
+          }
+        ],
+        "probability": 0.59903476888,
+        "estimated_decimal_odds": 1.9762100082034453,
+        "estimated_ev": 0.18381850552249368
+      },
+      {
+        "book": "draftkings",
+        "legs": [
+          {
+            "sport": "NHL",
+            "event_id": "f691318dc906e602eb3d1a9e565f7923",
+            "start": "2026-12-27T00:00:00Z",
+            "team": "Carolina Hurricanes",
+            "market": "h2h",
+            "line": null,
+            "odds": -325,
+            "probability": 0.765482,
+            "decimal": 1.3076923076923077
+          },
+          {
+            "sport": "NHL",
+            "event_id": "cc30631327306a79d55eefb6e8533254",
+            "start": "2026-12-27T03:00:00Z",
+            "team": "Los Angeles Kings",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -250,
+            "probability": 0.78214,
+            "decimal": 1.4
+          }
+        ],
+        "probability": 0.59871409148,
+        "estimated_decimal_odds": 1.8307692307692307,
+        "estimated_ev": 0.09610733670953842
+      },
+      {
+        "book": "draftkings",
+        "legs": [
+          {
+            "sport": "NHL",
+            "event_id": "93c0f4b947b1a354841affcf8e99b8ae",
+            "start": "2026-12-27T00:00:00Z",
+            "team": "New York Islanders",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -225,
+            "probability": 0.765892,
+            "decimal": 1.4444444444444444
+          },
+          {
+            "sport": "NHL",
+            "event_id": "f691318dc906e602eb3d1a9e565f7923",
+            "start": "2026-12-27T00:00:00Z",
+            "team": "Carolina Hurricanes",
+            "market": "h2h",
+            "line": null,
+            "odds": -325,
+            "probability": 0.765482,
+            "decimal": 1.3076923076923077
+          }
+        ],
+        "probability": 0.586276539944,
+        "estimated_decimal_odds": 1.8888888888888888,
+        "estimated_ev": 0.10741124211644437
       },
       {
         "book": "fanduel",
@@ -260,7 +200,7 @@
             "market": "spreads",
             "line": 1.5,
             "odds": -142,
-            "probability": 0.713268,
+            "probability": 0.714903,
             "decimal": 1.704225352112676
           },
           {
@@ -271,13 +211,13 @@
             "market": "spreads",
             "line": 1.5,
             "odds": -265,
-            "probability": 0.779633,
+            "probability": 0.78214,
             "decimal": 1.3773584905660377
           }
         ],
-        "probability": 0.556087270644,
+        "probability": 0.55915423242,
         "estimated_decimal_odds": 2.3473292585702894,
-        "estimated_ev": 0.3053199207011563
+        "estimated_ev": 0.3125190898128778
       },
       {
         "book": "draftkings",
@@ -290,7 +230,7 @@
             "market": "spreads",
             "line": 1.5,
             "odds": -155,
-            "probability": 0.713268,
+            "probability": 0.714903,
             "decimal": 1.6451612903225805
           },
           {
@@ -301,13 +241,73 @@
             "market": "spreads",
             "line": 1.5,
             "odds": -250,
-            "probability": 0.779633,
+            "probability": 0.78214,
             "decimal": 1.4
           }
         ],
-        "probability": 0.556087270644,
+        "probability": 0.55915423242,
         "estimated_decimal_odds": 2.3032258064516125,
-        "estimated_ev": 0.28079455238650297
+        "estimated_ev": 0.28785845789638675
+      },
+      {
+        "book": "fanduel",
+        "legs": [
+          {
+            "sport": "NHL",
+            "event_id": "7188f7b47ab2edcafc4395f30da31e56",
+            "start": "2026-12-27T00:00:00Z",
+            "team": "Winnipeg Jets",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -142,
+            "probability": 0.714903,
+            "decimal": 1.704225352112676
+          },
+          {
+            "sport": "NHL",
+            "event_id": "93c0f4b947b1a354841affcf8e99b8ae",
+            "start": "2026-12-27T00:00:00Z",
+            "team": "New York Islanders",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -230,
+            "probability": 0.765892,
+            "decimal": 1.434782608695652
+          }
+        ],
+        "probability": 0.547538488476,
+        "estimated_decimal_odds": 2.4451928965094916,
+        "estimated_ev": 0.3388372225870593
+      },
+      {
+        "book": "draftkings",
+        "legs": [
+          {
+            "sport": "NHL",
+            "event_id": "7188f7b47ab2edcafc4395f30da31e56",
+            "start": "2026-12-27T00:00:00Z",
+            "team": "Winnipeg Jets",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -155,
+            "probability": 0.714903,
+            "decimal": 1.6451612903225805
+          },
+          {
+            "sport": "NHL",
+            "event_id": "93c0f4b947b1a354841affcf8e99b8ae",
+            "start": "2026-12-27T00:00:00Z",
+            "team": "New York Islanders",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -225,
+            "probability": 0.765892,
+            "decimal": 1.4444444444444444
+          }
+        ],
+        "probability": 0.547538488476,
+        "estimated_decimal_odds": 2.376344086021505,
+        "estimated_ev": 0.3011398489590964
       }
     ],
     "3": []
