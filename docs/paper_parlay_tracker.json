@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T20:40:25.066446+00:00",
+  "updated": "2026-12-25T03:07:25.484639+00:00",
   "forecasts": [
     {
       "book": "draftkings",
@@ -7977,12 +7977,48 @@
         "pending",
         "pending"
       ]
+    },
+    {
+      "book": "draftkings",
+      "legs": [
+        {
+          "sport": "NHL",
+          "event_id": "7188f7b47ab2edcafc4395f30da31e56",
+          "start": "2026-12-27T00:00:00Z",
+          "team": "Winnipeg Jets",
+          "market": "spreads",
+          "line": 1.5,
+          "odds": -155,
+          "probability": 0.716217,
+          "decimal": 1.6451612903225805
+        },
+        {
+          "sport": "NHL",
+          "event_id": "f691318dc906e602eb3d1a9e565f7923",
+          "start": "2026-12-27T00:00:00Z",
+          "team": "Carolina Hurricanes",
+          "market": "h2h",
+          "line": null,
+          "odds": -325,
+          "probability": 0.766816,
+          "decimal": 1.3076923076923077
+        }
+      ],
+      "probability": 0.5492066550720001,
+      "estimated_decimal_odds": 2.15136476426799,
+      "estimated_ev": 0.1815438460233847,
+      "captured": "2026-12-25T03:07:25.484639+00:00",
+      "result": "pending",
+      "leg_results": [
+        "pending",
+        "pending"
+      ]
     }
   ],
   "summary": {
     "2": {
-      "archived": 208,
-      "pending": 13,
+      "archived": 209,
+      "pending": 14,
       "settled": 195,
       "wins": 79,
       "losses": 116,
