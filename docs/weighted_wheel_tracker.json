@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T16:20:33.325739+00:00",
+  "updated": "2026-12-25T20:34:10.957032+00:00",
   "forecasts": [
     {
       "event_id": "8710b631f69438db26a552b01d05929e",
@@ -7388,8 +7388,9 @@
       "away_probability": 0.586785,
       "draw": 0.7207376779495982,
       "favorite": "San Antonio Spurs",
-      "result": "pending",
-      "settlement_status": "upcoming"
+      "result": "win",
+      "settlement_status": "upcoming",
+      "actual_margin": 2
     },
     {
       "event_id": "d60e7fc0690e4dff121a086395e24de4",
@@ -8422,25 +8423,25 @@
   "summary": [
     {
       "sport": "All",
-      "wins": 162,
+      "wins": 163,
       "losses": 158,
       "pushes": 1,
-      "pending": 47,
-      "accuracy": 0.50625,
-      "favorite_wins": 193,
+      "pending": 46,
+      "accuracy": 0.5077881619937694,
+      "favorite_wins": 194,
       "favorite_losses": 127,
-      "favorite_accuracy": 0.603125
+      "favorite_accuracy": 0.6043613707165109
     },
     {
       "sport": "NBA",
-      "wins": 62,
+      "wins": 63,
       "losses": 69,
       "pushes": 0,
-      "pending": 6,
-      "accuracy": 0.4732824427480916,
-      "favorite_wins": 77,
+      "pending": 5,
+      "accuracy": 0.4772727272727273,
+      "favorite_wins": 78,
       "favorite_losses": 54,
-      "favorite_accuracy": 0.5877862595419847
+      "favorite_accuracy": 0.5909090909090909
     },
     {
       "sport": "NFL",
