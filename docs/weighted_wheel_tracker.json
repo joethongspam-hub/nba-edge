@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T03:07:25.685951+00:00",
+  "updated": "2026-12-25T16:20:33.325739+00:00",
   "forecasts": [
     {
       "event_id": "8710b631f69438db26a552b01d05929e",
@@ -4896,8 +4896,9 @@
       "away_probability": 0.7052148725381113,
       "draw": 0.8431846815390837,
       "favorite": "Houston Texans",
-      "result": "pending",
-      "settlement_status": "upcoming"
+      "result": "win",
+      "settlement_status": "settled",
+      "actual_margin": 4
     },
     {
       "event_id": "2828c07018dfafbe96aba205809cc7ac",
@@ -8421,14 +8422,14 @@
   "summary": [
     {
       "sport": "All",
-      "wins": 161,
+      "wins": 162,
       "losses": 158,
       "pushes": 1,
-      "pending": 48,
-      "accuracy": 0.5047021943573667,
-      "favorite_wins": 192,
+      "pending": 47,
+      "accuracy": 0.50625,
+      "favorite_wins": 193,
       "favorite_losses": 127,
-      "favorite_accuracy": 0.6018808777429467
+      "favorite_accuracy": 0.603125
     },
     {
       "sport": "NBA",
@@ -8443,14 +8444,14 @@
     },
     {
       "sport": "NFL",
-      "wins": 22,
+      "wins": 23,
       "losses": 22,
       "pushes": 1,
-      "pending": 32,
-      "accuracy": 0.5,
-      "favorite_wins": 30,
+      "pending": 31,
+      "accuracy": 0.5111111111111111,
+      "favorite_wins": 31,
       "favorite_losses": 14,
-      "favorite_accuracy": 0.6818181818181818
+      "favorite_accuracy": 0.6888888888888889
     },
     {
       "sport": "NHL",
