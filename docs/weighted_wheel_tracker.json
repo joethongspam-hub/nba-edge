@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T20:34:10.957032+00:00",
+  "updated": "2026-12-26T03:00:39.049451+00:00",
   "forecasts": [
     {
       "event_id": "8710b631f69438db26a552b01d05929e",
@@ -4919,8 +4919,9 @@
       "away_probability": 0.34295995476276153,
       "draw": 0.5503187632622074,
       "favorite": "Chicago Bears",
-      "result": "pending",
-      "settlement_status": "upcoming"
+      "result": "win",
+      "settlement_status": "upcoming",
+      "actual_margin": 2
     },
     {
       "event_id": "126f27c71e8130ef87de0d137e833d9b",
@@ -4941,8 +4942,9 @@
       "away_probability": 0.5416115894486646,
       "draw": 0.08123854924283858,
       "favorite": "Buffalo Bills",
-      "result": "pending",
-      "settlement_status": "upcoming"
+      "result": "loss",
+      "settlement_status": "upcoming",
+      "actual_margin": -4
     },
     {
       "event_id": "f1af9705dbd2bbe4f1555f080ad06ba2",
@@ -7411,8 +7413,9 @@
       "away_probability": 0.271629,
       "draw": 0.8804134891757621,
       "favorite": "Boston Celtics",
-      "result": "pending",
-      "settlement_status": "upcoming"
+      "result": "loss",
+      "settlement_status": "upcoming",
+      "actual_margin": -46
     },
     {
       "event_id": "dfd908bad3a3bfcae9e08bf128273b18",
@@ -7433,8 +7436,9 @@
       "away_probability": 0.23006000000000004,
       "draw": 0.14985773317451268,
       "favorite": "Los Angeles Lakers",
-      "result": "pending",
-      "settlement_status": "upcoming"
+      "result": "loss",
+      "settlement_status": "upcoming",
+      "actual_margin": -22
     },
     {
       "event_id": "2b7218aa25cf98318a40e6f2469a5c5d",
@@ -8418,41 +8422,146 @@
       "favorite": "Dallas Mavericks",
       "result": "pending",
       "settlement_status": "upcoming"
+    },
+    {
+      "event_id": "de67d90d643a0a3e7b6c41da95a1a0a5",
+      "home": "Washington Wizards",
+      "away": "Portland Trail Blazers",
+      "start": "2026-12-26T18:10:00Z",
+      "book": "fanduel",
+      "market": "h2h",
+      "team": "Portland Trail Blazers",
+      "odds": -235,
+      "sport": "NBA",
+      "version": "weighted-wheel-v1",
+      "captured": "2026-12-26T03:00:39.049451+00:00",
+      "line": null,
+      "model_probability": 0.569082,
+      "push_probability": 0.0,
+      "home_probability": 0.430918,
+      "away_probability": 0.569082,
+      "draw": 0.7442838162950466,
+      "favorite": "Portland Trail Blazers",
+      "result": "pending"
+    },
+    {
+      "event_id": "9309de3312832381732f0c61d63dbf50",
+      "home": "Atlanta Hawks",
+      "away": "Charlotte Hornets",
+      "start": "2026-12-26T20:40:00Z",
+      "book": "fanduel",
+      "market": "h2h",
+      "team": "Atlanta Hawks",
+      "odds": -176,
+      "sport": "NBA",
+      "version": "weighted-wheel-v1",
+      "captured": "2026-12-26T03:00:39.049451+00:00",
+      "line": null,
+      "model_probability": 0.68896,
+      "push_probability": 0.0,
+      "home_probability": 0.68896,
+      "away_probability": 0.31104,
+      "draw": 0.5152519338822594,
+      "favorite": "Atlanta Hawks",
+      "result": "pending"
+    },
+    {
+      "event_id": "a6fc2e76df6f3a0287aa5dd686ed7adf",
+      "home": "Orlando Magic",
+      "away": "Toronto Raptors",
+      "start": "2026-12-27T00:10:00Z",
+      "book": "fanduel",
+      "market": "h2h",
+      "team": "Toronto Raptors",
+      "odds": 128,
+      "sport": "NBA",
+      "version": "weighted-wheel-v1",
+      "captured": "2026-12-26T03:00:39.049451+00:00",
+      "line": null,
+      "model_probability": 0.302495,
+      "push_probability": 0.0,
+      "home_probability": 0.697505,
+      "away_probability": 0.30249499999999996,
+      "draw": 0.9670269106131403,
+      "favorite": "Orlando Magic",
+      "result": "pending"
+    },
+    {
+      "event_id": "c93e7c4124dedbbbdae8c014f49b46ce",
+      "home": "Dallas Mavericks",
+      "away": "Phoenix Suns",
+      "start": "2026-12-27T01:10:00Z",
+      "book": "fanduel",
+      "market": "h2h",
+      "team": "Dallas Mavericks",
+      "odds": -154,
+      "sport": "NBA",
+      "version": "weighted-wheel-v1",
+      "captured": "2026-12-26T03:00:39.049451+00:00",
+      "line": null,
+      "model_probability": 0.702961,
+      "push_probability": 0.0,
+      "home_probability": 0.702961,
+      "away_probability": 0.29703900000000005,
+      "draw": 0.2722009191597654,
+      "favorite": "Dallas Mavericks",
+      "result": "pending"
+    },
+    {
+      "event_id": "ab2c8ee57af001c27ae4db05e15e3b00",
+      "home": "Los Angeles Clippers",
+      "away": "Memphis Grizzlies",
+      "start": "2026-12-27T03:40:00Z",
+      "book": "fanduel",
+      "market": "h2h",
+      "team": "Memphis Grizzlies",
+      "odds": -350,
+      "sport": "NBA",
+      "version": "weighted-wheel-v1",
+      "captured": "2026-12-26T03:00:39.049451+00:00",
+      "line": null,
+      "model_probability": 0.719949,
+      "push_probability": 0.0,
+      "home_probability": 0.280051,
+      "away_probability": 0.719949,
+      "draw": 0.3125716825211967,
+      "favorite": "Memphis Grizzlies",
+      "result": "pending"
     }
   ],
   "summary": [
     {
       "sport": "All",
-      "wins": 163,
-      "losses": 158,
+      "wins": 164,
+      "losses": 161,
       "pushes": 1,
-      "pending": 46,
-      "accuracy": 0.5077881619937694,
-      "favorite_wins": 194,
-      "favorite_losses": 127,
-      "favorite_accuracy": 0.6043613707165109
+      "pending": 47,
+      "accuracy": 0.5046153846153846,
+      "favorite_wins": 197,
+      "favorite_losses": 128,
+      "favorite_accuracy": 0.6061538461538462
     },
     {
       "sport": "NBA",
       "wins": 63,
-      "losses": 69,
+      "losses": 71,
       "pushes": 0,
-      "pending": 5,
-      "accuracy": 0.4772727272727273,
-      "favorite_wins": 78,
-      "favorite_losses": 54,
-      "favorite_accuracy": 0.5909090909090909
+      "pending": 8,
+      "accuracy": 0.4701492537313433,
+      "favorite_wins": 79,
+      "favorite_losses": 55,
+      "favorite_accuracy": 0.5895522388059702
     },
     {
       "sport": "NFL",
-      "wins": 23,
-      "losses": 22,
+      "wins": 24,
+      "losses": 23,
       "pushes": 1,
-      "pending": 31,
-      "accuracy": 0.5111111111111111,
-      "favorite_wins": 31,
+      "pending": 29,
+      "accuracy": 0.5106382978723404,
+      "favorite_wins": 33,
       "favorite_losses": 14,
-      "favorite_accuracy": 0.6888888888888889
+      "favorite_accuracy": 0.7021276595744681
     },
     {
       "sport": "NHL",

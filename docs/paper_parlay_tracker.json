@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T20:34:10.748745+00:00",
+  "updated": "2026-12-26T03:00:38.876888+00:00",
   "forecasts": [
     {
       "book": "draftkings",
@@ -7576,11 +7576,12 @@
       "estimated_decimal_odds": 1.9740259740259742,
       "estimated_ev": 0.10703972213859747,
       "captured": "2026-12-23T03:21:10.723592+00:00",
-      "result": "pending",
+      "result": "loss",
       "leg_results": [
-        "pending",
-        "pending"
-      ]
+        "win",
+        "loss"
+      ],
+      "units": -1
     },
     {
       "book": "draftkings",
@@ -7612,11 +7613,12 @@
       "estimated_decimal_odds": 1.9027038535235254,
       "estimated_ev": 0.06704206177228689,
       "captured": "2026-12-23T03:21:10.723592+00:00",
-      "result": "pending",
+      "result": "loss",
       "leg_results": [
-        "pending",
-        "pending"
-      ]
+        "win",
+        "loss"
+      ],
+      "units": -1
     },
     {
       "book": "draftkings",
@@ -8013,20 +8015,164 @@
         "pending",
         "pending"
       ]
+    },
+    {
+      "book": "fanduel",
+      "legs": [
+        {
+          "sport": "NBA",
+          "event_id": "c93e7c4124dedbbbdae8c014f49b46ce",
+          "start": "2026-12-27T01:10:00Z",
+          "team": "Dallas Mavericks",
+          "market": "h2h",
+          "line": null,
+          "odds": -154,
+          "probability": 0.702961,
+          "decimal": 1.6493506493506493
+        },
+        {
+          "sport": "NHL",
+          "event_id": "cc30631327306a79d55eefb6e8533254",
+          "start": "2026-12-27T03:00:00Z",
+          "team": "Los Angeles Kings",
+          "market": "spreads",
+          "line": 1.5,
+          "odds": -250,
+          "probability": 0.784989,
+          "decimal": 1.4
+        }
+      ],
+      "probability": 0.551816652429,
+      "estimated_decimal_odds": 2.309090909090909,
+      "estimated_ev": 0.2741948156087819,
+      "captured": "2026-12-26T03:00:38.876888+00:00",
+      "result": "pending",
+      "leg_results": [
+        "pending",
+        "pending"
+      ]
+    },
+    {
+      "book": "draftkings",
+      "legs": [
+        {
+          "sport": "NBA",
+          "event_id": "c93e7c4124dedbbbdae8c014f49b46ce",
+          "start": "2026-12-27T01:10:00Z",
+          "team": "Dallas Mavericks",
+          "market": "h2h",
+          "line": null,
+          "odds": -161,
+          "probability": 0.702961,
+          "decimal": 1.62111801242236
+        },
+        {
+          "sport": "NHL",
+          "event_id": "cc30631327306a79d55eefb6e8533254",
+          "start": "2026-12-27T03:00:00Z",
+          "team": "Los Angeles Kings",
+          "market": "spreads",
+          "line": 1.5,
+          "odds": -250,
+          "probability": 0.784989,
+          "decimal": 1.4
+        }
+      ],
+      "probability": 0.551816652429,
+      "estimated_decimal_odds": 2.269565217391304,
+      "estimated_ev": 0.25238388073016504,
+      "captured": "2026-12-26T03:00:38.876888+00:00",
+      "result": "pending",
+      "leg_results": [
+        "pending",
+        "pending"
+      ]
+    },
+    {
+      "book": "fanduel",
+      "legs": [
+        {
+          "sport": "NBA",
+          "event_id": "c93e7c4124dedbbbdae8c014f49b46ce",
+          "start": "2026-12-27T01:10:00Z",
+          "team": "Dallas Mavericks",
+          "market": "h2h",
+          "line": null,
+          "odds": -154,
+          "probability": 0.702961,
+          "decimal": 1.6493506493506493
+        },
+        {
+          "sport": "NHL",
+          "event_id": "93c0f4b947b1a354841affcf8e99b8ae",
+          "start": "2026-12-27T00:00:00Z",
+          "team": "New York Islanders",
+          "market": "spreads",
+          "line": 1.5,
+          "odds": -230,
+          "probability": 0.760428,
+          "decimal": 1.434782608695652
+        }
+      ],
+      "probability": 0.534551227308,
+      "estimated_decimal_odds": 2.3664596273291925,
+      "estimated_ev": 0.26499389816365215,
+      "captured": "2026-12-26T03:00:38.876888+00:00",
+      "result": "pending",
+      "leg_results": [
+        "pending",
+        "pending"
+      ]
+    },
+    {
+      "book": "draftkings",
+      "legs": [
+        {
+          "sport": "NBA",
+          "event_id": "c93e7c4124dedbbbdae8c014f49b46ce",
+          "start": "2026-12-27T01:10:00Z",
+          "team": "Dallas Mavericks",
+          "market": "h2h",
+          "line": null,
+          "odds": -161,
+          "probability": 0.702961,
+          "decimal": 1.62111801242236
+        },
+        {
+          "sport": "NHL",
+          "event_id": "93c0f4b947b1a354841affcf8e99b8ae",
+          "start": "2026-12-27T00:00:00Z",
+          "team": "New York Islanders",
+          "market": "spreads",
+          "line": 1.5,
+          "odds": -225,
+          "probability": 0.760428,
+          "decimal": 1.4444444444444444
+        }
+      ],
+      "probability": 0.534551227308,
+      "estimated_decimal_odds": 2.341614906832298,
+      "estimated_ev": 0.25171312232991294,
+      "captured": "2026-12-26T03:00:38.876888+00:00",
+      "result": "pending",
+      "leg_results": [
+        "pending",
+        "pending"
+      ]
     }
   ],
   "summary": {
     "2": {
-      "archived": 209,
-      "pending": 14,
-      "settled": 195,
+      "archived": 213,
+      "pending": 16,
+      "settled": 197,
       "wins": 79,
-      "losses": 116,
+      "losses": 118,
       "reduced": 0,
-      "win_rate": 0.40512820512820513,
-      "average_probability": 0.5984051182715693,
-      "brier": 0.28136805060480957,
-      "paper_roi": -0.19631438961872869
+      "win_rate": 0.4010152284263959,
+      "average_probability": 0.5980233710519187,
+      "brier": 0.2817044158172362,
+      "paper_roi": -0.20447363439417307
     },
     "3": {
       "archived": 6,
