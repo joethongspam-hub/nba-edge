@@ -3249,6 +3249,37 @@
           "probability": 0.7697584304815619,
           "margin": 1.84256328043622
         }
+      },
+      "confirmed_snapshot": {
+        "home": "Carolina Hurricanes",
+        "away": "Pittsburgh Penguins",
+        "start": "2026-12-27T00:00:00+00:00",
+        "observed_at": "2026-12-26T23:40:47.643317+00:00",
+        "home_goalie": "Pyotr Kochetkov",
+        "away_goalie": "Arturs Silovs",
+        "both_confirmed": true,
+        "forecasts": {
+          "0.0": {
+            "probability": 0.764270611880261,
+            "margin": 1.7853413193310859
+          },
+          "0.25": {
+            "probability": 0.7648968816966207,
+            "margin": 1.794341319331086
+          },
+          "0.5": {
+            "probability": 0.7655205410607088,
+            "margin": 1.8033413193310857
+          },
+          "0.75": {
+            "probability": 0.7661416094829052,
+            "margin": 1.8123413193310856
+          },
+          "1.0": {
+            "probability": 0.7667601062342291,
+            "margin": 1.8213413193310855
+          }
+        }
       }
     },
     "Nashville Predators|Detroit Red Wings|2026-12-27T00:00:00+00:00": {
@@ -3311,6 +3342,37 @@
           "probability": 0.5485989608480267,
           "margin": 0.31139524853503026
         }
+      },
+      "confirmed_snapshot": {
+        "home": "Minnesota Wild",
+        "away": "Winnipeg Jets",
+        "start": "2026-12-27T00:00:00+00:00",
+        "observed_at": "2026-12-26T23:40:47.643317+00:00",
+        "home_goalie": "Jesper Wallstedt",
+        "away_goalie": "Stuart Skinner",
+        "both_confirmed": true,
+        "forecasts": {
+          "0.0": {
+            "probability": 0.51310051710804,
+            "margin": 0.08487114274559696
+          },
+          "0.25": {
+            "probability": 0.5229573305126637,
+            "margin": 0.14837114274559646
+          },
+          "0.5": {
+            "probability": 0.5328559697485926,
+            "margin": 0.21187114274559704
+          },
+          "0.75": {
+            "probability": 0.5427914903755333,
+            "margin": 0.27537114274559693
+          },
+          "1.0": {
+            "probability": 0.5527588160263381,
+            "margin": 0.33887114274559677
+          }
+        }
       }
     },
     "Washington Capitals|Columbus Blue Jackets|2026-12-27T01:00:00+00:00": {
@@ -3342,12 +3404,105 @@
           "probability": 0.6735440299307033,
           "margin": 1.1301846174205623
         }
+      },
+      "confirmed_snapshot": {
+        "home": "Washington Capitals",
+        "away": "Columbus Blue Jackets",
+        "start": "2026-12-27T01:00:00+00:00",
+        "observed_at": "2026-12-26T23:40:47.643317+00:00",
+        "home_goalie": "Logan Thompson",
+        "away_goalie": "Jet Greaves",
+        "both_confirmed": true,
+        "forecasts": {
+          "0.0": {
+            "probability": 0.6220032723949982,
+            "margin": 0.8055935023694824
+          },
+          "0.25": {
+            "probability": 0.6338327394343783,
+            "margin": 0.8795935023694826
+          },
+          "0.5": {
+            "probability": 0.6457406741218465,
+            "margin": 0.9535935023694826
+          },
+          "0.75": {
+            "probability": 0.6577192908374022,
+            "margin": 1.0275935023694827
+          },
+          "1.0": {
+            "probability": 0.669760265769735,
+            "margin": 1.1015935023694823
+          }
+        }
+      }
+    },
+    "Los Angeles Kings|Utah Mammoth|2026-12-27T03:00:00+00:00": {
+      "home": "Los Angeles Kings",
+      "away": "Utah Mammoth",
+      "start": "2026-12-27T03:00:00+00:00",
+      "observed_at": "2026-12-26T23:40:47.643317+00:00",
+      "home_goalie": "Anton Forsberg",
+      "away_goalie": "Karel Vejmelka",
+      "both_confirmed": false,
+      "forecasts": {
+        "0.0": {
+          "probability": 0.570877083557231,
+          "margin": 0.4624622219530699
+        },
+        "0.25": {
+          "probability": 0.5758515366205561,
+          "margin": 0.49183722195307006
+        },
+        "0.5": {
+          "probability": 0.5808889126092626,
+          "margin": 0.5212122219530698
+        },
+        "0.75": {
+          "probability": 0.5859904587815493,
+          "margin": 0.5505872219530697
+        },
+        "1.0": {
+          "probability": 0.5911574595014664,
+          "margin": 0.5799622219530705
+        }
+      }
+    },
+    "San Jose Sharks|Vegas Golden Knights|2026-12-27T03:00:00+00:00": {
+      "home": "San Jose Sharks",
+      "away": "Vegas Golden Knights",
+      "start": "2026-12-27T03:00:00+00:00",
+      "observed_at": "2026-12-26T23:40:47.643317+00:00",
+      "home_goalie": "Alex Nedeljkovic",
+      "away_goalie": "Adin Hill",
+      "both_confirmed": false,
+      "forecasts": {
+        "0.0": {
+          "probability": 0.46195331801216677,
+          "margin": -0.249262588321506
+        },
+        "0.25": {
+          "probability": 0.46510577138457126,
+          "margin": -0.22863758832150594
+        },
+        "0.5": {
+          "probability": 0.4682580314449634,
+          "margin": -0.20801258832150574
+        },
+        "0.75": {
+          "probability": 0.47140992306758045,
+          "margin": -0.187387588321506
+        },
+        "1.0": {
+          "probability": 0.47456127152539346,
+          "margin": -0.16676258832150612
+        }
       }
     }
   },
-  "updated": "2026-12-26T19:26:05.280034+00:00",
+  "updated": "2026-12-26T23:40:47.643317+00:00",
   "summary": {
-    "recorded": 91,
+    "recorded": 93,
     "settled": 84,
     "all": {
       "0.0": {

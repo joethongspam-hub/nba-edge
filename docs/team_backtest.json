@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-26T19:26:05.280026+00:00",
+  "updated": "2026-12-26T23:40:47.643314+00:00",
   "sports": [
     {
       "sport": "NBA",
-      "games": 334,
-      "available_games": 458,
-      "decisive": 334,
-      "accuracy": 0.6167664670658682,
-      "brier": 0.4537137372435449,
-      "margin_mae": 11.526736526946108,
+      "games": 336,
+      "available_games": 460,
+      "decisive": 336,
+      "accuracy": 0.6130952380952381,
+      "brier": 0.45576781247367265,
+      "margin_mae": 11.523630952380952,
       "calibration": [
         {
           "low": 0,
           "high": 0.5,
-          "n": 124,
-          "predicted": 0.3627446612903226,
-          "observed": 0.33064516129032256
+          "n": 125,
+          "predicted": 0.363289168,
+          "observed": 0.336
         },
         {
           "low": 0.5,
@@ -27,9 +27,9 @@
         {
           "low": 0.6,
           "high": 0.7,
-          "n": 57,
-          "predicted": 0.6500425964912281,
-          "observed": 0.43859649122807015
+          "n": 58,
+          "predicted": 0.6507155,
+          "observed": 0.43103448275862066
         },
         {
           "low": 0.7,
@@ -3720,38 +3720,60 @@
           "correct": true,
           "brier": 0.436321847858,
           "margin_error": 7.01
+        },
+        {
+          "time": "2026-12-26T18:00:00+00:00",
+          "home": "Washington Wizards",
+          "away": "Portland Trail Blazers",
+          "home_probability": 0.430808,
+          "tie_probability": 0.0,
+          "actual": "win",
+          "correct": false,
+          "brier": 0.6479590657279998,
+          "margin_error": 12.09
+        },
+        {
+          "time": "2026-12-26T20:30:00+00:00",
+          "home": "Atlanta Hawks",
+          "away": "Charlotte Hornets",
+          "home_probability": 0.689071,
+          "tie_probability": 0.0,
+          "actual": "loss",
+          "correct": false,
+          "brier": 0.9496376860819999,
+          "margin_error": 9.92
         }
       ],
       "calibration_holdout": {
         "status": "Experimental holdout",
         "scale": 0.75,
-        "split": "2026-12-04",
-        "training_games": 198,
+        "split": "2026-12-05",
+        "training_games": 201,
         "baseline": {
-          "games": 136,
-          "brier": 0.4680297526033383,
-          "log_loss": 0.6572847278255739,
-          "accuracy": 0.5955882352941176
+          "games": 135,
+          "brier": 0.47707254089432594,
+          "log_loss": 0.6672550008143243,
+          "accuracy": 0.5851851851851851
         },
         "challenger": {
-          "games": 136,
-          "brier": 0.4629743433761426,
-          "log_loss": 0.653422748347796,
-          "accuracy": 0.5955882352941176
+          "games": 135,
+          "brier": 0.4700869292530585,
+          "log_loss": 0.660938470659154,
+          "accuracy": 0.5851851851851851
         },
         "coin_flip": {
-          "games": 136,
+          "games": 135,
           "brier": 0.5,
-          "log_loss": 0.6931471805599463,
-          "accuracy": 0.4632352941176471
+          "log_loss": 0.6931471805599462,
+          "accuracy": 0.45925925925925926
         },
-        "home_only_accuracy": 0.4632352941176471
+        "home_only_accuracy": 0.45925925925925926
       },
       "parameter_holdout": {
         "status": "Experimental holdout",
-        "games": 334,
-        "training_games": 198,
-        "split": "2026-12-04",
+        "games": 336,
+        "training_games": 201,
+        "split": "2026-12-05",
         "tested": 11,
         "baseline_params": {
           "lookback": 84,
@@ -3768,16 +3790,16 @@
           "margin_sd": 12
         },
         "baseline": {
-          "games": 136,
-          "brier": 0.46802978578659526,
-          "mae": 11.827088531718621,
-          "accuracy": 0.5955882352941176
+          "games": 135,
+          "brier": 0.47707256999888686,
+          "mae": 11.912183772423429,
+          "accuracy": 0.5851851851851851
         },
         "challenger": {
-          "games": 136,
-          "brier": 0.44323315728375,
-          "mae": 11.554026669804855,
-          "accuracy": 0.6323529411764706
+          "games": 135,
+          "brier": 0.4521191489583582,
+          "mae": 11.66866459378237,
+          "accuracy": 0.6222222222222222
         },
         "training": [
           {
@@ -3788,10 +3810,10 @@
               "home_advantage": 2.5,
               "margin_sd": 12
             },
-            "games": 198,
-            "brier": 0.44388049886705766,
-            "mae": 11.320702888202401,
-            "accuracy": 0.6313131313131313
+            "games": 201,
+            "brier": 0.4414586522972793,
+            "mae": 11.262929514825416,
+            "accuracy": 0.6318407960199005
           },
           {
             "params": {
@@ -3801,10 +3823,10 @@
               "home_advantage": 2.5,
               "margin_sd": 12
             },
-            "games": 198,
-            "brier": 0.44380501948442863,
-            "mae": 11.31519326005814,
-            "accuracy": 0.6313131313131313
+            "games": 201,
+            "brier": 0.44165135563833285,
+            "mae": 11.259765798141459,
+            "accuracy": 0.6318407960199005
           },
           {
             "params": {
@@ -3814,10 +3836,10 @@
               "home_advantage": 2.5,
               "margin_sd": 12
             },
-            "games": 198,
-            "brier": 0.44388049886705766,
-            "mae": 11.320702888202401,
-            "accuracy": 0.6313131313131313
+            "games": 201,
+            "brier": 0.4414586522972793,
+            "mae": 11.262929514825416,
+            "accuracy": 0.6318407960199005
           },
           {
             "params": {
@@ -3827,10 +3849,10 @@
               "home_advantage": 2.5,
               "margin_sd": 12
             },
-            "games": 198,
-            "brier": 0.44274545367736096,
-            "mae": 11.336087470563502,
-            "accuracy": 0.6262626262626263
+            "games": 201,
+            "brier": 0.44140621085740833,
+            "mae": 11.283241659225066,
+            "accuracy": 0.6268656716417911
           },
           {
             "params": {
@@ -3840,10 +3862,10 @@
               "home_advantage": 2.5,
               "margin_sd": 12
             },
-            "games": 198,
-            "brier": 0.4450539514129907,
-            "mae": 11.3261897785136,
-            "accuracy": 0.6363636363636364
+            "games": 201,
+            "brier": 0.4422099678464031,
+            "mae": 11.2670385074061,
+            "accuracy": 0.6368159203980099
           },
           {
             "params": {
@@ -3853,10 +3875,10 @@
               "home_advantage": 2.5,
               "margin_sd": 12
             },
-            "games": 198,
-            "brier": 0.4473397984649474,
-            "mae": 11.530775508820815,
-            "accuracy": 0.6363636363636364
+            "games": 201,
+            "brier": 0.44468065793219175,
+            "mae": 11.481217642490039,
+            "accuracy": 0.6368159203980099
           },
           {
             "params": {
@@ -3866,10 +3888,10 @@
               "home_advantage": 2.5,
               "margin_sd": 12
             },
-            "games": 198,
-            "brier": 0.44443625390911645,
-            "mae": 11.269779667465672,
-            "accuracy": 0.6313131313131313
+            "games": 201,
+            "brier": 0.4423289367587682,
+            "mae": 11.198260501548736,
+            "accuracy": 0.6318407960199005
           },
           {
             "params": {
@@ -3879,10 +3901,10 @@
               "home_advantage": 0,
               "margin_sd": 12
             },
-            "games": 198,
-            "brier": 0.43740219453488166,
-            "mae": 11.204101805640187,
-            "accuracy": 0.6363636363636364
+            "games": 201,
+            "brier": 0.4347087897899955,
+            "mae": 11.122789048690455,
+            "accuracy": 0.6368159203980099
           },
           {
             "params": {
@@ -3892,10 +3914,10 @@
               "home_advantage": 3.75,
               "margin_sd": 12
             },
-            "games": 198,
-            "brier": 0.4551183670977726,
-            "mae": 11.51300178306471,
-            "accuracy": 0.6262626262626263
+            "games": 201,
+            "brier": 0.45283407197738146,
+            "mae": 11.471203263460097,
+            "accuracy": 0.6268656716417911
           },
           {
             "params": {
@@ -3905,10 +3927,10 @@
               "home_advantage": 2.5,
               "margin_sd": 9.600000000000001
             },
-            "games": 198,
-            "brier": 0.4541975994989213,
-            "mae": 11.320702888202401,
-            "accuracy": 0.6313131313131313
+            "games": 201,
+            "brier": 0.4515215141790392,
+            "mae": 11.262929514825416,
+            "accuracy": 0.6318407960199005
           },
           {
             "params": {
@@ -3918,10 +3940,10 @@
               "home_advantage": 2.5,
               "margin_sd": 14.399999999999999
             },
-            "games": 198,
-            "brier": 0.44026637472456714,
-            "mae": 11.320702888202401,
-            "accuracy": 0.6313131313131313
+            "games": 201,
+            "brier": 0.4380892078326523,
+            "mae": 11.262929514825416,
+            "accuracy": 0.6318407960199005
           }
         ]
       }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T19:26:05.488109+00:00",
+  "updated": "2026-12-26T23:40:47.813315+00:00",
   "forecasts": [
     {
       "event_id": "8710b631f69438db26a552b01d05929e",
@@ -8445,8 +8445,9 @@
       "away_probability": 0.569082,
       "draw": 0.7442838162950466,
       "favorite": "Portland Trail Blazers",
-      "result": "pending",
-      "settlement_status": "upcoming"
+      "result": "loss",
+      "settlement_status": "upcoming",
+      "actual_margin": -10
     },
     {
       "event_id": "9309de3312832381732f0c61d63dbf50",
@@ -8467,8 +8468,9 @@
       "away_probability": 0.31104,
       "draw": 0.5152519338822594,
       "favorite": "Atlanta Hawks",
-      "result": "pending",
-      "settlement_status": "upcoming"
+      "result": "loss",
+      "settlement_status": "upcoming",
+      "actual_margin": -4
     },
     {
       "event_id": "a6fc2e76df6f3a0287aa5dd686ed7adf",
@@ -8724,30 +8726,51 @@
       "draw": 0.4904632354330769,
       "favorite": "Colorado Avalanche",
       "result": "pending"
+    },
+    {
+      "event_id": "1d08c42d1c7e9e05aa7999caa59e843d",
+      "home": "Houston Rockets",
+      "away": "Oklahoma City Thunder",
+      "start": "2026-12-27T20:40:00Z",
+      "book": "fanduel",
+      "market": "h2h",
+      "team": "Houston Rockets",
+      "odds": -1000,
+      "sport": "NBA",
+      "version": "weighted-wheel-v1",
+      "captured": "2026-12-26T23:40:47.813315+00:00",
+      "line": null,
+      "model_probability": 0.742008,
+      "push_probability": 0.0,
+      "home_probability": 0.742008,
+      "away_probability": 0.257992,
+      "draw": 0.46526149570058273,
+      "favorite": "Houston Rockets",
+      "result": "pending"
     }
   ],
   "summary": [
     {
       "sport": "All",
       "wins": 166,
-      "losses": 162,
+      "losses": 164,
       "pushes": 1,
-      "pending": 53,
-      "accuracy": 0.5060975609756098,
+      "pending": 52,
+      "accuracy": 0.503030303030303,
       "favorite_wins": 198,
-      "favorite_losses": 130,
-      "favorite_accuracy": 0.6036585365853658
+      "favorite_losses": 132,
+      "favorite_accuracy": 0.6
     },
     {
       "sport": "NBA",
       "wins": 64,
-      "losses": 72,
+      "losses": 74,
       "pushes": 0,
-      "pending": 9,
-      "accuracy": 0.47058823529411764,
+      "pending": 8,
+      "accuracy": 0.463768115942029,
       "favorite_wins": 79,
-      "favorite_losses": 57,
-      "favorite_accuracy": 0.5808823529411765
+      "favorite_losses": 59,
+      "favorite_accuracy": 0.572463768115942
     },
     {
       "sport": "NFL",
