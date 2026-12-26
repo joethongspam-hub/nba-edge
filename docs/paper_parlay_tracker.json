@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T03:00:38.876888+00:00",
+  "updated": "2026-12-26T19:26:05.280026+00:00",
   "forecasts": [
     {
       "book": "draftkings",
@@ -8159,12 +8159,48 @@
         "pending",
         "pending"
       ]
+    },
+    {
+      "book": "draftkings",
+      "legs": [
+        {
+          "sport": "NHL",
+          "event_id": "183d00f3b95fd677662f3e82848834a2",
+          "start": "2026-12-28T00:10:00Z",
+          "team": "New Jersey Devils",
+          "market": "h2h",
+          "line": null,
+          "odds": -205,
+          "probability": 0.742726,
+          "decimal": 1.4878048780487805
+        },
+        {
+          "sport": "NHL",
+          "event_id": "fd30e84081191d7299710432b3f7ca7b",
+          "start": "2026-12-28T00:10:00Z",
+          "team": "New York Islanders",
+          "market": "spreads",
+          "line": 1.5,
+          "odds": -162,
+          "probability": 0.740955,
+          "decimal": 1.617283950617284
+        }
+      ],
+      "probability": 0.55032654333,
+      "estimated_decimal_odds": 2.406202950918398,
+      "estimated_ev": 0.32419735252936777,
+      "captured": "2026-12-26T19:26:05.280026+00:00",
+      "result": "pending",
+      "leg_results": [
+        "pending",
+        "pending"
+      ]
     }
   ],
   "summary": {
     "2": {
-      "archived": 213,
-      "pending": 16,
+      "archived": 214,
+      "pending": 17,
       "settled": 197,
       "wins": 79,
       "losses": 118,

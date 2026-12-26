@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T03:00:38.876888+00:00",
+  "updated": "2026-12-26T19:26:05.280026+00:00",
   "status": "Experimental paper analysis; uncalibrated",
   "limitations": [
     "Assumes independent outcomes; distinct games do not guarantee independence.",
@@ -20,7 +20,7 @@
             "market": "spreads",
             "line": 1.5,
             "odds": -225,
-            "probability": 0.760428,
+            "probability": 0.760144,
             "decimal": 1.4444444444444444
           },
           {
@@ -31,13 +31,13 @@
             "market": "spreads",
             "line": 1.5,
             "odds": -250,
-            "probability": 0.784989,
+            "probability": 0.78503,
             "decimal": 1.4
           }
         ],
-        "probability": 0.596927615292,
+        "probability": 0.59673584432,
         "estimated_decimal_odds": 2.022222222222222,
-        "estimated_ev": 0.20712028870159993
+        "estimated_ev": 0.2067324851804444
       },
       {
         "book": "fanduel",
@@ -49,9 +49,9 @@
             "team": "New York Islanders",
             "market": "spreads",
             "line": 1.5,
-            "odds": -230,
-            "probability": 0.760428,
-            "decimal": 1.434782608695652
+            "odds": -250,
+            "probability": 0.760144,
+            "decimal": 1.4
           },
           {
             "sport": "NHL",
@@ -61,13 +61,13 @@
             "market": "spreads",
             "line": 1.5,
             "odds": -250,
-            "probability": 0.784989,
+            "probability": 0.78503,
             "decimal": 1.4
           }
         ],
-        "probability": 0.596927615292,
-        "estimated_decimal_odds": 2.008695652173913,
-        "estimated_ev": 0.19904590549958256
+        "probability": 0.59673584432,
+        "estimated_decimal_odds": 1.9599999999999997,
+        "estimated_ev": 0.16960225486719982
       },
       {
         "book": "draftkings",
@@ -79,9 +79,9 @@
             "team": "Winnipeg Jets",
             "market": "spreads",
             "line": 1.5,
-            "odds": -155,
-            "probability": 0.717314,
-            "decimal": 1.6451612903225805
+            "odds": -142,
+            "probability": 0.717093,
+            "decimal": 1.704225352112676
           },
           {
             "sport": "NHL",
@@ -91,13 +91,13 @@
             "market": "spreads",
             "line": 1.5,
             "odds": -250,
-            "probability": 0.784989,
+            "probability": 0.78503,
             "decimal": 1.4
           }
         ],
-        "probability": 0.5630835995460001,
-        "estimated_decimal_odds": 2.3032258064516125,
-        "estimated_ev": 0.29690867766401285
+        "probability": 0.56293951779,
+        "estimated_decimal_odds": 2.3859154929577464,
+        "estimated_ev": 0.34312611709332375
       },
       {
         "book": "fanduel",
@@ -109,9 +109,9 @@
             "team": "Winnipeg Jets",
             "market": "spreads",
             "line": 1.5,
-            "odds": -158,
-            "probability": 0.717314,
-            "decimal": 1.6329113924050633
+            "odds": -142,
+            "probability": 0.717093,
+            "decimal": 1.704225352112676
           },
           {
             "sport": "NHL",
@@ -121,13 +121,13 @@
             "market": "spreads",
             "line": 1.5,
             "odds": -250,
-            "probability": 0.784989,
+            "probability": 0.78503,
             "decimal": 1.4
           }
         ],
-        "probability": 0.5630835995460001,
-        "estimated_decimal_odds": 2.2860759493670884,
-        "estimated_ev": 0.28725187440515954
+        "probability": 0.56293951779,
+        "estimated_decimal_odds": 2.3859154929577464,
+        "estimated_ev": 0.34312611709332375
       },
       {
         "book": "fanduel",
@@ -139,9 +139,9 @@
             "team": "Dallas Mavericks",
             "market": "h2h",
             "line": null,
-            "odds": -154,
-            "probability": 0.702961,
-            "decimal": 1.6493506493506493
+            "odds": -136,
+            "probability": 0.702397,
+            "decimal": 1.7352941176470589
           },
           {
             "sport": "NHL",
@@ -151,13 +151,13 @@
             "market": "spreads",
             "line": 1.5,
             "odds": -250,
-            "probability": 0.784989,
+            "probability": 0.78503,
             "decimal": 1.4
           }
         ],
-        "probability": 0.551816652429,
-        "estimated_decimal_odds": 2.309090909090909,
-        "estimated_ev": 0.2741948156087819
+        "probability": 0.5514027169100001,
+        "estimated_decimal_odds": 2.429411764705882,
+        "estimated_ev": 0.3395842475519413
       },
       {
         "book": "draftkings",
@@ -169,9 +169,9 @@
             "team": "Dallas Mavericks",
             "market": "h2h",
             "line": null,
-            "odds": -161,
-            "probability": 0.702961,
-            "decimal": 1.62111801242236
+            "odds": -140,
+            "probability": 0.702397,
+            "decimal": 1.7142857142857144
           },
           {
             "sport": "NHL",
@@ -181,13 +181,43 @@
             "market": "spreads",
             "line": 1.5,
             "odds": -250,
-            "probability": 0.784989,
+            "probability": 0.78503,
             "decimal": 1.4
           }
         ],
-        "probability": 0.551816652429,
-        "estimated_decimal_odds": 2.269565217391304,
-        "estimated_ev": 0.25238388073016504
+        "probability": 0.5514027169100001,
+        "estimated_decimal_odds": 2.4,
+        "estimated_ev": 0.32336652058400017
+      },
+      {
+        "book": "draftkings",
+        "legs": [
+          {
+            "sport": "NHL",
+            "event_id": "183d00f3b95fd677662f3e82848834a2",
+            "start": "2026-12-28T00:10:00Z",
+            "team": "New Jersey Devils",
+            "market": "h2h",
+            "line": null,
+            "odds": -205,
+            "probability": 0.742726,
+            "decimal": 1.4878048780487805
+          },
+          {
+            "sport": "NHL",
+            "event_id": "fd30e84081191d7299710432b3f7ca7b",
+            "start": "2026-12-28T00:10:00Z",
+            "team": "New York Islanders",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -162,
+            "probability": 0.740955,
+            "decimal": 1.617283950617284
+          }
+        ],
+        "probability": 0.55032654333,
+        "estimated_decimal_odds": 2.406202950918398,
+        "estimated_ev": 0.32419735252936777
       },
       {
         "book": "draftkings",
@@ -199,9 +229,9 @@
             "team": "Winnipeg Jets",
             "market": "spreads",
             "line": 1.5,
-            "odds": -155,
-            "probability": 0.717314,
-            "decimal": 1.6451612903225805
+            "odds": -142,
+            "probability": 0.717093,
+            "decimal": 1.704225352112676
           },
           {
             "sport": "NHL",
@@ -211,13 +241,13 @@
             "market": "spreads",
             "line": 1.5,
             "odds": -225,
-            "probability": 0.760428,
+            "probability": 0.760144,
             "decimal": 1.4444444444444444
           }
         ],
-        "probability": 0.545465650392,
-        "estimated_decimal_odds": 2.376344086021505,
-        "estimated_ev": 0.2962140724369031
+        "probability": 0.5450939413920001,
+        "estimated_decimal_odds": 2.461658841940532,
+        "estimated_ev": 0.3418353205158311
       },
       {
         "book": "fanduel",
@@ -229,9 +259,9 @@
             "team": "Winnipeg Jets",
             "market": "spreads",
             "line": 1.5,
-            "odds": -158,
-            "probability": 0.717314,
-            "decimal": 1.6329113924050633
+            "odds": -142,
+            "probability": 0.717093,
+            "decimal": 1.704225352112676
           },
           {
             "sport": "NHL",
@@ -240,44 +270,14 @@
             "team": "New York Islanders",
             "market": "spreads",
             "line": 1.5,
-            "odds": -230,
-            "probability": 0.760428,
-            "decimal": 1.434782608695652
+            "odds": -250,
+            "probability": 0.760144,
+            "decimal": 1.4
           }
         ],
-        "probability": 0.545465650392,
-        "estimated_decimal_odds": 2.3428728673637864,
-        "estimated_ev": 0.27795667238235766
-      },
-      {
-        "book": "fanduel",
-        "legs": [
-          {
-            "sport": "NBA",
-            "event_id": "c93e7c4124dedbbbdae8c014f49b46ce",
-            "start": "2026-12-27T01:10:00Z",
-            "team": "Dallas Mavericks",
-            "market": "h2h",
-            "line": null,
-            "odds": -154,
-            "probability": 0.702961,
-            "decimal": 1.6493506493506493
-          },
-          {
-            "sport": "NHL",
-            "event_id": "93c0f4b947b1a354841affcf8e99b8ae",
-            "start": "2026-12-27T00:00:00Z",
-            "team": "New York Islanders",
-            "market": "spreads",
-            "line": 1.5,
-            "odds": -230,
-            "probability": 0.760428,
-            "decimal": 1.434782608695652
-          }
-        ],
-        "probability": 0.534551227308,
-        "estimated_decimal_odds": 2.3664596273291925,
-        "estimated_ev": 0.26499389816365215
+        "probability": 0.5450939413920001,
+        "estimated_decimal_odds": 2.3859154929577464,
+        "estimated_ev": 0.30054807988457477
       },
       {
         "book": "draftkings",
@@ -289,9 +289,9 @@
             "team": "Dallas Mavericks",
             "market": "h2h",
             "line": null,
-            "odds": -161,
-            "probability": 0.702961,
-            "decimal": 1.62111801242236
+            "odds": -140,
+            "probability": 0.702397,
+            "decimal": 1.7142857142857144
           },
           {
             "sport": "NHL",
@@ -301,13 +301,13 @@
             "market": "spreads",
             "line": 1.5,
             "odds": -225,
-            "probability": 0.760428,
+            "probability": 0.760144,
             "decimal": 1.4444444444444444
           }
         ],
-        "probability": 0.534551227308,
-        "estimated_decimal_odds": 2.341614906832298,
-        "estimated_ev": 0.25171312232991294
+        "probability": 0.533922865168,
+        "estimated_decimal_odds": 2.4761904761904763,
+        "estimated_ev": 0.3220947137493335
       }
     ],
     "3": []
