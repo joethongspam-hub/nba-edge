@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T23:40:47.813315+00:00",
+  "updated": "2026-12-27T15:56:42.031486+00:00",
   "forecasts": [
     {
       "event_id": "8710b631f69438db26a552b01d05929e",
@@ -4988,8 +4988,9 @@
       "away_probability": 0.6374071753851598,
       "draw": 0.910504865187346,
       "favorite": "Cincinnati Bengals",
-      "result": "pending",
-      "settlement_status": "upcoming"
+      "result": "win",
+      "settlement_status": "settled",
+      "actual_margin": 18
     },
     {
       "event_id": "cf5cefa5556bcd0156bd394171ef6c8e",
@@ -5010,8 +5011,9 @@
       "away_probability": 0.36021288041728505,
       "draw": 0.9542920197829909,
       "favorite": "Minnesota Vikings",
-      "result": "pending",
-      "settlement_status": "upcoming"
+      "result": "win",
+      "settlement_status": "settled",
+      "actual_margin": 7
     },
     {
       "event_id": "8fd00347b6d77ce384d83cba814430d7",
@@ -8203,8 +8205,9 @@
       "away_probability": 0.374502,
       "draw": 0.893549989478371,
       "favorite": "Florida Panthers",
-      "result": "pending",
-      "settlement_status": "upcoming"
+      "result": "loss",
+      "settlement_status": "settled",
+      "actual_margin": -3
     },
     {
       "event_id": "93c0f4b947b1a354841affcf8e99b8ae",
@@ -8225,8 +8228,9 @@
       "away_probability": 0.544014,
       "draw": 0.47556092380295334,
       "favorite": "New York Islanders",
-      "result": "pending",
-      "settlement_status": "upcoming"
+      "result": "loss",
+      "settlement_status": "settled",
+      "actual_margin": -3
     },
     {
       "event_id": "70b95f3850ff4ba8618fb4864097e523",
@@ -8247,8 +8251,9 @@
       "away_probability": 0.561161,
       "draw": 0.4707393611563975,
       "favorite": "New Jersey Devils",
-      "result": "pending",
-      "settlement_status": "upcoming"
+      "result": "loss",
+      "settlement_status": "settled",
+      "actual_margin": -4
     },
     {
       "event_id": "f691318dc906e602eb3d1a9e565f7923",
@@ -8269,8 +8274,9 @@
       "away_probability": 0.23323499999999997,
       "draw": 0.8007900922638467,
       "favorite": "Carolina Hurricanes",
-      "result": "pending",
-      "settlement_status": "upcoming"
+      "result": "loss",
+      "settlement_status": "settled",
+      "actual_margin": -6
     },
     {
       "event_id": "62a4b244f1e462dd282a30f5a2bf255d",
@@ -8291,8 +8297,9 @@
       "away_probability": 0.377819,
       "draw": 0.35883370749272936,
       "favorite": "Nashville Predators",
-      "result": "pending",
-      "settlement_status": "upcoming"
+      "result": "win",
+      "settlement_status": "settled",
+      "actual_margin": 2
     },
     {
       "event_id": "7188f7b47ab2edcafc4395f30da31e56",
@@ -8313,8 +8320,9 @@
       "away_probability": 0.482376,
       "draw": 0.4912862091495853,
       "favorite": "Minnesota Wild",
-      "result": "pending",
-      "settlement_status": "upcoming"
+      "result": "loss",
+      "settlement_status": "settled",
+      "actual_margin": -1
     },
     {
       "event_id": "4c52cf54dd18d7bfcf78e8a1dcab9f3f",
@@ -8335,8 +8343,9 @@
       "away_probability": 0.37511799999999995,
       "draw": 0.04274138184010767,
       "favorite": "Washington Capitals",
-      "result": "pending",
-      "settlement_status": "upcoming"
+      "result": "win",
+      "settlement_status": "settled",
+      "actual_margin": 2
     },
     {
       "event_id": "20565efdaf22f0c9642cd9ff2475a188",
@@ -8357,8 +8366,9 @@
       "away_probability": 0.41005800000000003,
       "draw": 0.31426011352850847,
       "favorite": "Calgary Flames",
-      "result": "pending",
-      "settlement_status": "upcoming"
+      "result": "win",
+      "settlement_status": "settled",
+      "actual_margin": 1
     },
     {
       "event_id": "cc30631327306a79d55eefb6e8533254",
@@ -8379,8 +8389,9 @@
       "away_probability": 0.43602799999999997,
       "draw": 0.959419066551939,
       "favorite": "Los Angeles Kings",
-      "result": "pending",
-      "settlement_status": "upcoming"
+      "result": "loss",
+      "settlement_status": "settled",
+      "actual_margin": -4
     },
     {
       "event_id": "5f1cdbe314b89155d9de7d41a4d30e41",
@@ -8401,8 +8412,9 @@
       "away_probability": 0.5371440000000001,
       "draw": 0.7462575142730584,
       "favorite": "Vegas Golden Knights",
-      "result": "pending",
-      "settlement_status": "upcoming"
+      "result": "loss",
+      "settlement_status": "settled",
+      "actual_margin": -1
     },
     {
       "event_id": "fd7a81cf424d41475f51c119dd3a4f02",
@@ -8446,7 +8458,7 @@
       "draw": 0.7442838162950466,
       "favorite": "Portland Trail Blazers",
       "result": "loss",
-      "settlement_status": "upcoming",
+      "settlement_status": "settled",
       "actual_margin": -10
     },
     {
@@ -8469,7 +8481,7 @@
       "draw": 0.5152519338822594,
       "favorite": "Atlanta Hawks",
       "result": "loss",
-      "settlement_status": "upcoming",
+      "settlement_status": "settled",
       "actual_margin": -4
     },
     {
@@ -8491,8 +8503,9 @@
       "away_probability": 0.30249499999999996,
       "draw": 0.9670269106131403,
       "favorite": "Orlando Magic",
-      "result": "pending",
-      "settlement_status": "upcoming"
+      "result": "loss",
+      "settlement_status": "settled",
+      "actual_margin": -10
     },
     {
       "event_id": "c93e7c4124dedbbbdae8c014f49b46ce",
@@ -8513,8 +8526,9 @@
       "away_probability": 0.29703900000000005,
       "draw": 0.2722009191597654,
       "favorite": "Dallas Mavericks",
-      "result": "pending",
-      "settlement_status": "upcoming"
+      "result": "win",
+      "settlement_status": "settled",
+      "actual_margin": 8
     },
     {
       "event_id": "ab2c8ee57af001c27ae4db05e15e3b00",
@@ -8535,8 +8549,9 @@
       "away_probability": 0.719949,
       "draw": 0.3125716825211967,
       "favorite": "Memphis Grizzlies",
-      "result": "pending",
-      "settlement_status": "upcoming"
+      "result": "win",
+      "settlement_status": "settled",
+      "actual_margin": 22
     },
     {
       "event_id": "6d44f442ccd625d5aa74066003030039",
@@ -8557,7 +8572,9 @@
       "away_probability": 0.611918,
       "draw": 0.21939479078550195,
       "favorite": "Indiana Pacers",
-      "result": "pending"
+      "result": "loss",
+      "actual_margin": -4,
+      "settlement_status": "settled"
     },
     {
       "event_id": "d9c0710852c86a326f1fc450fb4c25cd",
@@ -8578,7 +8595,9 @@
       "away_probability": 0.27765799999999996,
       "draw": 0.8354042172612538,
       "favorite": "Brooklyn Nets",
-      "result": "pending"
+      "result": "loss",
+      "actual_margin": -3,
+      "settlement_status": "settled"
     },
     {
       "event_id": "3301eda55963f5f3b07831c63daf38c8",
@@ -8599,7 +8618,9 @@
       "away_probability": 0.42699,
       "draw": 0.35846078418237737,
       "favorite": "Chicago Bulls",
-      "result": "pending"
+      "result": "loss",
+      "actual_margin": -9,
+      "settlement_status": "settled"
     },
     {
       "event_id": "1e8d56ec5f70293f01479836b0851ced",
@@ -8620,7 +8641,8 @@
       "away_probability": 0.599978,
       "draw": 0.929827102268631,
       "favorite": "Philadelphia Flyers",
-      "result": "pending"
+      "result": "pending",
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "355849e1e3a022cc75735a884a18499e",
@@ -8641,7 +8663,8 @@
       "away_probability": 0.35831,
       "draw": 0.6223107699634294,
       "favorite": "St. Louis Blues",
-      "result": "pending"
+      "result": "pending",
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "33001d208175dc426f1199592aa64173",
@@ -8662,7 +8685,8 @@
       "away_probability": 0.5811580000000001,
       "draw": 0.947302776631716,
       "favorite": "Edmonton Oilers",
-      "result": "pending"
+      "result": "pending",
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "183d00f3b95fd677662f3e82848834a2",
@@ -8683,7 +8707,8 @@
       "away_probability": 0.257274,
       "draw": 0.7334883575616113,
       "favorite": "New Jersey Devils",
-      "result": "pending"
+      "result": "pending",
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "fd30e84081191d7299710432b3f7ca7b",
@@ -8704,7 +8729,8 @@
       "away_probability": 0.503296,
       "draw": 0.8712780192742876,
       "favorite": "Ottawa Senators",
-      "result": "pending"
+      "result": "pending",
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "903eac20c92f817eacf35a864df3740e",
@@ -8725,7 +8751,8 @@
       "away_probability": 0.540324,
       "draw": 0.4904632354330769,
       "favorite": "Colorado Avalanche",
-      "result": "pending"
+      "result": "pending",
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "1d08c42d1c7e9e05aa7999caa59e843d",
@@ -8746,53 +8773,54 @@
       "away_probability": 0.257992,
       "draw": 0.46526149570058273,
       "favorite": "Houston Rockets",
-      "result": "pending"
+      "result": "pending",
+      "settlement_status": "upcoming"
     }
   ],
   "summary": [
     {
       "sport": "All",
-      "wins": 166,
-      "losses": 164,
+      "wins": 173,
+      "losses": 175,
       "pushes": 1,
-      "pending": 52,
-      "accuracy": 0.503030303030303,
-      "favorite_wins": 198,
-      "favorite_losses": 132,
-      "favorite_accuracy": 0.6
+      "pending": 34,
+      "accuracy": 0.49712643678160917,
+      "favorite_wins": 210,
+      "favorite_losses": 138,
+      "favorite_accuracy": 0.603448275862069
     },
     {
       "sport": "NBA",
-      "wins": 64,
-      "losses": 74,
+      "wins": 66,
+      "losses": 78,
       "pushes": 0,
-      "pending": 8,
-      "accuracy": 0.463768115942029,
-      "favorite_wins": 79,
-      "favorite_losses": 59,
-      "favorite_accuracy": 0.572463768115942
+      "pending": 2,
+      "accuracy": 0.4583333333333333,
+      "favorite_wins": 84,
+      "favorite_losses": 60,
+      "favorite_accuracy": 0.5833333333333334
     },
     {
       "sport": "NFL",
-      "wins": 25,
+      "wins": 27,
       "losses": 23,
       "pushes": 1,
-      "pending": 28,
-      "accuracy": 0.5208333333333334,
-      "favorite_wins": 34,
-      "favorite_losses": 14,
-      "favorite_accuracy": 0.7083333333333334
+      "pending": 26,
+      "accuracy": 0.54,
+      "favorite_wins": 35,
+      "favorite_losses": 15,
+      "favorite_accuracy": 0.7
     },
     {
       "sport": "NHL",
-      "wins": 77,
-      "losses": 67,
+      "wins": 80,
+      "losses": 74,
       "pushes": 0,
-      "pending": 16,
-      "accuracy": 0.5347222222222222,
-      "favorite_wins": 85,
-      "favorite_losses": 59,
-      "favorite_accuracy": 0.5902777777777778
+      "pending": 6,
+      "accuracy": 0.5194805194805194,
+      "favorite_wins": 91,
+      "favorite_losses": 63,
+      "favorite_accuracy": 0.5909090909090909
     }
   ],
   "note": "Research only. One fixed weighted draw per live FanDuel moneyline event; probabilities conditional on a winner. No historical reconstruction or real bets."
