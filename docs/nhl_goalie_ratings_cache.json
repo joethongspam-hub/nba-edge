@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "year": 2026,
   "players": {
     "igorshesterkin": {
@@ -13,6 +13,34 @@
       "rating_eligible": true,
       "teams": [
         "New York Rangers"
+      ],
+      "method": "season_weighted_shrinkage"
+    },
+    "coltenellis": {
+      "moneypuck_id": "8481551",
+      "gsax60": 0.121,
+      "effective_hours": 21.42,
+      "season_hours": 13.83,
+      "season_gsax": 3.46,
+      "season_gsax60": 0.25,
+      "recent_gsax60": null,
+      "rating_eligible": true,
+      "teams": [
+        "Buffalo Sabres"
+      ],
+      "method": "season_weighted_shrinkage"
+    },
+    "karelvejmelka": {
+      "moneypuck_id": "8478872",
+      "gsax60": -0.017,
+      "effective_hours": 57.98,
+      "season_hours": 27.21,
+      "season_gsax": -4.67,
+      "season_gsax60": -0.172,
+      "recent_gsax60": null,
+      "rating_eligible": true,
+      "teams": [
+        "Utah Mammoth"
       ],
       "method": "season_weighted_shrinkage"
     },
@@ -30,34 +58,6 @@
       ],
       "method": "season_weighted_shrinkage"
     },
-    "linusullmark": {
-      "moneypuck_id": "8476999",
-      "gsax60": 0.123,
-      "effective_hours": 46.52,
-      "season_hours": 22.49,
-      "season_gsax": 13.99,
-      "season_gsax60": 0.622,
-      "recent_gsax60": null,
-      "rating_eligible": true,
-      "teams": [
-        "Ottawa Senators"
-      ],
-      "method": "season_weighted_shrinkage"
-    },
-    "alexnedeljkovic": {
-      "moneypuck_id": "8477968",
-      "gsax60": -0.058,
-      "effective_hours": 34.54,
-      "season_hours": 15.55,
-      "season_gsax": -2.29,
-      "season_gsax60": -0.147,
-      "recent_gsax60": null,
-      "rating_eligible": true,
-      "teams": [
-        "San Jose Sharks"
-      ],
-      "method": "season_weighted_shrinkage"
-    },
     "ilyasorokin": {
       "moneypuck_id": "8478009",
       "gsax60": 0.461,
@@ -72,17 +72,73 @@
       ],
       "method": "season_weighted_shrinkage"
     },
-    "karelvejmelka": {
-      "moneypuck_id": "8478872",
-      "gsax60": -0.017,
-      "effective_hours": 57.01,
-      "season_hours": 26.24,
-      "season_gsax": -4.66,
-      "season_gsax60": -0.178,
+    "leevimerilinen": {
+      "moneypuck_id": "8482447",
+      "gsax60": -0.309,
+      "effective_hours": 34.93,
+      "season_hours": 25.8,
+      "season_gsax": -6.8,
+      "season_gsax60": -0.264,
       "recent_gsax60": null,
       "rating_eligible": true,
       "teams": [
-        "Utah Mammoth"
+        "Vancouver Canucks"
+      ],
+      "method": "season_weighted_shrinkage"
+    },
+    "alexlyon": {
+      "moneypuck_id": "8479312",
+      "gsax60": 0.133,
+      "effective_hours": 21.12,
+      "season_hours": 4.52,
+      "season_gsax": -1.5,
+      "season_gsax60": -0.332,
+      "recent_gsax60": null,
+      "rating_eligible": true,
+      "teams": [
+        "Buffalo Sabres"
+      ],
+      "method": "season_weighted_shrinkage"
+    },
+    "alexnedeljkovic": {
+      "moneypuck_id": "8477968",
+      "gsax60": -0.051,
+      "effective_hours": 35.62,
+      "season_hours": 16.64,
+      "season_gsax": -1.99,
+      "season_gsax60": -0.12,
+      "recent_gsax60": null,
+      "rating_eligible": true,
+      "teams": [
+        "San Jose Sharks"
+      ],
+      "method": "season_weighted_shrinkage"
+    },
+    "linusullmark": {
+      "moneypuck_id": "8476999",
+      "gsax60": 0.123,
+      "effective_hours": 46.52,
+      "season_hours": 22.49,
+      "season_gsax": 13.99,
+      "season_gsax60": 0.622,
+      "recent_gsax60": null,
+      "rating_eligible": true,
+      "teams": [
+        "Ottawa Senators"
+      ],
+      "method": "season_weighted_shrinkage"
+    },
+    "filipgustavsson": {
+      "moneypuck_id": "8479406",
+      "gsax60": -0.142,
+      "effective_hours": 29.48,
+      "season_hours": 4.75,
+      "season_gsax": -6.99,
+      "season_gsax60": -1.471,
+      "recent_gsax60": null,
+      "rating_eligible": true,
+      "teams": [
+        "Minnesota Wild"
       ],
       "method": "season_weighted_shrinkage"
     },
@@ -102,15 +158,85 @@
     },
     "connorhellebuyck": {
       "moneypuck_id": "8476945",
-      "gsax60": 0.167,
-      "effective_hours": 48.55,
-      "season_hours": 20.21,
-      "season_gsax": 7.84,
-      "season_gsax60": 0.388,
+      "gsax60": 0.124,
+      "effective_hours": 49.54,
+      "season_hours": 21.2,
+      "season_gsax": 5.25,
+      "season_gsax60": 0.248,
       "recent_gsax60": null,
       "rating_eligible": true,
       "teams": [
         "New Jersey Devils"
+      ],
+      "method": "season_weighted_shrinkage"
+    },
+    "ilyanabokov": {
+      "moneypuck_id": "8484996",
+      "gsax60": -0.034,
+      "effective_hours": 5.01,
+      "season_hours": 5.01,
+      "season_gsax": -0.69,
+      "season_gsax60": -0.138,
+      "recent_gsax60": null,
+      "rating_eligible": true,
+      "teams": [
+        "Colorado Avalanche"
+      ],
+      "method": "season_weighted_shrinkage"
+    },
+    "jakeallen": {
+      "moneypuck_id": "8474596",
+      "gsax60": -0.109,
+      "effective_hours": 32.09,
+      "season_hours": 13.87,
+      "season_gsax": -8.32,
+      "season_gsax60": -0.6,
+      "recent_gsax60": null,
+      "rating_eligible": true,
+      "teams": [
+        "New Jersey Devils"
+      ],
+      "method": "season_weighted_shrinkage"
+    },
+    "arseniisergeev": {
+      "moneypuck_id": "8482949",
+      "gsax60": 0.027,
+      "effective_hours": 1.5,
+      "season_hours": 1.0,
+      "season_gsax": -0.86,
+      "season_gsax60": -0.86,
+      "recent_gsax60": null,
+      "rating_eligible": false,
+      "teams": [
+        "Calgary Flames"
+      ],
+      "method": "season_weighted_shrinkage"
+    },
+    "scottwedgewood": {
+      "moneypuck_id": "8475809",
+      "gsax60": 0.151,
+      "effective_hours": 32.88,
+      "season_hours": 11.64,
+      "season_gsax": -4.34,
+      "season_gsax60": -0.373,
+      "recent_gsax60": null,
+      "rating_eligible": true,
+      "teams": [
+        "Colorado Avalanche"
+      ],
+      "method": "season_weighted_shrinkage"
+    },
+    "charlielindgren": {
+      "moneypuck_id": "8479292",
+      "gsax60": -0.274,
+      "effective_hours": 17.68,
+      "season_hours": 7.3,
+      "season_gsax": -6.32,
+      "season_gsax60": -0.866,
+      "recent_gsax60": null,
+      "rating_eligible": true,
+      "teams": [
+        "Washington Capitals"
       ],
       "method": "season_weighted_shrinkage"
     },
@@ -128,283 +254,59 @@
       ],
       "method": "season_weighted_shrinkage"
     },
-    "jetgreaves": {
-      "moneypuck_id": "8482982",
-      "gsax60": 0.088,
-      "effective_hours": 44.41,
-      "season_hours": 17.11,
-      "season_gsax": -3.02,
-      "season_gsax60": -0.177,
+    "danvladar": {
+      "moneypuck_id": "8478435",
+      "gsax60": 0.054,
+      "effective_hours": 40.0,
+      "season_hours": 15.04,
+      "season_gsax": -3.93,
+      "season_gsax60": -0.261,
       "recent_gsax60": null,
       "rating_eligible": true,
-      "teams": [
-        "Columbus Blue Jackets"
-      ],
-      "method": "season_weighted_shrinkage"
-    },
-    "johngibson": {
-      "moneypuck_id": "8476434",
-      "gsax60": -0.086,
-      "effective_hours": 43.4,
-      "season_hours": 16.89,
-      "season_gsax": -10.87,
-      "season_gsax60": -0.644,
-      "recent_gsax60": null,
-      "rating_eligible": true,
-      "teams": [
-        "Detroit Red Wings"
-      ],
-      "method": "season_weighted_shrinkage"
-    },
-    "nikitatolopilo": {
-      "moneypuck_id": "8484268",
-      "gsax60": -0.11,
-      "effective_hours": 10.76,
-      "season_hours": 1.21,
-      "season_gsax": 0.92,
-      "season_gsax60": 0.759,
-      "recent_gsax60": null,
-      "rating_eligible": true,
-      "teams": [
-        "Vancouver Canucks"
-      ],
-      "method": "season_weighted_shrinkage"
-    },
-    "andreivasilevskiy": {
-      "moneypuck_id": "8476883",
-      "gsax60": 0.266,
-      "effective_hours": 54.06,
-      "season_hours": 25.47,
-      "season_gsax": 6.03,
-      "season_gsax60": 0.237,
-      "recent_gsax60": null,
-      "rating_eligible": true,
-      "teams": [
-        "Tampa Bay Lightning"
-      ],
-      "method": "season_weighted_shrinkage"
-    },
-    "adinhill": {
-      "moneypuck_id": "8478499",
-      "gsax60": -0.018,
-      "effective_hours": 30.87,
-      "season_hours": 18.39,
-      "season_gsax": 6.27,
-      "season_gsax60": 0.341,
-      "recent_gsax60": null,
-      "rating_eligible": true,
-      "teams": [
-        "Vegas Golden Knights"
-      ],
-      "method": "season_weighted_shrinkage"
-    },
-    "dustinwolf": {
-      "moneypuck_id": "8481692",
-      "gsax60": -0.064,
-      "effective_hours": 48.31,
-      "season_hours": 22.07,
-      "season_gsax": -3.14,
-      "season_gsax60": -0.142,
-      "recent_gsax60": null,
-      "rating_eligible": true,
-      "teams": [
-        "Calgary Flames"
-      ],
-      "method": "season_weighted_shrinkage"
-    },
-    "carterhart": {
-      "moneypuck_id": "8479394",
-      "gsax60": -0.09,
-      "effective_hours": 28.64,
-      "season_hours": 20.15,
-      "season_gsax": -1.82,
-      "season_gsax60": -0.09,
-      "recent_gsax60": null,
-      "rating_eligible": true,
-      "teams": [
-        "Vegas Golden Knights"
-      ],
-      "method": "season_weighted_shrinkage"
-    },
-    "joonaskorpisalo": {
-      "moneypuck_id": "8476914",
-      "gsax60": -0.04,
-      "effective_hours": 25.98,
-      "season_hours": 11.7,
-      "season_gsax": -1.17,
-      "season_gsax60": -0.1,
-      "recent_gsax60": null,
-      "rating_eligible": true,
-      "teams": [
-        "New York Rangers"
-      ],
-      "method": "season_weighted_shrinkage"
-    },
-    "madssogaard": {
-      "moneypuck_id": "8481544",
-      "gsax60": -0.122,
-      "effective_hours": 1.61,
-      "season_hours": 0.97,
-      "season_gsax": -0.72,
-      "season_gsax60": -0.745,
-      "recent_gsax60": null,
-      "rating_eligible": false,
-      "teams": [
-        "Tampa Bay Lightning"
-      ],
-      "method": "season_weighted_shrinkage"
-    },
-    "kevinlankinen": {
-      "moneypuck_id": "8480947",
-      "gsax60": -0.51,
-      "effective_hours": 34.12,
-      "season_hours": 12.52,
-      "season_gsax": -15.4,
-      "season_gsax60": -1.23,
-      "recent_gsax60": null,
-      "rating_eligible": true,
-      "teams": [
-        "Vancouver Canucks"
-      ],
-      "method": "season_weighted_shrinkage"
-    },
-    "loganthompson": {
-      "moneypuck_id": "8480313",
-      "gsax60": 0.238,
-      "effective_hours": 54.08,
-      "season_hours": 25.37,
-      "season_gsax": 1.79,
-      "season_gsax60": 0.071,
-      "recent_gsax60": null,
-      "rating_eligible": true,
-      "teams": [
-        "Washington Capitals"
-      ],
-      "method": "season_weighted_shrinkage"
-    },
-    "justusannunen": {
-      "moneypuck_id": "8481020",
-      "gsax60": 0.029,
-      "effective_hours": 21.2,
-      "season_hours": 8.7,
-      "season_gsax": -3.09,
-      "season_gsax60": -0.355,
-      "recent_gsax60": null,
-      "rating_eligible": true,
-      "teams": [
-        "Nashville Predators"
-      ],
-      "method": "season_weighted_shrinkage"
-    },
-    "michalpostava": {
-      "moneypuck_id": "8485545",
-      "gsax60": 0.328,
-      "effective_hours": 5.72,
-      "season_hours": 5.72,
-      "season_gsax": 6.8,
-      "season_gsax60": 1.19,
-      "recent_gsax60": null,
-      "rating_eligible": true,
-      "teams": [
-        "Detroit Red Wings"
-      ],
-      "method": "season_weighted_shrinkage"
-    },
-    "jesperwallstedt": {
-      "moneypuck_id": "8482661",
-      "gsax60": 0.166,
-      "effective_hours": 48.13,
-      "season_hours": 31.49,
-      "season_gsax": 7.38,
-      "season_gsax60": 0.234,
-      "recent_gsax60": null,
-      "rating_eligible": true,
-      "teams": [
-        "Minnesota Wild"
-      ],
-      "method": "season_weighted_shrinkage"
-    },
-    "laurentbrossoit": {
-      "moneypuck_id": "8476316",
-      "gsax60": -0.11,
-      "effective_hours": 8.41,
-      "season_hours": 7.92,
-      "season_gsax": -1.41,
-      "season_gsax60": -0.178,
-      "recent_gsax60": null,
-      "rating_eligible": true,
-      "teams": [
-        "Anaheim Ducks"
-      ],
-      "method": "season_weighted_shrinkage"
-    },
-    "alekseikolosov": {
-      "moneypuck_id": "8482783",
-      "gsax60": -0.032,
-      "effective_hours": 2.0,
-      "season_hours": 1.0,
-      "season_gsax": 1.47,
-      "season_gsax60": 1.47,
-      "recent_gsax60": null,
-      "rating_eligible": false,
       "teams": [
         "Philadelphia Flyers"
       ],
       "method": "season_weighted_shrinkage"
     },
-    "arvidsoderblom": {
-      "moneypuck_id": "8482821",
-      "gsax60": -0.256,
-      "effective_hours": 16.73,
-      "season_hours": 4.5,
-      "season_gsax": -6.12,
-      "season_gsax60": -1.361,
+    "joshuakotai": {
+      "moneypuck_id": "8486136",
+      "gsax60": -0.014,
+      "effective_hours": 0.28,
+      "season_hours": 0.28,
+      "season_gsax": -0.22,
+      "season_gsax60": -0.782,
       "recent_gsax60": null,
-      "rating_eligible": true,
+      "rating_eligible": false,
       "teams": [
-        "Chicago Blackhawks"
+        "New York Islanders"
       ],
       "method": "season_weighted_shrinkage"
     },
-    "nicodaws": {
-      "moneypuck_id": "8482076",
-      "gsax60": 0.19,
-      "effective_hours": 15.77,
-      "season_hours": 14.24,
-      "season_gsax": 5.61,
-      "season_gsax60": 0.394,
+    "caseydesmith": {
+      "moneypuck_id": "8479193",
+      "gsax60": -0.025,
+      "effective_hours": 23.48,
+      "season_hours": 8.86,
+      "season_gsax": -6.24,
+      "season_gsax60": -0.705,
       "recent_gsax60": null,
       "rating_eligible": true,
       "teams": [
-        "Winnipeg Jets"
+        "Dallas Stars"
       ],
       "method": "season_weighted_shrinkage"
     },
-    "samuelersson": {
-      "moneypuck_id": "8481035",
-      "gsax60": -0.27,
-      "effective_hours": 27.6,
-      "season_hours": 12.04,
-      "season_gsax": -3.25,
-      "season_gsax60": -0.27,
+    "josephwoll": {
+      "moneypuck_id": "8479361",
+      "gsax60": -0.075,
+      "effective_hours": 41.54,
+      "season_hours": 22.95,
+      "season_gsax": -0.92,
+      "season_gsax60": -0.04,
       "recent_gsax60": null,
       "rating_eligible": true,
       "teams": [
-        "Ottawa Senators"
-      ],
-      "method": "season_weighted_shrinkage"
-    },
-    "darcykuemper": {
-      "moneypuck_id": "8475311",
-      "gsax60": -0.19,
-      "effective_hours": 43.95,
-      "season_hours": 19.89,
-      "season_gsax": -8.31,
-      "season_gsax60": -0.418,
-      "recent_gsax60": null,
-      "rating_eligible": true,
-      "teams": [
-        "Los Angeles Kings"
+        "Philadelphia Flyers"
       ],
       "method": "season_weighted_shrinkage"
     },
@@ -436,6 +338,34 @@
       ],
       "method": "season_weighted_shrinkage"
     },
+    "dustinwolf": {
+      "moneypuck_id": "8481692",
+      "gsax60": -0.045,
+      "effective_hours": 49.31,
+      "season_hours": 23.07,
+      "season_gsax": -2.0,
+      "season_gsax60": -0.087,
+      "recent_gsax60": null,
+      "rating_eligible": true,
+      "teams": [
+        "Calgary Flames"
+      ],
+      "method": "season_weighted_shrinkage"
+    },
+    "michaeldipietro": {
+      "moneypuck_id": "8480022",
+      "gsax60": 0.408,
+      "effective_hours": 12.0,
+      "season_hours": 11.95,
+      "season_gsax": 10.98,
+      "season_gsax60": 0.918,
+      "recent_gsax60": null,
+      "rating_eligible": true,
+      "teams": [
+        "Boston Bruins"
+      ],
+      "method": "season_weighted_shrinkage"
+    },
     "joeydaccord": {
       "moneypuck_id": "8478916",
       "gsax60": -0.192,
@@ -447,412 +377,6 @@
       "rating_eligible": true,
       "teams": [
         "Seattle Kraken"
-      ],
-      "method": "season_weighted_shrinkage"
-    },
-    "caseydesmith": {
-      "moneypuck_id": "8479193",
-      "gsax60": -0.025,
-      "effective_hours": 23.48,
-      "season_hours": 8.86,
-      "season_gsax": -6.24,
-      "season_gsax60": -0.705,
-      "recent_gsax60": null,
-      "rating_eligible": true,
-      "teams": [
-        "Dallas Stars"
-      ],
-      "method": "season_weighted_shrinkage"
-    },
-    "stuartskinner": {
-      "moneypuck_id": "8479973",
-      "gsax60": 0.144,
-      "effective_hours": 48.85,
-      "season_hours": 24.5,
-      "season_gsax": 5.01,
-      "season_gsax60": 0.204,
-      "recent_gsax60": null,
-      "rating_eligible": true,
-      "teams": [
-        "Winnipeg Jets"
-      ],
-      "method": "season_weighted_shrinkage"
-    },
-    "lukasdostal": {
-      "moneypuck_id": "8480843",
-      "gsax60": -0.243,
-      "effective_hours": 43.98,
-      "season_hours": 16.75,
-      "season_gsax": -12.9,
-      "season_gsax60": -0.77,
-      "recent_gsax60": null,
-      "rating_eligible": true,
-      "teams": [
-        "Anaheim Ducks"
-      ],
-      "method": "season_weighted_shrinkage"
-    },
-    "semyonvarlamov": {
-      "moneypuck_id": "8473575",
-      "gsax60": 0.298,
-      "effective_hours": 12.47,
-      "season_hours": 12.47,
-      "season_gsax": 8.19,
-      "season_gsax60": 0.657,
-      "recent_gsax60": null,
-      "rating_eligible": true,
-      "teams": [
-        "New York Islanders"
-      ],
-      "method": "season_weighted_shrinkage"
-    },
-    "antonforsberg": {
-      "moneypuck_id": "8476341",
-      "gsax60": 0.07,
-      "effective_hours": 31.05,
-      "season_hours": 14.11,
-      "season_gsax": -1.48,
-      "season_gsax60": -0.105,
-      "recent_gsax60": null,
-      "rating_eligible": true,
-      "teams": [
-        "Los Angeles Kings"
-      ],
-      "method": "season_weighted_shrinkage"
-    },
-    "pyotrkochetkov": {
-      "moneypuck_id": "8481611",
-      "gsax60": 0.291,
-      "effective_hours": 25.13,
-      "season_hours": 21.04,
-      "season_gsax": 11.7,
-      "season_gsax60": 0.556,
-      "recent_gsax60": null,
-      "rating_eligible": true,
-      "teams": [
-        "Carolina Hurricanes"
-      ],
-      "method": "season_weighted_shrinkage"
-    },
-    "joelhofer": {
-      "moneypuck_id": "8480981",
-      "gsax60": 0.393,
-      "effective_hours": 49.93,
-      "season_hours": 28.06,
-      "season_gsax": 19.69,
-      "season_gsax60": 0.702,
-      "recent_gsax60": null,
-      "rating_eligible": true,
-      "teams": [
-        "St. Louis Blues"
-      ],
-      "method": "season_weighted_shrinkage"
-    },
-    "nikkekokko": {
-      "moneypuck_id": "8483668",
-      "gsax60": -0.109,
-      "effective_hours": 4.68,
-      "season_hours": 3.2,
-      "season_gsax": -1.48,
-      "season_gsax60": -0.463,
-      "recent_gsax60": null,
-      "rating_eligible": false,
-      "teams": [
-        "Seattle Kraken"
-      ],
-      "method": "season_weighted_shrinkage"
-    },
-    "akiraschmid": {
-      "moneypuck_id": "8481033",
-      "gsax60": 0.018,
-      "effective_hours": 30.1,
-      "season_hours": 13.72,
-      "season_gsax": 1.31,
-      "season_gsax60": 0.095,
-      "recent_gsax60": null,
-      "rating_eligible": true,
-      "teams": [
-        "Florida Panthers"
-      ],
-      "method": "season_weighted_shrinkage"
-    },
-    "alexlyon": {
-      "moneypuck_id": "8479312",
-      "gsax60": 0.133,
-      "effective_hours": 21.12,
-      "season_hours": 4.52,
-      "season_gsax": -1.5,
-      "season_gsax60": -0.332,
-      "recent_gsax60": null,
-      "rating_eligible": true,
-      "teams": [
-        "Buffalo Sabres"
-      ],
-      "method": "season_weighted_shrinkage"
-    },
-    "camtalbot": {
-      "moneypuck_id": "8475660",
-      "gsax60": -0.039,
-      "effective_hours": 33.73,
-      "season_hours": 19.14,
-      "season_gsax": 4.66,
-      "season_gsax60": 0.243,
-      "recent_gsax60": null,
-      "rating_eligible": true,
-      "teams": [
-        "Columbus Blue Jackets"
-      ],
-      "method": "season_weighted_shrinkage"
-    },
-    "jordanbinnington": {
-      "moneypuck_id": "8476412",
-      "gsax60": -0.596,
-      "effective_hours": 30.32,
-      "season_hours": 11.09,
-      "season_gsax": -15.82,
-      "season_gsax60": -1.427,
-      "recent_gsax60": null,
-      "rating_eligible": true,
-      "teams": [
-        "St. Louis Blues"
-      ],
-      "method": "season_weighted_shrinkage"
-    },
-    "arseniisergeev": {
-      "moneypuck_id": "8482949",
-      "gsax60": 0.027,
-      "effective_hours": 1.5,
-      "season_hours": 1.0,
-      "season_gsax": -0.86,
-      "season_gsax60": -0.86,
-      "recent_gsax60": null,
-      "rating_eligible": false,
-      "teams": [
-        "Calgary Flames"
-      ],
-      "method": "season_weighted_shrinkage"
-    },
-    "villehusso": {
-      "moneypuck_id": "8478024",
-      "gsax60": -0.129,
-      "effective_hours": 23.5,
-      "season_hours": 13.95,
-      "season_gsax": -3.38,
-      "season_gsax60": -0.242,
-      "recent_gsax60": null,
-      "rating_eligible": true,
-      "teams": [
-        "Anaheim Ducks"
-      ],
-      "method": "season_weighted_shrinkage"
-    },
-    "spencerknight": {
-      "moneypuck_id": "8481519",
-      "gsax60": -0.006,
-      "effective_hours": 51.23,
-      "season_hours": 24.3,
-      "season_gsax": -5.84,
-      "season_gsax60": -0.24,
-      "recent_gsax60": null,
-      "rating_eligible": true,
-      "teams": [
-        "Chicago Blackhawks"
-      ],
-      "method": "season_weighted_shrinkage"
-    },
-    "calvinpickard": {
-      "moneypuck_id": "8475717",
-      "gsax60": -0.159,
-      "effective_hours": 10.26,
-      "season_hours": 3.05,
-      "season_gsax": -2.24,
-      "season_gsax60": -0.733,
-      "recent_gsax60": null,
-      "rating_eligible": true,
-      "teams": [
-        "Minnesota Wild"
-      ],
-      "method": "season_weighted_shrinkage"
-    },
-    "drewcommesso": {
-      "moneypuck_id": "8482123",
-      "gsax60": 0.133,
-      "effective_hours": 8.59,
-      "season_hours": 7.07,
-      "season_gsax": 2.35,
-      "season_gsax60": 0.332,
-      "recent_gsax60": null,
-      "rating_eligible": true,
-      "teams": [
-        "Chicago Blackhawks"
-      ],
-      "method": "season_weighted_shrinkage"
-    },
-    "jakeallen": {
-      "moneypuck_id": "8474596",
-      "gsax60": -0.109,
-      "effective_hours": 32.09,
-      "season_hours": 13.87,
-      "season_gsax": -8.32,
-      "season_gsax60": -0.6,
-      "recent_gsax60": null,
-      "rating_eligible": true,
-      "teams": [
-        "New Jersey Devils"
-      ],
-      "method": "season_weighted_shrinkage"
-    },
-    "devonlevi": {
-      "moneypuck_id": "8482221",
-      "gsax60": 0.196,
-      "effective_hours": 23.09,
-      "season_hours": 23.09,
-      "season_gsax": 7.46,
-      "season_gsax60": 0.323,
-      "recent_gsax60": null,
-      "rating_eligible": true,
-      "teams": [
-        "Edmonton Oilers"
-      ],
-      "method": "season_weighted_shrinkage"
-    },
-    "coltenellis": {
-      "moneypuck_id": "8481551",
-      "gsax60": 0.079,
-      "effective_hours": 20.42,
-      "season_hours": 12.83,
-      "season_gsax": 1.86,
-      "season_gsax60": 0.145,
-      "recent_gsax60": null,
-      "rating_eligible": true,
-      "teams": [
-        "Buffalo Sabres"
-      ],
-      "method": "season_weighted_shrinkage"
-    },
-    "brandonbussi": {
-      "moneypuck_id": "8483548",
-      "gsax60": 0.131,
-      "effective_hours": 34.74,
-      "season_hours": 15.07,
-      "season_gsax": 5.13,
-      "season_gsax60": 0.341,
-      "recent_gsax60": null,
-      "rating_eligible": true,
-      "teams": [
-        "Carolina Hurricanes"
-      ],
-      "method": "season_weighted_shrinkage"
-    },
-    "arturssilovs": {
-      "moneypuck_id": "8481668",
-      "gsax60": -0.202,
-      "effective_hours": 39.54,
-      "season_hours": 20.82,
-      "season_gsax": -5.05,
-      "season_gsax60": -0.243,
-      "recent_gsax60": null,
-      "rating_eligible": true,
-      "teams": [
-        "Pittsburgh Penguins"
-      ],
-      "method": "season_weighted_shrinkage"
-    },
-    "mackenzieblackwood": {
-      "moneypuck_id": "8478406",
-      "gsax60": 0.122,
-      "effective_hours": 37.41,
-      "season_hours": 19.45,
-      "season_gsax": 2.27,
-      "season_gsax60": 0.117,
-      "recent_gsax60": null,
-      "rating_eligible": true,
-      "teams": [
-        "Colorado Avalanche"
-      ],
-      "method": "season_weighted_shrinkage"
-    },
-    "scottwedgewood": {
-      "moneypuck_id": "8475809",
-      "gsax60": 0.151,
-      "effective_hours": 32.88,
-      "season_hours": 11.64,
-      "season_gsax": -4.34,
-      "season_gsax60": -0.373,
-      "recent_gsax60": null,
-      "rating_eligible": true,
-      "teams": [
-        "Colorado Avalanche"
-      ],
-      "method": "season_weighted_shrinkage"
-    },
-    "dylangarand": {
-      "moneypuck_id": "8482193",
-      "gsax60": 0.152,
-      "effective_hours": 22.28,
-      "season_hours": 20.74,
-      "season_gsax": 3.74,
-      "season_gsax60": 0.18,
-      "recent_gsax60": null,
-      "rating_eligible": true,
-      "teams": [
-        "New York Rangers"
-      ],
-      "method": "season_weighted_shrinkage"
-    },
-    "jacobfowler": {
-      "moneypuck_id": "8484170",
-      "gsax60": 0.293,
-      "effective_hours": 31.62,
-      "season_hours": 23.2,
-      "season_gsax": 10.11,
-      "season_gsax60": 0.436,
-      "recent_gsax60": null,
-      "rating_eligible": true,
-      "teams": [
-        "Montreal Canadiens"
-      ],
-      "method": "season_weighted_shrinkage"
-    },
-    "cartergeorge": {
-      "moneypuck_id": "8484857",
-      "gsax60": 0.068,
-      "effective_hours": 0.98,
-      "season_hours": 0.98,
-      "season_gsax": 1.08,
-      "season_gsax60": 1.103,
-      "recent_gsax60": null,
-      "rating_eligible": false,
-      "teams": [
-        "Los Angeles Kings"
-      ],
-      "method": "season_weighted_shrinkage"
-    },
-    "danvladar": {
-      "moneypuck_id": "8478435",
-      "gsax60": 0.054,
-      "effective_hours": 40.0,
-      "season_hours": 15.04,
-      "season_gsax": -3.93,
-      "season_gsax60": -0.261,
-      "recent_gsax60": null,
-      "rating_eligible": true,
-      "teams": [
-        "Philadelphia Flyers"
-      ],
-      "method": "season_weighted_shrinkage"
-    },
-    "jacobmarkstrom": {
-      "moneypuck_id": "8474593",
-      "gsax60": 0.044,
-      "effective_hours": 43.65,
-      "season_hours": 22.45,
-      "season_gsax": 8.52,
-      "season_gsax60": 0.38,
-      "recent_gsax60": null,
-      "rating_eligible": true,
-      "teams": [
-        "Florida Panthers"
       ],
       "method": "season_weighted_shrinkage"
     },
@@ -870,139 +394,55 @@
       ],
       "method": "season_weighted_shrinkage"
     },
-    "tristanjarry": {
-      "moneypuck_id": "8477465",
-      "gsax60": 0.047,
-      "effective_hours": 29.01,
-      "season_hours": 14.23,
-      "season_gsax": 4.13,
-      "season_gsax60": 0.29,
+    "akiraschmid": {
+      "moneypuck_id": "8481033",
+      "gsax60": 0.018,
+      "effective_hours": 30.1,
+      "season_hours": 13.72,
+      "season_gsax": 1.31,
+      "season_gsax60": 0.095,
       "recent_gsax60": null,
       "rating_eligible": true,
       "teams": [
-        "Edmonton Oilers"
+        "Florida Panthers"
       ],
       "method": "season_weighted_shrinkage"
     },
-    "daniiltarasov": {
-      "moneypuck_id": "8480193",
-      "gsax60": 0.05,
-      "effective_hours": 30.12,
-      "season_hours": 14.24,
-      "season_gsax": 3.12,
-      "season_gsax60": 0.219,
+    "anthonystolarz": {
+      "moneypuck_id": "8476932",
+      "gsax60": 0.021,
+      "effective_hours": 31.66,
+      "season_hours": 20.09,
+      "season_gsax": 4.33,
+      "season_gsax60": 0.216,
       "recent_gsax60": null,
       "rating_eligible": true,
       "teams": [
-        "Detroit Red Wings"
+        "Toronto Maple Leafs"
       ],
       "method": "season_weighted_shrinkage"
     },
-    "leevimerilinen": {
-      "moneypuck_id": "8482447",
-      "gsax60": -0.327,
-      "effective_hours": 33.97,
-      "season_hours": 24.85,
-      "season_gsax": -7.36,
-      "season_gsax60": -0.296,
+    "jacobmarkstrom": {
+      "moneypuck_id": "8474593",
+      "gsax60": 0.042,
+      "effective_hours": 44.62,
+      "season_hours": 23.42,
+      "season_gsax": 8.44,
+      "season_gsax60": 0.36,
       "recent_gsax60": null,
       "rating_eligible": true,
       "teams": [
-        "Vancouver Canucks"
-      ],
-      "method": "season_weighted_shrinkage"
-    },
-    "matttomkins": {
-      "moneypuck_id": "8477035",
-      "gsax60": 0.001,
-      "effective_hours": 1.94,
-      "season_hours": 1.94,
-      "season_gsax": 0.01,
-      "season_gsax60": 0.005,
-      "recent_gsax60": null,
-      "rating_eligible": false,
-      "teams": [
-        "Edmonton Oilers"
-      ],
-      "method": "season_weighted_shrinkage"
-    },
-    "philippgrubauer": {
-      "moneypuck_id": "8475831",
-      "gsax60": -0.002,
-      "effective_hours": 32.93,
-      "season_hours": 18.0,
-      "season_gsax": -2.91,
-      "season_gsax60": -0.162,
-      "recent_gsax60": null,
-      "rating_eligible": true,
-      "teams": [
-        "Seattle Kraken"
-      ],
-      "method": "season_weighted_shrinkage"
-    },
-    "michaeldipietro": {
-      "moneypuck_id": "8480022",
-      "gsax60": 0.379,
-      "effective_hours": 11.01,
-      "season_hours": 10.96,
-      "season_gsax": 9.81,
-      "season_gsax60": 0.895,
-      "recent_gsax60": null,
-      "rating_eligible": true,
-      "teams": [
-        "Boston Bruins"
-      ],
-      "method": "season_weighted_shrinkage"
-    },
-    "claystevenson": {
-      "moneypuck_id": "8483532",
-      "gsax60": 0.003,
-      "effective_hours": 7.43,
-      "season_hours": 5.43,
-      "season_gsax": -1.51,
-      "season_gsax60": -0.278,
-      "recent_gsax60": null,
-      "rating_eligible": true,
-      "teams": [
-        "Washington Capitals"
-      ],
-      "method": "season_weighted_shrinkage"
-    },
-    "spencermartin": {
-      "moneypuck_id": "8477484",
-      "gsax60": -0.175,
-      "effective_hours": 3.01,
-      "season_hours": 0.59,
-      "season_gsax": -1.09,
-      "season_gsax60": -1.85,
-      "recent_gsax60": null,
-      "rating_eligible": false,
-      "teams": [
-        "New York Rangers"
-      ],
-      "method": "season_weighted_shrinkage"
-    },
-    "dennishildeby": {
-      "moneypuck_id": "8483710",
-      "gsax60": 0.105,
-      "effective_hours": 19.14,
-      "season_hours": 10.74,
-      "season_gsax": -1.64,
-      "season_gsax60": -0.153,
-      "recent_gsax60": null,
-      "rating_eligible": true,
-      "teams": [
-        "Tampa Bay Lightning"
+        "Florida Panthers"
       ],
       "method": "season_weighted_shrinkage"
     },
     "jakubdobes": {
       "moneypuck_id": "8482487",
-      "gsax60": 0.076,
-      "effective_hours": 35.86,
-      "season_hours": 14.82,
-      "season_gsax": -4.74,
-      "season_gsax60": -0.32,
+      "gsax60": 0.13,
+      "effective_hours": 36.91,
+      "season_hours": 15.86,
+      "season_gsax": -1.88,
+      "season_gsax60": -0.119,
       "recent_gsax60": null,
       "rating_eligible": true,
       "teams": [
@@ -1010,17 +450,115 @@
       ],
       "method": "season_weighted_shrinkage"
     },
-    "josephwoll": {
-      "moneypuck_id": "8479361",
-      "gsax60": -0.075,
-      "effective_hours": 41.54,
-      "season_hours": 22.95,
-      "season_gsax": -0.92,
-      "season_gsax60": -0.04,
+    "jesperwallstedt": {
+      "moneypuck_id": "8482661",
+      "gsax60": 0.169,
+      "effective_hours": 49.09,
+      "season_hours": 32.45,
+      "season_gsax": 7.75,
+      "season_gsax60": 0.239,
       "recent_gsax60": null,
       "rating_eligible": true,
       "teams": [
-        "Philadelphia Flyers"
+        "Minnesota Wild"
+      ],
+      "method": "season_weighted_shrinkage"
+    },
+    "nicodaws": {
+      "moneypuck_id": "8482076",
+      "gsax60": 0.19,
+      "effective_hours": 15.77,
+      "season_hours": 14.24,
+      "season_gsax": 5.61,
+      "season_gsax60": 0.394,
+      "recent_gsax60": null,
+      "rating_eligible": true,
+      "teams": [
+        "Winnipeg Jets"
+      ],
+      "method": "season_weighted_shrinkage"
+    },
+    "cartergeorge": {
+      "moneypuck_id": "8484857",
+      "gsax60": 0.068,
+      "effective_hours": 0.98,
+      "season_hours": 0.98,
+      "season_gsax": 1.08,
+      "season_gsax60": 1.103,
+      "recent_gsax60": null,
+      "rating_eligible": false,
+      "teams": [
+        "Los Angeles Kings"
+      ],
+      "method": "season_weighted_shrinkage"
+    },
+    "drewcommesso": {
+      "moneypuck_id": "8482123",
+      "gsax60": 0.133,
+      "effective_hours": 8.59,
+      "season_hours": 7.07,
+      "season_gsax": 2.35,
+      "season_gsax60": 0.332,
+      "recent_gsax60": null,
+      "rating_eligible": true,
+      "teams": [
+        "Chicago Blackhawks"
+      ],
+      "method": "season_weighted_shrinkage"
+    },
+    "joonaskorpisalo": {
+      "moneypuck_id": "8476914",
+      "gsax60": -0.04,
+      "effective_hours": 25.98,
+      "season_hours": 11.7,
+      "season_gsax": -1.17,
+      "season_gsax60": -0.1,
+      "recent_gsax60": null,
+      "rating_eligible": true,
+      "teams": [
+        "New York Rangers"
+      ],
+      "method": "season_weighted_shrinkage"
+    },
+    "juusesaros": {
+      "moneypuck_id": "8477424",
+      "gsax60": 0.068,
+      "effective_hours": 57.37,
+      "season_hours": 28.77,
+      "season_gsax": 9.56,
+      "season_gsax60": 0.332,
+      "recent_gsax60": null,
+      "rating_eligible": true,
+      "teams": [
+        "Nashville Predators"
+      ],
+      "method": "season_weighted_shrinkage"
+    },
+    "samuelersson": {
+      "moneypuck_id": "8481035",
+      "gsax60": -0.27,
+      "effective_hours": 27.6,
+      "season_hours": 12.04,
+      "season_gsax": -3.25,
+      "season_gsax60": -0.27,
+      "recent_gsax60": null,
+      "rating_eligible": true,
+      "teams": [
+        "Ottawa Senators"
+      ],
+      "method": "season_weighted_shrinkage"
+    },
+    "nikitatolopilo": {
+      "moneypuck_id": "8484268",
+      "gsax60": -0.11,
+      "effective_hours": 10.76,
+      "season_hours": 1.21,
+      "season_gsax": 0.92,
+      "season_gsax60": 0.759,
+      "recent_gsax60": null,
+      "rating_eligible": true,
+      "teams": [
+        "Vancouver Canucks"
       ],
       "method": "season_weighted_shrinkage"
     },
@@ -1038,87 +576,129 @@
       ],
       "method": "season_weighted_shrinkage"
     },
-    "sergeibobrovsky": {
-      "moneypuck_id": "8475683",
-      "gsax60": -0.176,
-      "effective_hours": 45.02,
-      "season_hours": 19.94,
-      "season_gsax": -4.51,
-      "season_gsax60": -0.226,
+    "jetgreaves": {
+      "moneypuck_id": "8482982",
+      "gsax60": 0.06,
+      "effective_hours": 45.39,
+      "season_hours": 18.09,
+      "season_gsax": -4.63,
+      "season_gsax60": -0.256,
       "recent_gsax60": null,
       "rating_eligible": true,
       "teams": [
-        "Toronto Maple Leafs"
+        "Columbus Blue Jackets"
       ],
       "method": "season_weighted_shrinkage"
     },
-    "charlielindgren": {
-      "moneypuck_id": "8479292",
-      "gsax60": -0.274,
-      "effective_hours": 17.68,
-      "season_hours": 7.3,
-      "season_gsax": -6.32,
-      "season_gsax60": -0.866,
+    "alekseikolosov": {
+      "moneypuck_id": "8482783",
+      "gsax60": -0.032,
+      "effective_hours": 2.0,
+      "season_hours": 1.0,
+      "season_gsax": 1.47,
+      "season_gsax60": 1.47,
       "recent_gsax60": null,
-      "rating_eligible": true,
+      "rating_eligible": false,
       "teams": [
-        "Washington Capitals"
+        "Philadelphia Flyers"
       ],
       "method": "season_weighted_shrinkage"
     },
-    "ilyanabokov": {
-      "moneypuck_id": "8484996",
-      "gsax60": -0.034,
-      "effective_hours": 5.01,
-      "season_hours": 5.01,
-      "season_gsax": -0.69,
-      "season_gsax60": -0.138,
+    "stuartskinner": {
+      "moneypuck_id": "8479973",
+      "gsax60": 0.148,
+      "effective_hours": 49.85,
+      "season_hours": 25.5,
+      "season_gsax": 5.41,
+      "season_gsax60": 0.212,
       "recent_gsax60": null,
       "rating_eligible": true,
       "teams": [
-        "Colorado Avalanche"
+        "Winnipeg Jets"
       ],
       "method": "season_weighted_shrinkage"
     },
-    "juusesaros": {
-      "moneypuck_id": "8477424",
-      "gsax60": 0.059,
-      "effective_hours": 56.37,
-      "season_hours": 27.77,
-      "season_gsax": 8.87,
-      "season_gsax60": 0.319,
+    "arvidsoderblom": {
+      "moneypuck_id": "8482821",
+      "gsax60": -0.256,
+      "effective_hours": 16.73,
+      "season_hours": 4.5,
+      "season_gsax": -6.12,
+      "season_gsax60": -1.361,
       "recent_gsax60": null,
       "rating_eligible": true,
       "teams": [
-        "Nashville Predators"
+        "Chicago Blackhawks"
       ],
       "method": "season_weighted_shrinkage"
     },
-    "devincooley": {
-      "moneypuck_id": "8482445",
-      "gsax60": 0.208,
-      "effective_hours": 29.16,
-      "season_hours": 14.84,
-      "season_gsax": 0.55,
-      "season_gsax60": 0.037,
+    "spencerknight": {
+      "moneypuck_id": "8481519",
+      "gsax60": -0.006,
+      "effective_hours": 51.23,
+      "season_hours": 24.3,
+      "season_gsax": -5.84,
+      "season_gsax60": -0.24,
       "recent_gsax60": null,
       "rating_eligible": true,
       "teams": [
-        "Calgary Flames"
+        "Chicago Blackhawks"
       ],
       "method": "season_weighted_shrinkage"
     },
-    "anthonystolarz": {
-      "moneypuck_id": "8476932",
-      "gsax60": 0.007,
-      "effective_hours": 30.63,
-      "season_hours": 19.05,
-      "season_gsax": 3.66,
-      "season_gsax60": 0.192,
+    "villehusso": {
+      "moneypuck_id": "8478024",
+      "gsax60": -0.129,
+      "effective_hours": 23.5,
+      "season_hours": 13.95,
+      "season_gsax": -3.38,
+      "season_gsax60": -0.242,
       "recent_gsax60": null,
       "rating_eligible": true,
       "teams": [
-        "Toronto Maple Leafs"
+        "Anaheim Ducks"
+      ],
+      "method": "season_weighted_shrinkage"
+    },
+    "spencermartin": {
+      "moneypuck_id": "8477484",
+      "gsax60": -0.175,
+      "effective_hours": 3.01,
+      "season_hours": 0.59,
+      "season_gsax": -1.09,
+      "season_gsax60": -1.85,
+      "recent_gsax60": null,
+      "rating_eligible": false,
+      "teams": [
+        "New York Rangers"
+      ],
+      "method": "season_weighted_shrinkage"
+    },
+    "andreivasilevskiy": {
+      "moneypuck_id": "8476883",
+      "gsax60": 0.289,
+      "effective_hours": 55.06,
+      "season_hours": 26.47,
+      "season_gsax": 7.87,
+      "season_gsax60": 0.297,
+      "recent_gsax60": null,
+      "rating_eligible": true,
+      "teams": [
+        "Tampa Bay Lightning"
+      ],
+      "method": "season_weighted_shrinkage"
+    },
+    "carterhart": {
+      "moneypuck_id": "8479394",
+      "gsax60": -0.09,
+      "effective_hours": 28.64,
+      "season_hours": 20.15,
+      "season_gsax": -1.82,
+      "season_gsax60": -0.09,
+      "recent_gsax60": null,
+      "rating_eligible": true,
+      "teams": [
+        "Vegas Golden Knights"
       ],
       "method": "season_weighted_shrinkage"
     },
@@ -1136,17 +716,143 @@
       ],
       "method": "season_weighted_shrinkage"
     },
-    "filipgustavsson": {
-      "moneypuck_id": "8479406",
-      "gsax60": -0.142,
-      "effective_hours": 29.48,
-      "season_hours": 4.75,
-      "season_gsax": -6.99,
-      "season_gsax60": -1.471,
+    "pyotrkochetkov": {
+      "moneypuck_id": "8481611",
+      "gsax60": 0.279,
+      "effective_hours": 26.13,
+      "season_hours": 22.04,
+      "season_gsax": 11.49,
+      "season_gsax60": 0.521,
       "recent_gsax60": null,
       "rating_eligible": true,
       "teams": [
-        "Minnesota Wild"
+        "Carolina Hurricanes"
+      ],
+      "method": "season_weighted_shrinkage"
+    },
+    "sergeibobrovsky": {
+      "moneypuck_id": "8475683",
+      "gsax60": -0.176,
+      "effective_hours": 45.02,
+      "season_hours": 19.94,
+      "season_gsax": -4.51,
+      "season_gsax60": -0.226,
+      "recent_gsax60": null,
+      "rating_eligible": true,
+      "teams": [
+        "Toronto Maple Leafs"
+      ],
+      "method": "season_weighted_shrinkage"
+    },
+    "matttomkins": {
+      "moneypuck_id": "8477035",
+      "gsax60": 0.001,
+      "effective_hours": 1.94,
+      "season_hours": 1.94,
+      "season_gsax": 0.01,
+      "season_gsax60": 0.005,
+      "recent_gsax60": null,
+      "rating_eligible": false,
+      "teams": [
+        "Edmonton Oilers"
+      ],
+      "method": "season_weighted_shrinkage"
+    },
+    "arturssilovs": {
+      "moneypuck_id": "8481668",
+      "gsax60": -0.273,
+      "effective_hours": 40.54,
+      "season_hours": 21.82,
+      "season_gsax": -9.21,
+      "season_gsax60": -0.422,
+      "recent_gsax60": null,
+      "rating_eligible": true,
+      "teams": [
+        "Pittsburgh Penguins"
+      ],
+      "method": "season_weighted_shrinkage"
+    },
+    "joelhofer": {
+      "moneypuck_id": "8480981",
+      "gsax60": 0.393,
+      "effective_hours": 49.93,
+      "season_hours": 28.06,
+      "season_gsax": 19.69,
+      "season_gsax60": 0.702,
+      "recent_gsax60": null,
+      "rating_eligible": true,
+      "teams": [
+        "St. Louis Blues"
+      ],
+      "method": "season_weighted_shrinkage"
+    },
+    "brandonbussi": {
+      "moneypuck_id": "8483548",
+      "gsax60": 0.131,
+      "effective_hours": 34.74,
+      "season_hours": 15.07,
+      "season_gsax": 5.13,
+      "season_gsax60": 0.341,
+      "recent_gsax60": null,
+      "rating_eligible": true,
+      "teams": [
+        "Carolina Hurricanes"
+      ],
+      "method": "season_weighted_shrinkage"
+    },
+    "tristanjarry": {
+      "moneypuck_id": "8477465",
+      "gsax60": 0.047,
+      "effective_hours": 29.01,
+      "season_hours": 14.23,
+      "season_gsax": 4.13,
+      "season_gsax60": 0.29,
+      "recent_gsax60": null,
+      "rating_eligible": true,
+      "teams": [
+        "Edmonton Oilers"
+      ],
+      "method": "season_weighted_shrinkage"
+    },
+    "jordanbinnington": {
+      "moneypuck_id": "8476412",
+      "gsax60": -0.596,
+      "effective_hours": 30.32,
+      "season_hours": 11.09,
+      "season_gsax": -15.82,
+      "season_gsax60": -1.427,
+      "recent_gsax60": null,
+      "rating_eligible": true,
+      "teams": [
+        "St. Louis Blues"
+      ],
+      "method": "season_weighted_shrinkage"
+    },
+    "laurentbrossoit": {
+      "moneypuck_id": "8476316",
+      "gsax60": -0.11,
+      "effective_hours": 8.41,
+      "season_hours": 7.92,
+      "season_gsax": -1.41,
+      "season_gsax60": -0.178,
+      "recent_gsax60": null,
+      "rating_eligible": true,
+      "teams": [
+        "Anaheim Ducks"
+      ],
+      "method": "season_weighted_shrinkage"
+    },
+    "claystevenson": {
+      "moneypuck_id": "8483532",
+      "gsax60": 0.003,
+      "effective_hours": 7.43,
+      "season_hours": 5.43,
+      "season_gsax": -1.51,
+      "season_gsax60": -0.278,
+      "recent_gsax60": null,
+      "rating_eligible": true,
+      "teams": [
+        "Washington Capitals"
       ],
       "method": "season_weighted_shrinkage"
     },
@@ -1161,6 +867,314 @@
       "rating_eligible": true,
       "teams": [
         "Utah Mammoth"
+      ],
+      "method": "season_weighted_shrinkage"
+    },
+    "lukasdostal": {
+      "moneypuck_id": "8480843",
+      "gsax60": -0.243,
+      "effective_hours": 43.98,
+      "season_hours": 16.75,
+      "season_gsax": -12.9,
+      "season_gsax60": -0.77,
+      "recent_gsax60": null,
+      "rating_eligible": true,
+      "teams": [
+        "Anaheim Ducks"
+      ],
+      "method": "season_weighted_shrinkage"
+    },
+    "madssogaard": {
+      "moneypuck_id": "8481544",
+      "gsax60": -0.122,
+      "effective_hours": 1.61,
+      "season_hours": 0.97,
+      "season_gsax": -0.72,
+      "season_gsax60": -0.745,
+      "recent_gsax60": null,
+      "rating_eligible": false,
+      "teams": [
+        "Tampa Bay Lightning"
+      ],
+      "method": "season_weighted_shrinkage"
+    },
+    "devonlevi": {
+      "moneypuck_id": "8482221",
+      "gsax60": 0.196,
+      "effective_hours": 23.09,
+      "season_hours": 23.09,
+      "season_gsax": 7.46,
+      "season_gsax60": 0.323,
+      "recent_gsax60": null,
+      "rating_eligible": true,
+      "teams": [
+        "Edmonton Oilers"
+      ],
+      "method": "season_weighted_shrinkage"
+    },
+    "nikkekokko": {
+      "moneypuck_id": "8483668",
+      "gsax60": -0.109,
+      "effective_hours": 4.68,
+      "season_hours": 3.2,
+      "season_gsax": -1.48,
+      "season_gsax60": -0.463,
+      "recent_gsax60": null,
+      "rating_eligible": false,
+      "teams": [
+        "Seattle Kraken"
+      ],
+      "method": "season_weighted_shrinkage"
+    },
+    "mackenzieblackwood": {
+      "moneypuck_id": "8478406",
+      "gsax60": 0.122,
+      "effective_hours": 37.41,
+      "season_hours": 19.45,
+      "season_gsax": 2.27,
+      "season_gsax60": 0.117,
+      "recent_gsax60": null,
+      "rating_eligible": true,
+      "teams": [
+        "Colorado Avalanche"
+      ],
+      "method": "season_weighted_shrinkage"
+    },
+    "camtalbot": {
+      "moneypuck_id": "8475660",
+      "gsax60": -0.039,
+      "effective_hours": 33.73,
+      "season_hours": 19.14,
+      "season_gsax": 4.66,
+      "season_gsax60": 0.243,
+      "recent_gsax60": null,
+      "rating_eligible": true,
+      "teams": [
+        "Columbus Blue Jackets"
+      ],
+      "method": "season_weighted_shrinkage"
+    },
+    "johngibson": {
+      "moneypuck_id": "8476434",
+      "gsax60": -0.086,
+      "effective_hours": 43.4,
+      "season_hours": 16.89,
+      "season_gsax": -10.87,
+      "season_gsax60": -0.644,
+      "recent_gsax60": null,
+      "rating_eligible": true,
+      "teams": [
+        "Detroit Red Wings"
+      ],
+      "method": "season_weighted_shrinkage"
+    },
+    "daniiltarasov": {
+      "moneypuck_id": "8480193",
+      "gsax60": 0.05,
+      "effective_hours": 30.12,
+      "season_hours": 14.24,
+      "season_gsax": 3.12,
+      "season_gsax60": 0.219,
+      "recent_gsax60": null,
+      "rating_eligible": true,
+      "teams": [
+        "Detroit Red Wings"
+      ],
+      "method": "season_weighted_shrinkage"
+    },
+    "calvinpickard": {
+      "moneypuck_id": "8475717",
+      "gsax60": -0.159,
+      "effective_hours": 10.26,
+      "season_hours": 3.05,
+      "season_gsax": -2.24,
+      "season_gsax60": -0.733,
+      "recent_gsax60": null,
+      "rating_eligible": true,
+      "teams": [
+        "Minnesota Wild"
+      ],
+      "method": "season_weighted_shrinkage"
+    },
+    "philippgrubauer": {
+      "moneypuck_id": "8475831",
+      "gsax60": -0.002,
+      "effective_hours": 32.93,
+      "season_hours": 18.0,
+      "season_gsax": -2.91,
+      "season_gsax60": -0.162,
+      "recent_gsax60": null,
+      "rating_eligible": true,
+      "teams": [
+        "Seattle Kraken"
+      ],
+      "method": "season_weighted_shrinkage"
+    },
+    "justusannunen": {
+      "moneypuck_id": "8481020",
+      "gsax60": 0.029,
+      "effective_hours": 21.2,
+      "season_hours": 8.7,
+      "season_gsax": -3.09,
+      "season_gsax60": -0.355,
+      "recent_gsax60": null,
+      "rating_eligible": true,
+      "teams": [
+        "Nashville Predators"
+      ],
+      "method": "season_weighted_shrinkage"
+    },
+    "michalpostava": {
+      "moneypuck_id": "8485545",
+      "gsax60": 0.4,
+      "effective_hours": 6.7,
+      "season_hours": 6.7,
+      "season_gsax": 8.69,
+      "season_gsax60": 1.297,
+      "recent_gsax60": null,
+      "rating_eligible": true,
+      "teams": [
+        "Detroit Red Wings"
+      ],
+      "method": "season_weighted_shrinkage"
+    },
+    "loganthompson": {
+      "moneypuck_id": "8480313",
+      "gsax60": 0.229,
+      "effective_hours": 55.08,
+      "season_hours": 26.37,
+      "season_gsax": 1.42,
+      "season_gsax60": 0.054,
+      "recent_gsax60": null,
+      "rating_eligible": true,
+      "teams": [
+        "Washington Capitals"
+      ],
+      "method": "season_weighted_shrinkage"
+    },
+    "darcykuemper": {
+      "moneypuck_id": "8475311",
+      "gsax60": -0.19,
+      "effective_hours": 43.95,
+      "season_hours": 19.89,
+      "season_gsax": -8.31,
+      "season_gsax60": -0.418,
+      "recent_gsax60": null,
+      "rating_eligible": true,
+      "teams": [
+        "Los Angeles Kings"
+      ],
+      "method": "season_weighted_shrinkage"
+    },
+    "semyonvarlamov": {
+      "moneypuck_id": "8473575",
+      "gsax60": 0.243,
+      "effective_hours": 13.19,
+      "season_hours": 13.19,
+      "season_gsax": 6.84,
+      "season_gsax60": 0.519,
+      "recent_gsax60": null,
+      "rating_eligible": true,
+      "teams": [
+        "New York Islanders"
+      ],
+      "method": "season_weighted_shrinkage"
+    },
+    "kevinlankinen": {
+      "moneypuck_id": "8480947",
+      "gsax60": -0.51,
+      "effective_hours": 34.12,
+      "season_hours": 12.52,
+      "season_gsax": -15.4,
+      "season_gsax60": -1.23,
+      "recent_gsax60": null,
+      "rating_eligible": true,
+      "teams": [
+        "Vancouver Canucks"
+      ],
+      "method": "season_weighted_shrinkage"
+    },
+    "devincooley": {
+      "moneypuck_id": "8482445",
+      "gsax60": 0.208,
+      "effective_hours": 29.16,
+      "season_hours": 14.84,
+      "season_gsax": 0.55,
+      "season_gsax60": 0.037,
+      "recent_gsax60": null,
+      "rating_eligible": true,
+      "teams": [
+        "Calgary Flames"
+      ],
+      "method": "season_weighted_shrinkage"
+    },
+    "antonforsberg": {
+      "moneypuck_id": "8476341",
+      "gsax60": 0.13,
+      "effective_hours": 32.05,
+      "season_hours": 15.11,
+      "season_gsax": 1.39,
+      "season_gsax60": 0.092,
+      "recent_gsax60": null,
+      "rating_eligible": true,
+      "teams": [
+        "Los Angeles Kings"
+      ],
+      "method": "season_weighted_shrinkage"
+    },
+    "dennishildeby": {
+      "moneypuck_id": "8483710",
+      "gsax60": 0.105,
+      "effective_hours": 19.14,
+      "season_hours": 10.74,
+      "season_gsax": -1.64,
+      "season_gsax60": -0.153,
+      "recent_gsax60": null,
+      "rating_eligible": true,
+      "teams": [
+        "Tampa Bay Lightning"
+      ],
+      "method": "season_weighted_shrinkage"
+    },
+    "jacobfowler": {
+      "moneypuck_id": "8484170",
+      "gsax60": 0.293,
+      "effective_hours": 31.62,
+      "season_hours": 23.2,
+      "season_gsax": 10.11,
+      "season_gsax60": 0.436,
+      "recent_gsax60": null,
+      "rating_eligible": true,
+      "teams": [
+        "Montreal Canadiens"
+      ],
+      "method": "season_weighted_shrinkage"
+    },
+    "adinhill": {
+      "moneypuck_id": "8478499",
+      "gsax60": -0.006,
+      "effective_hours": 31.95,
+      "season_hours": 19.47,
+      "season_gsax": 6.8,
+      "season_gsax60": 0.349,
+      "recent_gsax60": null,
+      "rating_eligible": true,
+      "teams": [
+        "Vegas Golden Knights"
+      ],
+      "method": "season_weighted_shrinkage"
+    },
+    "dylangarand": {
+      "moneypuck_id": "8482193",
+      "gsax60": 0.152,
+      "effective_hours": 22.28,
+      "season_hours": 20.74,
+      "season_gsax": 3.74,
+      "season_gsax60": 0.18,
+      "recent_gsax60": null,
+      "rating_eligible": true,
+      "teams": [
+        "New York Rangers"
       ],
       "method": "season_weighted_shrinkage"
     },
@@ -1475,40 +1489,40 @@
   },
   "teams": {
     "New York Rangers": 0.085,
+    "Buffalo Sabres": 0.067,
+    "Utah Mammoth": -0.265,
     "Dallas Stars": 0.174,
+    "New York Islanders": 0.464,
+    "Vancouver Canucks": -0.39,
+    "San Jose Sharks": -0.083,
     "Ottawa Senators": 0.128,
-    "San Jose Sharks": -0.09,
-    "New York Islanders": 0.502,
-    "Utah Mammoth": -0.27,
-    "Boston Bruins": 0.096,
-    "New Jersey Devils": -0.01,
-    "Columbus Blue Jackets": 0.032,
-    "Detroit Red Wings": -0.018,
-    "Vancouver Canucks": -0.408,
-    "Tampa Bay Lightning": 0.07,
-    "Vegas Golden Knights": 0.083,
-    "Calgary Flames": -0.065,
-    "Washington Capitals": -0.114,
-    "Nashville Predators": 0.126,
-    "Minnesota Wild": -0.034,
-    "Anaheim Ducks": -0.33,
-    "Philadelphia Flyers": -0.063,
-    "Chicago Blackhawks": -0.189,
-    "Winnipeg Jets": 0.198,
-    "Los Angeles Kings": -0.174,
-    "Pittsburgh Penguins": -0.128,
-    "Seattle Kraken": -0.223,
-    "Carolina Hurricanes": 0.329,
-    "St. Louis Blues": 0.071,
-    "Florida Panthers": 0.169,
-    "Buffalo Sabres": 0.038,
-    "Edmonton Oilers": 0.214,
+    "Minnesota Wild": -0.027,
+    "Boston Bruins": 0.116,
+    "New Jersey Devils": -0.061,
     "Colorado Avalanche": -0.054,
-    "Montreal Canadiens": 0.101,
-    "Toronto Maple Leafs": -0.016
+    "Calgary Flames": -0.043,
+    "Washington Capitals": -0.118,
+    "Philadelphia Flyers": -0.063,
+    "Pittsburgh Penguins": -0.204,
+    "Seattle Kraken": -0.223,
+    "Florida Panthers": 0.165,
+    "Toronto Maple Leafs": -0.003,
+    "Montreal Canadiens": 0.152,
+    "Winnipeg Jets": 0.201,
+    "Los Angeles Kings": -0.115,
+    "Chicago Blackhawks": -0.189,
+    "Nashville Predators": 0.136,
+    "Columbus Blue Jackets": 0.001,
+    "Anaheim Ducks": -0.33,
+    "Tampa Bay Lightning": 0.104,
+    "Vegas Golden Knights": 0.091,
+    "Carolina Hurricanes": 0.319,
+    "Edmonton Oilers": 0.214,
+    "St. Louis Blues": 0.071,
+    "Detroit Red Wings": 0.018
   },
   "health": {
-    "goalies": 105,
+    "goalies": 106,
     "seasons": [
       2026,
       2025
@@ -1516,7 +1530,7 @@
     "errors": [],
     "method": "season_weighted_shrinkage",
     "cache_hit": false,
-    "data_date": "2026-12-26",
+    "data_date": "2026-12-27",
     "attribution": "MoneyPuck.com"
   }
 }
