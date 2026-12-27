@@ -1,83 +1,41 @@
 {
-  "updated": "2026-12-27T19:48:04.156466+00:00",
+  "updated": "2026-12-27T23:54:35.213746+00:00",
   "games": {
-    "Chicago Blackhawks|Philadelphia Flyers|2026-12-27T20:10:00+00:00": {
-      "start": "2026-12-27T20:10:00+00:00",
-      "home": {
-        "name": "Spencer Knight",
-        "status": "projected"
-      },
-      "away": {
-        "name": "Joseph Woll",
-        "status": "confirmed"
-      },
-      "probability": 0.407912,
-      "checked_at": "2026-12-27T19:48:04.156466+00:00",
-      "effect": 0.007645
-    },
-    "St. Louis Blues|New York Rangers|2026-12-27T22:10:00+00:00": {
-      "start": "2026-12-27T22:10:00+00:00",
-      "home": {
-        "name": "Joel Hofer",
-        "status": "projected"
-      },
-      "away": {
-        "name": "Joonas Korpisalo",
-        "status": "projected"
-      },
-      "probability": 0.658919,
-      "checked_at": "2026-12-27T19:48:04.156466+00:00",
-      "effect": 0.016483
-    },
-    "Columbus Blue Jackets|Edmonton Oilers|2026-12-27T23:10:00+00:00": {
-      "start": "2026-12-27T23:10:00+00:00",
-      "home": {
-        "name": "Cam Talbot",
-        "status": "projected"
-      },
-      "away": {
-        "name": "Devon Levi",
-        "status": "confirmed"
-      },
-      "probability": 0.411441,
-      "checked_at": "2026-12-27T19:48:04.156466+00:00",
-      "effect": -2.4e-05
-    },
     "New Jersey Devils|Boston Bruins|2026-12-28T00:10:00+00:00": {
       "start": "2026-12-28T00:10:00+00:00",
       "home": {
         "name": "Jake Allen",
-        "status": "projected"
+        "status": "confirmed"
       },
       "away": {
         "name": "Michael DiPietro",
-        "status": "projected"
+        "status": "confirmed"
       },
-      "probability": 0.684816,
-      "checked_at": "2026-12-27T19:48:04.156466+00:00",
-      "effect": -0.010568
+      "probability": 0.674532,
+      "checked_at": "2026-12-27T23:54:35.213746+00:00",
+      "effect": -0.021346
     },
     "Montr\u00e9al Canadiens|Dallas Stars|2026-12-28T00:10:00+00:00": {
       "start": "2026-12-28T00:10:00+00:00",
       "home": {},
       "away": {},
       "probability": null,
-      "checked_at": "2026-12-27T19:48:04.156466+00:00",
+      "checked_at": "2026-12-27T23:54:35.213746+00:00",
       "effect": null
     },
     "New York Islanders|Ottawa Senators|2026-12-28T00:10:00+00:00": {
       "start": "2026-12-28T00:10:00+00:00",
       "home": {
         "name": "Semyon Varlamov",
-        "status": "projected"
+        "status": "confirmed"
       },
       "away": {
         "name": "Linus Ullmark",
         "status": "confirmed"
       },
-      "probability": 0.463127,
-      "checked_at": "2026-12-27T19:48:04.156466+00:00",
-      "effect": -0.008474
+      "probability": 0.451995,
+      "checked_at": "2026-12-27T23:54:35.213746+00:00",
+      "effect": -0.017208
     },
     "Anaheim Ducks|Colorado Avalanche|2026-12-28T01:10:00+00:00": {
       "start": "2026-12-28T01:10:00+00:00",
@@ -89,8 +47,8 @@
         "name": "Scott Wedgewood",
         "status": "projected"
       },
-      "probability": 0.462341,
-      "checked_at": "2026-12-27T19:48:04.156466+00:00",
+      "probability": 0.46233,
+      "checked_at": "2026-12-27T23:54:35.213746+00:00",
       "effect": -0.000421
     },
     "Minnesota Wild|Vegas Golden Knights|2026-12-28T19:10:00+00:00": {
@@ -103,9 +61,9 @@
         "name": "Carter Hart",
         "status": "projected"
       },
-      "probability": 0.519326,
-      "checked_at": "2026-12-27T19:48:04.156466+00:00",
-      "effect": -0.002016
+      "probability": 0.519004,
+      "checked_at": "2026-12-27T23:54:35.213746+00:00",
+      "effect": -0.002013
     },
     "Buffalo Sabres|Detroit Red Wings|2026-12-29T00:10:00+00:00": {
       "start": "2026-12-29T00:10:00+00:00",
@@ -117,9 +75,9 @@
         "name": "Michal Postava",
         "status": "projected"
       },
-      "probability": 0.65416,
-      "checked_at": "2026-12-27T19:48:04.156466+00:00",
-      "effect": -0.010246
+      "probability": 0.654636,
+      "checked_at": "2026-12-27T23:54:35.213746+00:00",
+      "effect": -0.010232
     },
     "Carolina Hurricanes|Tampa Bay Lightning|2026-12-29T00:10:00+00:00": {
       "start": "2026-12-29T00:10:00+00:00",
@@ -131,9 +89,9 @@
         "name": "Andrei Vasilevskiy",
         "status": "projected"
       },
-      "probability": 0.792938,
-      "checked_at": "2026-12-27T19:48:04.156466+00:00",
-      "effect": -0.006039
+      "probability": 0.792735,
+      "checked_at": "2026-12-27T23:54:35.213746+00:00",
+      "effect": -0.006044
     },
     "Washington Capitals|Edmonton Oilers|2026-12-29T00:10:00+00:00": {
       "start": "2026-12-29T00:10:00+00:00",
@@ -145,9 +103,9 @@
         "name": "Tristan Jarry",
         "status": "projected"
       },
-      "probability": 0.530588,
-      "checked_at": "2026-12-27T19:48:04.156466+00:00",
-      "effect": 0.020495
+      "probability": 0.529773,
+      "checked_at": "2026-12-27T23:54:35.213746+00:00",
+      "effect": 0.020482
     },
     "Florida Panthers|Nashville Predators|2026-12-29T00:10:00+00:00": {
       "start": "2026-12-29T00:10:00+00:00",
@@ -159,16 +117,16 @@
         "name": "Juuse Saros",
         "status": "projected"
       },
-      "probability": 0.565657,
-      "checked_at": "2026-12-27T19:48:04.156466+00:00",
-      "effect": -0.002343
+      "probability": 0.564563,
+      "checked_at": "2026-12-27T23:54:35.213746+00:00",
+      "effect": -0.002339
     },
     "Winnipeg Jets|San Jose Sharks|2026-12-29T00:10:00+00:00": {
       "start": "2026-12-29T00:10:00+00:00",
       "home": {},
       "away": {},
       "probability": null,
-      "checked_at": "2026-12-27T19:48:04.156466+00:00",
+      "checked_at": "2026-12-27T23:54:35.213746+00:00",
       "effect": null
     },
     "Vancouver Canucks|Los Angeles Kings|2026-12-29T02:40:00+00:00": {
@@ -182,43 +140,26 @@
         "status": "projected"
       },
       "probability": null,
-      "checked_at": "2026-12-27T19:48:04.156466+00:00",
+      "checked_at": "2026-12-27T23:54:35.213746+00:00",
       "effect": null
     }
   },
   "changes": [
     {
-      "team": "Philadelphia Flyers",
-      "home": "Chicago Blackhawks",
-      "away": "Philadelphia Flyers",
-      "start": "2026-12-27T20:10:00+00:00",
+      "team": "New Jersey Devils",
+      "home": "New Jersey Devils",
+      "away": "Boston Bruins",
+      "start": "2026-12-28T00:10:00+00:00",
       "before": {
-        "name": "Joseph Woll",
+        "name": "Jake Allen",
         "status": "projected"
       },
       "after": {
-        "name": "Joseph Woll",
+        "name": "Jake Allen",
         "status": "confirmed"
       },
       "type": "confirmation",
-      "home_probability_effect_change": 0.000477,
-      "alert": false
-    },
-    {
-      "team": "Edmonton Oilers",
-      "home": "Columbus Blue Jackets",
-      "away": "Edmonton Oilers",
-      "start": "2026-12-27T23:10:00+00:00",
-      "before": {
-        "name": "Devon Levi",
-        "status": "projected"
-      },
-      "after": {
-        "name": "Devon Levi",
-        "status": "confirmed"
-      },
-      "type": "confirmation",
-      "home_probability_effect_change": 0.001926,
+      "home_probability_effect_change": -0.010778000000000001,
       "alert": false
     },
     {
@@ -227,15 +168,15 @@
       "away": "Boston Bruins",
       "start": "2026-12-28T00:10:00+00:00",
       "before": {
-        "name": "Jeremy Swayman",
+        "name": "Michael DiPietro",
         "status": "projected"
       },
       "after": {
         "name": "Michael DiPietro",
-        "status": "projected"
+        "status": "confirmed"
       },
-      "type": "replacement",
-      "home_probability_effect_change": -0.005964,
+      "type": "confirmation",
+      "home_probability_effect_change": -0.010778000000000001,
       "alert": false
     },
     {
@@ -244,32 +185,15 @@
       "away": "Ottawa Senators",
       "start": "2026-12-28T00:10:00+00:00",
       "before": {
-        "name": "Ilya Sorokin",
+        "name": "Semyon Varlamov",
         "status": "projected"
       },
       "after": {
         "name": "Semyon Varlamov",
-        "status": "projected"
-      },
-      "type": "replacement",
-      "home_probability_effect_change": -0.006992000000000001,
-      "alert": false
-    },
-    {
-      "team": "Ottawa Senators",
-      "home": "New York Islanders",
-      "away": "Ottawa Senators",
-      "start": "2026-12-28T00:10:00+00:00",
-      "before": {
-        "name": "Linus Ullmark",
-        "status": "projected"
-      },
-      "after": {
-        "name": "Linus Ullmark",
         "status": "confirmed"
       },
       "type": "confirmation",
-      "home_probability_effect_change": -0.006992000000000001,
+      "home_probability_effect_change": -0.008734,
       "alert": false
     }
   ],
