@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T23:54:35.193426+00:00",
+  "updated": "2026-12-29T00:12:00.606155+00:00",
   "forecasts": [
     {
       "book": "draftkings",
@@ -8205,11 +8205,12 @@
       "estimated_decimal_odds": 2.406202950918398,
       "estimated_ev": 0.32419735252936777,
       "captured": "2026-12-26T19:26:05.280026+00:00",
-      "result": "pending",
+      "result": "loss",
       "leg_results": [
-        "pending",
-        "pending"
-      ]
+        "loss",
+        "win"
+      ],
+      "units": -1
     },
     {
       "book": "fanduel",
@@ -8313,11 +8314,12 @@
       "estimated_decimal_odds": 2.373403019744483,
       "estimated_ev": 0.20706627422423884,
       "captured": "2026-12-27T19:48:04.136297+00:00",
-      "result": "pending",
+      "result": "win",
       "leg_results": [
-        "pending",
-        "pending"
-      ]
+        "win",
+        "win"
+      ],
+      "units": 1.373403019744483
     },
     {
       "book": "draftkings",
@@ -8349,6 +8351,367 @@
       "estimated_decimal_odds": 2.362984218077475,
       "estimated_ev": 0.20176747582992705,
       "captured": "2026-12-27T19:48:04.136297+00:00",
+      "result": "win",
+      "leg_results": [
+        "win",
+        "win"
+      ],
+      "units": 1.3629842180774752
+    },
+    {
+      "book": "fanduel",
+      "legs": [
+        {
+          "sport": "NBA",
+          "event_id": "0282962cfa784857a9b7ca32edb5a172",
+          "start": "2026-12-30T00:10:00Z",
+          "team": "Indiana Pacers",
+          "market": "h2h",
+          "line": null,
+          "odds": -270,
+          "probability": 0.822607,
+          "decimal": 1.3703703703703702
+        },
+        {
+          "sport": "NHL",
+          "event_id": "7403b7533f0b37572dcc9e58e54b7bff",
+          "start": "2026-12-30T00:10:00Z",
+          "team": "Nashville Predators",
+          "market": "spreads",
+          "line": 1.5,
+          "odds": -168,
+          "probability": 0.780261,
+          "decimal": 1.5952380952380953
+        }
+      ],
+      "probability": 0.641848160427,
+      "estimated_decimal_odds": 2.186067019400353,
+      "estimated_ev": 0.4031230949722513,
+      "captured": "2026-12-29T00:12:00.606155+00:00",
+      "result": "pending",
+      "leg_results": [
+        "pending",
+        "pending"
+      ]
+    },
+    {
+      "book": "draftkings",
+      "legs": [
+        {
+          "sport": "NBA",
+          "event_id": "0282962cfa784857a9b7ca32edb5a172",
+          "start": "2026-12-30T00:10:00Z",
+          "team": "Indiana Pacers",
+          "market": "h2h",
+          "line": null,
+          "odds": -264,
+          "probability": 0.822607,
+          "decimal": 1.378787878787879
+        },
+        {
+          "sport": "NHL",
+          "event_id": "7403b7533f0b37572dcc9e58e54b7bff",
+          "start": "2026-12-30T00:10:00Z",
+          "team": "Nashville Predators",
+          "market": "spreads",
+          "line": 1.5,
+          "odds": -180,
+          "probability": 0.780261,
+          "decimal": 1.5555555555555556
+        }
+      ],
+      "probability": 0.641848160427,
+      "estimated_decimal_odds": 2.144781144781145,
+      "estimated_ev": 0.3766238322962929,
+      "captured": "2026-12-29T00:12:00.606155+00:00",
+      "result": "pending",
+      "leg_results": [
+        "pending",
+        "pending"
+      ]
+    },
+    {
+      "book": "draftkings",
+      "legs": [
+        {
+          "sport": "NBA",
+          "event_id": "0282962cfa784857a9b7ca32edb5a172",
+          "start": "2026-12-30T00:10:00Z",
+          "team": "Indiana Pacers",
+          "market": "h2h",
+          "line": null,
+          "odds": -264,
+          "probability": 0.822607,
+          "decimal": 1.378787878787879
+        },
+        {
+          "sport": "NHL",
+          "event_id": "cf3589e758deb68e44f918cd909db615",
+          "start": "2026-12-30T01:10:00Z",
+          "team": "San Jose Sharks",
+          "market": "spreads",
+          "line": 1.5,
+          "odds": -238,
+          "probability": 0.744032,
+          "decimal": 1.4201680672268908
+        }
+      ],
+      "probability": 0.612045931424,
+      "estimated_decimal_odds": 1.9581105169340465,
+      "estimated_ev": 0.19845357516802853,
+      "captured": "2026-12-29T00:12:00.606155+00:00",
+      "result": "pending",
+      "leg_results": [
+        "pending",
+        "pending"
+      ]
+    },
+    {
+      "book": "fanduel",
+      "legs": [
+        {
+          "sport": "NBA",
+          "event_id": "0282962cfa784857a9b7ca32edb5a172",
+          "start": "2026-12-30T00:10:00Z",
+          "team": "Indiana Pacers",
+          "market": "h2h",
+          "line": null,
+          "odds": -270,
+          "probability": 0.822607,
+          "decimal": 1.3703703703703702
+        },
+        {
+          "sport": "NHL",
+          "event_id": "cf3589e758deb68e44f918cd909db615",
+          "start": "2026-12-30T01:10:00Z",
+          "team": "San Jose Sharks",
+          "market": "spreads",
+          "line": 1.5,
+          "odds": -245,
+          "probability": 0.744032,
+          "decimal": 1.4081632653061225
+        }
+      ],
+      "probability": 0.612045931424,
+      "estimated_decimal_odds": 1.929705215419501,
+      "estimated_ev": 0.18106822594517902,
+      "captured": "2026-12-29T00:12:00.606155+00:00",
+      "result": "pending",
+      "leg_results": [
+        "pending",
+        "pending"
+      ]
+    },
+    {
+      "book": "draftkings",
+      "legs": [
+        {
+          "sport": "NBA",
+          "event_id": "0282962cfa784857a9b7ca32edb5a172",
+          "start": "2026-12-30T00:10:00Z",
+          "team": "Indiana Pacers",
+          "market": "h2h",
+          "line": null,
+          "odds": -264,
+          "probability": 0.822607,
+          "decimal": 1.378787878787879
+        },
+        {
+          "sport": "NHL",
+          "event_id": "798ea98ccb0a87fbaea66490a44c118d",
+          "start": "2026-12-30T00:10:00Z",
+          "team": "Carolina Hurricanes",
+          "market": "h2h",
+          "line": null,
+          "odds": -205,
+          "probability": 0.730355,
+          "decimal": 1.4878048780487805
+        }
+      ],
+      "probability": 0.600795135485,
+      "estimated_decimal_odds": 2.051367331855137,
+      "estimated_ev": 0.23245151407141007,
+      "captured": "2026-12-29T00:12:00.606155+00:00",
+      "result": "pending",
+      "leg_results": [
+        "pending",
+        "pending"
+      ]
+    },
+    {
+      "book": "fanduel",
+      "legs": [
+        {
+          "sport": "NBA",
+          "event_id": "0282962cfa784857a9b7ca32edb5a172",
+          "start": "2026-12-30T00:10:00Z",
+          "team": "Indiana Pacers",
+          "market": "h2h",
+          "line": null,
+          "odds": -270,
+          "probability": 0.822607,
+          "decimal": 1.3703703703703702
+        },
+        {
+          "sport": "NHL",
+          "event_id": "798ea98ccb0a87fbaea66490a44c118d",
+          "start": "2026-12-30T00:10:00Z",
+          "team": "Carolina Hurricanes",
+          "market": "h2h",
+          "line": null,
+          "odds": -220,
+          "probability": 0.730355,
+          "decimal": 1.4545454545454546
+        }
+      ],
+      "probability": 0.600795135485,
+      "estimated_decimal_odds": 1.993265993265993,
+      "estimated_ev": 0.19754451248188531,
+      "captured": "2026-12-29T00:12:00.606155+00:00",
+      "result": "pending",
+      "leg_results": [
+        "pending",
+        "pending"
+      ]
+    },
+    {
+      "book": "fanduel",
+      "legs": [
+        {
+          "sport": "NBA",
+          "event_id": "0282962cfa784857a9b7ca32edb5a172",
+          "start": "2026-12-30T00:10:00Z",
+          "team": "Indiana Pacers",
+          "market": "h2h",
+          "line": null,
+          "odds": -270,
+          "probability": 0.822607,
+          "decimal": 1.3703703703703702
+        },
+        {
+          "sport": "NHL",
+          "event_id": "53f76d19454a095c52d3b5e40e43f9e5",
+          "start": "2026-12-30T02:50:00Z",
+          "team": "Seattle Kraken",
+          "market": "spreads",
+          "line": 1.5,
+          "odds": -225,
+          "probability": 0.711011,
+          "decimal": 1.4444444444444444
+        }
+      ],
+      "probability": 0.5848826256769999,
+      "estimated_decimal_odds": 1.979423868312757,
+      "estimated_ev": 0.1577306294264893,
+      "captured": "2026-12-29T00:12:00.606155+00:00",
+      "result": "pending",
+      "leg_results": [
+        "pending",
+        "pending"
+      ]
+    },
+    {
+      "book": "draftkings",
+      "legs": [
+        {
+          "sport": "NBA",
+          "event_id": "0282962cfa784857a9b7ca32edb5a172",
+          "start": "2026-12-30T00:10:00Z",
+          "team": "Indiana Pacers",
+          "market": "h2h",
+          "line": null,
+          "odds": -264,
+          "probability": 0.822607,
+          "decimal": 1.378787878787879
+        },
+        {
+          "sport": "NHL",
+          "event_id": "53f76d19454a095c52d3b5e40e43f9e5",
+          "start": "2026-12-30T02:50:00Z",
+          "team": "Seattle Kraken",
+          "market": "spreads",
+          "line": 1.5,
+          "odds": -238,
+          "probability": 0.711011,
+          "decimal": 1.4201680672268908
+        }
+      ],
+      "probability": 0.5848826256769999,
+      "estimated_decimal_odds": 1.9581105169340465,
+      "estimated_ev": 0.14526482051013256,
+      "captured": "2026-12-29T00:12:00.606155+00:00",
+      "result": "pending",
+      "leg_results": [
+        "pending",
+        "pending"
+      ]
+    },
+    {
+      "book": "fanduel",
+      "legs": [
+        {
+          "sport": "NHL",
+          "event_id": "7403b7533f0b37572dcc9e58e54b7bff",
+          "start": "2026-12-30T00:10:00Z",
+          "team": "Nashville Predators",
+          "market": "spreads",
+          "line": 1.5,
+          "odds": -168,
+          "probability": 0.780261,
+          "decimal": 1.5952380952380953
+        },
+        {
+          "sport": "NHL",
+          "event_id": "cf3589e758deb68e44f918cd909db615",
+          "start": "2026-12-30T01:10:00Z",
+          "team": "San Jose Sharks",
+          "market": "spreads",
+          "line": 1.5,
+          "odds": -245,
+          "probability": 0.744032,
+          "decimal": 1.4081632653061225
+        }
+      ],
+      "probability": 0.580539152352,
+      "estimated_decimal_odds": 2.2463556851311957,
+      "estimated_ev": 0.30409742532716066,
+      "captured": "2026-12-29T00:12:00.606155+00:00",
+      "result": "pending",
+      "leg_results": [
+        "pending",
+        "pending"
+      ]
+    },
+    {
+      "book": "draftkings",
+      "legs": [
+        {
+          "sport": "NHL",
+          "event_id": "7403b7533f0b37572dcc9e58e54b7bff",
+          "start": "2026-12-30T00:10:00Z",
+          "team": "Nashville Predators",
+          "market": "spreads",
+          "line": 1.5,
+          "odds": -180,
+          "probability": 0.780261,
+          "decimal": 1.5555555555555556
+        },
+        {
+          "sport": "NHL",
+          "event_id": "cf3589e758deb68e44f918cd909db615",
+          "start": "2026-12-30T01:10:00Z",
+          "team": "San Jose Sharks",
+          "market": "spreads",
+          "line": 1.5,
+          "odds": -238,
+          "probability": 0.744032,
+          "decimal": 1.4201680672268908
+        }
+      ],
+      "probability": 0.580539152352,
+      "estimated_decimal_odds": 2.2091503267973858,
+      "estimated_ev": 0.2824982581370983,
+      "captured": "2026-12-29T00:12:00.606155+00:00",
       "result": "pending",
       "leg_results": [
         "pending",
@@ -8358,16 +8721,16 @@
   ],
   "summary": {
     "2": {
-      "archived": 218,
-      "pending": 6,
-      "settled": 212,
-      "wins": 86,
-      "losses": 126,
+      "archived": 228,
+      "pending": 13,
+      "settled": 215,
+      "wins": 88,
+      "losses": 127,
       "reduced": 0,
-      "win_rate": 0.4056603773584906,
-      "average_probability": 0.5957806470225283,
-      "brier": 0.2801599676540463,
-      "paper_roi": -0.1898837058248725
+      "win_rate": 0.40930232558139534,
+      "average_probability": 0.5947580675651163,
+      "brier": 0.2799058552527102,
+      "paper_roi": -0.1791579460327954
     },
     "3": {
       "archived": 6,
