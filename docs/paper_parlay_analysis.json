@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T03:31:58.059267+00:00",
+  "updated": "2026-12-30T21:24:19.271597+00:00",
   "status": "Experimental paper analysis; uncalibrated",
   "limitations": [
     "Assumes independent outcomes; distinct games do not guarantee independence.",
@@ -8,38 +8,7 @@
     "Only zero-push quotes included; integer spreads excluded."
   ],
   "candidates": {
-    "2": [
-      {
-        "book": "draftkings",
-        "legs": [
-          {
-            "sport": "NBA",
-            "event_id": "9a72878e17a23550f37b45ef493181a6",
-            "start": "2026-12-31T00:10:00Z",
-            "team": "Detroit Pistons",
-            "market": "h2h",
-            "line": null,
-            "odds": -369,
-            "probability": 0.799283,
-            "decimal": 1.2710027100271002
-          },
-          {
-            "sport": "NHL",
-            "event_id": "0b27e75fa01799a7ccb12fc471360ca3",
-            "start": "2026-12-31T02:40:00Z",
-            "team": "Seattle Kraken",
-            "market": "spreads",
-            "line": 1.5,
-            "odds": -250,
-            "probability": 0.778613,
-            "decimal": 1.4
-          }
-        ],
-        "probability": 0.6223321344789999,
-        "estimated_decimal_odds": 1.7794037940379401,
-        "estimated_ev": 0.10738016124366201
-      }
-    ],
+    "2": [],
     "3": []
   }
 }
