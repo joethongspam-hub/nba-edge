@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T03:43:04.696469+00:00",
+  "updated": "2026-12-31T21:24:42.168504+00:00",
   "forecasts": [
     {
       "event_id": "3c522e32c3035d7dc3e1734903b84654",
@@ -192703,7 +192703,7 @@
         "market_probability": 0.542744
       },
       "latest_pregame": {
-        "captured": "2026-12-31T03:43:04.696469+00:00",
+        "captured": "2026-12-31T21:24:42.168504+00:00",
         "line": null,
         "odds": -130
       },
@@ -192805,7 +192805,7 @@
         "market_probability": 0.669007
       },
       "latest_pregame": {
-        "captured": "2026-12-31T03:43:04.696469+00:00",
+        "captured": "2026-12-31T21:24:42.168504+00:00",
         "line": 1.5,
         "odds": -230
       },
@@ -192907,9 +192907,9 @@
         "market_probability": 0.536284
       },
       "latest_pregame": {
-        "captured": "2026-12-31T03:43:04.696469+00:00",
+        "captured": "2026-12-31T21:24:42.168504+00:00",
         "line": null,
-        "odds": -128
+        "odds": -132
       },
       "settlement_status": "upcoming"
     },
@@ -193009,9 +193009,9 @@
         "market_probability": 0.671815
       },
       "latest_pregame": {
-        "captured": "2026-12-31T03:43:04.696469+00:00",
+        "captured": "2026-12-31T21:24:42.168504+00:00",
         "line": 1.5,
-        "odds": -240
+        "odds": -230
       },
       "settlement_status": "upcoming"
     },
@@ -193111,7 +193111,7 @@
         "market_probability": 0.551441
       },
       "latest_pregame": {
-        "captured": "2026-12-31T03:43:04.696469+00:00",
+        "captured": "2026-12-31T21:24:42.168504+00:00",
         "line": null,
         "odds": -135
       },
@@ -193213,7 +193213,7 @@
         "market_probability": 0.669007
       },
       "latest_pregame": {
-        "captured": "2026-12-31T03:43:04.696469+00:00",
+        "captured": "2026-12-31T21:24:42.168504+00:00",
         "line": 1.5,
         "odds": -230
       },
@@ -193315,9 +193315,9 @@
         "market_probability": 0.548332
       },
       "latest_pregame": {
-        "captured": "2026-12-31T03:43:04.696469+00:00",
+        "captured": "2026-12-31T21:24:42.168504+00:00",
         "line": null,
-        "odds": -134
+        "odds": -137
       },
       "settlement_status": "upcoming"
     },
@@ -193417,9 +193417,9 @@
         "market_probability": 0.667362
       },
       "latest_pregame": {
-        "captured": "2026-12-31T03:43:04.696469+00:00",
+        "captured": "2026-12-31T21:24:42.168504+00:00",
         "line": 1.5,
-        "odds": -240
+        "odds": -225
       },
       "settlement_status": "upcoming"
     },
@@ -193519,9 +193519,9 @@
         "market_probability": 0.59337
       },
       "latest_pregame": {
-        "captured": "2026-12-31T03:43:04.696469+00:00",
+        "captured": "2026-12-31T21:24:42.168504+00:00",
         "line": null,
-        "odds": -162
+        "odds": -135
       },
       "settlement_status": "upcoming"
     },
@@ -193621,9 +193621,9 @@
         "market_probability": 0.63094
       },
       "latest_pregame": {
-        "captured": "2026-12-31T03:43:04.696469+00:00",
+        "captured": "2026-12-31T21:24:42.168504+00:00",
         "line": 1.5,
-        "odds": -192
+        "odds": -218
       },
       "settlement_status": "upcoming"
     },
@@ -193723,9 +193723,9 @@
         "market_probability": 0.57684
       },
       "latest_pregame": {
-        "captured": "2026-12-31T03:43:04.696469+00:00",
+        "captured": "2026-12-31T21:24:42.168504+00:00",
         "line": null,
-        "odds": -160
+        "odds": -137
       },
       "settlement_status": "upcoming"
     },
@@ -193825,9 +193825,9 @@
         "market_probability": 0.644821
       },
       "latest_pregame": {
-        "captured": "2026-12-31T03:43:04.696469+00:00",
+        "captured": "2026-12-31T21:24:42.168504+00:00",
         "line": 1.5,
-        "odds": -210
+        "odds": -235
       },
       "settlement_status": "upcoming"
     },
@@ -193900,7 +193900,7 @@
       "injury_shadow_status": "unavailable",
       "sport": "NBA",
       "captured": "2026-12-31T03:43:04.696469+00:00",
-      "result": "pending",
+      "result": "win",
       "archived_agreement": "All agree",
       "archived_challenger_count": 2,
       "market_reference": {
@@ -193909,7 +193909,8 @@
         "odds": -420,
         "market_probability": 0.77644
       },
-      "settlement_status": "upcoming"
+      "settlement_status": "upcoming",
+      "actual_margin": 22
     },
     {
       "event_id": "387a0bb14c3c956ac5d8064d804c8442",
@@ -193980,7 +193981,7 @@
       "injury_shadow_status": "unavailable",
       "sport": "NBA",
       "captured": "2026-12-31T03:43:04.696469+00:00",
-      "result": "pending",
+      "result": "loss",
       "archived_agreement": "All agree",
       "archived_challenger_count": 2,
       "market_reference": {
@@ -193989,7 +193990,8 @@
         "odds": -115,
         "market_probability": 0.510834
       },
-      "settlement_status": "upcoming"
+      "settlement_status": "upcoming",
+      "actual_margin": -22
     },
     {
       "event_id": "387a0bb14c3c956ac5d8064d804c8442",
@@ -194060,7 +194062,7 @@
       "injury_shadow_status": "unavailable",
       "sport": "NBA",
       "captured": "2026-12-31T03:43:04.696469+00:00",
-      "result": "pending",
+      "result": "win",
       "archived_agreement": "All agree",
       "archived_challenger_count": 2,
       "market_reference": {
@@ -194069,7 +194071,8 @@
         "odds": -363,
         "market_probability": 0.753076
       },
-      "settlement_status": "upcoming"
+      "settlement_status": "upcoming",
+      "actual_margin": 22
     },
     {
       "event_id": "387a0bb14c3c956ac5d8064d804c8442",
@@ -194140,7 +194143,7 @@
       "injury_shadow_status": "unavailable",
       "sport": "NBA",
       "captured": "2026-12-31T03:43:04.696469+00:00",
-      "result": "pending",
+      "result": "loss",
       "archived_agreement": "All agree",
       "archived_challenger_count": 2,
       "market_reference": {
@@ -194149,7 +194152,8 @@
         "odds": -117,
         "market_probability": 0.513998
       },
-      "settlement_status": "upcoming"
+      "settlement_status": "upcoming",
+      "actual_margin": -22
     },
     {
       "event_id": "1cb16ad5e5d0dd34d9655220b5be52a7",
@@ -195729,7 +195733,12 @@
         "odds": -168,
         "market_probability": 0.602704
       },
-      "settlement_status": "upcoming"
+      "settlement_status": "upcoming",
+      "latest_pregame": {
+        "captured": "2026-12-31T21:24:42.168504+00:00",
+        "line": null,
+        "odds": -198
+      }
     },
     {
       "event_id": "b7ccf8b2dade04b0ca055b43a1591b9b",
@@ -195809,7 +195818,12 @@
         "odds": -115,
         "market_probability": 0.510834
       },
-      "settlement_status": "upcoming"
+      "settlement_status": "upcoming",
+      "latest_pregame": {
+        "captured": "2026-12-31T21:24:42.168504+00:00",
+        "line": -5.5,
+        "odds": -105
+      }
     },
     {
       "event_id": "b7ccf8b2dade04b0ca055b43a1591b9b",
@@ -195889,7 +195903,12 @@
         "odds": -176,
         "market_probability": 0.612621
       },
-      "settlement_status": "upcoming"
+      "settlement_status": "upcoming",
+      "latest_pregame": {
+        "captured": "2026-12-31T21:24:42.168504+00:00",
+        "line": null,
+        "odds": -197
+      }
     },
     {
       "event_id": "b7ccf8b2dade04b0ca055b43a1591b9b",
@@ -195969,7 +195988,12 @@
         "odds": -114,
         "market_probability": 0.508664
       },
-      "settlement_status": "upcoming"
+      "settlement_status": "upcoming",
+      "latest_pregame": {
+        "captured": "2026-12-31T21:24:42.168504+00:00",
+        "line": -5.5,
+        "odds": -106
+      }
     },
     {
       "event_id": "676fea61db81a60da331758e3f6c434b",
@@ -196034,7 +196058,12 @@
         "odds": -620,
         "market_probability": 0.828244
       },
-      "settlement_status": "upcoming"
+      "settlement_status": "upcoming",
+      "latest_pregame": {
+        "captured": "2026-12-31T21:24:42.168504+00:00",
+        "line": null,
+        "odds": -550
+      }
     },
     {
       "event_id": "676fea61db81a60da331758e3f6c434b",
@@ -196099,7 +196128,12 @@
         "odds": -110,
         "market_probability": 0.5
       },
-      "settlement_status": "upcoming"
+      "settlement_status": "upcoming",
+      "latest_pregame": {
+        "captured": "2026-12-31T21:24:42.168504+00:00",
+        "line": 11.5,
+        "odds": -120
+      }
     },
     {
       "event_id": "676fea61db81a60da331758e3f6c434b",
@@ -196164,7 +196198,12 @@
         "odds": -680,
         "market_probability": 0.837919
       },
-      "settlement_status": "upcoming"
+      "settlement_status": "upcoming",
+      "latest_pregame": {
+        "captured": "2026-12-31T21:24:42.168504+00:00",
+        "line": null,
+        "odds": -566
+      }
     },
     {
       "event_id": "676fea61db81a60da331758e3f6c434b",
@@ -196229,7 +196268,12 @@
         "odds": -114,
         "market_probability": 0.508664
       },
-      "settlement_status": "upcoming"
+      "settlement_status": "upcoming",
+      "latest_pregame": {
+        "captured": "2026-12-31T21:24:42.168504+00:00",
+        "line": 10.5,
+        "odds": -106
+      }
     },
     {
       "event_id": "8d621fd7ab8d2863f8d1423ea8953741",
@@ -196304,7 +196348,12 @@
         "odds": -130,
         "market_probability": 0.542744
       },
-      "settlement_status": "upcoming"
+      "settlement_status": "upcoming",
+      "latest_pregame": {
+        "captured": "2026-12-31T21:24:42.168504+00:00",
+        "line": null,
+        "odds": -134
+      }
     },
     {
       "event_id": "8d621fd7ab8d2863f8d1423ea8953741",
@@ -196379,7 +196428,12 @@
         "odds": -112,
         "market_probability": 0.50433
       },
-      "settlement_status": "upcoming"
+      "settlement_status": "upcoming",
+      "latest_pregame": {
+        "captured": "2026-12-31T21:24:42.168504+00:00",
+        "line": -2.5,
+        "odds": -108
+      }
     },
     {
       "event_id": "8d621fd7ab8d2863f8d1423ea8953741",
@@ -196454,7 +196508,12 @@
         "odds": -126,
         "market_probability": 0.535763
       },
-      "settlement_status": "upcoming"
+      "settlement_status": "upcoming",
+      "latest_pregame": {
+        "captured": "2026-12-31T21:24:42.168504+00:00",
+        "line": null,
+        "odds": -130
+      }
     },
     {
       "event_id": "8d621fd7ab8d2863f8d1423ea8953741",
@@ -196529,7 +196588,2308 @@
         "odds": -112,
         "market_probability": 0.50433
       },
-      "settlement_status": "upcoming"
+      "settlement_status": "upcoming",
+      "latest_pregame": {
+        "captured": "2026-12-31T21:24:42.168504+00:00",
+        "line": -2.5,
+        "odds": -106
+      }
+    },
+    {
+      "event_id": "3d321437ea99e86cb237f71333fad8fc",
+      "home": "Phoenix Suns",
+      "away": "New York Knicks",
+      "start": "2027-01-01T02:11:00Z",
+      "book": "fanduel",
+      "market": "h2h",
+      "team": "Phoenix Suns",
+      "line": null,
+      "odds": -130,
+      "market_probability": 0.542744,
+      "projected_margin": 1.77,
+      "model_probability": 0.558654,
+      "push_probability": 0.0,
+      "model_status": "Experimental; uncalibrated",
+      "history_games": 33,
+      "shadow_margin": 1.27,
+      "shadow_probability": 0.542103,
+      "shadow_rest_adjustment": 0,
+      "shadow_venue_adjustment": -0.5,
+      "efficiency_margin": 1.14,
+      "efficiency_probability": 0.537717,
+      "efficiency_push": 0,
+      "efficiency_off": 112.53,
+      "efficiency_def": 113.28,
+      "efficiency_pace": 98.92,
+      "reliability": {
+        "market_gap": 0.27,
+        "review_required": false,
+        "parlay_eligible": true,
+        "injury_status": "reported injuries; verify lineup",
+        "injuries": [
+          {
+            "player": "Koa Peat",
+            "team": "Phoenix Suns",
+            "status": "Out"
+          },
+          {
+            "player": "Dillon Brooks",
+            "team": "Phoenix Suns",
+            "status": "Out"
+          },
+          {
+            "player": "Mark Williams",
+            "team": "Phoenix Suns",
+            "status": "Out"
+          },
+          {
+            "player": "Landry Shamet",
+            "team": "New York Knicks",
+            "status": "Out"
+          },
+          {
+            "player": "Jalen Brunson",
+            "team": "New York Knicks",
+            "status": "Day-To-Day"
+          },
+          {
+            "player": "OG Anunoby",
+            "team": "New York Knicks",
+            "status": "Out"
+          },
+          {
+            "player": "Miles McBride",
+            "team": "New York Knicks",
+            "status": "Out"
+          },
+          {
+            "player": "Mohamed Diawara",
+            "team": "New York Knicks",
+            "status": "Out"
+          },
+          {
+            "player": "Tyler Nickel",
+            "team": "New York Knicks",
+            "status": "Day-To-Day"
+          }
+        ],
+        "source": "ESPN public injury feed; not official participation",
+        "manual_availability_check_required": true
+      },
+      "injury_shadow_status": "unavailable",
+      "sport": "NBA",
+      "captured": "2026-12-31T21:24:42.168504+00:00",
+      "result": "pending",
+      "archived_agreement": "All agree",
+      "archived_challenger_count": 2,
+      "market_reference": {
+        "team": "Phoenix Suns",
+        "line": null,
+        "odds": -130,
+        "market_probability": 0.542744
+      }
+    },
+    {
+      "event_id": "3d321437ea99e86cb237f71333fad8fc",
+      "home": "Phoenix Suns",
+      "away": "New York Knicks",
+      "start": "2027-01-01T02:11:00Z",
+      "book": "fanduel",
+      "market": "spreads",
+      "team": "Phoenix Suns",
+      "line": -1.5,
+      "odds": -112,
+      "market_probability": 0.50433,
+      "projected_margin": 1.77,
+      "model_probability": 0.508999,
+      "push_probability": 0.0,
+      "model_status": "Experimental; uncalibrated",
+      "history_games": 33,
+      "shadow_margin": 1.27,
+      "shadow_probability": 0.492314,
+      "shadow_rest_adjustment": 0,
+      "shadow_venue_adjustment": -0.5,
+      "efficiency_margin": 1.14,
+      "efficiency_probability": 0.487907,
+      "efficiency_push": 0,
+      "efficiency_off": 112.53,
+      "efficiency_def": 113.28,
+      "efficiency_pace": 98.92,
+      "reliability": {
+        "market_gap": 0.27,
+        "review_required": false,
+        "parlay_eligible": true,
+        "injury_status": "reported injuries; verify lineup",
+        "injuries": [
+          {
+            "player": "Koa Peat",
+            "team": "Phoenix Suns",
+            "status": "Out"
+          },
+          {
+            "player": "Dillon Brooks",
+            "team": "Phoenix Suns",
+            "status": "Out"
+          },
+          {
+            "player": "Mark Williams",
+            "team": "Phoenix Suns",
+            "status": "Out"
+          },
+          {
+            "player": "Landry Shamet",
+            "team": "New York Knicks",
+            "status": "Out"
+          },
+          {
+            "player": "Jalen Brunson",
+            "team": "New York Knicks",
+            "status": "Day-To-Day"
+          },
+          {
+            "player": "OG Anunoby",
+            "team": "New York Knicks",
+            "status": "Out"
+          },
+          {
+            "player": "Miles McBride",
+            "team": "New York Knicks",
+            "status": "Out"
+          },
+          {
+            "player": "Mohamed Diawara",
+            "team": "New York Knicks",
+            "status": "Out"
+          },
+          {
+            "player": "Tyler Nickel",
+            "team": "New York Knicks",
+            "status": "Day-To-Day"
+          }
+        ],
+        "source": "ESPN public injury feed; not official participation",
+        "manual_availability_check_required": true
+      },
+      "injury_shadow_status": "unavailable",
+      "sport": "NBA",
+      "captured": "2026-12-31T21:24:42.168504+00:00",
+      "result": "pending",
+      "archived_agreement": "All disagree",
+      "archived_challenger_count": 2,
+      "market_reference": {
+        "team": "Phoenix Suns",
+        "line": -1.5,
+        "odds": -112,
+        "market_probability": 0.50433
+      }
+    },
+    {
+      "event_id": "3d321437ea99e86cb237f71333fad8fc",
+      "home": "Phoenix Suns",
+      "away": "New York Knicks",
+      "start": "2027-01-01T02:11:00Z",
+      "book": "draftkings",
+      "market": "h2h",
+      "team": "Phoenix Suns",
+      "line": null,
+      "odds": -122,
+      "market_probability": 0.527318,
+      "projected_margin": 1.77,
+      "model_probability": 0.558654,
+      "push_probability": 0.0,
+      "model_status": "Experimental; uncalibrated",
+      "history_games": 33,
+      "shadow_margin": 1.27,
+      "shadow_probability": 0.542103,
+      "shadow_rest_adjustment": 0,
+      "shadow_venue_adjustment": -0.5,
+      "efficiency_margin": 1.14,
+      "efficiency_probability": 0.537717,
+      "efficiency_push": 0,
+      "efficiency_off": 112.53,
+      "efficiency_def": 113.28,
+      "efficiency_pace": 98.92,
+      "reliability": {
+        "market_gap": 0.27,
+        "review_required": false,
+        "parlay_eligible": true,
+        "injury_status": "reported injuries; verify lineup",
+        "injuries": [
+          {
+            "player": "Koa Peat",
+            "team": "Phoenix Suns",
+            "status": "Out"
+          },
+          {
+            "player": "Dillon Brooks",
+            "team": "Phoenix Suns",
+            "status": "Out"
+          },
+          {
+            "player": "Mark Williams",
+            "team": "Phoenix Suns",
+            "status": "Out"
+          },
+          {
+            "player": "Landry Shamet",
+            "team": "New York Knicks",
+            "status": "Out"
+          },
+          {
+            "player": "Jalen Brunson",
+            "team": "New York Knicks",
+            "status": "Day-To-Day"
+          },
+          {
+            "player": "OG Anunoby",
+            "team": "New York Knicks",
+            "status": "Out"
+          },
+          {
+            "player": "Miles McBride",
+            "team": "New York Knicks",
+            "status": "Out"
+          },
+          {
+            "player": "Mohamed Diawara",
+            "team": "New York Knicks",
+            "status": "Out"
+          },
+          {
+            "player": "Tyler Nickel",
+            "team": "New York Knicks",
+            "status": "Day-To-Day"
+          }
+        ],
+        "source": "ESPN public injury feed; not official participation",
+        "manual_availability_check_required": true
+      },
+      "injury_shadow_status": "unavailable",
+      "sport": "NBA",
+      "captured": "2026-12-31T21:24:42.168504+00:00",
+      "result": "pending",
+      "archived_agreement": "All agree",
+      "archived_challenger_count": 2,
+      "market_reference": {
+        "team": "Phoenix Suns",
+        "line": null,
+        "odds": -122,
+        "market_probability": 0.527318
+      }
+    },
+    {
+      "event_id": "3d321437ea99e86cb237f71333fad8fc",
+      "home": "Phoenix Suns",
+      "away": "New York Knicks",
+      "start": "2027-01-01T02:11:00Z",
+      "book": "draftkings",
+      "market": "spreads",
+      "team": "Phoenix Suns",
+      "line": -1.5,
+      "odds": -112,
+      "market_probability": 0.50433,
+      "projected_margin": 1.77,
+      "model_probability": 0.508999,
+      "push_probability": 0.0,
+      "model_status": "Experimental; uncalibrated",
+      "history_games": 33,
+      "shadow_margin": 1.27,
+      "shadow_probability": 0.492314,
+      "shadow_rest_adjustment": 0,
+      "shadow_venue_adjustment": -0.5,
+      "efficiency_margin": 1.14,
+      "efficiency_probability": 0.487907,
+      "efficiency_push": 0,
+      "efficiency_off": 112.53,
+      "efficiency_def": 113.28,
+      "efficiency_pace": 98.92,
+      "reliability": {
+        "market_gap": 0.27,
+        "review_required": false,
+        "parlay_eligible": true,
+        "injury_status": "reported injuries; verify lineup",
+        "injuries": [
+          {
+            "player": "Koa Peat",
+            "team": "Phoenix Suns",
+            "status": "Out"
+          },
+          {
+            "player": "Dillon Brooks",
+            "team": "Phoenix Suns",
+            "status": "Out"
+          },
+          {
+            "player": "Mark Williams",
+            "team": "Phoenix Suns",
+            "status": "Out"
+          },
+          {
+            "player": "Landry Shamet",
+            "team": "New York Knicks",
+            "status": "Out"
+          },
+          {
+            "player": "Jalen Brunson",
+            "team": "New York Knicks",
+            "status": "Day-To-Day"
+          },
+          {
+            "player": "OG Anunoby",
+            "team": "New York Knicks",
+            "status": "Out"
+          },
+          {
+            "player": "Miles McBride",
+            "team": "New York Knicks",
+            "status": "Out"
+          },
+          {
+            "player": "Mohamed Diawara",
+            "team": "New York Knicks",
+            "status": "Out"
+          },
+          {
+            "player": "Tyler Nickel",
+            "team": "New York Knicks",
+            "status": "Day-To-Day"
+          }
+        ],
+        "source": "ESPN public injury feed; not official participation",
+        "manual_availability_check_required": true
+      },
+      "injury_shadow_status": "unavailable",
+      "sport": "NBA",
+      "captured": "2026-12-31T21:24:42.168504+00:00",
+      "result": "pending",
+      "archived_agreement": "All disagree",
+      "archived_challenger_count": 2,
+      "market_reference": {
+        "team": "Phoenix Suns",
+        "line": -1.5,
+        "odds": -112,
+        "market_probability": 0.50433
+      }
+    },
+    {
+      "event_id": "f40f7bd395573df6789eb2a286f9ea4f",
+      "home": "Nashville Predators",
+      "away": "Florida Panthers",
+      "start": "2027-01-01T19:10:00Z",
+      "book": "draftkings",
+      "market": "h2h",
+      "team": "Nashville Predators",
+      "line": null,
+      "odds": 105,
+      "market_probability": 0.467532,
+      "projected_margin": 0.12,
+      "model_probability": 0.518728,
+      "push_probability": 0,
+      "history_games": 36,
+      "model_status": "Experimental; uncalibrated",
+      "shadow_margin": 0.12,
+      "shadow_probability": 0.518728,
+      "shadow_push_probability": 0,
+      "shadow_rest_adjustment": 0,
+      "xg_for": 3.28,
+      "xg_against": 2.93,
+      "xg_saved_proxy": 0.03,
+      "xg_margin": 0.28,
+      "xg_probability": 0.543896,
+      "xg_push": 0,
+      "goalie_home": {
+        "name": "Juuse Saros",
+        "player_id": "3042109",
+        "status": "projected",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard",
+        "reported_at": null,
+        "checked_at": "2026-12-31T21:24:41.994355+00:00",
+        "rating": {
+          "moneypuck_id": "8477424",
+          "gsax60": 0.045,
+          "effective_hours": 58.42,
+          "season_hours": 29.82,
+          "season_gsax": 7.97,
+          "season_gsax60": 0.267,
+          "recent_gsax60": null,
+          "rating_eligible": true,
+          "teams": [
+            "Nashville Predators"
+          ],
+          "method": "season_weighted_shrinkage",
+          "team_gsax60": 0.117,
+          "relative_gsax60": -0.072
+        }
+      },
+      "goalie_away": {
+        "name": "Jacob Markstrom",
+        "player_id": "5452",
+        "status": "projected",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard",
+        "reported_at": null,
+        "checked_at": "2026-12-31T21:24:41.994355+00:00",
+        "rating": {
+          "moneypuck_id": "8474593",
+          "gsax60": 0.047,
+          "effective_hours": 45.7,
+          "season_hours": 24.5,
+          "season_gsax": 8.84,
+          "season_gsax60": 0.361,
+          "recent_gsax60": null,
+          "rating_eligible": true,
+          "teams": [
+            "Florida Panthers"
+          ],
+          "method": "season_weighted_shrinkage",
+          "team_gsax60": 0.183,
+          "relative_gsax60": -0.136
+        }
+      },
+      "goalie_probability": 0.521125,
+      "goalie_push": 0,
+      "goalie_margin": 0.137,
+      "goalie_baseline_probability": 0.518729,
+      "goalie_probability_delta": 0.002396,
+      "goalie_home_rate": 3.269,
+      "goalie_away_rate": 3.132,
+      "goalie_home_adjustment": -0.018,
+      "goalie_away_adjustment": -0.034,
+      "goalie_model_status": "experimental_projected",
+      "sport": "NHL",
+      "captured": "2026-12-31T21:24:42.168504+00:00",
+      "result": "pending",
+      "archived_agreement": "All agree",
+      "archived_challenger_count": 2,
+      "market_reference": {
+        "team": "Florida Panthers",
+        "line": null,
+        "odds": -125,
+        "market_probability": 0.532468
+      }
+    },
+    {
+      "event_id": "f40f7bd395573df6789eb2a286f9ea4f",
+      "home": "Nashville Predators",
+      "away": "Florida Panthers",
+      "start": "2027-01-01T19:10:00Z",
+      "book": "draftkings",
+      "market": "spreads",
+      "team": "Nashville Predators",
+      "line": 1.5,
+      "odds": -238,
+      "market_probability": 0.675031,
+      "projected_margin": 0.12,
+      "model_probability": 0.745009,
+      "push_probability": 0,
+      "history_games": 36,
+      "model_status": "Experimental; uncalibrated",
+      "shadow_margin": 0.12,
+      "shadow_probability": 0.745009,
+      "shadow_push_probability": 0,
+      "shadow_rest_adjustment": 0,
+      "xg_for": 3.28,
+      "xg_against": 2.93,
+      "xg_saved_proxy": 0.03,
+      "xg_margin": 0.28,
+      "xg_probability": 0.767376,
+      "xg_push": 0,
+      "goalie_home": {
+        "name": "Juuse Saros",
+        "player_id": "3042109",
+        "status": "projected",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard",
+        "reported_at": null,
+        "checked_at": "2026-12-31T21:24:41.994355+00:00",
+        "rating": {
+          "moneypuck_id": "8477424",
+          "gsax60": 0.045,
+          "effective_hours": 58.42,
+          "season_hours": 29.82,
+          "season_gsax": 7.97,
+          "season_gsax60": 0.267,
+          "recent_gsax60": null,
+          "rating_eligible": true,
+          "teams": [
+            "Nashville Predators"
+          ],
+          "method": "season_weighted_shrinkage",
+          "team_gsax60": 0.117,
+          "relative_gsax60": -0.072
+        }
+      },
+      "goalie_away": {
+        "name": "Jacob Markstrom",
+        "player_id": "5452",
+        "status": "projected",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard",
+        "reported_at": null,
+        "checked_at": "2026-12-31T21:24:41.994355+00:00",
+        "rating": {
+          "moneypuck_id": "8474593",
+          "gsax60": 0.047,
+          "effective_hours": 45.7,
+          "season_hours": 24.5,
+          "season_gsax": 8.84,
+          "season_gsax60": 0.361,
+          "recent_gsax60": null,
+          "rating_eligible": true,
+          "teams": [
+            "Florida Panthers"
+          ],
+          "method": "season_weighted_shrinkage",
+          "team_gsax60": 0.183,
+          "relative_gsax60": -0.136
+        }
+      },
+      "goalie_probability": 0.746147,
+      "goalie_push": 0,
+      "goalie_margin": 0.137,
+      "goalie_baseline_probability": 0.745009,
+      "goalie_probability_delta": 0.001138,
+      "goalie_home_rate": 3.269,
+      "goalie_away_rate": 3.132,
+      "goalie_home_adjustment": -0.018,
+      "goalie_away_adjustment": -0.034,
+      "goalie_model_status": "experimental_projected",
+      "sport": "NHL",
+      "captured": "2026-12-31T21:24:42.168504+00:00",
+      "result": "pending",
+      "archived_agreement": "All agree",
+      "archived_challenger_count": 2,
+      "market_reference": {
+        "team": "Nashville Predators",
+        "line": 1.5,
+        "odds": -238,
+        "market_probability": 0.675031
+      }
+    },
+    {
+      "event_id": "f40f7bd395573df6789eb2a286f9ea4f",
+      "home": "Nashville Predators",
+      "away": "Florida Panthers",
+      "start": "2027-01-01T19:10:00Z",
+      "book": "fanduel",
+      "market": "h2h",
+      "team": "Nashville Predators",
+      "line": null,
+      "odds": 114,
+      "market_probability": 0.447018,
+      "projected_margin": 0.12,
+      "model_probability": 0.518728,
+      "push_probability": 0,
+      "history_games": 36,
+      "model_status": "Experimental; uncalibrated",
+      "shadow_margin": 0.12,
+      "shadow_probability": 0.518728,
+      "shadow_push_probability": 0,
+      "shadow_rest_adjustment": 0,
+      "xg_for": 3.28,
+      "xg_against": 2.93,
+      "xg_saved_proxy": 0.03,
+      "xg_margin": 0.28,
+      "xg_probability": 0.543896,
+      "xg_push": 0,
+      "goalie_home": {
+        "name": "Juuse Saros",
+        "player_id": "3042109",
+        "status": "projected",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard",
+        "reported_at": null,
+        "checked_at": "2026-12-31T21:24:41.994355+00:00",
+        "rating": {
+          "moneypuck_id": "8477424",
+          "gsax60": 0.045,
+          "effective_hours": 58.42,
+          "season_hours": 29.82,
+          "season_gsax": 7.97,
+          "season_gsax60": 0.267,
+          "recent_gsax60": null,
+          "rating_eligible": true,
+          "teams": [
+            "Nashville Predators"
+          ],
+          "method": "season_weighted_shrinkage",
+          "team_gsax60": 0.117,
+          "relative_gsax60": -0.072
+        }
+      },
+      "goalie_away": {
+        "name": "Jacob Markstrom",
+        "player_id": "5452",
+        "status": "projected",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard",
+        "reported_at": null,
+        "checked_at": "2026-12-31T21:24:41.994355+00:00",
+        "rating": {
+          "moneypuck_id": "8474593",
+          "gsax60": 0.047,
+          "effective_hours": 45.7,
+          "season_hours": 24.5,
+          "season_gsax": 8.84,
+          "season_gsax60": 0.361,
+          "recent_gsax60": null,
+          "rating_eligible": true,
+          "teams": [
+            "Florida Panthers"
+          ],
+          "method": "season_weighted_shrinkage",
+          "team_gsax60": 0.183,
+          "relative_gsax60": -0.136
+        }
+      },
+      "goalie_probability": 0.521125,
+      "goalie_push": 0,
+      "goalie_margin": 0.137,
+      "goalie_baseline_probability": 0.518729,
+      "goalie_probability_delta": 0.002396,
+      "goalie_home_rate": 3.269,
+      "goalie_away_rate": 3.132,
+      "goalie_home_adjustment": -0.018,
+      "goalie_away_adjustment": -0.034,
+      "goalie_model_status": "experimental_projected",
+      "sport": "NHL",
+      "captured": "2026-12-31T21:24:42.168504+00:00",
+      "result": "pending",
+      "archived_agreement": "All agree",
+      "archived_challenger_count": 2,
+      "market_reference": {
+        "team": "Florida Panthers",
+        "line": null,
+        "odds": -137,
+        "market_probability": 0.552982
+      }
+    },
+    {
+      "event_id": "f40f7bd395573df6789eb2a286f9ea4f",
+      "home": "Nashville Predators",
+      "away": "Florida Panthers",
+      "start": "2027-01-01T19:10:00Z",
+      "book": "fanduel",
+      "market": "spreads",
+      "team": "Nashville Predators",
+      "line": 1.5,
+      "odds": -225,
+      "market_probability": 0.659686,
+      "projected_margin": 0.12,
+      "model_probability": 0.745009,
+      "push_probability": 0,
+      "history_games": 36,
+      "model_status": "Experimental; uncalibrated",
+      "shadow_margin": 0.12,
+      "shadow_probability": 0.745009,
+      "shadow_push_probability": 0,
+      "shadow_rest_adjustment": 0,
+      "xg_for": 3.28,
+      "xg_against": 2.93,
+      "xg_saved_proxy": 0.03,
+      "xg_margin": 0.28,
+      "xg_probability": 0.767376,
+      "xg_push": 0,
+      "goalie_home": {
+        "name": "Juuse Saros",
+        "player_id": "3042109",
+        "status": "projected",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard",
+        "reported_at": null,
+        "checked_at": "2026-12-31T21:24:41.994355+00:00",
+        "rating": {
+          "moneypuck_id": "8477424",
+          "gsax60": 0.045,
+          "effective_hours": 58.42,
+          "season_hours": 29.82,
+          "season_gsax": 7.97,
+          "season_gsax60": 0.267,
+          "recent_gsax60": null,
+          "rating_eligible": true,
+          "teams": [
+            "Nashville Predators"
+          ],
+          "method": "season_weighted_shrinkage",
+          "team_gsax60": 0.117,
+          "relative_gsax60": -0.072
+        }
+      },
+      "goalie_away": {
+        "name": "Jacob Markstrom",
+        "player_id": "5452",
+        "status": "projected",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard",
+        "reported_at": null,
+        "checked_at": "2026-12-31T21:24:41.994355+00:00",
+        "rating": {
+          "moneypuck_id": "8474593",
+          "gsax60": 0.047,
+          "effective_hours": 45.7,
+          "season_hours": 24.5,
+          "season_gsax": 8.84,
+          "season_gsax60": 0.361,
+          "recent_gsax60": null,
+          "rating_eligible": true,
+          "teams": [
+            "Florida Panthers"
+          ],
+          "method": "season_weighted_shrinkage",
+          "team_gsax60": 0.183,
+          "relative_gsax60": -0.136
+        }
+      },
+      "goalie_probability": 0.746147,
+      "goalie_push": 0,
+      "goalie_margin": 0.137,
+      "goalie_baseline_probability": 0.745009,
+      "goalie_probability_delta": 0.001138,
+      "goalie_home_rate": 3.269,
+      "goalie_away_rate": 3.132,
+      "goalie_home_adjustment": -0.018,
+      "goalie_away_adjustment": -0.034,
+      "goalie_model_status": "experimental_projected",
+      "sport": "NHL",
+      "captured": "2026-12-31T21:24:42.168504+00:00",
+      "result": "pending",
+      "archived_agreement": "All agree",
+      "archived_challenger_count": 2,
+      "market_reference": {
+        "team": "Nashville Predators",
+        "line": 1.5,
+        "odds": -225,
+        "market_probability": 0.659686
+      }
+    },
+    {
+      "event_id": "b602c18b40d6e46d9e9b4f1dff9b4d03",
+      "home": "Chicago Blackhawks",
+      "away": "Boston Bruins",
+      "start": "2027-01-01T20:10:00Z",
+      "book": "draftkings",
+      "market": "h2h",
+      "team": "Boston Bruins",
+      "line": null,
+      "odds": -155,
+      "market_probability": 0.582993,
+      "projected_margin": 0.22,
+      "model_probability": 0.533825,
+      "push_probability": 0,
+      "history_games": 33,
+      "model_status": "Experimental; uncalibrated",
+      "shadow_margin": 0.22,
+      "shadow_probability": 0.533825,
+      "shadow_push_probability": 0,
+      "shadow_rest_adjustment": 0,
+      "xg_for": 2.98,
+      "xg_against": 3.35,
+      "xg_saved_proxy": -0.02,
+      "xg_margin": -0.24,
+      "xg_probability": 0.463212,
+      "xg_push": 0,
+      "goalie_home": {
+        "name": "Spencer Knight",
+        "player_id": "4565234",
+        "status": "projected",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard",
+        "reported_at": null,
+        "checked_at": "2026-12-31T21:24:41.994355+00:00",
+        "rating": {
+          "moneypuck_id": "8481519",
+          "gsax60": -0.022,
+          "effective_hours": 53.22,
+          "season_hours": 26.29,
+          "season_gsax": -6.93,
+          "season_gsax60": -0.264,
+          "recent_gsax60": null,
+          "rating_eligible": true,
+          "teams": [
+            "Chicago Blackhawks"
+          ],
+          "method": "season_weighted_shrinkage",
+          "team_gsax60": -0.202,
+          "relative_gsax60": 0.18
+        }
+      },
+      "goalie_away": {
+        "name": "Jeremy Swayman",
+        "player_id": "4712036",
+        "status": "projected",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard",
+        "reported_at": null,
+        "checked_at": "2026-12-31T21:24:41.994355+00:00",
+        "rating": {
+          "moneypuck_id": "8480280",
+          "gsax60": 0.14,
+          "effective_hours": 53.04,
+          "season_hours": 26.08,
+          "season_gsax": -4.84,
+          "season_gsax60": -0.186,
+          "recent_gsax60": null,
+          "rating_eligible": true,
+          "teams": [
+            "Boston Bruins"
+          ],
+          "method": "season_weighted_shrinkage",
+          "team_gsax60": 0.156,
+          "relative_gsax60": -0.016
+        }
+      },
+      "goalie_probability": 0.526415,
+      "goalie_push": 0,
+      "goalie_margin": 0.172,
+      "goalie_baseline_probability": 0.533824,
+      "goalie_probability_delta": -0.007409,
+      "goalie_home_rate": 3.15,
+      "goalie_away_rate": 3.322,
+      "goalie_home_adjustment": 0.045,
+      "goalie_away_adjustment": -0.004,
+      "goalie_model_status": "experimental_projected",
+      "sport": "NHL",
+      "captured": "2026-12-31T21:24:42.168504+00:00",
+      "result": "pending",
+      "archived_agreement": "Mixed or tied",
+      "archived_challenger_count": 2,
+      "market_reference": {
+        "team": "Boston Bruins",
+        "line": null,
+        "odds": -155,
+        "market_probability": 0.582993
+      }
+    },
+    {
+      "event_id": "b602c18b40d6e46d9e9b4f1dff9b4d03",
+      "home": "Chicago Blackhawks",
+      "away": "Boston Bruins",
+      "start": "2027-01-01T20:10:00Z",
+      "book": "draftkings",
+      "market": "spreads",
+      "team": "Chicago Blackhawks",
+      "line": 1.5,
+      "odds": -192,
+      "market_probability": 0.63094,
+      "projected_margin": -0.22,
+      "model_probability": 0.697072,
+      "push_probability": 0,
+      "history_games": 33,
+      "model_status": "Experimental; uncalibrated",
+      "shadow_margin": -0.22,
+      "shadow_probability": 0.697072,
+      "shadow_push_probability": 0,
+      "shadow_rest_adjustment": 0,
+      "xg_for": 2.88,
+      "xg_against": 3.19,
+      "xg_saved_proxy": -0.2,
+      "xg_margin": 0.24,
+      "xg_probability": 0.760414,
+      "xg_push": 0,
+      "goalie_home": {
+        "name": "Spencer Knight",
+        "player_id": "4565234",
+        "status": "projected",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard",
+        "reported_at": null,
+        "checked_at": "2026-12-31T21:24:41.994355+00:00",
+        "rating": {
+          "moneypuck_id": "8481519",
+          "gsax60": -0.022,
+          "effective_hours": 53.22,
+          "season_hours": 26.29,
+          "season_gsax": -6.93,
+          "season_gsax60": -0.264,
+          "recent_gsax60": null,
+          "rating_eligible": true,
+          "teams": [
+            "Chicago Blackhawks"
+          ],
+          "method": "season_weighted_shrinkage",
+          "team_gsax60": -0.202,
+          "relative_gsax60": 0.18
+        }
+      },
+      "goalie_away": {
+        "name": "Jeremy Swayman",
+        "player_id": "4712036",
+        "status": "projected",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard",
+        "reported_at": null,
+        "checked_at": "2026-12-31T21:24:41.994355+00:00",
+        "rating": {
+          "moneypuck_id": "8480280",
+          "gsax60": 0.14,
+          "effective_hours": 53.04,
+          "season_hours": 26.08,
+          "season_gsax": -4.84,
+          "season_gsax60": -0.186,
+          "recent_gsax60": null,
+          "rating_eligible": true,
+          "teams": [
+            "Boston Bruins"
+          ],
+          "method": "season_weighted_shrinkage",
+          "team_gsax60": 0.156,
+          "relative_gsax60": -0.016
+        }
+      },
+      "goalie_probability": 0.704358,
+      "goalie_push": 0,
+      "goalie_margin": -0.172,
+      "goalie_baseline_probability": 0.697073,
+      "goalie_probability_delta": 0.007286,
+      "goalie_home_rate": 3.15,
+      "goalie_away_rate": 3.322,
+      "goalie_home_adjustment": 0.045,
+      "goalie_away_adjustment": -0.004,
+      "goalie_model_status": "experimental_projected",
+      "sport": "NHL",
+      "captured": "2026-12-31T21:24:42.168504+00:00",
+      "result": "pending",
+      "archived_agreement": "All agree",
+      "archived_challenger_count": 2,
+      "market_reference": {
+        "team": "Chicago Blackhawks",
+        "line": 1.5,
+        "odds": -192,
+        "market_probability": 0.63094
+      }
+    },
+    {
+      "event_id": "b602c18b40d6e46d9e9b4f1dff9b4d03",
+      "home": "Chicago Blackhawks",
+      "away": "Boston Bruins",
+      "start": "2027-01-01T20:10:00Z",
+      "book": "fanduel",
+      "market": "h2h",
+      "team": "Boston Bruins",
+      "line": null,
+      "odds": -154,
+      "market_probability": 0.580249,
+      "projected_margin": 0.22,
+      "model_probability": 0.533825,
+      "push_probability": 0,
+      "history_games": 33,
+      "model_status": "Experimental; uncalibrated",
+      "shadow_margin": 0.22,
+      "shadow_probability": 0.533825,
+      "shadow_push_probability": 0,
+      "shadow_rest_adjustment": 0,
+      "xg_for": 2.98,
+      "xg_against": 3.35,
+      "xg_saved_proxy": -0.02,
+      "xg_margin": -0.24,
+      "xg_probability": 0.463212,
+      "xg_push": 0,
+      "goalie_home": {
+        "name": "Spencer Knight",
+        "player_id": "4565234",
+        "status": "projected",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard",
+        "reported_at": null,
+        "checked_at": "2026-12-31T21:24:41.994355+00:00",
+        "rating": {
+          "moneypuck_id": "8481519",
+          "gsax60": -0.022,
+          "effective_hours": 53.22,
+          "season_hours": 26.29,
+          "season_gsax": -6.93,
+          "season_gsax60": -0.264,
+          "recent_gsax60": null,
+          "rating_eligible": true,
+          "teams": [
+            "Chicago Blackhawks"
+          ],
+          "method": "season_weighted_shrinkage",
+          "team_gsax60": -0.202,
+          "relative_gsax60": 0.18
+        }
+      },
+      "goalie_away": {
+        "name": "Jeremy Swayman",
+        "player_id": "4712036",
+        "status": "projected",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard",
+        "reported_at": null,
+        "checked_at": "2026-12-31T21:24:41.994355+00:00",
+        "rating": {
+          "moneypuck_id": "8480280",
+          "gsax60": 0.14,
+          "effective_hours": 53.04,
+          "season_hours": 26.08,
+          "season_gsax": -4.84,
+          "season_gsax60": -0.186,
+          "recent_gsax60": null,
+          "rating_eligible": true,
+          "teams": [
+            "Boston Bruins"
+          ],
+          "method": "season_weighted_shrinkage",
+          "team_gsax60": 0.156,
+          "relative_gsax60": -0.016
+        }
+      },
+      "goalie_probability": 0.526415,
+      "goalie_push": 0,
+      "goalie_margin": 0.172,
+      "goalie_baseline_probability": 0.533824,
+      "goalie_probability_delta": -0.007409,
+      "goalie_home_rate": 3.15,
+      "goalie_away_rate": 3.322,
+      "goalie_home_adjustment": 0.045,
+      "goalie_away_adjustment": -0.004,
+      "goalie_model_status": "experimental_projected",
+      "sport": "NHL",
+      "captured": "2026-12-31T21:24:42.168504+00:00",
+      "result": "pending",
+      "archived_agreement": "Mixed or tied",
+      "archived_challenger_count": 2,
+      "market_reference": {
+        "team": "Boston Bruins",
+        "line": null,
+        "odds": -154,
+        "market_probability": 0.580249
+      }
+    },
+    {
+      "event_id": "b602c18b40d6e46d9e9b4f1dff9b4d03",
+      "home": "Chicago Blackhawks",
+      "away": "Boston Bruins",
+      "start": "2027-01-01T20:10:00Z",
+      "book": "fanduel",
+      "market": "spreads",
+      "team": "Chicago Blackhawks",
+      "line": 1.5,
+      "odds": -205,
+      "market_probability": 0.639565,
+      "projected_margin": -0.22,
+      "model_probability": 0.697072,
+      "push_probability": 0,
+      "history_games": 33,
+      "model_status": "Experimental; uncalibrated",
+      "shadow_margin": -0.22,
+      "shadow_probability": 0.697072,
+      "shadow_push_probability": 0,
+      "shadow_rest_adjustment": 0,
+      "xg_for": 2.88,
+      "xg_against": 3.19,
+      "xg_saved_proxy": -0.2,
+      "xg_margin": 0.24,
+      "xg_probability": 0.760414,
+      "xg_push": 0,
+      "goalie_home": {
+        "name": "Spencer Knight",
+        "player_id": "4565234",
+        "status": "projected",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard",
+        "reported_at": null,
+        "checked_at": "2026-12-31T21:24:41.994355+00:00",
+        "rating": {
+          "moneypuck_id": "8481519",
+          "gsax60": -0.022,
+          "effective_hours": 53.22,
+          "season_hours": 26.29,
+          "season_gsax": -6.93,
+          "season_gsax60": -0.264,
+          "recent_gsax60": null,
+          "rating_eligible": true,
+          "teams": [
+            "Chicago Blackhawks"
+          ],
+          "method": "season_weighted_shrinkage",
+          "team_gsax60": -0.202,
+          "relative_gsax60": 0.18
+        }
+      },
+      "goalie_away": {
+        "name": "Jeremy Swayman",
+        "player_id": "4712036",
+        "status": "projected",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard",
+        "reported_at": null,
+        "checked_at": "2026-12-31T21:24:41.994355+00:00",
+        "rating": {
+          "moneypuck_id": "8480280",
+          "gsax60": 0.14,
+          "effective_hours": 53.04,
+          "season_hours": 26.08,
+          "season_gsax": -4.84,
+          "season_gsax60": -0.186,
+          "recent_gsax60": null,
+          "rating_eligible": true,
+          "teams": [
+            "Boston Bruins"
+          ],
+          "method": "season_weighted_shrinkage",
+          "team_gsax60": 0.156,
+          "relative_gsax60": -0.016
+        }
+      },
+      "goalie_probability": 0.704358,
+      "goalie_push": 0,
+      "goalie_margin": -0.172,
+      "goalie_baseline_probability": 0.697073,
+      "goalie_probability_delta": 0.007286,
+      "goalie_home_rate": 3.15,
+      "goalie_away_rate": 3.322,
+      "goalie_home_adjustment": 0.045,
+      "goalie_away_adjustment": -0.004,
+      "goalie_model_status": "experimental_projected",
+      "sport": "NHL",
+      "captured": "2026-12-31T21:24:42.168504+00:00",
+      "result": "pending",
+      "archived_agreement": "All agree",
+      "archived_challenger_count": 2,
+      "market_reference": {
+        "team": "Chicago Blackhawks",
+        "line": 1.5,
+        "odds": -205,
+        "market_probability": 0.639565
+      }
+    },
+    {
+      "event_id": "5ee4c90ae3b0e36645afdfc5b4e6ce29",
+      "home": "Anaheim Ducks",
+      "away": "New Jersey Devils",
+      "start": "2027-01-01T21:10:00Z",
+      "book": "draftkings",
+      "market": "h2h",
+      "team": "New Jersey Devils",
+      "line": null,
+      "odds": -148,
+      "market_probability": 0.57206,
+      "projected_margin": 0.22,
+      "model_probability": 0.532187,
+      "push_probability": 0,
+      "history_games": 38,
+      "model_status": "Experimental; uncalibrated",
+      "shadow_margin": 0.22,
+      "shadow_probability": 0.532187,
+      "shadow_push_probability": 0,
+      "shadow_rest_adjustment": 0,
+      "xg_for": 3.21,
+      "xg_against": 2.96,
+      "xg_saved_proxy": -0.02,
+      "xg_margin": -0.04,
+      "xg_probability": 0.494241,
+      "xg_push": 0,
+      "goalie_home": {
+        "name": "Lukas Dostal",
+        "player_id": "4588165",
+        "status": "projected",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard",
+        "reported_at": null,
+        "checked_at": "2026-12-31T21:24:41.994355+00:00",
+        "rating": {
+          "moneypuck_id": "8480843",
+          "gsax60": -0.238,
+          "effective_hours": 45.3,
+          "season_hours": 18.07,
+          "season_gsax": -12.89,
+          "season_gsax60": -0.713,
+          "recent_gsax60": null,
+          "rating_eligible": true,
+          "teams": [
+            "Anaheim Ducks"
+          ],
+          "method": "season_weighted_shrinkage",
+          "team_gsax60": -0.309,
+          "relative_gsax60": 0.071
+        }
+      },
+      "goalie_away": {
+        "name": "Connor Hellebuyck",
+        "player_id": "3020225",
+        "status": "projected",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard",
+        "reported_at": null,
+        "checked_at": "2026-12-31T21:24:41.994355+00:00",
+        "rating": {
+          "moneypuck_id": "8476945",
+          "gsax60": 0.106,
+          "effective_hours": 50.54,
+          "season_hours": 22.2,
+          "season_gsax": 4.21,
+          "season_gsax60": 0.19,
+          "recent_gsax60": null,
+          "rating_eligible": true,
+          "teams": [
+            "New Jersey Devils"
+          ],
+          "method": "season_weighted_shrinkage",
+          "team_gsax60": -0.118,
+          "relative_gsax60": 0.224
+        }
+      },
+      "goalie_probability": 0.53803,
+      "goalie_push": 0,
+      "goalie_margin": 0.256,
+      "goalie_baseline_probability": 0.532187,
+      "goalie_probability_delta": 0.005843,
+      "goalie_home_rate": 3.325,
+      "goalie_away_rate": 3.581,
+      "goalie_home_adjustment": 0.018,
+      "goalie_away_adjustment": 0.056,
+      "goalie_model_status": "experimental_projected",
+      "sport": "NHL",
+      "captured": "2026-12-31T21:24:42.168504+00:00",
+      "result": "pending",
+      "archived_agreement": "Mixed or tied",
+      "archived_challenger_count": 2,
+      "market_reference": {
+        "team": "New Jersey Devils",
+        "line": null,
+        "odds": -148,
+        "market_probability": 0.57206
+      }
+    },
+    {
+      "event_id": "5ee4c90ae3b0e36645afdfc5b4e6ce29",
+      "home": "Anaheim Ducks",
+      "away": "New Jersey Devils",
+      "start": "2027-01-01T21:10:00Z",
+      "book": "draftkings",
+      "market": "spreads",
+      "team": "Anaheim Ducks",
+      "line": 1.5,
+      "odds": -192,
+      "market_probability": 0.63094,
+      "projected_margin": -0.22,
+      "model_probability": 0.691061,
+      "push_probability": 0,
+      "history_games": 38,
+      "model_status": "Experimental; uncalibrated",
+      "shadow_margin": -0.22,
+      "shadow_probability": 0.691061,
+      "shadow_push_probability": 0,
+      "shadow_rest_adjustment": 0,
+      "xg_for": 3.02,
+      "xg_against": 3.09,
+      "xg_saved_proxy": -0.22,
+      "xg_margin": 0.04,
+      "xg_probability": 0.735687,
+      "xg_push": 0,
+      "goalie_home": {
+        "name": "Lukas Dostal",
+        "player_id": "4588165",
+        "status": "projected",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard",
+        "reported_at": null,
+        "checked_at": "2026-12-31T21:24:41.994355+00:00",
+        "rating": {
+          "moneypuck_id": "8480843",
+          "gsax60": -0.238,
+          "effective_hours": 45.3,
+          "season_hours": 18.07,
+          "season_gsax": -12.89,
+          "season_gsax60": -0.713,
+          "recent_gsax60": null,
+          "rating_eligible": true,
+          "teams": [
+            "Anaheim Ducks"
+          ],
+          "method": "season_weighted_shrinkage",
+          "team_gsax60": -0.309,
+          "relative_gsax60": 0.071
+        }
+      },
+      "goalie_away": {
+        "name": "Connor Hellebuyck",
+        "player_id": "3020225",
+        "status": "projected",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard",
+        "reported_at": null,
+        "checked_at": "2026-12-31T21:24:41.994355+00:00",
+        "rating": {
+          "moneypuck_id": "8476945",
+          "gsax60": 0.106,
+          "effective_hours": 50.54,
+          "season_hours": 22.2,
+          "season_gsax": 4.21,
+          "season_gsax60": 0.19,
+          "recent_gsax60": null,
+          "rating_eligible": true,
+          "teams": [
+            "New Jersey Devils"
+          ],
+          "method": "season_weighted_shrinkage",
+          "team_gsax60": -0.118,
+          "relative_gsax60": 0.224
+        }
+      },
+      "goalie_probability": 0.686911,
+      "goalie_push": 0,
+      "goalie_margin": -0.256,
+      "goalie_baseline_probability": 0.691061,
+      "goalie_probability_delta": -0.004151,
+      "goalie_home_rate": 3.325,
+      "goalie_away_rate": 3.581,
+      "goalie_home_adjustment": 0.018,
+      "goalie_away_adjustment": 0.056,
+      "goalie_model_status": "experimental_projected",
+      "sport": "NHL",
+      "captured": "2026-12-31T21:24:42.168504+00:00",
+      "result": "pending",
+      "archived_agreement": "All agree",
+      "archived_challenger_count": 2,
+      "market_reference": {
+        "team": "Anaheim Ducks",
+        "line": 1.5,
+        "odds": -192,
+        "market_probability": 0.63094
+      }
+    },
+    {
+      "event_id": "5ee4c90ae3b0e36645afdfc5b4e6ce29",
+      "home": "Anaheim Ducks",
+      "away": "New Jersey Devils",
+      "start": "2027-01-01T21:10:00Z",
+      "book": "fanduel",
+      "market": "h2h",
+      "team": "New Jersey Devils",
+      "line": null,
+      "odds": -156,
+      "market_probability": 0.583604,
+      "projected_margin": 0.22,
+      "model_probability": 0.532187,
+      "push_probability": 0,
+      "history_games": 38,
+      "model_status": "Experimental; uncalibrated",
+      "shadow_margin": 0.22,
+      "shadow_probability": 0.532187,
+      "shadow_push_probability": 0,
+      "shadow_rest_adjustment": 0,
+      "xg_for": 3.21,
+      "xg_against": 2.96,
+      "xg_saved_proxy": -0.02,
+      "xg_margin": -0.04,
+      "xg_probability": 0.494241,
+      "xg_push": 0,
+      "goalie_home": {
+        "name": "Lukas Dostal",
+        "player_id": "4588165",
+        "status": "projected",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard",
+        "reported_at": null,
+        "checked_at": "2026-12-31T21:24:41.994355+00:00",
+        "rating": {
+          "moneypuck_id": "8480843",
+          "gsax60": -0.238,
+          "effective_hours": 45.3,
+          "season_hours": 18.07,
+          "season_gsax": -12.89,
+          "season_gsax60": -0.713,
+          "recent_gsax60": null,
+          "rating_eligible": true,
+          "teams": [
+            "Anaheim Ducks"
+          ],
+          "method": "season_weighted_shrinkage",
+          "team_gsax60": -0.309,
+          "relative_gsax60": 0.071
+        }
+      },
+      "goalie_away": {
+        "name": "Connor Hellebuyck",
+        "player_id": "3020225",
+        "status": "projected",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard",
+        "reported_at": null,
+        "checked_at": "2026-12-31T21:24:41.994355+00:00",
+        "rating": {
+          "moneypuck_id": "8476945",
+          "gsax60": 0.106,
+          "effective_hours": 50.54,
+          "season_hours": 22.2,
+          "season_gsax": 4.21,
+          "season_gsax60": 0.19,
+          "recent_gsax60": null,
+          "rating_eligible": true,
+          "teams": [
+            "New Jersey Devils"
+          ],
+          "method": "season_weighted_shrinkage",
+          "team_gsax60": -0.118,
+          "relative_gsax60": 0.224
+        }
+      },
+      "goalie_probability": 0.53803,
+      "goalie_push": 0,
+      "goalie_margin": 0.256,
+      "goalie_baseline_probability": 0.532187,
+      "goalie_probability_delta": 0.005843,
+      "goalie_home_rate": 3.325,
+      "goalie_away_rate": 3.581,
+      "goalie_home_adjustment": 0.018,
+      "goalie_away_adjustment": 0.056,
+      "goalie_model_status": "experimental_projected",
+      "sport": "NHL",
+      "captured": "2026-12-31T21:24:42.168504+00:00",
+      "result": "pending",
+      "archived_agreement": "Mixed or tied",
+      "archived_challenger_count": 2,
+      "market_reference": {
+        "team": "New Jersey Devils",
+        "line": null,
+        "odds": -156,
+        "market_probability": 0.583604
+      }
+    },
+    {
+      "event_id": "5ee4c90ae3b0e36645afdfc5b4e6ce29",
+      "home": "Anaheim Ducks",
+      "away": "New Jersey Devils",
+      "start": "2027-01-01T21:10:00Z",
+      "book": "fanduel",
+      "market": "spreads",
+      "team": "Anaheim Ducks",
+      "line": 1.5,
+      "odds": -192,
+      "market_probability": 0.625487,
+      "projected_margin": -0.22,
+      "model_probability": 0.691061,
+      "push_probability": 0,
+      "history_games": 38,
+      "model_status": "Experimental; uncalibrated",
+      "shadow_margin": -0.22,
+      "shadow_probability": 0.691061,
+      "shadow_push_probability": 0,
+      "shadow_rest_adjustment": 0,
+      "xg_for": 3.02,
+      "xg_against": 3.09,
+      "xg_saved_proxy": -0.22,
+      "xg_margin": 0.04,
+      "xg_probability": 0.735687,
+      "xg_push": 0,
+      "goalie_home": {
+        "name": "Lukas Dostal",
+        "player_id": "4588165",
+        "status": "projected",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard",
+        "reported_at": null,
+        "checked_at": "2026-12-31T21:24:41.994355+00:00",
+        "rating": {
+          "moneypuck_id": "8480843",
+          "gsax60": -0.238,
+          "effective_hours": 45.3,
+          "season_hours": 18.07,
+          "season_gsax": -12.89,
+          "season_gsax60": -0.713,
+          "recent_gsax60": null,
+          "rating_eligible": true,
+          "teams": [
+            "Anaheim Ducks"
+          ],
+          "method": "season_weighted_shrinkage",
+          "team_gsax60": -0.309,
+          "relative_gsax60": 0.071
+        }
+      },
+      "goalie_away": {
+        "name": "Connor Hellebuyck",
+        "player_id": "3020225",
+        "status": "projected",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard",
+        "reported_at": null,
+        "checked_at": "2026-12-31T21:24:41.994355+00:00",
+        "rating": {
+          "moneypuck_id": "8476945",
+          "gsax60": 0.106,
+          "effective_hours": 50.54,
+          "season_hours": 22.2,
+          "season_gsax": 4.21,
+          "season_gsax60": 0.19,
+          "recent_gsax60": null,
+          "rating_eligible": true,
+          "teams": [
+            "New Jersey Devils"
+          ],
+          "method": "season_weighted_shrinkage",
+          "team_gsax60": -0.118,
+          "relative_gsax60": 0.224
+        }
+      },
+      "goalie_probability": 0.686911,
+      "goalie_push": 0,
+      "goalie_margin": -0.256,
+      "goalie_baseline_probability": 0.691061,
+      "goalie_probability_delta": -0.004151,
+      "goalie_home_rate": 3.325,
+      "goalie_away_rate": 3.581,
+      "goalie_home_adjustment": 0.018,
+      "goalie_away_adjustment": 0.056,
+      "goalie_model_status": "experimental_projected",
+      "sport": "NHL",
+      "captured": "2026-12-31T21:24:42.168504+00:00",
+      "result": "pending",
+      "archived_agreement": "All agree",
+      "archived_challenger_count": 2,
+      "market_reference": {
+        "team": "Anaheim Ducks",
+        "line": 1.5,
+        "odds": -192,
+        "market_probability": 0.625487
+      }
+    },
+    {
+      "event_id": "641e60c8f48f57a221fc315cb5330534",
+      "home": "San Jose Sharks",
+      "away": "Philadelphia Flyers",
+      "start": "2027-01-01T21:10:00Z",
+      "book": "draftkings",
+      "market": "h2h",
+      "team": "San Jose Sharks",
+      "line": null,
+      "odds": -108,
+      "market_probability": 0.49567,
+      "projected_margin": 0.12,
+      "model_probability": 0.518272,
+      "push_probability": 0,
+      "history_games": 36,
+      "model_status": "Experimental; uncalibrated",
+      "shadow_margin": 0.12,
+      "shadow_probability": 0.518272,
+      "shadow_push_probability": 0,
+      "shadow_rest_adjustment": 0,
+      "xg_for": 2.98,
+      "xg_against": 3.13,
+      "xg_saved_proxy": -0.14,
+      "xg_margin": 0.07,
+      "xg_probability": 0.511172,
+      "xg_push": 0,
+      "goalie_home": {
+        "name": "Alex Nedeljkovic",
+        "player_id": "3114994",
+        "status": "projected",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard",
+        "reported_at": null,
+        "checked_at": "2026-12-31T21:24:41.994355+00:00",
+        "rating": {
+          "moneypuck_id": "8477968",
+          "gsax60": 0.027,
+          "effective_hours": 36.62,
+          "season_hours": 17.64,
+          "season_gsax": 2.0,
+          "season_gsax60": 0.113,
+          "recent_gsax60": null,
+          "rating_eligible": true,
+          "teams": [
+            "San Jose Sharks"
+          ],
+          "method": "season_weighted_shrinkage",
+          "team_gsax60": -0.047,
+          "relative_gsax60": 0.074
+        }
+      },
+      "goalie_away": {
+        "name": "Joseph Woll",
+        "player_id": "4271575",
+        "status": "projected",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard",
+        "reported_at": null,
+        "checked_at": "2026-12-31T21:24:41.994355+00:00",
+        "rating": {
+          "moneypuck_id": "8479361",
+          "gsax60": -0.062,
+          "effective_hours": 42.52,
+          "season_hours": 23.94,
+          "season_gsax": -0.26,
+          "season_gsax60": -0.011,
+          "recent_gsax60": null,
+          "rating_eligible": true,
+          "teams": [
+            "Philadelphia Flyers"
+          ],
+          "method": "season_weighted_shrinkage",
+          "team_gsax60": -0.043,
+          "relative_gsax60": -0.019
+        }
+      },
+      "goalie_probability": 0.521949,
+      "goalie_push": 0,
+      "goalie_margin": 0.139,
+      "goalie_baseline_probability": 0.518273,
+      "goalie_probability_delta": 0.003677,
+      "goalie_home_rate": 3.145,
+      "goalie_away_rate": 3.006,
+      "goalie_home_adjustment": 0.018,
+      "goalie_away_adjustment": -0.005,
+      "goalie_model_status": "experimental_projected",
+      "sport": "NHL",
+      "captured": "2026-12-31T21:24:42.168504+00:00",
+      "result": "pending",
+      "archived_agreement": "All agree",
+      "archived_challenger_count": 2,
+      "market_reference": {
+        "team": "Philadelphia Flyers",
+        "line": null,
+        "odds": -112,
+        "market_probability": 0.50433
+      }
+    },
+    {
+      "event_id": "641e60c8f48f57a221fc315cb5330534",
+      "home": "San Jose Sharks",
+      "away": "Philadelphia Flyers",
+      "start": "2027-01-01T21:10:00Z",
+      "book": "draftkings",
+      "market": "spreads",
+      "team": "Philadelphia Flyers",
+      "line": 1.5,
+      "odds": -270,
+      "market_probability": 0.700162,
+      "projected_margin": -0.12,
+      "model_probability": 0.716808,
+      "push_probability": 0,
+      "history_games": 36,
+      "model_status": "Experimental; uncalibrated",
+      "shadow_margin": -0.12,
+      "shadow_probability": 0.716808,
+      "shadow_push_probability": 0,
+      "shadow_rest_adjustment": 0,
+      "xg_for": 3.06,
+      "xg_against": 2.84,
+      "xg_saved_proxy": -0.05,
+      "xg_margin": -0.07,
+      "xg_probability": 0.724127,
+      "xg_push": 0,
+      "goalie_home": {
+        "name": "Alex Nedeljkovic",
+        "player_id": "3114994",
+        "status": "projected",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard",
+        "reported_at": null,
+        "checked_at": "2026-12-31T21:24:41.994355+00:00",
+        "rating": {
+          "moneypuck_id": "8477968",
+          "gsax60": 0.027,
+          "effective_hours": 36.62,
+          "season_hours": 17.64,
+          "season_gsax": 2.0,
+          "season_gsax60": 0.113,
+          "recent_gsax60": null,
+          "rating_eligible": true,
+          "teams": [
+            "San Jose Sharks"
+          ],
+          "method": "season_weighted_shrinkage",
+          "team_gsax60": -0.047,
+          "relative_gsax60": 0.074
+        }
+      },
+      "goalie_away": {
+        "name": "Joseph Woll",
+        "player_id": "4271575",
+        "status": "projected",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard",
+        "reported_at": null,
+        "checked_at": "2026-12-31T21:24:41.994355+00:00",
+        "rating": {
+          "moneypuck_id": "8479361",
+          "gsax60": -0.062,
+          "effective_hours": 42.52,
+          "season_hours": 23.94,
+          "season_gsax": -0.26,
+          "season_gsax60": -0.011,
+          "recent_gsax60": null,
+          "rating_eligible": true,
+          "teams": [
+            "Philadelphia Flyers"
+          ],
+          "method": "season_weighted_shrinkage",
+          "team_gsax60": -0.043,
+          "relative_gsax60": -0.019
+        }
+      },
+      "goalie_probability": 0.713854,
+      "goalie_push": 0,
+      "goalie_margin": -0.139,
+      "goalie_baseline_probability": 0.716808,
+      "goalie_probability_delta": -0.002954,
+      "goalie_home_rate": 3.145,
+      "goalie_away_rate": 3.006,
+      "goalie_home_adjustment": 0.018,
+      "goalie_away_adjustment": -0.005,
+      "goalie_model_status": "experimental_projected",
+      "sport": "NHL",
+      "captured": "2026-12-31T21:24:42.168504+00:00",
+      "result": "pending",
+      "archived_agreement": "All agree",
+      "archived_challenger_count": 2,
+      "market_reference": {
+        "team": "Philadelphia Flyers",
+        "line": 1.5,
+        "odds": -270,
+        "market_probability": 0.700162
+      }
+    },
+    {
+      "event_id": "641e60c8f48f57a221fc315cb5330534",
+      "home": "San Jose Sharks",
+      "away": "Philadelphia Flyers",
+      "start": "2027-01-01T21:10:00Z",
+      "book": "fanduel",
+      "market": "h2h",
+      "team": "San Jose Sharks",
+      "line": null,
+      "odds": -110,
+      "market_probability": 0.5,
+      "projected_margin": 0.12,
+      "model_probability": 0.518272,
+      "push_probability": 0,
+      "history_games": 36,
+      "model_status": "Experimental; uncalibrated",
+      "shadow_margin": 0.12,
+      "shadow_probability": 0.518272,
+      "shadow_push_probability": 0,
+      "shadow_rest_adjustment": 0,
+      "xg_for": 2.98,
+      "xg_against": 3.13,
+      "xg_saved_proxy": -0.14,
+      "xg_margin": 0.07,
+      "xg_probability": 0.511172,
+      "xg_push": 0,
+      "goalie_home": {
+        "name": "Alex Nedeljkovic",
+        "player_id": "3114994",
+        "status": "projected",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard",
+        "reported_at": null,
+        "checked_at": "2026-12-31T21:24:41.994355+00:00",
+        "rating": {
+          "moneypuck_id": "8477968",
+          "gsax60": 0.027,
+          "effective_hours": 36.62,
+          "season_hours": 17.64,
+          "season_gsax": 2.0,
+          "season_gsax60": 0.113,
+          "recent_gsax60": null,
+          "rating_eligible": true,
+          "teams": [
+            "San Jose Sharks"
+          ],
+          "method": "season_weighted_shrinkage",
+          "team_gsax60": -0.047,
+          "relative_gsax60": 0.074
+        }
+      },
+      "goalie_away": {
+        "name": "Joseph Woll",
+        "player_id": "4271575",
+        "status": "projected",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard",
+        "reported_at": null,
+        "checked_at": "2026-12-31T21:24:41.994355+00:00",
+        "rating": {
+          "moneypuck_id": "8479361",
+          "gsax60": -0.062,
+          "effective_hours": 42.52,
+          "season_hours": 23.94,
+          "season_gsax": -0.26,
+          "season_gsax60": -0.011,
+          "recent_gsax60": null,
+          "rating_eligible": true,
+          "teams": [
+            "Philadelphia Flyers"
+          ],
+          "method": "season_weighted_shrinkage",
+          "team_gsax60": -0.043,
+          "relative_gsax60": -0.019
+        }
+      },
+      "goalie_probability": 0.521949,
+      "goalie_push": 0,
+      "goalie_margin": 0.139,
+      "goalie_baseline_probability": 0.518273,
+      "goalie_probability_delta": 0.003677,
+      "goalie_home_rate": 3.145,
+      "goalie_away_rate": 3.006,
+      "goalie_home_adjustment": 0.018,
+      "goalie_away_adjustment": -0.005,
+      "goalie_model_status": "experimental_projected",
+      "sport": "NHL",
+      "captured": "2026-12-31T21:24:42.168504+00:00",
+      "result": "pending",
+      "archived_agreement": "All agree",
+      "archived_challenger_count": 2,
+      "market_reference": {
+        "team": "San Jose Sharks",
+        "line": null,
+        "odds": -110,
+        "market_probability": 0.5
+      }
+    },
+    {
+      "event_id": "641e60c8f48f57a221fc315cb5330534",
+      "home": "San Jose Sharks",
+      "away": "Philadelphia Flyers",
+      "start": "2027-01-01T21:10:00Z",
+      "book": "fanduel",
+      "market": "spreads",
+      "team": "San Jose Sharks",
+      "line": 1.5,
+      "odds": -290,
+      "market_probability": 0.707317,
+      "projected_margin": 0.12,
+      "model_probability": 0.747692,
+      "push_probability": 0,
+      "history_games": 36,
+      "model_status": "Experimental; uncalibrated",
+      "shadow_margin": 0.12,
+      "shadow_probability": 0.747692,
+      "shadow_push_probability": 0,
+      "shadow_rest_adjustment": 0,
+      "xg_for": 2.98,
+      "xg_against": 3.13,
+      "xg_saved_proxy": -0.14,
+      "xg_margin": 0.07,
+      "xg_probability": 0.742973,
+      "xg_push": 0,
+      "goalie_home": {
+        "name": "Alex Nedeljkovic",
+        "player_id": "3114994",
+        "status": "projected",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard",
+        "reported_at": null,
+        "checked_at": "2026-12-31T21:24:41.994355+00:00",
+        "rating": {
+          "moneypuck_id": "8477968",
+          "gsax60": 0.027,
+          "effective_hours": 36.62,
+          "season_hours": 17.64,
+          "season_gsax": 2.0,
+          "season_gsax60": 0.113,
+          "recent_gsax60": null,
+          "rating_eligible": true,
+          "teams": [
+            "San Jose Sharks"
+          ],
+          "method": "season_weighted_shrinkage",
+          "team_gsax60": -0.047,
+          "relative_gsax60": 0.074
+        }
+      },
+      "goalie_away": {
+        "name": "Joseph Woll",
+        "player_id": "4271575",
+        "status": "projected",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard",
+        "reported_at": null,
+        "checked_at": "2026-12-31T21:24:41.994355+00:00",
+        "rating": {
+          "moneypuck_id": "8479361",
+          "gsax60": -0.062,
+          "effective_hours": 42.52,
+          "season_hours": 23.94,
+          "season_gsax": -0.26,
+          "season_gsax60": -0.011,
+          "recent_gsax60": null,
+          "rating_eligible": true,
+          "teams": [
+            "Philadelphia Flyers"
+          ],
+          "method": "season_weighted_shrinkage",
+          "team_gsax60": -0.043,
+          "relative_gsax60": -0.019
+        }
+      },
+      "goalie_probability": 0.750939,
+      "goalie_push": 0,
+      "goalie_margin": 0.139,
+      "goalie_baseline_probability": 0.747692,
+      "goalie_probability_delta": 0.003247,
+      "goalie_home_rate": 3.145,
+      "goalie_away_rate": 3.006,
+      "goalie_home_adjustment": 0.018,
+      "goalie_away_adjustment": -0.005,
+      "goalie_model_status": "experimental_projected",
+      "sport": "NHL",
+      "captured": "2026-12-31T21:24:42.168504+00:00",
+      "result": "pending",
+      "archived_agreement": "All agree",
+      "archived_challenger_count": 2,
+      "market_reference": {
+        "team": "San Jose Sharks",
+        "line": 1.5,
+        "odds": -290,
+        "market_probability": 0.707317
+      }
+    },
+    {
+      "event_id": "ea45dd769f60f2e0e0770554f0f1d3fe",
+      "home": "Pittsburgh Penguins",
+      "away": "Minnesota Wild",
+      "start": "2027-01-01T23:10:00Z",
+      "book": "draftkings",
+      "market": "h2h",
+      "team": "Minnesota Wild",
+      "line": null,
+      "odds": -192,
+      "market_probability": 0.63094,
+      "projected_margin": 0.2,
+      "model_probability": 0.529157,
+      "push_probability": 0,
+      "history_games": 35,
+      "model_status": "Experimental; uncalibrated",
+      "shadow_margin": 0.2,
+      "shadow_probability": 0.529157,
+      "shadow_push_probability": 0,
+      "shadow_rest_adjustment": 0,
+      "xg_for": 3.25,
+      "xg_against": 2.62,
+      "xg_saved_proxy": -0.4,
+      "xg_margin": 0.07,
+      "xg_probability": 0.510841,
+      "xg_push": 0,
+      "goalie_home": {
+        "name": "Sergei Murashov",
+        "player_id": "5188366",
+        "status": "projected",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard",
+        "reported_at": null,
+        "checked_at": "2026-12-31T21:24:41.994355+00:00",
+        "rating": {
+          "moneypuck_id": "8483703",
+          "gsax60": -0.178,
+          "effective_hours": 19.43,
+          "season_hours": 17.09,
+          "season_gsax": -4.38,
+          "season_gsax60": -0.256,
+          "recent_gsax60": null,
+          "rating_eligible": true,
+          "teams": [
+            "Pittsburgh Penguins"
+          ],
+          "method": "season_weighted_shrinkage",
+          "team_gsax60": -0.252,
+          "relative_gsax60": 0.074
+        }
+      },
+      "goalie_away": {
+        "name": "Jesper Wallstedt",
+        "player_id": "4874737",
+        "status": "confirmed",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard",
+        "reported_at": null,
+        "checked_at": "2026-12-31T21:24:41.994355+00:00",
+        "rating": {
+          "moneypuck_id": "8482661",
+          "gsax60": 0.169,
+          "effective_hours": 49.09,
+          "season_hours": 32.45,
+          "season_gsax": 7.75,
+          "season_gsax60": 0.239,
+          "recent_gsax60": null,
+          "rating_eligible": true,
+          "teams": [
+            "Minnesota Wild"
+          ],
+          "method": "season_weighted_shrinkage",
+          "team_gsax60": -0.054,
+          "relative_gsax60": 0.223
+        }
+      },
+      "goalie_probability": 0.543315,
+      "goalie_push": 0,
+      "goalie_margin": 0.289,
+      "goalie_baseline_probability": 0.529156,
+      "goalie_probability_delta": 0.014158,
+      "goalie_home_rate": 3.262,
+      "goalie_away_rate": 3.551,
+      "goalie_home_adjustment": 0.018,
+      "goalie_away_adjustment": 0.112,
+      "goalie_model_status": "experimental_projected",
+      "sport": "NHL",
+      "captured": "2026-12-31T21:24:42.168504+00:00",
+      "result": "pending",
+      "archived_agreement": "All agree",
+      "archived_challenger_count": 2,
+      "market_reference": {
+        "team": "Minnesota Wild",
+        "line": null,
+        "odds": -192,
+        "market_probability": 0.63094
+      }
+    },
+    {
+      "event_id": "ea45dd769f60f2e0e0770554f0f1d3fe",
+      "home": "Pittsburgh Penguins",
+      "away": "Minnesota Wild",
+      "start": "2027-01-01T23:10:00Z",
+      "book": "draftkings",
+      "market": "spreads",
+      "team": "Pittsburgh Penguins",
+      "line": 1.5,
+      "odds": -142,
+      "market_probability": 0.563492,
+      "projected_margin": -0.2,
+      "model_probability": 0.69435,
+      "push_probability": 0,
+      "history_games": 35,
+      "model_status": "Experimental; uncalibrated",
+      "shadow_margin": -0.2,
+      "shadow_probability": 0.69435,
+      "shadow_push_probability": 0,
+      "shadow_rest_adjustment": 0,
+      "xg_for": 3.04,
+      "xg_against": 3.2,
+      "xg_saved_proxy": -0.36,
+      "xg_margin": -0.07,
+      "xg_probability": 0.718617,
+      "xg_push": 0,
+      "goalie_home": {
+        "name": "Sergei Murashov",
+        "player_id": "5188366",
+        "status": "projected",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard",
+        "reported_at": null,
+        "checked_at": "2026-12-31T21:24:41.994355+00:00",
+        "rating": {
+          "moneypuck_id": "8483703",
+          "gsax60": -0.178,
+          "effective_hours": 19.43,
+          "season_hours": 17.09,
+          "season_gsax": -4.38,
+          "season_gsax60": -0.256,
+          "recent_gsax60": null,
+          "rating_eligible": true,
+          "teams": [
+            "Pittsburgh Penguins"
+          ],
+          "method": "season_weighted_shrinkage",
+          "team_gsax60": -0.252,
+          "relative_gsax60": 0.074
+        }
+      },
+      "goalie_away": {
+        "name": "Jesper Wallstedt",
+        "player_id": "4874737",
+        "status": "confirmed",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard",
+        "reported_at": null,
+        "checked_at": "2026-12-31T21:24:41.994355+00:00",
+        "rating": {
+          "moneypuck_id": "8482661",
+          "gsax60": 0.169,
+          "effective_hours": 49.09,
+          "season_hours": 32.45,
+          "season_gsax": 7.75,
+          "season_gsax60": 0.239,
+          "recent_gsax60": null,
+          "rating_eligible": true,
+          "teams": [
+            "Minnesota Wild"
+          ],
+          "method": "season_weighted_shrinkage",
+          "team_gsax60": -0.054,
+          "relative_gsax60": 0.223
+        }
+      },
+      "goalie_probability": 0.683567,
+      "goalie_push": 0,
+      "goalie_margin": -0.289,
+      "goalie_baseline_probability": 0.694351,
+      "goalie_probability_delta": -0.010784,
+      "goalie_home_rate": 3.262,
+      "goalie_away_rate": 3.551,
+      "goalie_home_adjustment": 0.018,
+      "goalie_away_adjustment": 0.112,
+      "goalie_model_status": "experimental_projected",
+      "sport": "NHL",
+      "captured": "2026-12-31T21:24:42.168504+00:00",
+      "result": "pending",
+      "archived_agreement": "All agree",
+      "archived_challenger_count": 2,
+      "market_reference": {
+        "team": "Pittsburgh Penguins",
+        "line": 1.5,
+        "odds": -142,
+        "market_probability": 0.563492
+      }
+    },
+    {
+      "event_id": "ea45dd769f60f2e0e0770554f0f1d3fe",
+      "home": "Pittsburgh Penguins",
+      "away": "Minnesota Wild",
+      "start": "2027-01-01T23:10:00Z",
+      "book": "fanduel",
+      "market": "h2h",
+      "team": "Minnesota Wild",
+      "line": null,
+      "odds": -225,
+      "market_probability": 0.659686,
+      "projected_margin": 0.2,
+      "model_probability": 0.529157,
+      "push_probability": 0,
+      "history_games": 35,
+      "model_status": "Experimental; uncalibrated",
+      "shadow_margin": 0.2,
+      "shadow_probability": 0.529157,
+      "shadow_push_probability": 0,
+      "shadow_rest_adjustment": 0,
+      "xg_for": 3.25,
+      "xg_against": 2.62,
+      "xg_saved_proxy": -0.4,
+      "xg_margin": 0.07,
+      "xg_probability": 0.510841,
+      "xg_push": 0,
+      "goalie_home": {
+        "name": "Sergei Murashov",
+        "player_id": "5188366",
+        "status": "projected",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard",
+        "reported_at": null,
+        "checked_at": "2026-12-31T21:24:41.994355+00:00",
+        "rating": {
+          "moneypuck_id": "8483703",
+          "gsax60": -0.178,
+          "effective_hours": 19.43,
+          "season_hours": 17.09,
+          "season_gsax": -4.38,
+          "season_gsax60": -0.256,
+          "recent_gsax60": null,
+          "rating_eligible": true,
+          "teams": [
+            "Pittsburgh Penguins"
+          ],
+          "method": "season_weighted_shrinkage",
+          "team_gsax60": -0.252,
+          "relative_gsax60": 0.074
+        }
+      },
+      "goalie_away": {
+        "name": "Jesper Wallstedt",
+        "player_id": "4874737",
+        "status": "confirmed",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard",
+        "reported_at": null,
+        "checked_at": "2026-12-31T21:24:41.994355+00:00",
+        "rating": {
+          "moneypuck_id": "8482661",
+          "gsax60": 0.169,
+          "effective_hours": 49.09,
+          "season_hours": 32.45,
+          "season_gsax": 7.75,
+          "season_gsax60": 0.239,
+          "recent_gsax60": null,
+          "rating_eligible": true,
+          "teams": [
+            "Minnesota Wild"
+          ],
+          "method": "season_weighted_shrinkage",
+          "team_gsax60": -0.054,
+          "relative_gsax60": 0.223
+        }
+      },
+      "goalie_probability": 0.543315,
+      "goalie_push": 0,
+      "goalie_margin": 0.289,
+      "goalie_baseline_probability": 0.529156,
+      "goalie_probability_delta": 0.014158,
+      "goalie_home_rate": 3.262,
+      "goalie_away_rate": 3.551,
+      "goalie_home_adjustment": 0.018,
+      "goalie_away_adjustment": 0.112,
+      "goalie_model_status": "experimental_projected",
+      "sport": "NHL",
+      "captured": "2026-12-31T21:24:42.168504+00:00",
+      "result": "pending",
+      "archived_agreement": "All agree",
+      "archived_challenger_count": 2,
+      "market_reference": {
+        "team": "Minnesota Wild",
+        "line": null,
+        "odds": -225,
+        "market_probability": 0.659686
+      }
+    },
+    {
+      "event_id": "ea45dd769f60f2e0e0770554f0f1d3fe",
+      "home": "Pittsburgh Penguins",
+      "away": "Minnesota Wild",
+      "start": "2027-01-01T23:10:00Z",
+      "book": "fanduel",
+      "market": "spreads",
+      "team": "Pittsburgh Penguins",
+      "line": 1.5,
+      "odds": -138,
+      "market_probability": 0.551417,
+      "projected_margin": -0.2,
+      "model_probability": 0.69435,
+      "push_probability": 0,
+      "history_games": 35,
+      "model_status": "Experimental; uncalibrated",
+      "shadow_margin": -0.2,
+      "shadow_probability": 0.69435,
+      "shadow_push_probability": 0,
+      "shadow_rest_adjustment": 0,
+      "xg_for": 3.04,
+      "xg_against": 3.2,
+      "xg_saved_proxy": -0.36,
+      "xg_margin": -0.07,
+      "xg_probability": 0.718617,
+      "xg_push": 0,
+      "goalie_home": {
+        "name": "Sergei Murashov",
+        "player_id": "5188366",
+        "status": "projected",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard",
+        "reported_at": null,
+        "checked_at": "2026-12-31T21:24:41.994355+00:00",
+        "rating": {
+          "moneypuck_id": "8483703",
+          "gsax60": -0.178,
+          "effective_hours": 19.43,
+          "season_hours": 17.09,
+          "season_gsax": -4.38,
+          "season_gsax60": -0.256,
+          "recent_gsax60": null,
+          "rating_eligible": true,
+          "teams": [
+            "Pittsburgh Penguins"
+          ],
+          "method": "season_weighted_shrinkage",
+          "team_gsax60": -0.252,
+          "relative_gsax60": 0.074
+        }
+      },
+      "goalie_away": {
+        "name": "Jesper Wallstedt",
+        "player_id": "4874737",
+        "status": "confirmed",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard",
+        "reported_at": null,
+        "checked_at": "2026-12-31T21:24:41.994355+00:00",
+        "rating": {
+          "moneypuck_id": "8482661",
+          "gsax60": 0.169,
+          "effective_hours": 49.09,
+          "season_hours": 32.45,
+          "season_gsax": 7.75,
+          "season_gsax60": 0.239,
+          "recent_gsax60": null,
+          "rating_eligible": true,
+          "teams": [
+            "Minnesota Wild"
+          ],
+          "method": "season_weighted_shrinkage",
+          "team_gsax60": -0.054,
+          "relative_gsax60": 0.223
+        }
+      },
+      "goalie_probability": 0.683567,
+      "goalie_push": 0,
+      "goalie_margin": -0.289,
+      "goalie_baseline_probability": 0.694351,
+      "goalie_probability_delta": -0.010784,
+      "goalie_home_rate": 3.262,
+      "goalie_away_rate": 3.551,
+      "goalie_home_adjustment": 0.018,
+      "goalie_away_adjustment": 0.112,
+      "goalie_model_status": "experimental_projected",
+      "sport": "NHL",
+      "captured": "2026-12-31T21:24:42.168504+00:00",
+      "result": "pending",
+      "archived_agreement": "All agree",
+      "archived_challenger_count": 2,
+      "market_reference": {
+        "team": "Pittsburgh Penguins",
+        "line": 1.5,
+        "odds": -138,
+        "market_probability": 0.551417
+      }
     }
   ],
   "summary": [
@@ -196537,45 +198897,45 @@
       "sport": "NBA",
       "market": "h2h",
       "book": "draftkings",
-      "wins": 134,
+      "wins": 135,
       "losses": 93,
       "pushes": 0,
       "pending": 8,
-      "accuracy": 0.5903083700440529,
-      "brier": 0.46622341437618503
+      "accuracy": 0.5921052631578947,
+      "brier": 0.46545958186598246
     },
     {
       "sport": "NBA",
       "market": "h2h",
       "book": "fanduel",
-      "wins": 134,
+      "wins": 135,
       "losses": 93,
       "pushes": 0,
       "pending": 9,
-      "accuracy": 0.5903083700440529,
-      "brier": 0.46579723370054626
+      "accuracy": 0.5921052631578947,
+      "brier": 0.4650352704038333
     },
     {
       "sport": "NBA",
       "market": "spreads",
       "book": "draftkings",
       "wins": 116,
-      "losses": 111,
+      "losses": 112,
       "pushes": 0,
       "pending": 8,
-      "accuracy": 0.5110132158590308,
-      "brier": 0.5252198412656387
+      "accuracy": 0.5087719298245614,
+      "brier": 0.5267204115372807
     },
     {
       "sport": "NBA",
       "market": "spreads",
       "book": "fanduel",
       "wins": 121,
-      "losses": 106,
+      "losses": 107,
       "pushes": 0,
       "pending": 9,
-      "accuracy": 0.5330396475770925,
-      "brier": 0.5276515665261938
+      "accuracy": 0.5307017543859649,
+      "brier": 0.5291414713361666
     },
     {
       "sport": "NFL",
@@ -196628,7 +198988,7 @@
       "wins": 131,
       "losses": 96,
       "pushes": 0,
-      "pending": 7,
+      "pending": 12,
       "accuracy": 0.5770925110132159,
       "brier": 0.4830656047353744
     },
@@ -196639,7 +198999,7 @@
       "wins": 130,
       "losses": 97,
       "pushes": 0,
-      "pending": 7,
+      "pending": 12,
       "accuracy": 0.5726872246696035,
       "brier": 0.48400934971553305
     },
@@ -196650,7 +199010,7 @@
       "wins": 142,
       "losses": 85,
       "pushes": 0,
-      "pending": 7,
+      "pending": 12,
       "accuracy": 0.6255506607929515,
       "brier": 0.4702163326130925
     },
@@ -196661,7 +199021,7 @@
       "wins": 142,
       "losses": 85,
       "pushes": 0,
-      "pending": 7,
+      "pending": 12,
       "accuracy": 0.6255506607929515,
       "brier": 0.4694454894317797
     }
@@ -196672,31 +199032,31 @@
       "market": "h2h",
       "book": "draftkings",
       "model": {
-        "settled": 227,
-        "wins": 134,
+        "settled": 228,
+        "wins": 135,
         "losses": 93,
         "pushes": 0,
-        "accuracy": 0.5903083700440529,
-        "units": -23.957491355251445,
-        "roi": -0.10553960949449975
+        "accuracy": 0.5921052631578947,
+        "units": -23.68200926158753,
+        "roi": -0.10386846167362952
       },
       "matched_model": {
-        "settled": 216,
-        "wins": 129,
+        "settled": 217,
+        "wins": 130,
         "losses": 87,
         "pushes": 0,
-        "accuracy": 0.5972222222222222,
-        "units": -19.448437850885107,
-        "roi": -0.09003906412446809
+        "accuracy": 0.5990783410138248,
+        "units": -19.172955757221196,
+        "roi": -0.08835463482590412
       },
       "market_reference": {
-        "settled": 216,
-        "wins": 141,
+        "settled": 217,
+        "wins": 142,
         "losses": 75,
         "pushes": 0,
-        "accuracy": 0.6527777777777778,
-        "units": -6.89328085137516,
-        "roi": -0.031913337274885
+        "accuracy": 0.6543778801843319,
+        "units": -6.617798757711248,
+        "roi": -0.030496768468715428
       },
       "confidence": [
         {
@@ -196724,13 +199084,13 @@
         {
           "low": 0.6,
           "high": 0.7,
-          "settled": 70,
-          "wins": 40,
+          "settled": 71,
+          "wins": 41,
           "losses": 30,
           "pushes": 0,
-          "accuracy": 0.5714285714285714,
-          "units": -8.731798461520786,
-          "roi": -0.12473997802172551
+          "accuracy": 0.5774647887323944,
+          "units": -8.456316367856873,
+          "roi": -0.11910304743460384
         },
         {
           "low": 0.7,
@@ -196759,14 +199119,14 @@
         {
           "dimension": "Challenger direction",
           "label": "All agree",
-          "forecasts": 218,
-          "settled": 210,
-          "wins": 128,
+          "forecasts": 219,
+          "settled": 211,
+          "wins": 129,
           "losses": 82,
           "pushes": 0,
-          "accuracy": 0.6095238095238096,
-          "units": -15.152663202997783,
-          "roi": -0.0721555390618942
+          "accuracy": 0.6113744075829384,
+          "units": -14.877181109333872,
+          "roi": -0.07050796734281456
         },
         {
           "dimension": "Challenger direction",
@@ -196795,14 +199155,14 @@
         {
           "dimension": "Market side",
           "label": "Favorite",
-          "forecasts": 195,
-          "settled": 188,
-          "wins": 121,
+          "forecasts": 196,
+          "settled": 189,
+          "wins": 122,
           "losses": 67,
           "pushes": 0,
-          "accuracy": 0.6436170212765957,
-          "units": -13.88856316146119,
-          "roi": -0.0738753359652191
+          "accuracy": 0.6455026455026455,
+          "units": -13.613081067797278,
+          "roi": -0.07202688395659936
         },
         {
           "dimension": "Market side",
@@ -196819,7 +199179,7 @@
         {
           "dimension": "Model minus no-vig market",
           "label": "0\u2013<5 pp",
-          "forecasts": 41,
+          "forecasts": 42,
           "settled": 39,
           "wins": 25,
           "losses": 14,
@@ -196856,18 +199216,18 @@
           "dimension": "Model minus no-vig market",
           "label": "Below market",
           "forecasts": 96,
-          "settled": 93,
-          "wins": 57,
+          "settled": 94,
+          "wins": 58,
           "losses": 36,
           "pushes": 0,
-          "accuracy": 0.6129032258064516,
-          "units": -13.522628344919578,
-          "roi": -0.1454046058593503
+          "accuracy": 0.6170212765957447,
+          "units": -13.247146251255666,
+          "roi": -0.1409270877793156
         },
         {
           "dimension": "Model probability",
           "label": "55\u201359%",
-          "forecasts": 45,
+          "forecasts": 46,
           "settled": 43,
           "wins": 24,
           "losses": 19,
@@ -196880,13 +199240,13 @@
           "dimension": "Model probability",
           "label": "60\u201369%",
           "forecasts": 73,
-          "settled": 70,
-          "wins": 40,
+          "settled": 71,
+          "wins": 41,
           "losses": 30,
           "pushes": 0,
-          "accuracy": 0.5714285714285714,
-          "units": -8.731798461520786,
-          "roi": -0.12473997802172551
+          "accuracy": 0.5774647887323944,
+          "units": -8.456316367856873,
+          "roi": -0.11910304743460384
         },
         {
           "dimension": "Model probability",
@@ -196927,7 +199287,7 @@
         {
           "dimension": "Model vs break-even",
           "label": "Above",
-          "forecasts": 115,
+          "forecasts": 116,
           "settled": 111,
           "wins": 58,
           "losses": 53,
@@ -196940,30 +199300,30 @@
           "dimension": "Model vs break-even",
           "label": "Below",
           "forecasts": 120,
-          "settled": 116,
-          "wins": 76,
+          "settled": 117,
+          "wins": 77,
           "losses": 40,
           "pushes": 0,
-          "accuracy": 0.6551724137931034,
-          "units": -9.703499449030446,
-          "roi": -0.08365085731922797
+          "accuracy": 0.6581196581196581,
+          "units": -9.428017355366535,
+          "roi": -0.0805813449176627
         },
         {
           "dimension": "Venue",
           "label": "Away",
           "forecasts": 76,
-          "settled": 73,
-          "wins": 46,
+          "settled": 74,
+          "wins": 47,
           "losses": 27,
           "pushes": 0,
-          "accuracy": 0.6301369863013698,
-          "units": -3.396919189521378,
-          "roi": -0.04653313958248463
+          "accuracy": 0.6351351351351351,
+          "units": -3.1214370958574666,
+          "roi": -0.042181582376452254
         },
         {
           "dimension": "Venue",
           "label": "Home",
-          "forecasts": 159,
+          "forecasts": 160,
           "settled": 154,
           "wins": 88,
           "losses": 66,
@@ -196979,31 +199339,31 @@
       "market": "h2h",
       "book": "fanduel",
       "model": {
-        "settled": 227,
-        "wins": 134,
+        "settled": 228,
+        "wins": 135,
         "losses": 93,
         "pushes": 0,
-        "accuracy": 0.5903083700440529,
-        "units": -23.54499450955646,
-        "roi": -0.10372244277337647
+        "accuracy": 0.5921052631578947,
+        "units": -23.30689927146122,
+        "roi": -0.10222324241868956
       },
       "matched_model": {
-        "settled": 216,
-        "wins": 129,
+        "settled": 217,
+        "wins": 130,
         "losses": 87,
         "pushes": 0,
-        "accuracy": 0.5972222222222222,
-        "units": -19.091813678956274,
-        "roi": -0.08838802629146424
+        "accuracy": 0.5990783410138248,
+        "units": -18.853718440861037,
+        "roi": -0.08688349511917529
       },
       "market_reference": {
-        "settled": 216,
-        "wins": 141,
+        "settled": 217,
+        "wins": 142,
         "losses": 75,
         "pushes": 0,
-        "accuracy": 0.6527777777777778,
-        "units": -7.182610193489071,
-        "roi": -0.03325282496985681
+        "accuracy": 0.6543778801843319,
+        "units": -6.944514955393833,
+        "roi": -0.03200237306633103
       },
       "confidence": [
         {
@@ -197031,13 +199391,13 @@
         {
           "low": 0.6,
           "high": 0.7,
-          "settled": 69,
-          "wins": 40,
+          "settled": 70,
+          "wins": 41,
           "losses": 29,
           "pushes": 0,
-          "accuracy": 0.5797101449275363,
-          "units": -7.584509477412578,
-          "roi": -0.10992042720887793
+          "accuracy": 0.5857142857142857,
+          "units": -7.3464142393173395,
+          "roi": -0.10494877484739057
         },
         {
           "low": 0.7,
@@ -197066,14 +199426,14 @@
         {
           "dimension": "Challenger direction",
           "label": "All agree",
-          "forecasts": 219,
-          "settled": 210,
-          "wins": 128,
+          "forecasts": 220,
+          "settled": 211,
+          "wins": 129,
           "losses": 82,
           "pushes": 0,
-          "accuracy": 0.6095238095238096,
-          "units": -14.732839319981915,
-          "roi": -0.0701563777141996
+          "accuracy": 0.6113744075829384,
+          "units": -14.494744081886676,
+          "roi": -0.0686954695824013
         },
         {
           "dimension": "Challenger direction",
@@ -197114,14 +199474,14 @@
         {
           "dimension": "Market side",
           "label": "Favorite",
-          "forecasts": 194,
-          "settled": 186,
-          "wins": 121,
+          "forecasts": 195,
+          "settled": 187,
+          "wins": 122,
           "losses": 65,
           "pushes": 0,
-          "accuracy": 0.6505376344086021,
-          "units": -11.899929197510014,
-          "roi": -0.06397811396510761
+          "accuracy": 0.6524064171122995,
+          "units": -11.661833959414777,
+          "roi": -0.062362748446068324
         },
         {
           "dimension": "Market side",
@@ -197138,7 +199498,7 @@
         {
           "dimension": "Model minus no-vig market",
           "label": "0\u2013<5 pp",
-          "forecasts": 43,
+          "forecasts": 44,
           "settled": 41,
           "wins": 28,
           "losses": 13,
@@ -197175,18 +199535,18 @@
           "dimension": "Model minus no-vig market",
           "label": "Below market",
           "forecasts": 97,
-          "settled": 93,
-          "wins": 57,
+          "settled": 94,
+          "wins": 58,
           "losses": 36,
           "pushes": 0,
-          "accuracy": 0.6129032258064516,
-          "units": -13.411404452789348,
-          "roi": -0.144208650029993
+          "accuracy": 0.6170212765957447,
+          "units": -13.173309214694111,
+          "roi": -0.1401415873903629
         },
         {
           "dimension": "Model probability",
           "label": "55\u201359%",
-          "forecasts": 46,
+          "forecasts": 47,
           "settled": 44,
           "wins": 24,
           "losses": 20,
@@ -197199,13 +199559,13 @@
           "dimension": "Model probability",
           "label": "60\u201369%",
           "forecasts": 72,
-          "settled": 69,
-          "wins": 40,
+          "settled": 70,
+          "wins": 41,
           "losses": 29,
           "pushes": 0,
-          "accuracy": 0.5797101449275363,
-          "units": -7.584509477412578,
-          "roi": -0.10992042720887793
+          "accuracy": 0.5857142857142857,
+          "units": -7.3464142393173395,
+          "roi": -0.10494877484739057
         },
         {
           "dimension": "Model probability",
@@ -197258,31 +199618,31 @@
         {
           "dimension": "Model vs break-even",
           "label": "Below",
-          "forecasts": 119,
-          "settled": 114,
-          "wins": 73,
+          "forecasts": 120,
+          "settled": 115,
+          "wins": 74,
           "losses": 41,
           "pushes": 0,
-          "accuracy": 0.6403508771929824,
-          "units": -12.630925557336916,
-          "roi": -0.11079759260821856
+          "accuracy": 0.6434782608695652,
+          "units": -12.392830319241677,
+          "roi": -0.10776374190644936
         },
         {
           "dimension": "Venue",
           "label": "Away",
           "forecasts": 77,
-          "settled": 73,
-          "wins": 46,
+          "settled": 74,
+          "wins": 47,
           "losses": 27,
           "pushes": 0,
-          "accuracy": 0.6301369863013698,
-          "units": -3.452359329176434,
-          "roi": -0.04729259355036211
+          "accuracy": 0.6351351351351351,
+          "units": -3.214264091081196,
+          "roi": -0.04343600123082697
         },
         {
           "dimension": "Venue",
           "label": "Home",
-          "forecasts": 159,
+          "forecasts": 160,
           "settled": 154,
           "wins": 88,
           "losses": 66,
@@ -197293,12 +199653,12 @@
         }
       ],
       "paired_brier": {
-        "scored": 216,
+        "scored": 217,
         "excluded_pushes": 0,
         "unmatched_settled": 11,
-        "model_brier": 0.2318885230006574,
-        "market_brier": 0.22491030200667128,
-        "improvement": -0.006978220993986123
+        "model_brier": 0.2314928837288802,
+        "market_brier": 0.22410416731355298,
+        "improvement": -0.007388716415327207
       }
     },
     {
@@ -197306,31 +199666,31 @@
       "market": "spreads",
       "book": "draftkings",
       "model": {
-        "settled": 227,
+        "settled": 228,
         "wins": 116,
-        "losses": 111,
+        "losses": 112,
         "pushes": 0,
-        "accuracy": 0.5110132158590308,
-        "units": -5.778099669608151,
-        "roi": -0.02545418356655573
+        "accuracy": 0.5087719298245614,
+        "units": -6.778099669608151,
+        "roi": -0.029728507322842768
       },
       "matched_model": {
-        "settled": 216,
+        "settled": 217,
         "wins": 113,
-        "losses": 103,
+        "losses": 104,
         "pushes": 0,
-        "accuracy": 0.5231481481481481,
-        "units": -0.48913863064711216,
-        "roi": -0.002264530697440334
+        "accuracy": 0.5207373271889401,
+        "units": -1.4891386306471122,
+        "roi": -0.006862390002982084
       },
       "market_reference": {
-        "settled": 216,
-        "wins": 110,
+        "settled": 217,
+        "wins": 111,
         "losses": 106,
         "pushes": 0,
-        "accuracy": 0.5092592592592593,
-        "units": -9.116269449406229,
-        "roi": -0.042204951154658464
+        "accuracy": 0.511520737327189,
+        "units": -8.261568594705373,
+        "roi": -0.03807174467606163
       },
       "confidence": [
         {
@@ -197358,13 +199718,13 @@
         {
           "low": 0.6,
           "high": 0.7,
-          "settled": 72,
+          "settled": 73,
           "wins": 39,
-          "losses": 33,
+          "losses": 34,
           "pushes": 0,
-          "accuracy": 0.5416666666666666,
-          "units": 2.4097926767429194,
-          "roi": 0.03346934273254055
+          "accuracy": 0.5342465753424658,
+          "units": 1.4097926767429194,
+          "roi": 0.019312228448533142
         },
         {
           "low": 0.7,
@@ -197394,18 +199754,18 @@
           "dimension": "Challenger direction",
           "label": "All agree",
           "forecasts": 201,
-          "settled": 194,
+          "settled": 195,
           "wins": 103,
-          "losses": 91,
+          "losses": 92,
           "pushes": 0,
-          "accuracy": 0.5309278350515464,
-          "units": 2.4349342162892196,
-          "roi": 0.012551207300459895
+          "accuracy": 0.5282051282051282,
+          "units": 1.4349342162892198,
+          "roi": 0.007358637006611384
         },
         {
           "dimension": "Challenger direction",
           "label": "All disagree",
-          "forecasts": 3,
+          "forecasts": 4,
           "settled": 3,
           "wins": 3,
           "losses": 0,
@@ -197441,7 +199801,7 @@
         {
           "dimension": "Market side",
           "label": "Giving points",
-          "forecasts": 82,
+          "forecasts": 83,
           "settled": 78,
           "wins": 35,
           "losses": 43,
@@ -197454,18 +199814,18 @@
           "dimension": "Market side",
           "label": "Receiving points",
           "forecasts": 153,
-          "settled": 149,
+          "settled": 150,
           "wins": 81,
-          "losses": 68,
+          "losses": 69,
           "pushes": 0,
-          "accuracy": 0.5436241610738255,
-          "units": 5.529105778531468,
-          "roi": 0.03710809247336556
+          "accuracy": 0.54,
+          "units": 4.529105778531468,
+          "roi": 0.03019403852354312
         },
         {
           "dimension": "Model minus no-vig market",
           "label": "0\u2013<5 pp",
-          "forecasts": 57,
+          "forecasts": 58,
           "settled": 55,
           "wins": 27,
           "losses": 28,
@@ -197478,13 +199838,13 @@
           "dimension": "Model minus no-vig market",
           "label": "10+ pp",
           "forecasts": 105,
-          "settled": 100,
+          "settled": 101,
           "wins": 54,
-          "losses": 46,
+          "losses": 47,
           "pushes": 0,
-          "accuracy": 0.54,
-          "units": 3.080788883061866,
-          "roi": 0.03080788883061866
+          "accuracy": 0.5346534653465347,
+          "units": 2.080788883061866,
+          "roi": 0.020601870129325406
         },
         {
           "dimension": "Model minus no-vig market",
@@ -197526,13 +199886,13 @@
           "dimension": "Model probability",
           "label": "60\u201369%",
           "forecasts": 76,
-          "settled": 72,
+          "settled": 73,
           "wins": 39,
-          "losses": 33,
+          "losses": 34,
           "pushes": 0,
-          "accuracy": 0.5416666666666666,
-          "units": 2.4097926767429194,
-          "roi": 0.03346934273254055
+          "accuracy": 0.5342465753424658,
+          "units": 1.4097926767429194,
+          "roi": 0.019312228448533142
         },
         {
           "dimension": "Model probability",
@@ -197561,7 +199921,7 @@
         {
           "dimension": "Model probability",
           "label": "Below 55%",
-          "forecasts": 67,
+          "forecasts": 68,
           "settled": 64,
           "wins": 29,
           "losses": 35,
@@ -197574,18 +199934,18 @@
           "dimension": "Model vs break-even",
           "label": "Above",
           "forecasts": 206,
-          "settled": 199,
+          "settled": 200,
           "wins": 101,
-          "losses": 98,
+          "losses": 99,
           "pushes": 0,
-          "accuracy": 0.507537688442211,
-          "units": -6.091981258542766,
-          "roi": -0.03061297114845611
+          "accuracy": 0.505,
+          "units": -7.091981258542766,
+          "roi": -0.03545990629271383
         },
         {
           "dimension": "Model vs break-even",
           "label": "Below",
-          "forecasts": 29,
+          "forecasts": 30,
           "settled": 28,
           "wins": 15,
           "losses": 13,
@@ -197609,14 +199969,14 @@
         {
           "dimension": "Venue",
           "label": "Home",
-          "forecasts": 146,
-          "settled": 140,
+          "forecasts": 147,
+          "settled": 141,
           "wins": 66,
-          "losses": 74,
+          "losses": 75,
           "pushes": 0,
-          "accuracy": 0.4714285714285714,
-          "units": -14.255513482203558,
-          "roi": -0.10182509630145398
+          "accuracy": 0.46808510638297873,
+          "units": -15.255513482203558,
+          "roi": -0.10819513107945786
         }
       ]
     },
@@ -197625,31 +199985,31 @@
       "market": "spreads",
       "book": "fanduel",
       "model": {
-        "settled": 227,
+        "settled": 228,
         "wins": 121,
-        "losses": 106,
+        "losses": 107,
         "pushes": 0,
-        "accuracy": 0.5330396475770925,
-        "units": 3.7492463037397554,
-        "roi": 0.01651650354070377
+        "accuracy": 0.5307017543859649,
+        "units": 2.7492463037397554,
+        "roi": 0.01205809782341998
       },
       "matched_model": {
-        "settled": 216,
+        "settled": 217,
         "wins": 116,
-        "losses": 100,
+        "losses": 101,
         "pushes": 0,
-        "accuracy": 0.5370370370370371,
-        "units": 5.23192533332954,
-        "roi": 0.024221876543192317
+        "accuracy": 0.5345622119815668,
+        "units": 4.23192533332954,
+        "roi": 0.019501960061426453
       },
       "market_reference": {
-        "settled": 216,
-        "wins": 111,
+        "settled": 217,
+        "wins": 112,
         "losses": 105,
         "pushes": 0,
-        "accuracy": 0.5138888888888888,
-        "units": -6.976597511397576,
-        "roi": -0.03229906255276655
+        "accuracy": 0.5161290322580645,
+        "units": -6.107032294006271,
+        "roi": -0.028143005963162538
       },
       "confidence": [
         {
@@ -197677,13 +200037,13 @@
         {
           "low": 0.6,
           "high": 0.7,
-          "settled": 65,
+          "settled": 66,
           "wins": 34,
-          "losses": 31,
+          "losses": 32,
           "pushes": 0,
-          "accuracy": 0.5230769230769231,
-          "units": 0.1003510488627194,
-          "roi": 0.001543862290195683
+          "accuracy": 0.5151515151515151,
+          "units": -0.8996489511372806,
+          "roi": -0.013631044714201221
         },
         {
           "low": 0.7,
@@ -197713,18 +200073,18 @@
           "dimension": "Challenger direction",
           "label": "All agree",
           "forecasts": 201,
-          "settled": 194,
+          "settled": 195,
           "wins": 104,
-          "losses": 90,
+          "losses": 91,
           "pushes": 0,
-          "accuracy": 0.5360824742268041,
-          "units": 4.588294775188434,
-          "roi": 0.02365100399581667
+          "accuracy": 0.5333333333333333,
+          "units": 3.5882947751884338,
+          "roi": 0.018401511667632993
         },
         {
           "dimension": "Challenger direction",
           "label": "All disagree",
-          "forecasts": 4,
+          "forecasts": 5,
           "settled": 4,
           "wins": 4,
           "losses": 0,
@@ -197760,7 +200120,7 @@
         {
           "dimension": "Market side",
           "label": "Giving points",
-          "forecasts": 80,
+          "forecasts": 81,
           "settled": 76,
           "wins": 38,
           "losses": 38,
@@ -197773,18 +200133,18 @@
           "dimension": "Market side",
           "label": "Receiving points",
           "forecasts": 156,
-          "settled": 151,
+          "settled": 152,
           "wins": 83,
-          "losses": 68,
+          "losses": 69,
           "pushes": 0,
-          "accuracy": 0.5496688741721855,
-          "units": 7.303424285276813,
-          "roi": 0.048367048246866315
+          "accuracy": 0.5460526315789473,
+          "units": 6.303424285276813,
+          "roi": 0.041469896613663244
         },
         {
           "dimension": "Model minus no-vig market",
           "label": "0\u2013<5 pp",
-          "forecasts": 63,
+          "forecasts": 64,
           "settled": 60,
           "wins": 34,
           "losses": 26,
@@ -197797,13 +200157,13 @@
           "dimension": "Model minus no-vig market",
           "label": "10+ pp",
           "forecasts": 100,
-          "settled": 95,
+          "settled": 96,
           "wins": 49,
-          "losses": 46,
+          "losses": 47,
           "pushes": 0,
-          "accuracy": 0.5157894736842106,
-          "units": -1.1324245520856722,
-          "roi": -0.011920258443007075
+          "accuracy": 0.5104166666666666,
+          "units": -2.132424552085672,
+          "roi": -0.02221275575089242
         },
         {
           "dimension": "Model minus no-vig market",
@@ -197845,13 +200205,13 @@
           "dimension": "Model probability",
           "label": "60\u201369%",
           "forecasts": 70,
-          "settled": 65,
+          "settled": 66,
           "wins": 34,
-          "losses": 31,
+          "losses": 32,
           "pushes": 0,
-          "accuracy": 0.5230769230769231,
-          "units": 0.1003510488627194,
-          "roi": 0.001543862290195683
+          "accuracy": 0.5151515151515151,
+          "units": -0.8996489511372806,
+          "roi": -0.013631044714201221
         },
         {
           "dimension": "Model probability",
@@ -197880,7 +200240,7 @@
         {
           "dimension": "Model probability",
           "label": "Below 55%",
-          "forecasts": 71,
+          "forecasts": 72,
           "settled": 68,
           "wins": 37,
           "losses": 31,
@@ -197893,18 +200253,18 @@
           "dimension": "Model vs break-even",
           "label": "Above",
           "forecasts": 206,
-          "settled": 199,
+          "settled": 200,
           "wins": 103,
-          "losses": 96,
+          "losses": 97,
           "pushes": 0,
-          "accuracy": 0.5175879396984925,
-          "units": -2.1724837034661646,
-          "roi": -0.010917003535005852
+          "accuracy": 0.515,
+          "units": -3.1724837034661646,
+          "roi": -0.015862418517330824
         },
         {
           "dimension": "Model vs break-even",
           "label": "Below",
-          "forecasts": 30,
+          "forecasts": 31,
           "settled": 28,
           "wins": 18,
           "losses": 10,
@@ -197928,23 +200288,23 @@
         {
           "dimension": "Venue",
           "label": "Home",
-          "forecasts": 148,
-          "settled": 141,
+          "forecasts": 149,
+          "settled": 142,
           "wins": 69,
-          "losses": 72,
+          "losses": 73,
           "pushes": 0,
-          "accuracy": 0.48936170212765956,
-          "units": -9.167145216830948,
-          "roi": -0.06501521430376558
+          "accuracy": 0.4859154929577465,
+          "units": -10.167145216830948,
+          "roi": -0.07159961420303484
         }
       ],
       "paired_brier": {
-        "scored": 216,
+        "scored": 217,
         "excluded_pushes": 0,
         "unmatched_settled": 11,
-        "model_brier": 0.26273794980742593,
-        "market_brier": 0.25029766491136574,
-        "improvement": -0.012440284896060194
+        "model_brier": 0.2635256778341198,
+        "market_brier": 0.2502469078175622,
+        "improvement": -0.013278770016557584
       }
     },
     {
@@ -199237,7 +201597,7 @@
         {
           "dimension": "Challenger direction",
           "label": "All agree",
-          "forecasts": 180,
+          "forecasts": 183,
           "settled": 174,
           "wins": 108,
           "losses": 66,
@@ -199261,7 +201621,7 @@
         {
           "dimension": "Challenger direction",
           "label": "Mixed or tied",
-          "forecasts": 37,
+          "forecasts": 39,
           "settled": 36,
           "wins": 19,
           "losses": 17,
@@ -199297,7 +201657,7 @@
         {
           "dimension": "Market side",
           "label": "Favorite",
-          "forecasts": 204,
+          "forecasts": 207,
           "settled": 197,
           "wins": 122,
           "losses": 75,
@@ -199309,7 +201669,7 @@
         {
           "dimension": "Market side",
           "label": "Underdog",
-          "forecasts": 28,
+          "forecasts": 30,
           "settled": 28,
           "wins": 8,
           "losses": 20,
@@ -199321,7 +201681,7 @@
         {
           "dimension": "Model minus no-vig market",
           "label": "0\u2013<5 pp",
-          "forecasts": 65,
+          "forecasts": 66,
           "settled": 61,
           "wins": 35,
           "losses": 26,
@@ -199345,7 +201705,7 @@
         {
           "dimension": "Model minus no-vig market",
           "label": "5\u2013<10 pp",
-          "forecasts": 61,
+          "forecasts": 62,
           "settled": 61,
           "wins": 32,
           "losses": 29,
@@ -199357,7 +201717,7 @@
         {
           "dimension": "Model minus no-vig market",
           "label": "Below market",
-          "forecasts": 88,
+          "forecasts": 91,
           "settled": 85,
           "wins": 57,
           "losses": 28,
@@ -199417,7 +201777,7 @@
         {
           "dimension": "Model probability",
           "label": "Below 55%",
-          "forecasts": 58,
+          "forecasts": 63,
           "settled": 57,
           "wins": 26,
           "losses": 31,
@@ -199429,7 +201789,7 @@
         {
           "dimension": "Model vs break-even",
           "label": "Above",
-          "forecasts": 112,
+          "forecasts": 113,
           "settled": 109,
           "wins": 55,
           "losses": 54,
@@ -199441,7 +201801,7 @@
         {
           "dimension": "Model vs break-even",
           "label": "Below",
-          "forecasts": 122,
+          "forecasts": 126,
           "settled": 118,
           "wins": 76,
           "losses": 42,
@@ -199453,7 +201813,7 @@
         {
           "dimension": "Venue",
           "label": "Away",
-          "forecasts": 79,
+          "forecasts": 82,
           "settled": 75,
           "wins": 42,
           "losses": 33,
@@ -199465,7 +201825,7 @@
         {
           "dimension": "Venue",
           "label": "Home",
-          "forecasts": 155,
+          "forecasts": 157,
           "settled": 152,
           "wins": 89,
           "losses": 63,
@@ -199568,7 +201928,7 @@
         {
           "dimension": "Challenger direction",
           "label": "All agree",
-          "forecasts": 179,
+          "forecasts": 182,
           "settled": 173,
           "wins": 107,
           "losses": 66,
@@ -199592,7 +201952,7 @@
         {
           "dimension": "Challenger direction",
           "label": "Mixed or tied",
-          "forecasts": 38,
+          "forecasts": 40,
           "settled": 37,
           "wins": 19,
           "losses": 18,
@@ -199616,7 +201976,7 @@
         {
           "dimension": "Market side",
           "label": "Even",
-          "forecasts": 3,
+          "forecasts": 4,
           "settled": 3,
           "wins": 2,
           "losses": 1,
@@ -199628,7 +201988,7 @@
         {
           "dimension": "Market side",
           "label": "Favorite",
-          "forecasts": 204,
+          "forecasts": 207,
           "settled": 197,
           "wins": 120,
           "losses": 77,
@@ -199640,7 +202000,7 @@
         {
           "dimension": "Market side",
           "label": "Underdog",
-          "forecasts": 27,
+          "forecasts": 28,
           "settled": 27,
           "wins": 8,
           "losses": 19,
@@ -199652,7 +202012,7 @@
         {
           "dimension": "Model minus no-vig market",
           "label": "0\u2013<5 pp",
-          "forecasts": 64,
+          "forecasts": 65,
           "settled": 60,
           "wins": 37,
           "losses": 23,
@@ -199676,7 +202036,7 @@
         {
           "dimension": "Model minus no-vig market",
           "label": "5\u2013<10 pp",
-          "forecasts": 57,
+          "forecasts": 58,
           "settled": 57,
           "wins": 26,
           "losses": 31,
@@ -199688,7 +202048,7 @@
         {
           "dimension": "Model minus no-vig market",
           "label": "Below market",
-          "forecasts": 87,
+          "forecasts": 90,
           "settled": 84,
           "wins": 56,
           "losses": 28,
@@ -199748,7 +202108,7 @@
         {
           "dimension": "Model probability",
           "label": "Below 55%",
-          "forecasts": 57,
+          "forecasts": 62,
           "settled": 56,
           "wins": 25,
           "losses": 31,
@@ -199760,7 +202120,7 @@
         {
           "dimension": "Model vs break-even",
           "label": "Above",
-          "forecasts": 109,
+          "forecasts": 110,
           "settled": 106,
           "wins": 50,
           "losses": 56,
@@ -199772,7 +202132,7 @@
         {
           "dimension": "Model vs break-even",
           "label": "Below",
-          "forecasts": 125,
+          "forecasts": 129,
           "settled": 121,
           "wins": 80,
           "losses": 41,
@@ -199784,7 +202144,7 @@
         {
           "dimension": "Venue",
           "label": "Away",
-          "forecasts": 80,
+          "forecasts": 83,
           "settled": 76,
           "wins": 42,
           "losses": 34,
@@ -199796,7 +202156,7 @@
         {
           "dimension": "Venue",
           "label": "Home",
-          "forecasts": 154,
+          "forecasts": 156,
           "settled": 151,
           "wins": 88,
           "losses": 63,
@@ -199907,7 +202267,7 @@
         {
           "dimension": "Challenger direction",
           "label": "All agree",
-          "forecasts": 198,
+          "forecasts": 203,
           "settled": 191,
           "wins": 120,
           "losses": 71,
@@ -199967,7 +202327,7 @@
         {
           "dimension": "Market side",
           "label": "Receiving points",
-          "forecasts": 213,
+          "forecasts": 218,
           "settled": 206,
           "wins": 132,
           "losses": 74,
@@ -199979,7 +202339,7 @@
         {
           "dimension": "Model minus no-vig market",
           "label": "0\u2013<5 pp",
-          "forecasts": 73,
+          "forecasts": 74,
           "settled": 70,
           "wins": 44,
           "losses": 26,
@@ -199991,7 +202351,7 @@
         {
           "dimension": "Model minus no-vig market",
           "label": "10+ pp",
-          "forecasts": 38,
+          "forecasts": 39,
           "settled": 38,
           "wins": 20,
           "losses": 18,
@@ -200003,7 +202363,7 @@
         {
           "dimension": "Model minus no-vig market",
           "label": "5\u2013<10 pp",
-          "forecasts": 55,
+          "forecasts": 58,
           "settled": 53,
           "wins": 31,
           "losses": 22,
@@ -200039,7 +202399,7 @@
         {
           "dimension": "Model probability",
           "label": "60\u201369%",
-          "forecasts": 101,
+          "forecasts": 104,
           "settled": 97,
           "wins": 56,
           "losses": 41,
@@ -200051,7 +202411,7 @@
         {
           "dimension": "Model probability",
           "label": "70\u201379%",
-          "forecasts": 52,
+          "forecasts": 54,
           "settled": 51,
           "wins": 36,
           "losses": 15,
@@ -200087,7 +202447,7 @@
         {
           "dimension": "Model vs break-even",
           "label": "Above",
-          "forecasts": 127,
+          "forecasts": 131,
           "settled": 125,
           "wins": 75,
           "losses": 50,
@@ -200099,7 +202459,7 @@
         {
           "dimension": "Model vs break-even",
           "label": "Below",
-          "forecasts": 107,
+          "forecasts": 108,
           "settled": 102,
           "wins": 67,
           "losses": 35,
@@ -200111,7 +202471,7 @@
         {
           "dimension": "Venue",
           "label": "Away",
-          "forecasts": 130,
+          "forecasts": 131,
           "settled": 127,
           "wins": 84,
           "losses": 43,
@@ -200123,7 +202483,7 @@
         {
           "dimension": "Venue",
           "label": "Home",
-          "forecasts": 104,
+          "forecasts": 108,
           "settled": 100,
           "wins": 58,
           "losses": 42,
@@ -200226,7 +202586,7 @@
         {
           "dimension": "Challenger direction",
           "label": "All agree",
-          "forecasts": 198,
+          "forecasts": 203,
           "settled": 191,
           "wins": 120,
           "losses": 71,
@@ -200286,7 +202646,7 @@
         {
           "dimension": "Market side",
           "label": "Receiving points",
-          "forecasts": 213,
+          "forecasts": 218,
           "settled": 206,
           "wins": 132,
           "losses": 74,
@@ -200298,7 +202658,7 @@
         {
           "dimension": "Model minus no-vig market",
           "label": "0\u2013<5 pp",
-          "forecasts": 71,
+          "forecasts": 72,
           "settled": 70,
           "wins": 45,
           "losses": 25,
@@ -200310,7 +202670,7 @@
         {
           "dimension": "Model minus no-vig market",
           "label": "10+ pp",
-          "forecasts": 34,
+          "forecasts": 35,
           "settled": 34,
           "wins": 18,
           "losses": 16,
@@ -200322,7 +202682,7 @@
         {
           "dimension": "Model minus no-vig market",
           "label": "5\u2013<10 pp",
-          "forecasts": 60,
+          "forecasts": 63,
           "settled": 58,
           "wins": 34,
           "losses": 24,
@@ -200358,7 +202718,7 @@
         {
           "dimension": "Model probability",
           "label": "60\u201369%",
-          "forecasts": 103,
+          "forecasts": 106,
           "settled": 99,
           "wins": 58,
           "losses": 41,
@@ -200370,7 +202730,7 @@
         {
           "dimension": "Model probability",
           "label": "70\u201379%",
-          "forecasts": 51,
+          "forecasts": 53,
           "settled": 50,
           "wins": 36,
           "losses": 14,
@@ -200406,7 +202766,7 @@
         {
           "dimension": "Model vs break-even",
           "label": "Above",
-          "forecasts": 118,
+          "forecasts": 123,
           "settled": 116,
           "wins": 69,
           "losses": 47,
@@ -200442,7 +202802,7 @@
         {
           "dimension": "Venue",
           "label": "Home",
-          "forecasts": 103,
+          "forecasts": 108,
           "settled": 99,
           "wins": 57,
           "losses": 42,
@@ -200467,7 +202827,7 @@
       "sport": "NBA",
       "market": "h2h",
       "book": "draftkings",
-      "settled": 227,
+      "settled": 228,
       "observed": 123,
       "avg_points": null,
       "comparable_prices": 123,
@@ -200479,7 +202839,7 @@
       "sport": "NBA",
       "market": "h2h",
       "book": "fanduel",
-      "settled": 227,
+      "settled": 228,
       "observed": 121,
       "avg_points": null,
       "comparable_prices": 121,
@@ -200491,7 +202851,7 @@
       "sport": "NBA",
       "market": "spreads",
       "book": "draftkings",
-      "settled": 227,
+      "settled": 228,
       "observed": 123,
       "avg_points": -0.056910569105691054,
       "comparable_prices": 45,
@@ -200503,7 +202863,7 @@
       "sport": "NBA",
       "market": "spreads",
       "book": "fanduel",
-      "settled": 227,
+      "settled": 228,
       "observed": 121,
       "avg_points": -0.10743801652892562,
       "comparable_prices": 58,
@@ -200607,6 +202967,5 @@
       "positive_rate": 0.42138364779874216,
       "avg_minutes_before_start": 344.9627552483229
     }
-  ],
-  "settlement_updated": "2026-12-31T17:01:30.650984+00:00"
+  ]
 }

@@ -4256,43 +4256,140 @@
           "probability": 0.7170492108096407,
           "margin": 1.4050109196052785
         }
+      },
+      "result": {
+        "home_goals": 3,
+        "away_goals": 2
+      }
+    },
+    "Utah Mammoth|Colorado Avalanche|2026-12-31T23:10:00+00:00": {
+      "home": "Utah Mammoth",
+      "away": "Colorado Avalanche",
+      "start": "2026-12-31T23:10:00+00:00",
+      "observed_at": "2026-12-31T21:24:42.168512+00:00",
+      "home_goalie": "Karel Vejmelka",
+      "away_goalie": "Scott Wedgewood",
+      "both_confirmed": true,
+      "forecasts": {
+        "0.0": {
+          "probability": 0.4414789805012299,
+          "margin": -0.3735769472105638
+        },
+        "0.25": {
+          "probability": 0.44306142609925364,
+          "margin": -0.3603269472105639
+        },
+        "0.5": {
+          "probability": 0.44466803727088017,
+          "margin": -0.3470769472105634
+        },
+        "0.75": {
+          "probability": 0.44629969645979667,
+          "margin": -0.33382694721056416
+        },
+        "1.0": {
+          "probability": 0.44795733649123104,
+          "margin": -0.3205769472105636
+        }
+      }
+    },
+    "Calgary Flames|Winnipeg Jets|2027-01-01T01:10:00+00:00": {
+      "home": "Calgary Flames",
+      "away": "Winnipeg Jets",
+      "start": "2027-01-01T01:10:00+00:00",
+      "observed_at": "2026-12-31T21:24:42.168512+00:00",
+      "home_goalie": "Dustin Wolf",
+      "away_goalie": "Stuart Skinner",
+      "both_confirmed": true,
+      "forecasts": {
+        "0.0": {
+          "probability": 0.48884213588002257,
+          "margin": -0.06853448862986689
+        },
+        "0.25": {
+          "probability": 0.4910118207265398,
+          "margin": -0.05528448862986677
+        },
+        "0.5": {
+          "probability": 0.49317553317300256,
+          "margin": -0.04203448862986688
+        },
+        "0.75": {
+          "probability": 0.4953332555913534,
+          "margin": -0.02878448862986678
+        },
+        "1.0": {
+          "probability": 0.4974849708428155,
+          "margin": -0.015534488629866857
+        }
+      }
+    },
+    "Dallas Stars|New York Rangers|2027-01-01T02:10:00+00:00": {
+      "home": "Dallas Stars",
+      "away": "New York Rangers",
+      "start": "2027-01-01T02:10:00+00:00",
+      "observed_at": "2026-12-31T21:24:42.168512+00:00",
+      "home_goalie": "Casey DeSmith",
+      "away_goalie": "Joonas Korpisalo",
+      "both_confirmed": true,
+      "forecasts": {
+        "0.0": {
+          "probability": 0.5998150479511105,
+          "margin": 0.6470841123454649
+        },
+        "0.25": {
+          "probability": 0.5960481353872257,
+          "margin": 0.6250841123454651
+        },
+        "0.5": {
+          "probability": 0.5923097496430867,
+          "margin": 0.6030841123454649
+        },
+        "0.75": {
+          "probability": 0.5885996288678365,
+          "margin": 0.5810841123454649
+        },
+        "1.0": {
+          "probability": 0.5849175136305472,
+          "margin": 0.5590841123454645
+        }
       }
     }
   },
-  "updated": "2026-12-31T03:43:04.696474+00:00",
+  "updated": "2026-12-31T21:24:42.168512+00:00",
   "summary": {
-    "recorded": 112,
-    "settled": 111,
+    "recorded": 115,
+    "settled": 112,
     "all": {
       "0.0": {
-        "games": 111,
-        "brier": 0.25927971112561154,
-        "accuracy": 0.5315315315315315,
-        "margin_mae": 2.0316186854653426
+        "games": 112,
+        "brier": 0.2579567271593323,
+        "accuracy": 0.5357142857142857,
+        "margin_mae": 2.0141043304130206
       },
       "0.25": {
-        "games": 111,
-        "brier": 0.2593201252052134,
-        "accuracy": 0.5405405405405406,
-        "margin_mae": 2.0322592621473974
+        "games": 112,
+        "brier": 0.25792224703547195,
+        "accuracy": 0.5446428571428571,
+        "margin_mae": 2.015486955517557
       },
       "0.5": {
-        "games": 111,
-        "brier": 0.2594447697036116,
-        "accuracy": 0.5495495495495496,
-        "margin_mae": 2.034007009895144
+        "games": 112,
+        "brier": 0.2579747398412185,
+        "accuracy": 0.5535714285714286,
+        "margin_mae": 2.017966866231842
       },
       "0.75": {
-        "games": 111,
-        "brier": 0.2596548112019582,
-        "accuracy": 0.5495495495495496,
-        "margin_mae": 2.035754757642894
+        "games": 112,
+        "brier": 0.2581153607556609,
+        "accuracy": 0.5535714285714286,
+        "margin_mae": 2.0204467769461294
       },
       "1.0": {
-        "games": 111,
-        "brier": 0.2598267738156915,
-        "accuracy": 0.5585585585585585,
-        "margin_mae": 2.036762689276858
+        "games": 112,
+        "brier": 0.25822172359504647,
+        "accuracy": 0.5625,
+        "margin_mae": 2.0221934770476477
       }
     },
     "both_confirmed": {
@@ -4329,34 +4426,34 @@
     },
     "projected": {
       "0.0": {
-        "games": 66,
-        "brier": 0.24336950753969866,
-        "accuracy": 0.5606060606060606,
-        "margin_mae": 1.8064380862385279
+        "games": 67,
+        "brier": 0.241395417977947,
+        "accuracy": 0.5671641791044776,
+        "margin_mae": 1.7805212628559421
       },
       "0.25": {
-        "games": 66,
-        "brier": 0.24388302638663373,
-        "accuracy": 0.5606060606060606,
-        "margin_mae": 1.8124075835199993
+        "games": 67,
+        "brier": 0.24177667927928354,
+        "accuracy": 0.5671641791044776,
+        "margin_mae": 1.7876516631630632
       },
       "0.5": {
-        "games": 66,
-        "brier": 0.2444733569332885,
-        "accuracy": 0.5606060606060606,
-        "margin_mae": 1.8191954623078785
+        "games": 67,
+        "brier": 0.2422394475031735,
+        "accuracy": 0.5671641791044776,
+        "margin_mae": 1.7955882303272428
       },
       "0.75": {
-        "games": 66,
-        "brier": 0.24514113590575481,
-        "accuracy": 0.5454545454545454,
-        "margin_mae": 1.8259833410957567
+        "games": 67,
+        "brier": 0.24278434822382802,
+        "accuracy": 0.5522388059701493,
+        "margin_mae": 1.8035247974914212
       },
       "1.0": {
-        "games": 66,
-        "brier": 0.24597543773586425,
-        "accuracy": 0.5606060606060606,
-        "margin_mae": 1.8333451655104571
+        "games": 67,
+        "brier": 0.24349910506970876,
+        "accuracy": 0.5671641791044776,
+        "margin_mae": 1.8120267439297828
       }
     }
   }
