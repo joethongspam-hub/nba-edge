@@ -187071,7 +187071,7 @@
         "line": null,
         "odds": -142
       },
-      "settlement_status": "upcoming",
+      "settlement_status": "settled",
       "actual_margin": 2
     },
     {
@@ -187174,7 +187174,7 @@
         "line": 1.5,
         "odds": -218
       },
-      "settlement_status": "upcoming",
+      "settlement_status": "settled",
       "actual_margin": -2
     },
     {
@@ -187277,7 +187277,7 @@
         "line": null,
         "odds": -146
       },
-      "settlement_status": "upcoming",
+      "settlement_status": "settled",
       "actual_margin": 2
     },
     {
@@ -187380,7 +187380,7 @@
         "line": 1.5,
         "odds": -215
       },
-      "settlement_status": "upcoming",
+      "settlement_status": "settled",
       "actual_margin": -2
     },
     {
@@ -187483,7 +187483,7 @@
         "line": null,
         "odds": -185
       },
-      "settlement_status": "upcoming",
+      "settlement_status": "settled",
       "actual_margin": 1
     },
     {
@@ -187586,7 +187586,7 @@
         "line": 1.5,
         "odds": -155
       },
-      "settlement_status": "upcoming",
+      "settlement_status": "settled",
       "actual_margin": -1
     },
     {
@@ -187689,7 +187689,7 @@
         "line": null,
         "odds": -192
       },
-      "settlement_status": "upcoming",
+      "settlement_status": "settled",
       "actual_margin": 1
     },
     {
@@ -187792,7 +187792,7 @@
         "line": 1.5,
         "odds": -158
       },
-      "settlement_status": "upcoming",
+      "settlement_status": "settled",
       "actual_margin": -1
     },
     {
@@ -187895,7 +187895,7 @@
         "line": null,
         "odds": -135
       },
-      "settlement_status": "upcoming",
+      "settlement_status": "settled",
       "actual_margin": 3
     },
     {
@@ -187998,7 +187998,7 @@
         "line": 1.5,
         "odds": -225
       },
-      "settlement_status": "upcoming",
+      "settlement_status": "settled",
       "actual_margin": -3
     },
     {
@@ -188101,7 +188101,7 @@
         "line": null,
         "odds": -137
       },
-      "settlement_status": "upcoming",
+      "settlement_status": "settled",
       "actual_margin": 3
     },
     {
@@ -188204,7 +188204,7 @@
         "line": 1.5,
         "odds": -215
       },
-      "settlement_status": "upcoming",
+      "settlement_status": "settled",
       "actual_margin": -3
     },
     {
@@ -188267,7 +188267,7 @@
       },
       "sport": "NHL",
       "captured": "2026-12-29T21:50:24.472996+00:00",
-      "result": "pending",
+      "result": "loss",
       "archived_agreement": "Mixed or tied",
       "archived_challenger_count": 2,
       "market_reference": {
@@ -188281,7 +188281,8 @@
         "line": null,
         "odds": -118
       },
-      "settlement_status": "upcoming"
+      "settlement_status": "settled",
+      "actual_margin": -2
     },
     {
       "event_id": "0b27e75fa01799a7ccb12fc471360ca3",
@@ -188343,7 +188344,7 @@
       },
       "sport": "NHL",
       "captured": "2026-12-29T21:50:24.472996+00:00",
-      "result": "pending",
+      "result": "loss",
       "archived_agreement": "All agree",
       "archived_challenger_count": 2,
       "market_reference": {
@@ -188357,7 +188358,8 @@
         "line": -1.5,
         "odds": 210
       },
-      "settlement_status": "upcoming"
+      "settlement_status": "settled",
+      "actual_margin": -2
     },
     {
       "event_id": "0b27e75fa01799a7ccb12fc471360ca3",
@@ -188419,7 +188421,7 @@
       },
       "sport": "NHL",
       "captured": "2026-12-29T21:50:24.472996+00:00",
-      "result": "pending",
+      "result": "loss",
       "archived_agreement": "Mixed or tied",
       "archived_challenger_count": 2,
       "market_reference": {
@@ -188433,7 +188435,8 @@
         "line": null,
         "odds": -115
       },
-      "settlement_status": "upcoming"
+      "settlement_status": "settled",
+      "actual_margin": -2
     },
     {
       "event_id": "0b27e75fa01799a7ccb12fc471360ca3",
@@ -188495,7 +188498,7 @@
       },
       "sport": "NHL",
       "captured": "2026-12-29T21:50:24.472996+00:00",
-      "result": "pending",
+      "result": "win",
       "archived_agreement": "All agree",
       "archived_challenger_count": 2,
       "market_reference": {
@@ -188509,7 +188512,8 @@
         "line": 1.5,
         "odds": -260
       },
-      "settlement_status": "upcoming"
+      "settlement_status": "settled",
+      "actual_margin": 2
     },
     {
       "event_id": "a0fd3f9821500a51ecf57afc386f6547",
@@ -188597,7 +188601,7 @@
       "goalie_model_status": "experimental_projected",
       "sport": "NHL",
       "captured": "2026-12-29T21:50:24.472996+00:00",
-      "result": "pending",
+      "result": "win",
       "archived_agreement": "All agree",
       "archived_challenger_count": 2,
       "market_reference": {
@@ -188611,7 +188615,8 @@
         "line": null,
         "odds": -155
       },
-      "settlement_status": "upcoming"
+      "settlement_status": "settled",
+      "actual_margin": 1
     },
     {
       "event_id": "a0fd3f9821500a51ecf57afc386f6547",
@@ -188699,7 +188704,7 @@
       "goalie_model_status": "experimental_projected",
       "sport": "NHL",
       "captured": "2026-12-29T21:50:24.472996+00:00",
-      "result": "pending",
+      "result": "win",
       "archived_agreement": "All agree",
       "archived_challenger_count": 2,
       "market_reference": {
@@ -188713,7 +188718,8 @@
         "line": 1.5,
         "odds": -180
       },
-      "settlement_status": "upcoming"
+      "settlement_status": "settled",
+      "actual_margin": -1
     },
     {
       "event_id": "a0fd3f9821500a51ecf57afc386f6547",
@@ -188801,7 +188807,7 @@
       "goalie_model_status": "experimental_projected",
       "sport": "NHL",
       "captured": "2026-12-29T21:50:24.472996+00:00",
-      "result": "pending",
+      "result": "win",
       "archived_agreement": "All agree",
       "archived_challenger_count": 2,
       "market_reference": {
@@ -188815,7 +188821,8 @@
         "line": null,
         "odds": -164
       },
-      "settlement_status": "upcoming"
+      "settlement_status": "settled",
+      "actual_margin": 1
     },
     {
       "event_id": "a0fd3f9821500a51ecf57afc386f6547",
@@ -188903,7 +188910,7 @@
       "goalie_model_status": "experimental_projected",
       "sport": "NHL",
       "captured": "2026-12-29T21:50:24.472996+00:00",
-      "result": "pending",
+      "result": "win",
       "archived_agreement": "All agree",
       "archived_challenger_count": 2,
       "market_reference": {
@@ -188917,7 +188924,8 @@
         "line": 1.5,
         "odds": -192
       },
-      "settlement_status": "upcoming"
+      "settlement_status": "settled",
+      "actual_margin": -1
     },
     {
       "event_id": "9a72878e17a23550f37b45ef493181a6",
@@ -188991,7 +188999,7 @@
         "odds": -360,
         "market_probability": 0.753219
       },
-      "settlement_status": "upcoming",
+      "settlement_status": "settled",
       "latest_pregame": {
         "captured": "2026-12-30T21:24:19.271597+00:00",
         "line": null,
@@ -189071,7 +189079,7 @@
         "odds": -118,
         "market_probability": 0.514975
       },
-      "settlement_status": "upcoming",
+      "settlement_status": "settled",
       "latest_pregame": {
         "captured": "2026-12-30T21:24:19.271597+00:00",
         "line": -9.5,
@@ -189151,7 +189159,7 @@
         "odds": -369,
         "market_probability": 0.755624
       },
-      "settlement_status": "upcoming",
+      "settlement_status": "settled",
       "latest_pregame": {
         "captured": "2026-12-30T21:24:19.271597+00:00",
         "line": null,
@@ -189231,7 +189239,7 @@
         "odds": -116,
         "market_probability": 0.511838
       },
-      "settlement_status": "upcoming",
+      "settlement_status": "settled",
       "latest_pregame": {
         "captured": "2026-12-30T21:24:19.271597+00:00",
         "line": -9.5,
@@ -189346,7 +189354,7 @@
         "odds": -330,
         "market_probability": 0.736923
       },
-      "settlement_status": "upcoming",
+      "settlement_status": "settled",
       "latest_pregame": {
         "captured": "2026-12-30T21:24:19.271597+00:00",
         "line": null,
@@ -189461,7 +189469,7 @@
         "odds": -114,
         "market_probability": 0.508664
       },
-      "settlement_status": "upcoming",
+      "settlement_status": "settled",
       "latest_pregame": {
         "captured": "2026-12-30T21:24:19.271597+00:00",
         "line": 8.5,
@@ -189576,7 +189584,7 @@
         "odds": -333,
         "market_probability": 0.738911
       },
-      "settlement_status": "upcoming",
+      "settlement_status": "settled",
       "latest_pregame": {
         "captured": "2026-12-30T21:24:19.271597+00:00",
         "line": null,
@@ -189691,7 +189699,7 @@
         "odds": -117,
         "market_probability": 0.513998
       },
-      "settlement_status": "upcoming",
+      "settlement_status": "settled",
       "latest_pregame": {
         "captured": "2026-12-30T21:24:19.271597+00:00",
         "line": 8.5,
@@ -189751,7 +189759,7 @@
         "odds": -590,
         "market_probability": 0.821981
       },
-      "settlement_status": "upcoming",
+      "settlement_status": "settled",
       "latest_pregame": {
         "captured": "2026-12-30T21:24:19.271597+00:00",
         "line": null,
@@ -189811,7 +189819,7 @@
         "odds": -110,
         "market_probability": 0.5
       },
-      "settlement_status": "upcoming",
+      "settlement_status": "settled",
       "latest_pregame": {
         "captured": "2026-12-30T21:24:19.271597+00:00",
         "line": 12.5,
@@ -189871,7 +189879,7 @@
         "odds": -581,
         "market_probability": 0.819733
       },
-      "settlement_status": "upcoming",
+      "settlement_status": "settled",
       "latest_pregame": {
         "captured": "2026-12-30T21:24:19.271597+00:00",
         "line": null,
@@ -189931,7 +189939,7 @@
         "odds": -114,
         "market_probability": 0.508664
       },
-      "settlement_status": "upcoming",
+      "settlement_status": "settled",
       "latest_pregame": {
         "captured": "2026-12-30T21:24:19.271597+00:00",
         "line": 12.5,
@@ -190007,7 +190015,7 @@
       "injury_shadow_status": "unavailable",
       "sport": "NBA",
       "captured": "2026-12-30T03:31:58.059267+00:00",
-      "result": "pending",
+      "result": "win",
       "archived_agreement": "All agree",
       "archived_challenger_count": 1,
       "market_reference": {
@@ -190016,12 +190024,13 @@
         "odds": -198,
         "market_probability": 0.638648
       },
-      "settlement_status": "upcoming",
+      "settlement_status": "settled",
       "latest_pregame": {
         "captured": "2026-12-30T21:24:19.271597+00:00",
         "line": null,
         "odds": -200
-      }
+      },
+      "actual_margin": 4
     },
     {
       "event_id": "3a1916abebfd93832e2e4509c09135a8",
@@ -190091,7 +190100,7 @@
       "injury_shadow_status": "unavailable",
       "sport": "NBA",
       "captured": "2026-12-30T03:31:58.059267+00:00",
-      "result": "pending",
+      "result": "win",
       "archived_agreement": "All agree",
       "archived_challenger_count": 1,
       "market_reference": {
@@ -190100,12 +190109,13 @@
         "odds": -114,
         "market_probability": 0.508664
       },
-      "settlement_status": "upcoming",
+      "settlement_status": "settled",
       "latest_pregame": {
         "captured": "2026-12-30T21:24:19.271597+00:00",
         "line": 4.5,
         "odds": -104
-      }
+      },
+      "actual_margin": -4
     },
     {
       "event_id": "3a1916abebfd93832e2e4509c09135a8",
@@ -190175,7 +190185,7 @@
       "injury_shadow_status": "unavailable",
       "sport": "NBA",
       "captured": "2026-12-30T03:31:58.059267+00:00",
-      "result": "pending",
+      "result": "win",
       "archived_agreement": "All agree",
       "archived_challenger_count": 1,
       "market_reference": {
@@ -190184,12 +190194,13 @@
         "odds": -191,
         "market_probability": 0.630523
       },
-      "settlement_status": "upcoming",
+      "settlement_status": "settled",
       "latest_pregame": {
         "captured": "2026-12-30T21:24:19.271597+00:00",
         "line": null,
         "odds": -203
-      }
+      },
+      "actual_margin": 4
     },
     {
       "event_id": "3a1916abebfd93832e2e4509c09135a8",
@@ -190259,7 +190270,7 @@
       "injury_shadow_status": "unavailable",
       "sport": "NBA",
       "captured": "2026-12-30T03:31:58.059267+00:00",
-      "result": "pending",
+      "result": "win",
       "archived_agreement": "All agree",
       "archived_challenger_count": 1,
       "market_reference": {
@@ -190268,12 +190279,13 @@
         "odds": -117,
         "market_probability": 0.513998
       },
-      "settlement_status": "upcoming",
+      "settlement_status": "settled",
       "latest_pregame": {
         "captured": "2026-12-30T21:24:19.271597+00:00",
         "line": 5.5,
         "odds": -118
-      }
+      },
+      "actual_margin": -4
     },
     {
       "event_id": "2067f17f6f4960ab53cebd83111bac60",
@@ -190344,7 +190356,7 @@
       "injury_shadow_status": "unavailable",
       "sport": "NBA",
       "captured": "2026-12-30T21:24:19.271597+00:00",
-      "result": "pending",
+      "result": "win",
       "archived_agreement": "All agree",
       "archived_challenger_count": 2,
       "market_reference": {
@@ -190352,7 +190364,9 @@
         "line": null,
         "odds": -162,
         "market_probability": 0.59337
-      }
+      },
+      "actual_margin": 6,
+      "settlement_status": "settled"
     },
     {
       "event_id": "2067f17f6f4960ab53cebd83111bac60",
@@ -190423,7 +190437,7 @@
       "injury_shadow_status": "unavailable",
       "sport": "NBA",
       "captured": "2026-12-30T21:24:19.271597+00:00",
-      "result": "pending",
+      "result": "loss",
       "archived_agreement": "All agree",
       "archived_challenger_count": 2,
       "market_reference": {
@@ -190431,7 +190445,9 @@
         "line": 4.5,
         "odds": -112,
         "market_probability": 0.50433
-      }
+      },
+      "actual_margin": -6,
+      "settlement_status": "settled"
     },
     {
       "event_id": "2067f17f6f4960ab53cebd83111bac60",
@@ -190502,7 +190518,7 @@
       "injury_shadow_status": "unavailable",
       "sport": "NBA",
       "captured": "2026-12-30T21:24:19.271597+00:00",
-      "result": "pending",
+      "result": "win",
       "archived_agreement": "All agree",
       "archived_challenger_count": 2,
       "market_reference": {
@@ -190510,7 +190526,9 @@
         "line": null,
         "odds": -172,
         "market_probability": 0.60773
-      }
+      },
+      "actual_margin": 6,
+      "settlement_status": "settled"
     },
     {
       "event_id": "2067f17f6f4960ab53cebd83111bac60",
@@ -190581,7 +190599,7 @@
       "injury_shadow_status": "unavailable",
       "sport": "NBA",
       "captured": "2026-12-30T21:24:19.271597+00:00",
-      "result": "pending",
+      "result": "loss",
       "archived_agreement": "All agree",
       "archived_challenger_count": 2,
       "market_reference": {
@@ -190589,7 +190607,9 @@
         "line": 4.5,
         "odds": -116,
         "market_probability": 0.513007
-      }
+      },
+      "actual_margin": -6,
+      "settlement_status": "settled"
     },
     {
       "event_id": "9391e1cfef8d16e9f36568a37301f825",
@@ -190670,7 +190690,7 @@
       "injury_shadow_status": "unavailable",
       "sport": "NBA",
       "captured": "2026-12-30T21:24:19.271597+00:00",
-      "result": "pending",
+      "result": "loss",
       "archived_agreement": "All agree",
       "archived_challenger_count": 2,
       "market_reference": {
@@ -190678,7 +190698,9 @@
         "line": null,
         "odds": -186,
         "market_probability": 0.624751
-      }
+      },
+      "actual_margin": -1,
+      "settlement_status": "settled"
     },
     {
       "event_id": "9391e1cfef8d16e9f36568a37301f825",
@@ -190759,7 +190781,7 @@
       "injury_shadow_status": "unavailable",
       "sport": "NBA",
       "captured": "2026-12-30T21:24:19.271597+00:00",
-      "result": "pending",
+      "result": "win",
       "archived_agreement": "All agree",
       "archived_challenger_count": 2,
       "market_reference": {
@@ -190767,7 +190789,9 @@
         "line": 5.5,
         "odds": -112,
         "market_probability": 0.50433
-      }
+      },
+      "actual_margin": 1,
+      "settlement_status": "settled"
     },
     {
       "event_id": "9391e1cfef8d16e9f36568a37301f825",
@@ -190848,7 +190872,7 @@
       "injury_shadow_status": "unavailable",
       "sport": "NBA",
       "captured": "2026-12-30T21:24:19.271597+00:00",
-      "result": "pending",
+      "result": "loss",
       "archived_agreement": "All agree",
       "archived_challenger_count": 2,
       "market_reference": {
@@ -190856,7 +190880,9 @@
         "line": null,
         "odds": -176,
         "market_probability": 0.612621
-      }
+      },
+      "actual_margin": -1,
+      "settlement_status": "settled"
     },
     {
       "event_id": "9391e1cfef8d16e9f36568a37301f825",
@@ -190937,7 +190963,7 @@
       "injury_shadow_status": "unavailable",
       "sport": "NBA",
       "captured": "2026-12-30T21:24:19.271597+00:00",
-      "result": "pending",
+      "result": "win",
       "archived_agreement": "All agree",
       "archived_challenger_count": 2,
       "market_reference": {
@@ -190945,7 +190971,9 @@
         "line": -4.5,
         "odds": -114,
         "market_probability": 0.508664
-      }
+      },
+      "actual_margin": 1,
+      "settlement_status": "settled"
     },
     {
       "event_id": "9a7c53c18b811a8aff90aaea0aff9b3f",
@@ -191046,7 +191074,8 @@
         "captured": "2026-12-31T03:43:04.696469+00:00",
         "line": null,
         "odds": -278
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "9a7c53c18b811a8aff90aaea0aff9b3f",
@@ -191147,7 +191176,8 @@
         "captured": "2026-12-31T03:43:04.696469+00:00",
         "line": 1.5,
         "odds": -115
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "9a7c53c18b811a8aff90aaea0aff9b3f",
@@ -191248,7 +191278,8 @@
         "captured": "2026-12-31T03:43:04.696469+00:00",
         "line": null,
         "odds": -280
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "9a7c53c18b811a8aff90aaea0aff9b3f",
@@ -191349,7 +191380,8 @@
         "captured": "2026-12-31T03:43:04.696469+00:00",
         "line": 1.5,
         "odds": -114
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "b99000fb6de5782563a48e05c5a88e8c",
@@ -191450,7 +191482,8 @@
         "captured": "2026-12-31T03:43:04.696469+00:00",
         "line": null,
         "odds": -118
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "b99000fb6de5782563a48e05c5a88e8c",
@@ -191551,7 +191584,8 @@
         "captured": "2026-12-31T03:43:04.696469+00:00",
         "line": 1.5,
         "odds": -245
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "b99000fb6de5782563a48e05c5a88e8c",
@@ -191652,7 +191686,8 @@
         "captured": "2026-12-31T03:43:04.696469+00:00",
         "line": null,
         "odds": -111
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "b99000fb6de5782563a48e05c5a88e8c",
@@ -191753,7 +191788,8 @@
         "captured": "2026-12-31T03:43:04.696469+00:00",
         "line": 1.5,
         "odds": -265
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "66a76c7f11627c9a53b23b6e705da200",
@@ -191854,7 +191890,8 @@
         "captured": "2026-12-31T03:43:04.696469+00:00",
         "line": null,
         "odds": -205
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "66a76c7f11627c9a53b23b6e705da200",
@@ -191955,7 +191992,8 @@
         "captured": "2026-12-31T03:43:04.696469+00:00",
         "line": 1.5,
         "odds": -148
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "66a76c7f11627c9a53b23b6e705da200",
@@ -192056,7 +192094,8 @@
         "captured": "2026-12-31T03:43:04.696469+00:00",
         "line": null,
         "odds": -215
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "66a76c7f11627c9a53b23b6e705da200",
@@ -192157,7 +192196,8 @@
         "captured": "2026-12-31T03:43:04.696469+00:00",
         "line": 1.5,
         "odds": -148
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "7f574a0b266a333e413928b1db45dea6",
@@ -192258,7 +192298,8 @@
         "captured": "2026-12-31T03:43:04.696469+00:00",
         "line": null,
         "odds": -155
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "7f574a0b266a333e413928b1db45dea6",
@@ -192359,7 +192400,8 @@
         "captured": "2026-12-31T03:43:04.696469+00:00",
         "line": 1.5,
         "odds": -185
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "7f574a0b266a333e413928b1db45dea6",
@@ -192460,7 +192502,8 @@
         "captured": "2026-12-31T03:43:04.696469+00:00",
         "line": null,
         "odds": -162
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "7f574a0b266a333e413928b1db45dea6",
@@ -192561,7 +192604,8 @@
         "captured": "2026-12-31T03:43:04.696469+00:00",
         "line": 1.5,
         "odds": -192
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "91d9b5450820012394d4b3a0bd87590e",
@@ -192662,7 +192706,8 @@
         "captured": "2026-12-31T03:43:04.696469+00:00",
         "line": null,
         "odds": -130
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "91d9b5450820012394d4b3a0bd87590e",
@@ -192763,7 +192808,8 @@
         "captured": "2026-12-31T03:43:04.696469+00:00",
         "line": 1.5,
         "odds": -230
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "91d9b5450820012394d4b3a0bd87590e",
@@ -192864,7 +192910,8 @@
         "captured": "2026-12-31T03:43:04.696469+00:00",
         "line": null,
         "odds": -128
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "91d9b5450820012394d4b3a0bd87590e",
@@ -192965,7 +193012,8 @@
         "captured": "2026-12-31T03:43:04.696469+00:00",
         "line": 1.5,
         "odds": -240
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "beeb3b029b1b138857f81fde05503439",
@@ -193066,7 +193114,8 @@
         "captured": "2026-12-31T03:43:04.696469+00:00",
         "line": null,
         "odds": -135
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "beeb3b029b1b138857f81fde05503439",
@@ -193167,7 +193216,8 @@
         "captured": "2026-12-31T03:43:04.696469+00:00",
         "line": 1.5,
         "odds": -230
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "beeb3b029b1b138857f81fde05503439",
@@ -193268,7 +193318,8 @@
         "captured": "2026-12-31T03:43:04.696469+00:00",
         "line": null,
         "odds": -134
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "beeb3b029b1b138857f81fde05503439",
@@ -193369,7 +193420,8 @@
         "captured": "2026-12-31T03:43:04.696469+00:00",
         "line": 1.5,
         "odds": -240
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "a2c4b2d6dca9176a28784f7708b9082d",
@@ -193470,7 +193522,8 @@
         "captured": "2026-12-31T03:43:04.696469+00:00",
         "line": null,
         "odds": -162
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "a2c4b2d6dca9176a28784f7708b9082d",
@@ -193571,7 +193624,8 @@
         "captured": "2026-12-31T03:43:04.696469+00:00",
         "line": 1.5,
         "odds": -192
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "a2c4b2d6dca9176a28784f7708b9082d",
@@ -193672,7 +193726,8 @@
         "captured": "2026-12-31T03:43:04.696469+00:00",
         "line": null,
         "odds": -160
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "a2c4b2d6dca9176a28784f7708b9082d",
@@ -193773,7 +193828,8 @@
         "captured": "2026-12-31T03:43:04.696469+00:00",
         "line": 1.5,
         "odds": -210
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "387a0bb14c3c956ac5d8064d804c8442",
@@ -193852,7 +193908,8 @@
         "line": null,
         "odds": -420,
         "market_probability": 0.77644
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "387a0bb14c3c956ac5d8064d804c8442",
@@ -193931,7 +193988,8 @@
         "line": -8.5,
         "odds": -115,
         "market_probability": 0.510834
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "387a0bb14c3c956ac5d8064d804c8442",
@@ -194010,7 +194068,8 @@
         "line": null,
         "odds": -363,
         "market_probability": 0.753076
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "387a0bb14c3c956ac5d8064d804c8442",
@@ -194089,7 +194148,8 @@
         "line": -8.5,
         "odds": -117,
         "market_probability": 0.513998
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "1cb16ad5e5d0dd34d9655220b5be52a7",
@@ -194183,7 +194243,8 @@
         "line": null,
         "odds": -460,
         "market_probability": 0.790732
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "1cb16ad5e5d0dd34d9655220b5be52a7",
@@ -194277,7 +194338,8 @@
         "line": -9.5,
         "odds": -115,
         "market_probability": 0.510834
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "1cb16ad5e5d0dd34d9655220b5be52a7",
@@ -194371,7 +194433,8 @@
         "line": null,
         "odds": -407,
         "market_probability": 0.771251
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "1cb16ad5e5d0dd34d9655220b5be52a7",
@@ -194465,7 +194528,8 @@
         "line": 10.5,
         "odds": -116,
         "market_probability": 0.513007
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "66abf40b523ff6a4121e1f6b3576635e",
@@ -194549,7 +194613,8 @@
         "line": null,
         "odds": -550,
         "market_probability": 0.811867
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "66abf40b523ff6a4121e1f6b3576635e",
@@ -194633,7 +194698,8 @@
         "line": 11.5,
         "odds": -110,
         "market_probability": 0.5
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "66abf40b523ff6a4121e1f6b3576635e",
@@ -194717,7 +194783,8 @@
         "line": null,
         "odds": -539,
         "market_probability": 0.810483
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "66abf40b523ff6a4121e1f6b3576635e",
@@ -194801,7 +194868,8 @@
         "line": 11.5,
         "odds": -110,
         "market_probability": 0.5
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "d1a909f847c9085dbe2bc5f154f47fe5",
@@ -194895,7 +194963,8 @@
         "line": null,
         "odds": -144,
         "market_probability": 0.56713
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "d1a909f847c9085dbe2bc5f154f47fe5",
@@ -194989,7 +195058,8 @@
         "line": -2.5,
         "odds": -115,
         "market_probability": 0.510834
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "d1a909f847c9085dbe2bc5f154f47fe5",
@@ -195083,7 +195153,8 @@
         "line": null,
         "odds": -148,
         "market_probability": 0.57206
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "d1a909f847c9085dbe2bc5f154f47fe5",
@@ -195177,7 +195248,8 @@
         "line": -2.5,
         "odds": -118,
         "market_probability": 0.516161
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "ca33b55d99e905c3ed048ef900ce25c4",
@@ -195276,7 +195348,8 @@
         "line": null,
         "odds": -124,
         "market_probability": 0.532788
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "ca33b55d99e905c3ed048ef900ce25c4",
@@ -195375,7 +195448,8 @@
         "line": -1.5,
         "odds": -118,
         "market_probability": 0.514975
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "ca33b55d99e905c3ed048ef900ce25c4",
@@ -195474,7 +195548,8 @@
         "line": null,
         "odds": -130,
         "market_probability": 0.542744
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "ca33b55d99e905c3ed048ef900ce25c4",
@@ -195573,7 +195648,8 @@
         "line": 2.5,
         "odds": -116,
         "market_probability": 0.513007
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "b7ccf8b2dade04b0ca055b43a1591b9b",
@@ -195652,7 +195728,8 @@
         "line": null,
         "odds": -168,
         "market_probability": 0.602704
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "b7ccf8b2dade04b0ca055b43a1591b9b",
@@ -195731,7 +195808,8 @@
         "line": -3.5,
         "odds": -115,
         "market_probability": 0.510834
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "b7ccf8b2dade04b0ca055b43a1591b9b",
@@ -195810,7 +195888,8 @@
         "line": null,
         "odds": -176,
         "market_probability": 0.612621
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "b7ccf8b2dade04b0ca055b43a1591b9b",
@@ -195889,7 +195968,8 @@
         "line": 4.5,
         "odds": -114,
         "market_probability": 0.508664
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "676fea61db81a60da331758e3f6c434b",
@@ -195953,7 +196033,8 @@
         "line": null,
         "odds": -620,
         "market_probability": 0.828244
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "676fea61db81a60da331758e3f6c434b",
@@ -196017,7 +196098,8 @@
         "line": 11.5,
         "odds": -110,
         "market_probability": 0.5
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "676fea61db81a60da331758e3f6c434b",
@@ -196081,7 +196163,8 @@
         "line": null,
         "odds": -680,
         "market_probability": 0.837919
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "676fea61db81a60da331758e3f6c434b",
@@ -196145,7 +196228,8 @@
         "line": 12.5,
         "odds": -114,
         "market_probability": 0.508664
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "8d621fd7ab8d2863f8d1423ea8953741",
@@ -196219,7 +196303,8 @@
         "line": null,
         "odds": -130,
         "market_probability": 0.542744
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "8d621fd7ab8d2863f8d1423ea8953741",
@@ -196293,7 +196378,8 @@
         "line": 2.5,
         "odds": -112,
         "market_probability": 0.50433
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "8d621fd7ab8d2863f8d1423ea8953741",
@@ -196367,7 +196453,8 @@
         "line": null,
         "odds": -126,
         "market_probability": 0.535763
-      }
+      },
+      "settlement_status": "upcoming"
     },
     {
       "event_id": "8d621fd7ab8d2863f8d1423ea8953741",
@@ -196441,7 +196528,8 @@
         "line": 2.5,
         "odds": -112,
         "market_probability": 0.50433
-      }
+      },
+      "settlement_status": "upcoming"
     }
   ],
   "summary": [
@@ -196449,45 +196537,45 @@
       "sport": "NBA",
       "market": "h2h",
       "book": "draftkings",
-      "wins": 132,
-      "losses": 92,
+      "wins": 134,
+      "losses": 93,
       "pushes": 0,
-      "pending": 11,
-      "accuracy": 0.5892857142857143,
-      "brier": 0.46522522981467856
+      "pending": 8,
+      "accuracy": 0.5903083700440529,
+      "brier": 0.46622341437618503
     },
     {
       "sport": "NBA",
       "market": "h2h",
       "book": "fanduel",
-      "wins": 132,
-      "losses": 92,
+      "wins": 134,
+      "losses": 93,
       "pushes": 0,
-      "pending": 12,
-      "accuracy": 0.5892857142857143,
-      "brier": 0.4647933413621339
+      "pending": 9,
+      "accuracy": 0.5903083700440529,
+      "brier": 0.46579723370054626
     },
     {
       "sport": "NBA",
       "market": "spreads",
       "book": "draftkings",
-      "wins": 114,
-      "losses": 110,
+      "wins": 116,
+      "losses": 111,
       "pushes": 0,
-      "pending": 11,
-      "accuracy": 0.5089285714285714,
-      "brier": 0.5260932571575804
+      "pending": 8,
+      "accuracy": 0.5110132158590308,
+      "brier": 0.5252198412656387
     },
     {
       "sport": "NBA",
       "market": "spreads",
       "book": "fanduel",
-      "wins": 119,
-      "losses": 105,
+      "wins": 121,
+      "losses": 106,
       "pushes": 0,
-      "pending": 12,
-      "accuracy": 0.53125,
-      "brier": 0.5288108299288751
+      "pending": 9,
+      "accuracy": 0.5330396475770925,
+      "brier": 0.5276515665261938
     },
     {
       "sport": "NFL",
@@ -196537,45 +196625,45 @@
       "sport": "NHL",
       "market": "h2h",
       "book": "draftkings",
-      "wins": 130,
-      "losses": 95,
+      "wins": 131,
+      "losses": 96,
       "pushes": 0,
-      "pending": 9,
-      "accuracy": 0.5777777777777777,
-      "brier": 0.48368465286869333
+      "pending": 7,
+      "accuracy": 0.5770925110132159,
+      "brier": 0.4830656047353744
     },
     {
       "sport": "NHL",
       "market": "h2h",
       "book": "fanduel",
-      "wins": 129,
-      "losses": 96,
+      "wins": 130,
+      "losses": 97,
       "pushes": 0,
-      "pending": 9,
-      "accuracy": 0.5733333333333334,
-      "brier": 0.48463678669312005
+      "pending": 7,
+      "accuracy": 0.5726872246696035,
+      "brier": 0.48400934971553305
     },
     {
       "sport": "NHL",
       "market": "spreads",
       "book": "draftkings",
-      "wins": 141,
-      "losses": 84,
+      "wins": 142,
+      "losses": 85,
       "pushes": 0,
-      "pending": 9,
-      "accuracy": 0.6266666666666667,
-      "brier": 0.46717640423090667
+      "pending": 7,
+      "accuracy": 0.6255506607929515,
+      "brier": 0.4702163326130925
     },
     {
       "sport": "NHL",
       "market": "spreads",
       "book": "fanduel",
-      "wins": 140,
+      "wins": 142,
       "losses": 85,
       "pushes": 0,
-      "pending": 9,
-      "accuracy": 0.6222222222222222,
-      "brier": 0.4707820952108267
+      "pending": 7,
+      "accuracy": 0.6255506607929515,
+      "brier": 0.4694454894317797
     }
   ],
   "benchmark": [
@@ -196584,54 +196672,54 @@
       "market": "h2h",
       "book": "draftkings",
       "model": {
-        "settled": 224,
-        "wins": 132,
-        "losses": 92,
+        "settled": 227,
+        "wins": 134,
+        "losses": 93,
         "pushes": 0,
-        "accuracy": 0.5892857142857143,
-        "units": -24.062446913512737,
-        "roi": -0.10742163800675329
+        "accuracy": 0.5903083700440529,
+        "units": -23.957491355251445,
+        "roi": -0.10553960949449975
       },
       "matched_model": {
-        "settled": 213,
-        "wins": 127,
-        "losses": 86,
+        "settled": 216,
+        "wins": 129,
+        "losses": 87,
         "pushes": 0,
-        "accuracy": 0.596244131455399,
-        "units": -19.553393409146402,
-        "roi": -0.09179996905702537
+        "accuracy": 0.5972222222222222,
+        "units": -19.448437850885107,
+        "roi": -0.09003906412446809
       },
       "market_reference": {
-        "settled": 213,
-        "wins": 139,
-        "losses": 74,
+        "settled": 216,
+        "wins": 141,
+        "losses": 75,
         "pushes": 0,
-        "accuracy": 0.6525821596244131,
-        "units": -6.998236409636452,
-        "roi": -0.032855569998293206
+        "accuracy": 0.6527777777777778,
+        "units": -6.89328085137516,
+        "roi": -0.031913337274885
       },
       "confidence": [
         {
           "low": 0,
           "high": 0.55,
-          "settled": 39,
-          "wins": 16,
+          "settled": 41,
+          "wins": 18,
           "losses": 23,
           "pushes": 0,
-          "accuracy": 0.41025641025641024,
-          "units": -12.059627885556253,
-          "roi": -0.30922122783477574
+          "accuracy": 0.43902439024390244,
+          "units": -10.95467232729496,
+          "roi": -0.2671871299340234
         },
         {
           "low": 0.55,
           "high": 0.6,
-          "settled": 42,
+          "settled": 43,
           "wins": 24,
-          "losses": 18,
+          "losses": 19,
           "pushes": 0,
-          "accuracy": 0.5714285714285714,
-          "units": 0.24486220630135888,
-          "roi": 0.005830052530984735
+          "accuracy": 0.5581395348837209,
+          "units": -0.7551377936986411,
+          "roi": -0.017561344039503282
         },
         {
           "low": 0.6,
@@ -196672,13 +196760,13 @@
           "dimension": "Challenger direction",
           "label": "All agree",
           "forecasts": 218,
-          "settled": 207,
-          "wins": 126,
-          "losses": 81,
+          "settled": 210,
+          "wins": 128,
+          "losses": 82,
           "pushes": 0,
-          "accuracy": 0.6086956521739131,
-          "units": -15.257618761259076,
-          "roi": -0.07370830319448829
+          "accuracy": 0.6095238095238096,
+          "units": -15.152663202997783,
+          "roi": -0.0721555390618942
         },
         {
           "dimension": "Challenger direction",
@@ -196708,13 +196796,13 @@
           "dimension": "Market side",
           "label": "Favorite",
           "forecasts": 195,
-          "settled": 185,
-          "wins": 119,
-          "losses": 66,
+          "settled": 188,
+          "wins": 121,
+          "losses": 67,
           "pushes": 0,
-          "accuracy": 0.6432432432432432,
-          "units": -13.993518719722484,
-          "roi": -0.07564064172822964
+          "accuracy": 0.6436170212765957,
+          "units": -13.88856316146119,
+          "roi": -0.0738753359652191
         },
         {
           "dimension": "Market side",
@@ -196768,25 +196856,25 @@
           "dimension": "Model minus no-vig market",
           "label": "Below market",
           "forecasts": 96,
-          "settled": 90,
-          "wins": 55,
-          "losses": 35,
+          "settled": 93,
+          "wins": 57,
+          "losses": 36,
           "pushes": 0,
-          "accuracy": 0.6111111111111112,
-          "units": -13.627583903180872,
-          "roi": -0.1514175989242319
+          "accuracy": 0.6129032258064516,
+          "units": -13.522628344919578,
+          "roi": -0.1454046058593503
         },
         {
           "dimension": "Model probability",
           "label": "55\u201359%",
           "forecasts": 45,
-          "settled": 42,
+          "settled": 43,
           "wins": 24,
-          "losses": 18,
+          "losses": 19,
           "pushes": 0,
-          "accuracy": 0.5714285714285714,
-          "units": 0.24486220630135888,
-          "roi": 0.005830052530984735
+          "accuracy": 0.5581395348837209,
+          "units": -0.7551377936986411,
+          "roi": -0.017561344039503282
         },
         {
           "dimension": "Model probability",
@@ -196828,13 +196916,13 @@
           "dimension": "Model probability",
           "label": "Below 55%",
           "forecasts": 41,
-          "settled": 39,
-          "wins": 16,
+          "settled": 41,
+          "wins": 18,
           "losses": 23,
           "pushes": 0,
-          "accuracy": 0.41025641025641024,
-          "units": -12.059627885556253,
-          "roi": -0.30922122783477574
+          "accuracy": 0.43902439024390244,
+          "units": -10.95467232729496,
+          "roi": -0.2671871299340234
         },
         {
           "dimension": "Model vs break-even",
@@ -196852,37 +196940,37 @@
           "dimension": "Model vs break-even",
           "label": "Below",
           "forecasts": 120,
-          "settled": 113,
-          "wins": 74,
-          "losses": 39,
+          "settled": 116,
+          "wins": 76,
+          "losses": 40,
           "pushes": 0,
-          "accuracy": 0.6548672566371682,
-          "units": -9.80845500729174,
-          "roi": -0.08680048679019238
+          "accuracy": 0.6551724137931034,
+          "units": -9.703499449030446,
+          "roi": -0.08365085731922797
         },
         {
           "dimension": "Venue",
           "label": "Away",
           "forecasts": 76,
-          "settled": 71,
-          "wins": 45,
-          "losses": 26,
+          "settled": 73,
+          "wins": 46,
+          "losses": 27,
           "pushes": 0,
-          "accuracy": 0.6338028169014085,
-          "units": -2.9204793989454623,
-          "roi": -0.04113351266120369
+          "accuracy": 0.6301369863013698,
+          "units": -3.396919189521378,
+          "roi": -0.04653313958248463
         },
         {
           "dimension": "Venue",
           "label": "Home",
           "forecasts": 159,
-          "settled": 153,
-          "wins": 87,
+          "settled": 154,
+          "wins": 88,
           "losses": 66,
           "pushes": 0,
-          "accuracy": 0.5686274509803921,
-          "units": -21.141967514567273,
-          "roi": -0.138182794212858
+          "accuracy": 0.5714285714285714,
+          "units": -20.560572165730065,
+          "roi": -0.13351020886837706
         }
       ]
     },
@@ -196891,54 +196979,54 @@
       "market": "h2h",
       "book": "fanduel",
       "model": {
-        "settled": 224,
-        "wins": 132,
-        "losses": 92,
+        "settled": 227,
+        "wins": 134,
+        "losses": 93,
         "pushes": 0,
-        "accuracy": 0.5892857142857143,
-        "units": -23.667328965224247,
-        "roi": -0.10565771859475111
+        "accuracy": 0.5903083700440529,
+        "units": -23.54499450955646,
+        "roi": -0.10372244277337647
       },
       "matched_model": {
-        "settled": 213,
-        "wins": 127,
-        "losses": 86,
+        "settled": 216,
+        "wins": 129,
+        "losses": 87,
         "pushes": 0,
-        "accuracy": 0.596244131455399,
-        "units": -19.21414813462406,
-        "roi": -0.09020726823767165
+        "accuracy": 0.5972222222222222,
+        "units": -19.091813678956274,
+        "roi": -0.08838802629146424
       },
       "market_reference": {
-        "settled": 213,
-        "wins": 139,
-        "losses": 74,
+        "settled": 216,
+        "wins": 141,
+        "losses": 75,
         "pushes": 0,
-        "accuracy": 0.6525821596244131,
-        "units": -7.304944649156861,
-        "roi": -0.034295514784773995
+        "accuracy": 0.6527777777777778,
+        "units": -7.182610193489071,
+        "roi": -0.03325282496985681
       },
       "confidence": [
         {
           "low": 0,
           "high": 0.55,
-          "settled": 39,
-          "wins": 16,
+          "settled": 41,
+          "wins": 18,
           "losses": 23,
           "pushes": 0,
-          "accuracy": 0.41025641025641024,
-          "units": -12.07951127262945,
-          "roi": -0.30973105827255
+          "accuracy": 0.43902439024390244,
+          "units": -10.957176816961661,
+          "roi": -0.2672482150478454
         },
         {
           "low": 0.55,
           "high": 0.6,
-          "settled": 43,
+          "settled": 44,
           "wins": 24,
-          "losses": 19,
+          "losses": 20,
           "pushes": 0,
-          "accuracy": 0.5581395348837209,
-          "units": -0.5971166028516488,
-          "roi": -0.013886432624456949
+          "accuracy": 0.5454545454545454,
+          "units": -1.5971166028516488,
+          "roi": -0.036298104610264746
         },
         {
           "low": 0.6,
@@ -196979,13 +197067,13 @@
           "dimension": "Challenger direction",
           "label": "All agree",
           "forecasts": 219,
-          "settled": 207,
-          "wins": 126,
-          "losses": 81,
+          "settled": 210,
+          "wins": 128,
+          "losses": 82,
           "pushes": 0,
-          "accuracy": 0.6086956521739131,
-          "units": -14.855173775649703,
-          "roi": -0.07176412452004688
+          "accuracy": 0.6095238095238096,
+          "units": -14.732839319981915,
+          "roi": -0.0701563777141996
         },
         {
           "dimension": "Challenger direction",
@@ -197027,13 +197115,13 @@
           "dimension": "Market side",
           "label": "Favorite",
           "forecasts": 194,
-          "settled": 183,
-          "wins": 119,
-          "losses": 64,
+          "settled": 186,
+          "wins": 121,
+          "losses": 65,
           "pushes": 0,
-          "accuracy": 0.6502732240437158,
-          "units": -12.022263653177804,
-          "roi": -0.06569542979878581
+          "accuracy": 0.6505376344086021,
+          "units": -11.899929197510014,
+          "roi": -0.06397811396510761
         },
         {
           "dimension": "Market side",
@@ -197087,25 +197175,25 @@
           "dimension": "Model minus no-vig market",
           "label": "Below market",
           "forecasts": 97,
-          "settled": 90,
-          "wins": 55,
-          "losses": 35,
+          "settled": 93,
+          "wins": 57,
+          "losses": 36,
           "pushes": 0,
-          "accuracy": 0.6111111111111112,
-          "units": -13.533738908457137,
-          "roi": -0.15037487676063485
+          "accuracy": 0.6129032258064516,
+          "units": -13.411404452789348,
+          "roi": -0.144208650029993
         },
         {
           "dimension": "Model probability",
           "label": "55\u201359%",
           "forecasts": 46,
-          "settled": 43,
+          "settled": 44,
           "wins": 24,
-          "losses": 19,
+          "losses": 20,
           "pushes": 0,
-          "accuracy": 0.5581395348837209,
-          "units": -0.5971166028516488,
-          "roi": -0.013886432624456949
+          "accuracy": 0.5454545454545454,
+          "units": -1.5971166028516488,
+          "roi": -0.036298104610264746
         },
         {
           "dimension": "Model probability",
@@ -197147,13 +197235,13 @@
           "dimension": "Model probability",
           "label": "Below 55%",
           "forecasts": 41,
-          "settled": 39,
-          "wins": 16,
+          "settled": 41,
+          "wins": 18,
           "losses": 23,
           "pushes": 0,
-          "accuracy": 0.41025641025641024,
-          "units": -12.07951127262945,
-          "roi": -0.30973105827255
+          "accuracy": 0.43902439024390244,
+          "units": -10.957176816961661,
+          "roi": -0.2672482150478454
         },
         {
           "dimension": "Model vs break-even",
@@ -197171,46 +197259,46 @@
           "dimension": "Model vs break-even",
           "label": "Below",
           "forecasts": 119,
-          "settled": 111,
-          "wins": 71,
-          "losses": 40,
+          "settled": 114,
+          "wins": 73,
+          "losses": 41,
           "pushes": 0,
-          "accuracy": 0.6396396396396397,
-          "units": -12.753260013004704,
-          "roi": -0.11489423435139373
+          "accuracy": 0.6403508771929824,
+          "units": -12.630925557336916,
+          "roi": -0.11079759260821856
         },
         {
           "dimension": "Venue",
           "label": "Away",
           "forecasts": 77,
-          "settled": 71,
-          "wins": 45,
-          "losses": 26,
+          "settled": 73,
+          "wins": 46,
+          "losses": 27,
           "pushes": 0,
-          "accuracy": 0.6338028169014085,
-          "units": -2.9574098342269393,
-          "roi": -0.041653659636999144
+          "accuracy": 0.6301369863013698,
+          "units": -3.452359329176434,
+          "roi": -0.04729259355036211
         },
         {
           "dimension": "Venue",
           "label": "Home",
           "forecasts": 159,
-          "settled": 153,
-          "wins": 87,
+          "settled": 154,
+          "wins": 88,
           "losses": 66,
           "pushes": 0,
-          "accuracy": 0.5686274509803921,
-          "units": -20.70991913099731,
-          "roi": -0.13535894856860986
+          "accuracy": 0.5714285714285714,
+          "units": -20.092635180380025,
+          "roi": -0.1304716570154547
         }
       ],
       "paired_brier": {
-        "scored": 213,
+        "scored": 216,
         "excluded_pushes": 0,
         "unmatched_settled": 11,
-        "model_brier": 0.23134642805487796,
-        "market_brier": 0.22485628261331456,
-        "improvement": -0.0064901454415634
+        "model_brier": 0.2318885230006574,
+        "market_brier": 0.22491030200667128,
+        "improvement": -0.006978220993986123
       }
     },
     {
@@ -197218,31 +197306,31 @@
       "market": "spreads",
       "book": "draftkings",
       "model": {
-        "settled": 224,
-        "wins": 114,
-        "losses": 110,
+        "settled": 227,
+        "wins": 116,
+        "losses": 111,
         "pushes": 0,
-        "accuracy": 0.5089285714285714,
-        "units": -6.6830343575617075,
-        "roi": -0.029834974810543338
+        "accuracy": 0.5110132158590308,
+        "units": -5.778099669608151,
+        "roi": -0.02545418356655573
       },
       "matched_model": {
-        "settled": 213,
-        "wins": 111,
-        "losses": 102,
-        "pushes": 0,
-        "accuracy": 0.5211267605633803,
-        "units": -1.3940733186006682,
-        "roi": -0.006544945157749616
-      },
-      "market_reference": {
-        "settled": 213,
-        "wins": 110,
+        "settled": 216,
+        "wins": 113,
         "losses": 103,
         "pushes": 0,
-        "accuracy": 0.5164319248826291,
-        "units": -6.116269449406229,
-        "roi": -0.028714880044160698
+        "accuracy": 0.5231481481481481,
+        "units": -0.48913863064711216,
+        "roi": -0.002264530697440334
+      },
+      "market_reference": {
+        "settled": 216,
+        "wins": 110,
+        "losses": 106,
+        "pushes": 0,
+        "accuracy": 0.5092592592592593,
+        "units": -9.116269449406229,
+        "roi": -0.042204951154658464
       },
       "confidence": [
         {
@@ -197259,24 +197347,24 @@
         {
           "low": 0.55,
           "high": 0.6,
-          "settled": 65,
-          "wins": 35,
+          "settled": 66,
+          "wins": 36,
           "losses": 30,
           "pushes": 0,
-          "accuracy": 0.5384615384615384,
-          "units": 1.740560817406565,
-          "roi": 0.02677785872933177
+          "accuracy": 0.5454545454545454,
+          "units": 2.683957043821659,
+          "roi": 0.040666015815479684
         },
         {
           "low": 0.6,
           "high": 0.7,
-          "settled": 70,
-          "wins": 38,
-          "losses": 32,
+          "settled": 72,
+          "wins": 39,
+          "losses": 33,
           "pushes": 0,
-          "accuracy": 0.5428571428571428,
-          "units": 2.4482542152044577,
-          "roi": 0.03497506021720654
+          "accuracy": 0.5416666666666666,
+          "units": 2.4097926767429194,
+          "roi": 0.03346934273254055
         },
         {
           "low": 0.7,
@@ -197306,13 +197394,13 @@
           "dimension": "Challenger direction",
           "label": "All agree",
           "forecasts": 201,
-          "settled": 191,
-          "wins": 101,
-          "losses": 90,
+          "settled": 194,
+          "wins": 103,
+          "losses": 91,
           "pushes": 0,
-          "accuracy": 0.5287958115183246,
-          "units": 1.5299995283356638,
-          "roi": 0.008010468734741694
+          "accuracy": 0.5309278350515464,
+          "units": 2.4349342162892196,
+          "roi": 0.012551207300459895
         },
         {
           "dimension": "Challenger direction",
@@ -197366,13 +197454,13 @@
           "dimension": "Market side",
           "label": "Receiving points",
           "forecasts": 153,
-          "settled": 146,
-          "wins": 79,
-          "losses": 67,
+          "settled": 149,
+          "wins": 81,
+          "losses": 68,
           "pushes": 0,
-          "accuracy": 0.541095890410959,
-          "units": 4.624171090577913,
-          "roi": 0.031672404729985705
+          "accuracy": 0.5436241610738255,
+          "units": 5.529105778531468,
+          "roi": 0.03710809247336556
         },
         {
           "dimension": "Model minus no-vig market",
@@ -197390,25 +197478,25 @@
           "dimension": "Model minus no-vig market",
           "label": "10+ pp",
           "forecasts": 105,
-          "settled": 99,
-          "wins": 53,
+          "settled": 100,
+          "wins": 54,
           "losses": 46,
           "pushes": 0,
-          "accuracy": 0.5353535353535354,
-          "units": 2.1192504215234043,
-          "roi": 0.02140656991437782
+          "accuracy": 0.54,
+          "units": 3.080788883061866,
+          "roi": 0.03080788883061866
         },
         {
           "dimension": "Model minus no-vig market",
           "label": "5\u2013<10 pp",
           "forecasts": 68,
-          "settled": 66,
-          "wins": 32,
-          "losses": 34,
+          "settled": 68,
+          "wins": 33,
+          "losses": 35,
           "pushes": 0,
-          "accuracy": 0.48484848484848486,
-          "units": -4.933830868171275,
-          "roi": -0.07475501315411022
+          "accuracy": 0.4852941176470588,
+          "units": -4.990434641756181,
+          "roi": -0.07338874473170855
         },
         {
           "dimension": "Model minus no-vig market",
@@ -197426,25 +197514,25 @@
           "dimension": "Model probability",
           "label": "55\u201359%",
           "forecasts": 66,
-          "settled": 65,
-          "wins": 35,
+          "settled": 66,
+          "wins": 36,
           "losses": 30,
           "pushes": 0,
-          "accuracy": 0.5384615384615384,
-          "units": 1.740560817406565,
-          "roi": 0.02677785872933177
+          "accuracy": 0.5454545454545454,
+          "units": 2.683957043821659,
+          "roi": 0.040666015815479684
         },
         {
           "dimension": "Model probability",
           "label": "60\u201369%",
           "forecasts": 76,
-          "settled": 70,
-          "wins": 38,
-          "losses": 32,
+          "settled": 72,
+          "wins": 39,
+          "losses": 33,
           "pushes": 0,
-          "accuracy": 0.5428571428571428,
-          "units": 2.4482542152044577,
-          "roi": 0.03497506021720654
+          "accuracy": 0.5416666666666666,
+          "units": 2.4097926767429194,
+          "roi": 0.03346934273254055
         },
         {
           "dimension": "Model probability",
@@ -197486,13 +197574,13 @@
           "dimension": "Model vs break-even",
           "label": "Above",
           "forecasts": 206,
-          "settled": 196,
-          "wins": 99,
-          "losses": 97,
+          "settled": 199,
+          "wins": 101,
+          "losses": 98,
           "pushes": 0,
-          "accuracy": 0.5051020408163265,
-          "units": -6.996915946496323,
-          "roi": -0.03569855074743022
+          "accuracy": 0.507537688442211,
+          "units": -6.091981258542766,
+          "roi": -0.03061297114845611
         },
         {
           "dimension": "Model vs break-even",
@@ -197510,25 +197598,25 @@
           "dimension": "Venue",
           "label": "Away",
           "forecasts": 89,
-          "settled": 86,
+          "settled": 87,
           "wins": 50,
-          "losses": 36,
+          "losses": 37,
           "pushes": 0,
-          "accuracy": 0.5813953488372093,
-          "units": 9.477413812595406,
-          "roi": 0.11020248619296984
+          "accuracy": 0.5747126436781609,
+          "units": 8.477413812595406,
+          "roi": 0.09744153807580927
         },
         {
           "dimension": "Venue",
           "label": "Home",
           "forecasts": 146,
-          "settled": 138,
-          "wins": 64,
+          "settled": 140,
+          "wins": 66,
           "losses": 74,
           "pushes": 0,
-          "accuracy": 0.463768115942029,
-          "units": -16.160448170157114,
-          "roi": -0.11710469688519648
+          "accuracy": 0.4714285714285714,
+          "units": -14.255513482203558,
+          "roi": -0.10182509630145398
         }
       ]
     },
@@ -197537,31 +197625,31 @@
       "market": "spreads",
       "book": "fanduel",
       "model": {
-        "settled": 224,
-        "wins": 119,
-        "losses": 105,
+        "settled": 227,
+        "wins": 121,
+        "losses": 106,
         "pushes": 0,
-        "accuracy": 0.53125,
-        "units": 2.912992934467518,
-        "roi": 0.013004432743158562
+        "accuracy": 0.5330396475770925,
+        "units": 3.7492463037397554,
+        "roi": 0.01651650354070377
       },
       "matched_model": {
-        "settled": 213,
-        "wins": 114,
-        "losses": 99,
+        "settled": 216,
+        "wins": 116,
+        "losses": 100,
         "pushes": 0,
-        "accuracy": 0.5352112676056338,
-        "units": 4.395671964057303,
-        "roi": 0.02063695757773382
+        "accuracy": 0.5370370370370371,
+        "units": 5.23192533332954,
+        "roi": 0.024221876543192317
       },
       "market_reference": {
-        "settled": 213,
-        "wins": 110,
-        "losses": 103,
+        "settled": 216,
+        "wins": 111,
+        "losses": 105,
         "pushes": 0,
-        "accuracy": 0.5164319248826291,
-        "units": -5.869454654254718,
-        "roi": -0.027556125137346094
+        "accuracy": 0.5138888888888888,
+        "units": -6.976597511397576,
+        "roi": -0.03229906255276655
       },
       "confidence": [
         {
@@ -197578,24 +197666,24 @@
         {
           "low": 0.55,
           "high": 0.6,
-          "settled": 63,
-          "wins": 34,
+          "settled": 64,
+          "wins": 35,
           "losses": 29,
           "pushes": 0,
-          "accuracy": 0.5396825396825397,
-          "units": 1.8681510888867054,
-          "roi": 0.029653191887090563
+          "accuracy": 0.546875,
+          "units": 2.7610082317438485,
+          "roi": 0.04314075362099763
         },
         {
           "low": 0.6,
           "high": 0.7,
-          "settled": 63,
-          "wins": 33,
-          "losses": 30,
+          "settled": 65,
+          "wins": 34,
+          "losses": 31,
           "pushes": 0,
-          "accuracy": 0.5238095238095238,
-          "units": 0.15695482244762504,
-          "roi": 0.0024913463880575403
+          "accuracy": 0.5230769230769231,
+          "units": 0.1003510488627194,
+          "roi": 0.001543862290195683
         },
         {
           "low": 0.7,
@@ -197625,13 +197713,13 @@
           "dimension": "Challenger direction",
           "label": "All agree",
           "forecasts": 201,
-          "settled": 191,
-          "wins": 102,
-          "losses": 89,
+          "settled": 194,
+          "wins": 104,
+          "losses": 90,
           "pushes": 0,
-          "accuracy": 0.5340314136125655,
-          "units": 3.752041405916197,
-          "roi": 0.019644195842493176
+          "accuracy": 0.5360824742268041,
+          "units": 4.588294775188434,
+          "roi": 0.02365100399581667
         },
         {
           "dimension": "Challenger direction",
@@ -197685,13 +197773,13 @@
           "dimension": "Market side",
           "label": "Receiving points",
           "forecasts": 156,
-          "settled": 148,
-          "wins": 81,
-          "losses": 67,
+          "settled": 151,
+          "wins": 83,
+          "losses": 68,
           "pushes": 0,
-          "accuracy": 0.5472972972972973,
-          "units": 6.4671709160045765,
-          "roi": 0.0436971007838147
+          "accuracy": 0.5496688741721855,
+          "units": 7.303424285276813,
+          "roi": 0.048367048246866315
         },
         {
           "dimension": "Model minus no-vig market",
@@ -197709,25 +197797,25 @@
           "dimension": "Model minus no-vig market",
           "label": "10+ pp",
           "forecasts": 100,
-          "settled": 94,
-          "wins": 48,
+          "settled": 95,
+          "wins": 49,
           "losses": 46,
           "pushes": 0,
-          "accuracy": 0.5106382978723404,
-          "units": -2.0758207785007663,
-          "roi": -0.02208319977128475
+          "accuracy": 0.5157894736842106,
+          "units": -1.1324245520856722,
+          "roi": -0.011920258443007075
         },
         {
           "dimension": "Model minus no-vig market",
           "label": "5\u2013<10 pp",
           "forecasts": 65,
-          "settled": 62,
-          "wins": 31,
-          "losses": 31,
+          "settled": 64,
+          "wins": 32,
+          "losses": 32,
           "pushes": 0,
           "accuracy": 0.5,
-          "units": -2.8647312374942255,
-          "roi": -0.04620534254022944
+          "units": -2.9718740946370827,
+          "roi": -0.04643553272870442
         },
         {
           "dimension": "Model minus no-vig market",
@@ -197745,25 +197833,25 @@
           "dimension": "Model probability",
           "label": "55\u201359%",
           "forecasts": 65,
-          "settled": 63,
-          "wins": 34,
+          "settled": 64,
+          "wins": 35,
           "losses": 29,
           "pushes": 0,
-          "accuracy": 0.5396825396825397,
-          "units": 1.8681510888867054,
-          "roi": 0.029653191887090563
+          "accuracy": 0.546875,
+          "units": 2.7610082317438485,
+          "roi": 0.04314075362099763
         },
         {
           "dimension": "Model probability",
           "label": "60\u201369%",
           "forecasts": 70,
-          "settled": 63,
-          "wins": 33,
-          "losses": 30,
+          "settled": 65,
+          "wins": 34,
+          "losses": 31,
           "pushes": 0,
-          "accuracy": 0.5238095238095238,
-          "units": 0.15695482244762504,
-          "roi": 0.0024913463880575403
+          "accuracy": 0.5230769230769231,
+          "units": 0.1003510488627194,
+          "roi": 0.001543862290195683
         },
         {
           "dimension": "Model probability",
@@ -197805,13 +197893,13 @@
           "dimension": "Model vs break-even",
           "label": "Above",
           "forecasts": 206,
-          "settled": 196,
-          "wins": 101,
-          "losses": 95,
+          "settled": 199,
+          "wins": 103,
+          "losses": 96,
           "pushes": 0,
-          "accuracy": 0.5153061224489796,
-          "units": -3.008737072738402,
-          "roi": -0.015350699350706133
+          "accuracy": 0.5175879396984925,
+          "units": -2.1724837034661646,
+          "roi": -0.010917003535005852
         },
         {
           "dimension": "Model vs break-even",
@@ -197829,34 +197917,34 @@
           "dimension": "Venue",
           "label": "Away",
           "forecasts": 88,
-          "settled": 85,
+          "settled": 86,
           "wins": 52,
-          "losses": 33,
+          "losses": 34,
           "pushes": 0,
-          "accuracy": 0.611764705882353,
-          "units": 13.916391520570704,
-          "roi": 0.16372225318318476
+          "accuracy": 0.6046511627906976,
+          "units": 12.916391520570704,
+          "roi": 0.15019059907640353
         },
         {
           "dimension": "Venue",
           "label": "Home",
           "forecasts": 148,
-          "settled": 139,
-          "wins": 67,
+          "settled": 141,
+          "wins": 69,
           "losses": 72,
           "pushes": 0,
-          "accuracy": 0.48201438848920863,
-          "units": -11.003398586103184,
-          "roi": -0.07916114090721715
+          "accuracy": 0.48936170212765956,
+          "units": -9.167145216830948,
+          "roi": -0.06501521430376558
         }
       ],
       "paired_brier": {
-        "scored": 213,
+        "scored": 216,
         "excluded_pushes": 0,
         "unmatched_settled": 11,
-        "model_brier": 0.26333219394232393,
-        "market_brier": 0.25026065285520654,
-        "improvement": -0.013071541087117389
+        "model_brier": 0.26273794980742593,
+        "market_brier": 0.25029766491136574,
+        "improvement": -0.012440284896060194
       }
     },
     {
@@ -199062,31 +199150,31 @@
       "market": "h2h",
       "book": "draftkings",
       "model": {
-        "settled": 225,
-        "wins": 130,
-        "losses": 95,
+        "settled": 227,
+        "wins": 131,
+        "losses": 96,
         "pushes": 0,
-        "accuracy": 0.5777777777777777,
-        "units": -15.45734420397558,
-        "roi": -0.0686993075732248
+        "accuracy": 0.5770925110132159,
+        "units": -15.936510870642246,
+        "roi": -0.07020489370326981
       },
       "matched_model": {
-        "settled": 210,
-        "wins": 126,
-        "losses": 84,
+        "settled": 212,
+        "wins": 127,
+        "losses": 85,
         "pushes": 0,
-        "accuracy": 0.6,
-        "units": -7.2638422893828025,
-        "roi": -0.034589725187537154
+        "accuracy": 0.5990566037735849,
+        "units": -7.743008956049469,
+        "roi": -0.03652362715117674
       },
       "market_reference": {
-        "settled": 210,
-        "wins": 138,
-        "losses": 72,
+        "settled": 212,
+        "wins": 139,
+        "losses": 73,
         "pushes": 0,
-        "accuracy": 0.6571428571428571,
-        "units": 12.34588053834231,
-        "roi": 0.058789907325439573
+        "accuracy": 0.6556603773584906,
+        "units": 11.866713871675643,
+        "roi": 0.055975065432432275
       },
       "confidence": [
         {
@@ -199103,24 +199191,24 @@
         {
           "low": 0.55,
           "high": 0.6,
-          "settled": 64,
+          "settled": 65,
           "wins": 40,
-          "losses": 24,
+          "losses": 25,
           "pushes": 0,
-          "accuracy": 0.625,
-          "units": 3.0963297337213325,
-          "roi": 0.04838015208939582
+          "accuracy": 0.6153846153846154,
+          "units": 2.0963297337213325,
+          "roi": 0.032251226672635885
         },
         {
           "low": 0.6,
           "high": 0.7,
-          "settled": 78,
-          "wins": 45,
+          "settled": 79,
+          "wins": 46,
           "losses": 33,
           "pushes": 0,
-          "accuracy": 0.5769230769230769,
-          "units": -8.868512986833494,
-          "roi": -0.11369888444658326
+          "accuracy": 0.5822784810126582,
+          "units": -8.347679653500162,
+          "roi": -0.10566683105696408
         },
         {
           "low": 0.7,
@@ -199150,13 +199238,13 @@
           "dimension": "Challenger direction",
           "label": "All agree",
           "forecasts": 180,
-          "settled": 173,
-          "wins": 107,
+          "settled": 174,
+          "wins": 108,
           "losses": 66,
           "pushes": 0,
-          "accuracy": 0.6184971098265896,
-          "units": -4.469608659203515,
-          "roi": -0.025835888203488526
+          "accuracy": 0.6206896551724138,
+          "units": -3.948775325870182,
+          "roi": -0.022694111068219436
         },
         {
           "dimension": "Challenger direction",
@@ -199174,13 +199262,13 @@
           "dimension": "Challenger direction",
           "label": "Mixed or tied",
           "forecasts": 37,
-          "settled": 35,
+          "settled": 36,
           "wins": 19,
-          "losses": 16,
+          "losses": 17,
           "pushes": 0,
-          "accuracy": 0.5428571428571428,
-          "units": -0.7942336301792874,
-          "roi": -0.022692389433693925
+          "accuracy": 0.5277777777777778,
+          "units": -1.7942336301792874,
+          "roi": -0.04983982306053576
         },
         {
           "dimension": "Challenger direction",
@@ -199210,13 +199298,13 @@
           "dimension": "Market side",
           "label": "Favorite",
           "forecasts": 204,
-          "settled": 195,
-          "wins": 121,
-          "losses": 74,
+          "settled": 197,
+          "wins": 122,
+          "losses": 75,
           "pushes": 0,
-          "accuracy": 0.6205128205128205,
-          "units": -4.040667917299293,
-          "roi": -0.02072137393486817
+          "accuracy": 0.6192893401015228,
+          "units": -4.5198345839659595,
+          "roi": -0.022943322761248525
         },
         {
           "dimension": "Market side",
@@ -199258,13 +199346,13 @@
           "dimension": "Model minus no-vig market",
           "label": "5\u2013<10 pp",
           "forecasts": 61,
-          "settled": 59,
-          "wins": 31,
-          "losses": 28,
+          "settled": 61,
+          "wins": 32,
+          "losses": 29,
           "pushes": 0,
-          "accuracy": 0.5254237288135594,
-          "units": -6.934807814191752,
-          "roi": -0.11753911549477547
+          "accuracy": 0.5245901639344263,
+          "units": -7.4139744808584185,
+          "roi": -0.12154056525997407
         },
         {
           "dimension": "Model minus no-vig market",
@@ -199282,25 +199370,25 @@
           "dimension": "Model probability",
           "label": "55\u201359%",
           "forecasts": 68,
-          "settled": 64,
+          "settled": 65,
           "wins": 40,
-          "losses": 24,
+          "losses": 25,
           "pushes": 0,
-          "accuracy": 0.625,
-          "units": 3.0963297337213325,
-          "roi": 0.04838015208939582
+          "accuracy": 0.6153846153846154,
+          "units": 2.0963297337213325,
+          "roi": 0.032251226672635885
         },
         {
           "dimension": "Model probability",
           "label": "60\u201369%",
           "forecasts": 81,
-          "settled": 78,
-          "wins": 45,
+          "settled": 79,
+          "wins": 46,
           "losses": 33,
           "pushes": 0,
-          "accuracy": 0.5769230769230769,
-          "units": -8.868512986833494,
-          "roi": -0.11369888444658326
+          "accuracy": 0.5822784810126582,
+          "units": -8.347679653500162,
+          "roi": -0.10566683105696408
         },
         {
           "dimension": "Model probability",
@@ -199342,13 +199430,13 @@
           "dimension": "Model vs break-even",
           "label": "Above",
           "forecasts": 112,
-          "settled": 107,
-          "wins": 54,
-          "losses": 53,
+          "settled": 109,
+          "wins": 55,
+          "losses": 54,
           "pushes": 0,
-          "accuracy": 0.5046728971962616,
-          "units": -16.2026843872503,
-          "roi": -0.15142695689018973
+          "accuracy": 0.5045871559633027,
+          "units": -16.68185105391697,
+          "roi": -0.15304450508180706
         },
         {
           "dimension": "Model vs break-even",
@@ -199366,25 +199454,25 @@
           "dimension": "Venue",
           "label": "Away",
           "forecasts": 79,
-          "settled": 74,
+          "settled": 75,
           "wins": 42,
-          "losses": 32,
+          "losses": 33,
           "pushes": 0,
-          "accuracy": 0.5675675675675675,
-          "units": -4.575647611782496,
-          "roi": -0.06183307583489859
+          "accuracy": 0.56,
+          "units": -5.575647611782496,
+          "roi": -0.07434196815709994
         },
         {
           "dimension": "Venue",
           "label": "Home",
           "forecasts": 155,
-          "settled": 151,
-          "wins": 88,
+          "settled": 152,
+          "wins": 89,
           "losses": 63,
           "pushes": 0,
-          "accuracy": 0.5827814569536424,
-          "units": -10.881696592193084,
-          "roi": -0.0720642158423383
+          "accuracy": 0.5855263157894737,
+          "units": -10.36086325885975,
+          "roi": -0.06816357407144573
         }
       ]
     },
@@ -199393,31 +199481,31 @@
       "market": "h2h",
       "book": "fanduel",
       "model": {
-        "settled": 225,
-        "wins": 129,
-        "losses": 96,
+        "settled": 227,
+        "wins": 130,
+        "losses": 97,
         "pushes": 0,
-        "accuracy": 0.5733333333333334,
-        "units": -18.15008369894577,
-        "roi": -0.0806670386619812
+        "accuracy": 0.5726872246696035,
+        "units": -18.62925036561244,
+        "roi": -0.08206718222736757
       },
       "matched_model": {
-        "settled": 210,
-        "wins": 125,
-        "losses": 85,
+        "settled": 212,
+        "wins": 126,
+        "losses": 86,
         "pushes": 0,
-        "accuracy": 0.5952380952380952,
-        "units": -9.905216661221592,
-        "roi": -0.047167698386769485
+        "accuracy": 0.5943396226415094,
+        "units": -10.384383327888258,
+        "roi": -0.04898294022588801
       },
       "market_reference": {
-        "settled": 210,
-        "wins": 135,
-        "losses": 75,
+        "settled": 212,
+        "wins": 136,
+        "losses": 76,
         "pushes": 0,
-        "accuracy": 0.6428571428571429,
-        "units": 5.514325631569289,
-        "roi": 0.02625869348366328
+        "accuracy": 0.6415094339622641,
+        "units": 5.035158964902622,
+        "roi": 0.02375074983444633
       },
       "confidence": [
         {
@@ -199434,24 +199522,24 @@
         {
           "low": 0.55,
           "high": 0.6,
-          "settled": 64,
+          "settled": 65,
           "wins": 39,
-          "losses": 25,
+          "losses": 26,
           "pushes": 0,
-          "accuracy": 0.609375,
-          "units": 1.4343800630752694,
-          "roi": 0.022412188485551085
+          "accuracy": 0.6,
+          "units": 0.43438006307526944,
+          "roi": 0.0066827702011579915
         },
         {
           "low": 0.6,
           "high": 0.7,
-          "settled": 78,
-          "wins": 46,
+          "settled": 79,
+          "wins": 47,
           "losses": 32,
           "pushes": 0,
-          "accuracy": 0.5897435897435898,
-          "units": -7.616817936940424,
-          "roi": -0.09765151201205671
+          "accuracy": 0.5949367088607594,
+          "units": -7.09598460360709,
+          "roi": -0.08982258991907709
         },
         {
           "low": 0.7,
@@ -199481,13 +199569,13 @@
           "dimension": "Challenger direction",
           "label": "All agree",
           "forecasts": 179,
-          "settled": 172,
-          "wins": 106,
+          "settled": 173,
+          "wins": 107,
           "losses": 66,
           "pushes": 0,
-          "accuracy": 0.6162790697674418,
-          "units": -6.049194732974139,
-          "roi": -0.03516973681961709
+          "accuracy": 0.6184971098265896,
+          "units": -5.528361399640806,
+          "roi": -0.0319558462406983
         },
         {
           "dimension": "Challenger direction",
@@ -199505,13 +199593,13 @@
           "dimension": "Challenger direction",
           "label": "Mixed or tied",
           "forecasts": 38,
-          "settled": 36,
+          "settled": 37,
           "wins": 19,
-          "losses": 17,
+          "losses": 18,
           "pushes": 0,
-          "accuracy": 0.5277777777777778,
-          "units": -1.8560219282474524,
-          "roi": -0.05155616467354034
+          "accuracy": 0.5135135135135135,
+          "units": -2.8560219282474524,
+          "roi": -0.07718978184452574
         },
         {
           "dimension": "Challenger direction",
@@ -199541,13 +199629,13 @@
           "dimension": "Market side",
           "label": "Favorite",
           "forecasts": 204,
-          "settled": 195,
-          "wins": 119,
-          "losses": 76,
+          "settled": 197,
+          "wins": 120,
+          "losses": 77,
           "pushes": 0,
-          "accuracy": 0.6102564102564103,
-          "units": -8.71341957875224,
-          "roi": -0.04468420296796021
+          "accuracy": 0.6091370558375635,
+          "units": -9.192586245418907,
+          "roi": -0.046662874342227954
         },
         {
           "dimension": "Market side",
@@ -199589,13 +199677,13 @@
           "dimension": "Model minus no-vig market",
           "label": "5\u2013<10 pp",
           "forecasts": 57,
-          "settled": 55,
-          "wins": 25,
-          "losses": 30,
+          "settled": 57,
+          "wins": 26,
+          "losses": 31,
           "pushes": 0,
-          "accuracy": 0.45454545454545453,
-          "units": -11.682805078675022,
-          "roi": -0.2124146377940913
+          "accuracy": 0.45614035087719296,
+          "units": -12.16197174534169,
+          "roi": -0.21336792535687177
         },
         {
           "dimension": "Model minus no-vig market",
@@ -199613,25 +199701,25 @@
           "dimension": "Model probability",
           "label": "55\u201359%",
           "forecasts": 68,
-          "settled": 64,
+          "settled": 65,
           "wins": 39,
-          "losses": 25,
+          "losses": 26,
           "pushes": 0,
-          "accuracy": 0.609375,
-          "units": 1.4343800630752694,
-          "roi": 0.022412188485551085
+          "accuracy": 0.6,
+          "units": 0.43438006307526944,
+          "roi": 0.0066827702011579915
         },
         {
           "dimension": "Model probability",
           "label": "60\u201369%",
           "forecasts": 81,
-          "settled": 78,
-          "wins": 46,
+          "settled": 79,
+          "wins": 47,
           "losses": 32,
           "pushes": 0,
-          "accuracy": 0.5897435897435898,
-          "units": -7.616817936940424,
-          "roi": -0.09765151201205671
+          "accuracy": 0.5949367088607594,
+          "units": -7.09598460360709,
+          "roi": -0.08982258991907709
         },
         {
           "dimension": "Model probability",
@@ -199673,13 +199761,13 @@
           "dimension": "Model vs break-even",
           "label": "Above",
           "forecasts": 109,
-          "settled": 104,
-          "wins": 49,
-          "losses": 55,
+          "settled": 106,
+          "wins": 50,
+          "losses": 56,
           "pushes": 0,
-          "accuracy": 0.47115384615384615,
-          "units": -20.598883505782606,
-          "roi": -0.19806618755560199
+          "accuracy": 0.4716981132075472,
+          "units": -21.078050172449274,
+          "roi": -0.19884952992876673
         },
         {
           "dimension": "Model vs break-even",
@@ -199697,34 +199785,34 @@
           "dimension": "Venue",
           "label": "Away",
           "forecasts": 80,
-          "settled": 75,
+          "settled": 76,
           "wins": 42,
-          "losses": 33,
+          "losses": 34,
           "pushes": 0,
-          "accuracy": 0.56,
-          "units": -5.854329642255298,
-          "roi": -0.07805772856340397
+          "accuracy": 0.5526315789473685,
+          "units": -6.854329642255298,
+          "roi": -0.09018854792441182
         },
         {
           "dimension": "Venue",
           "label": "Home",
           "forecasts": 154,
-          "settled": 150,
-          "wins": 87,
+          "settled": 151,
+          "wins": 88,
           "losses": 63,
           "pushes": 0,
-          "accuracy": 0.58,
-          "units": -12.295754056690475,
-          "roi": -0.08197169371126983
+          "accuracy": 0.5827814569536424,
+          "units": -11.774920723357141,
+          "roi": -0.07797960743945126
         }
       ],
       "paired_brier": {
-        "scored": 210,
+        "scored": 212,
         "excluded_pushes": 0,
         "unmatched_settled": 15,
-        "model_brier": 0.23800878304822856,
-        "market_brier": 0.22582380926621903,
-        "improvement": -0.012184973782009528
+        "model_brier": 0.2377135241974764,
+        "market_brier": 0.22556816254242923,
+        "improvement": -0.012145361655047177
       }
     },
     {
@@ -199732,43 +199820,43 @@
       "market": "spreads",
       "book": "draftkings",
       "model": {
-        "settled": 225,
-        "wins": 141,
-        "losses": 84,
+        "settled": 227,
+        "wins": 142,
+        "losses": 85,
         "pushes": 0,
-        "accuracy": 0.6266666666666667,
-        "units": -6.069174225961344,
-        "roi": -0.026974107670939308
+        "accuracy": 0.6255506607929515,
+        "units": -6.424012935638764,
+        "roi": -0.028299616456558433
       },
       "matched_model": {
-        "settled": 210,
-        "wins": 129,
-        "losses": 81,
-        "pushes": 0,
-        "accuracy": 0.6142857142857143,
-        "units": -9.150598163101737,
-        "roi": -0.04357427696715113
-      },
-      "market_reference": {
-        "settled": 210,
-        "wins": 128,
+        "settled": 212,
+        "wins": 130,
         "losses": 82,
         "pushes": 0,
-        "accuracy": 0.6095238095238096,
-        "units": -13.771281146921975,
-        "roi": -0.06557752927105702
+        "accuracy": 0.6132075471698113,
+        "units": -9.505436872779157,
+        "roi": -0.04483696638103376
+      },
+      "market_reference": {
+        "settled": 212,
+        "wins": 129,
+        "losses": 83,
+        "pushes": 0,
+        "accuracy": 0.6084905660377359,
+        "units": -14.126119856599395,
+        "roi": -0.06663264083301601
       },
       "confidence": [
         {
           "low": 0,
           "high": 0.55,
-          "settled": 25,
-          "wins": 12,
+          "settled": 26,
+          "wins": 13,
           "losses": 13,
           "pushes": 0,
-          "accuracy": 0.48,
-          "units": -3.1721371076259794,
-          "roi": -0.12688548430503918
+          "accuracy": 0.5,
+          "units": -2.526975817303399,
+          "roi": -0.09719137758859227
         },
         {
           "low": 0.55,
@@ -199795,13 +199883,13 @@
         {
           "low": 0.7,
           "high": 0.8,
-          "settled": 50,
+          "settled": 51,
           "wins": 36,
-          "losses": 14,
+          "losses": 15,
           "pushes": 0,
-          "accuracy": 0.72,
-          "units": 2.9470548155689897,
-          "roi": 0.058941096311379795
+          "accuracy": 0.7058823529411765,
+          "units": 1.9470548155689897,
+          "roi": 0.03817754540331352
         },
         {
           "low": 0.8,
@@ -199820,13 +199908,13 @@
           "dimension": "Challenger direction",
           "label": "All agree",
           "forecasts": 198,
-          "settled": 189,
-          "wins": 119,
-          "losses": 70,
+          "settled": 191,
+          "wins": 120,
+          "losses": 71,
           "pushes": 0,
-          "accuracy": 0.6296296296296297,
-          "units": -8.199545427762413,
-          "roi": -0.043383838242129165
+          "accuracy": 0.6282722513089005,
+          "units": -8.554384137439833,
+          "roi": -0.04478735150492059
         },
         {
           "dimension": "Challenger direction",
@@ -199880,13 +199968,13 @@
           "dimension": "Market side",
           "label": "Receiving points",
           "forecasts": 213,
-          "settled": 204,
-          "wins": 131,
-          "losses": 73,
+          "settled": 206,
+          "wins": 132,
+          "losses": 74,
           "pushes": 0,
-          "accuracy": 0.6421568627450981,
-          "units": -5.11812149062202,
-          "roi": -0.02508883083638245
+          "accuracy": 0.6407766990291263,
+          "units": -5.47296020029944,
+          "roi": -0.02656776796261864
         },
         {
           "dimension": "Model minus no-vig market",
@@ -199916,25 +200004,25 @@
           "dimension": "Model minus no-vig market",
           "label": "5\u2013<10 pp",
           "forecasts": 55,
-          "settled": 52,
+          "settled": 53,
           "wins": 31,
-          "losses": 21,
+          "losses": 22,
           "pushes": 0,
-          "accuracy": 0.5961538461538461,
-          "units": -2.5665837490262895,
-          "roi": -0.04935737978896711
+          "accuracy": 0.5849056603773585,
+          "units": -3.5665837490262895,
+          "roi": -0.06729403300049602
         },
         {
           "dimension": "Model minus no-vig market",
           "label": "Below market",
           "forecasts": 68,
-          "settled": 65,
-          "wins": 46,
+          "settled": 66,
+          "wins": 47,
           "losses": 19,
           "pushes": 0,
-          "accuracy": 0.7076923076923077,
-          "units": 4.508488536176665,
-          "roi": 0.06936136209502561
+          "accuracy": 0.7121212121212122,
+          "units": 5.153649826499246,
+          "roi": 0.07808560343180675
         },
         {
           "dimension": "Model probability",
@@ -199964,13 +200052,13 @@
           "dimension": "Model probability",
           "label": "70\u201379%",
           "forecasts": 52,
-          "settled": 50,
+          "settled": 51,
           "wins": 36,
-          "losses": 14,
+          "losses": 15,
           "pushes": 0,
-          "accuracy": 0.72,
-          "units": 2.9470548155689897,
-          "roi": 0.058941096311379795
+          "accuracy": 0.7058823529411765,
+          "units": 1.9470548155689897,
+          "roi": 0.03817754540331352
         },
         {
           "dimension": "Model probability",
@@ -199988,49 +200076,49 @@
           "dimension": "Model probability",
           "label": "Below 55%",
           "forecasts": 28,
-          "settled": 25,
-          "wins": 12,
+          "settled": 26,
+          "wins": 13,
           "losses": 13,
           "pushes": 0,
-          "accuracy": 0.48,
-          "units": -3.1721371076259794,
-          "roi": -0.12688548430503918
+          "accuracy": 0.5,
+          "units": -2.526975817303399,
+          "roi": -0.09719137758859227
         },
         {
           "dimension": "Model vs break-even",
           "label": "Above",
           "forecasts": 127,
-          "settled": 124,
+          "settled": 125,
           "wins": 75,
-          "losses": 49,
+          "losses": 50,
           "pushes": 0,
-          "accuracy": 0.6048387096774194,
-          "units": -4.543085665613534,
-          "roi": -0.036637787625915595
+          "accuracy": 0.6,
+          "units": -5.543085665613534,
+          "roi": -0.04434468532490827
         },
         {
           "dimension": "Model vs break-even",
           "label": "Below",
           "forecasts": 107,
-          "settled": 101,
-          "wins": 66,
+          "settled": 102,
+          "wins": 67,
           "losses": 35,
           "pushes": 0,
-          "accuracy": 0.6534653465346535,
-          "units": -1.5260885603478114,
-          "roi": -0.015109787726215955
+          "accuracy": 0.6568627450980392,
+          "units": -0.8809272700252306,
+          "roi": -0.008636541862992458
         },
         {
           "dimension": "Venue",
           "label": "Away",
           "forecasts": 130,
-          "settled": 125,
-          "wins": 83,
-          "losses": 42,
+          "settled": 127,
+          "wins": 84,
+          "losses": 43,
           "pushes": 0,
-          "accuracy": 0.664,
-          "units": 2.2925979663780516,
-          "roi": 0.018340783731024414
+          "accuracy": 0.6614173228346457,
+          "units": 1.937759256700632,
+          "roi": 0.015257946903154584
         },
         {
           "dimension": "Venue",
@@ -200051,43 +200139,43 @@
       "market": "spreads",
       "book": "fanduel",
       "model": {
-        "settled": 225,
-        "wins": 140,
+        "settled": 227,
+        "wins": 142,
         "losses": 85,
         "pushes": 0,
-        "accuracy": 0.6222222222222222,
-        "units": -8.373563776644945,
-        "roi": -0.03721583900731087
+        "accuracy": 0.6255506607929515,
+        "units": -7.378921335461622,
+        "roi": -0.032506261389698775
       },
       "matched_model": {
-        "settled": 210,
-        "wins": 128,
+        "settled": 212,
+        "wins": 130,
         "losses": 82,
         "pushes": 0,
-        "accuracy": 0.6095238095238096,
-        "units": -11.273134016880476,
-        "roi": -0.0536815905565737
+        "accuracy": 0.6132075471698113,
+        "units": -10.278491575697155,
+        "roi": -0.04848345082876016
       },
       "market_reference": {
-        "settled": 210,
-        "wins": 128,
+        "settled": 212,
+        "wins": 130,
         "losses": 82,
         "pushes": 0,
-        "accuracy": 0.6095238095238096,
-        "units": -13.973209481246528,
-        "roi": -0.0665390927678406
+        "accuracy": 0.6132075471698113,
+        "units": -12.978567040063206,
+        "roi": -0.061219655849354744
       },
       "confidence": [
         {
           "low": 0,
           "high": 0.55,
-          "settled": 26,
-          "wins": 13,
+          "settled": 27,
+          "wins": 14,
           "losses": 13,
           "pushes": 0,
-          "accuracy": 0.5,
-          "units": -2.643633904704751,
-          "roi": -0.10167822710402888
+          "accuracy": 0.5185185185185185,
+          "units": -2.026349954087467,
+          "roi": -0.07504999829953582
         },
         {
           "low": 0.55,
@@ -200103,13 +200191,13 @@
         {
           "low": 0.6,
           "high": 0.7,
-          "settled": 98,
-          "wins": 57,
+          "settled": 99,
+          "wins": 58,
           "losses": 41,
           "pushes": 0,
-          "accuracy": 0.5816326530612245,
-          "units": -12.194943235984965,
-          "roi": -0.12443819628556087
+          "accuracy": 0.5858585858585859,
+          "units": -11.817584745418927,
+          "roi": -0.11936954288301946
         },
         {
           "low": 0.7,
@@ -200139,13 +200227,13 @@
           "dimension": "Challenger direction",
           "label": "All agree",
           "forecasts": 198,
-          "settled": 189,
-          "wins": 118,
+          "settled": 191,
+          "wins": 120,
           "losses": 71,
           "pushes": 0,
-          "accuracy": 0.6243386243386243,
-          "units": -10.085189792365792,
-          "roi": -0.05336079255219996
+          "accuracy": 0.6282722513089005,
+          "units": -9.09054735118247,
+          "roi": -0.04759448874964644
         },
         {
           "dimension": "Challenger direction",
@@ -200199,13 +200287,13 @@
           "dimension": "Market side",
           "label": "Receiving points",
           "forecasts": 213,
-          "settled": 204,
-          "wins": 130,
+          "settled": 206,
+          "wins": 132,
           "losses": 74,
           "pushes": 0,
-          "accuracy": 0.6372549019607843,
-          "units": -7.185619552130261,
-          "roi": -0.03522362525554049
+          "accuracy": 0.6407766990291263,
+          "units": -6.190977110946939,
+          "roi": -0.030053286946344362
         },
         {
           "dimension": "Model minus no-vig market",
@@ -200247,13 +200335,13 @@
           "dimension": "Model minus no-vig market",
           "label": "Below market",
           "forecasts": 69,
-          "settled": 63,
-          "wins": 43,
+          "settled": 65,
+          "wins": 45,
           "losses": 20,
           "pushes": 0,
-          "accuracy": 0.6825396825396826,
-          "units": 0.8828886403061045,
-          "roi": 0.014014105401684199
+          "accuracy": 0.6923076923076923,
+          "units": 1.8775310814894262,
+          "roi": 0.028885093561375787
         },
         {
           "dimension": "Model probability",
@@ -200271,13 +200359,13 @@
           "dimension": "Model probability",
           "label": "60\u201369%",
           "forecasts": 103,
-          "settled": 98,
-          "wins": 57,
+          "settled": 99,
+          "wins": 58,
           "losses": 41,
           "pushes": 0,
-          "accuracy": 0.5816326530612245,
-          "units": -12.194943235984965,
-          "roi": -0.12443819628556087
+          "accuracy": 0.5858585858585859,
+          "units": -11.817584745418927,
+          "roi": -0.11936954288301946
         },
         {
           "dimension": "Model probability",
@@ -200307,13 +200395,13 @@
           "dimension": "Model probability",
           "label": "Below 55%",
           "forecasts": 29,
-          "settled": 26,
-          "wins": 13,
+          "settled": 27,
+          "wins": 14,
           "losses": 13,
           "pushes": 0,
-          "accuracy": 0.5,
-          "units": -2.643633904704751,
-          "roi": -0.10167822710402888
+          "accuracy": 0.5185185185185185,
+          "units": -2.026349954087467,
+          "roi": -0.07504999829953582
         },
         {
           "dimension": "Model vs break-even",
@@ -200331,46 +200419,46 @@
           "dimension": "Model vs break-even",
           "label": "Below",
           "forecasts": 116,
-          "settled": 109,
-          "wins": 71,
+          "settled": 111,
+          "wins": 73,
           "losses": 38,
           "pushes": 0,
-          "accuracy": 0.6513761467889908,
-          "units": -2.744505541489373,
-          "roi": -0.025178949921920855
+          "accuracy": 0.6576576576576577,
+          "units": -1.7498631003060514,
+          "roi": -0.015764532435189653
         },
         {
           "dimension": "Venue",
           "label": "Away",
           "forecasts": 131,
-          "settled": 127,
-          "wins": 84,
+          "settled": 128,
+          "wins": 85,
           "losses": 43,
           "pushes": 0,
-          "accuracy": 0.6614173228346457,
-          "units": 1.2075370213864458,
-          "roi": 0.009508165522727919
+          "accuracy": 0.6640625,
+          "units": 1.8248209720037296,
+          "roi": 0.014256413843779138
         },
         {
           "dimension": "Venue",
           "label": "Home",
           "forecasts": 103,
-          "settled": 98,
-          "wins": 56,
+          "settled": 99,
+          "wins": 57,
           "losses": 42,
           "pushes": 0,
-          "accuracy": 0.5714285714285714,
-          "units": -9.58110079803139,
-          "roi": -0.09776633467378969
+          "accuracy": 0.5757575757575758,
+          "units": -9.203742307465353,
+          "roi": -0.09296709401480155
         }
       ],
       "paired_brier": {
-        "scored": 210,
+        "scored": 212,
         "excluded_pushes": 0,
         "unmatched_settled": 15,
-        "model_brier": 0.23975002351871907,
-        "market_brier": 0.23098884650335236,
-        "improvement": -0.008761177015366717
+        "model_brier": 0.2389933126331132,
+        "market_brier": 0.23005196573563208,
+        "improvement": -0.008941346897481106
       }
     }
   ],
@@ -200379,49 +200467,49 @@
       "sport": "NBA",
       "market": "h2h",
       "book": "draftkings",
-      "settled": 224,
-      "observed": 122,
+      "settled": 227,
+      "observed": 123,
       "avg_points": null,
-      "comparable_prices": 122,
-      "avg_price_pp": -0.5572305586750176,
-      "positive_rate": 0.4180327868852459,
-      "avg_minutes_before_start": 176.2261950602459
+      "comparable_prices": 123,
+      "avg_price_pp": -0.5416355066666688,
+      "positive_rate": 0.42276422764227645,
+      "avg_minutes_before_start": 177.11605369159892
     },
     {
       "sport": "NBA",
       "market": "h2h",
       "book": "fanduel",
-      "settled": 224,
-      "observed": 120,
+      "settled": 227,
+      "observed": 121,
       "avg_points": null,
-      "comparable_prices": 120,
-      "avg_price_pp": -0.254540760950013,
-      "positive_rate": 0.4583333333333333,
-      "avg_minutes_before_start": 175.93143165180555
+      "comparable_prices": 121,
+      "avg_price_pp": -0.2505882451856953,
+      "positive_rate": 0.4628099173553719,
+      "avg_minutes_before_start": 176.83843475151514
     },
     {
       "sport": "NBA",
       "market": "spreads",
       "book": "draftkings",
-      "settled": 224,
-      "observed": 122,
-      "avg_points": -0.04918032786885246,
+      "settled": 227,
+      "observed": 123,
+      "avg_points": -0.056910569105691054,
       "comparable_prices": 45,
       "avg_price_pp": -0.1543146612048961,
-      "positive_rate": 0.4180327868852459,
-      "avg_minutes_before_start": 176.2261950602459
+      "positive_rate": 0.4146341463414634,
+      "avg_minutes_before_start": 177.11605369159892
     },
     {
       "sport": "NBA",
       "market": "spreads",
       "book": "fanduel",
-      "settled": 224,
-      "observed": 120,
-      "avg_points": -0.10833333333333334,
-      "comparable_prices": 57,
-      "avg_price_pp": -0.038294690928447714,
-      "positive_rate": 0.38333333333333336,
-      "avg_minutes_before_start": 175.93143165180555
+      "settled": 227,
+      "observed": 121,
+      "avg_points": -0.10743801652892562,
+      "comparable_prices": 58,
+      "avg_price_pp": -0.045839929408110824,
+      "positive_rate": 0.38016528925619836,
+      "avg_minutes_before_start": 176.83843475151514
     },
     {
       "sport": "NFL",
@@ -200475,49 +200563,50 @@
       "sport": "NHL",
       "market": "h2h",
       "book": "draftkings",
-      "settled": 225,
-      "observed": 156,
+      "settled": 227,
+      "observed": 158,
       "avg_points": null,
-      "comparable_prices": 156,
-      "avg_price_pp": 0.057421819585773845,
-      "positive_rate": 0.3269230769230769,
-      "avg_minutes_before_start": 346.9717267727564
+      "comparable_prices": 158,
+      "avg_price_pp": 0.03346167475356873,
+      "positive_rate": 0.3291139240506329,
+      "avg_minutes_before_start": 346.76548727837553
     },
     {
       "sport": "NHL",
       "market": "h2h",
       "book": "fanduel",
-      "settled": 225,
-      "observed": 157,
+      "settled": 227,
+      "observed": 159,
       "avg_points": null,
-      "comparable_prices": 157,
-      "avg_price_pp": -0.07464467142979563,
-      "positive_rate": 0.3630573248407643,
-      "avg_minutes_before_start": 345.1447163761147
+      "comparable_prices": 159,
+      "avg_price_pp": -0.09518290500100601,
+      "positive_rate": 0.36477987421383645,
+      "avg_minutes_before_start": 344.9627552483229
     },
     {
       "sport": "NHL",
       "market": "spreads",
       "book": "draftkings",
-      "settled": 225,
-      "observed": 156,
-      "avg_points": 0.09615384615384616,
-      "comparable_prices": 151,
-      "avg_price_pp": 0.019150095766730352,
-      "positive_rate": 0.3141025641025641,
-      "avg_minutes_before_start": 346.9717267727564
+      "settled": 227,
+      "observed": 158,
+      "avg_points": 0.11392405063291139,
+      "comparable_prices": 152,
+      "avg_price_pp": 0.04205963829605515,
+      "positive_rate": 0.3227848101265823,
+      "avg_minutes_before_start": 346.76548727837553
     },
     {
       "sport": "NHL",
       "market": "spreads",
       "book": "fanduel",
-      "settled": 225,
-      "observed": 157,
-      "avg_points": 0.09554140127388536,
-      "comparable_prices": 152,
-      "avg_price_pp": -0.033170800642730126,
-      "positive_rate": 0.42038216560509556,
-      "avg_minutes_before_start": 345.1447163761147
+      "settled": 227,
+      "observed": 159,
+      "avg_points": 0.09433962264150944,
+      "comparable_prices": 154,
+      "avg_price_pp": -0.009747503978364987,
+      "positive_rate": 0.42138364779874216,
+      "avg_minutes_before_start": 344.9627552483229
     }
-  ]
+  ],
+  "settlement_updated": "2026-12-31T17:01:30.650984+00:00"
 }
