@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T21:24:42.168504+00:00",
+  "updated": "2027-01-01T03:49:30.403568+00:00",
   "status": "Experimental paper analysis; uncalibrated",
   "limitations": [
     "Assumes independent outcomes; distinct games do not guarantee independence.",
@@ -19,9 +19,9 @@
             "team": "Nashville Predators",
             "market": "spreads",
             "line": 1.5,
-            "odds": -225,
-            "probability": 0.745009,
-            "decimal": 1.4444444444444444
+            "odds": -250,
+            "probability": 0.743378,
+            "decimal": 1.4
           },
           {
             "sport": "NHL",
@@ -31,133 +31,13 @@
             "market": "spreads",
             "line": 1.5,
             "odds": -290,
-            "probability": 0.747692,
+            "probability": 0.747049,
             "decimal": 1.3448275862068966
           }
         ],
-        "probability": 0.557037269228,
-        "estimated_decimal_odds": 1.9425287356321839,
-        "estimated_ev": 0.0820609022934713
-      },
-      {
-        "book": "fanduel",
-        "legs": [
-          {
-            "sport": "NHL",
-            "event_id": "beeb3b029b1b138857f81fde05503439",
-            "start": "2027-01-01T01:10:00Z",
-            "team": "Calgary Flames",
-            "market": "spreads",
-            "line": 1.5,
-            "odds": -225,
-            "probability": 0.730927,
-            "decimal": 1.4444444444444444
-          },
-          {
-            "sport": "NHL",
-            "event_id": "641e60c8f48f57a221fc315cb5330534",
-            "start": "2027-01-01T21:10:00Z",
-            "team": "San Jose Sharks",
-            "market": "spreads",
-            "line": 1.5,
-            "odds": -290,
-            "probability": 0.747692,
-            "decimal": 1.3448275862068966
-          }
-        ],
-        "probability": 0.546508270484,
-        "estimated_decimal_odds": 1.9425287356321839,
-        "estimated_ev": 0.06160801967581597
-      },
-      {
-        "book": "fanduel",
-        "legs": [
-          {
-            "sport": "NHL",
-            "event_id": "beeb3b029b1b138857f81fde05503439",
-            "start": "2027-01-01T01:10:00Z",
-            "team": "Calgary Flames",
-            "market": "spreads",
-            "line": 1.5,
-            "odds": -225,
-            "probability": 0.730927,
-            "decimal": 1.4444444444444444
-          },
-          {
-            "sport": "NHL",
-            "event_id": "f40f7bd395573df6789eb2a286f9ea4f",
-            "start": "2027-01-01T19:10:00Z",
-            "team": "Nashville Predators",
-            "market": "spreads",
-            "line": 1.5,
-            "odds": -225,
-            "probability": 0.745009,
-            "decimal": 1.4444444444444444
-          }
-        ],
-        "probability": 0.5445471933430001,
-        "estimated_decimal_odds": 2.0864197530864197,
-        "estimated_ev": 0.13615402067860494
-      },
-      {
-        "book": "draftkings",
-        "legs": [
-          {
-            "sport": "NHL",
-            "event_id": "beeb3b029b1b138857f81fde05503439",
-            "start": "2027-01-01T01:10:00Z",
-            "team": "Calgary Flames",
-            "market": "spreads",
-            "line": 1.5,
-            "odds": -230,
-            "probability": 0.730927,
-            "decimal": 1.434782608695652
-          },
-          {
-            "sport": "NHL",
-            "event_id": "f40f7bd395573df6789eb2a286f9ea4f",
-            "start": "2027-01-01T19:10:00Z",
-            "team": "Nashville Predators",
-            "market": "spreads",
-            "line": 1.5,
-            "odds": -238,
-            "probability": 0.745009,
-            "decimal": 1.4201680672268908
-          }
-        ],
-        "probability": 0.5445471933430001,
-        "estimated_decimal_odds": 2.037632444282061,
-        "estimated_ev": 0.10958702859843306
-      },
-      {
-        "book": "fanduel",
-        "legs": [
-          {
-            "sport": "NBA",
-            "event_id": "8d621fd7ab8d2863f8d1423ea8953741",
-            "start": "2027-01-01T01:10:00Z",
-            "team": "Oklahoma City Thunder",
-            "market": "h2h",
-            "line": null,
-            "odds": -134,
-            "probability": 0.720851,
-            "decimal": 1.7462686567164178
-          },
-          {
-            "sport": "NHL",
-            "event_id": "641e60c8f48f57a221fc315cb5330534",
-            "start": "2027-01-01T21:10:00Z",
-            "team": "San Jose Sharks",
-            "market": "spreads",
-            "line": 1.5,
-            "odds": -290,
-            "probability": 0.747692,
-            "decimal": 1.3448275862068966
-          }
-        ],
-        "probability": 0.538974525892,
-        "estimated_decimal_odds": 2.3484302624807,
-        "estimated_ev": 0.26574408731096044
+        "probability": 0.555339791522,
+        "estimated_decimal_odds": 1.8827586206896552,
+        "estimated_ev": 0.045570779900041325
       }
     ],
     "3": []

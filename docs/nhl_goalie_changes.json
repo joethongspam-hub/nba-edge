@@ -1,48 +1,6 @@
 {
-  "updated": "2026-12-31T21:24:42.197147+00:00",
+  "updated": "2027-01-01T03:49:30.417046+00:00",
   "games": {
-    "Utah Mammoth|Colorado Avalanche|2026-12-31T23:10:00+00:00": {
-      "start": "2026-12-31T23:10:00+00:00",
-      "home": {
-        "name": "Karel Vejmelka",
-        "status": "confirmed"
-      },
-      "away": {
-        "name": "Scott Wedgewood",
-        "status": "confirmed"
-      },
-      "probability": 0.444668,
-      "checked_at": "2026-12-31T21:24:42.197147+00:00",
-      "effect": 0.003189
-    },
-    "Calgary Flames|Winnipeg Jets|2027-01-01T01:10:00+00:00": {
-      "start": "2027-01-01T01:10:00+00:00",
-      "home": {
-        "name": "Dustin Wolf",
-        "status": "confirmed"
-      },
-      "away": {
-        "name": "Stuart Skinner",
-        "status": "confirmed"
-      },
-      "probability": 0.493176,
-      "checked_at": "2026-12-31T21:24:42.197147+00:00",
-      "effect": 0.004333
-    },
-    "Dallas Stars|New York Rangers|2027-01-01T02:10:00+00:00": {
-      "start": "2027-01-01T02:10:00+00:00",
-      "home": {
-        "name": "Casey DeSmith",
-        "status": "confirmed"
-      },
-      "away": {
-        "name": "Joonas Korpisalo",
-        "status": "confirmed"
-      },
-      "probability": 0.59231,
-      "checked_at": "2026-12-31T21:24:42.197147+00:00",
-      "effect": -0.007505
-    },
     "Nashville Predators|Florida Panthers|2027-01-01T19:10:00+00:00": {
       "start": "2027-01-01T19:10:00+00:00",
       "home": {
@@ -53,9 +11,9 @@
         "name": "Jacob Markstrom",
         "status": "projected"
       },
-      "probability": 0.521125,
-      "checked_at": "2026-12-31T21:24:42.197147+00:00",
-      "effect": 0.002396
+      "probability": 0.518668,
+      "checked_at": "2027-01-01T03:49:30.417046+00:00",
+      "effect": 0.002411
     },
     "Chicago Blackhawks|Boston Bruins|2027-01-01T20:10:00+00:00": {
       "start": "2027-01-01T20:10:00+00:00",
@@ -67,23 +25,23 @@
         "name": "Jeremy Swayman",
         "status": "projected"
       },
-      "probability": 0.473585,
-      "checked_at": "2026-12-31T21:24:42.197147+00:00",
-      "effect": 0.007409
+      "probability": 0.471903,
+      "checked_at": "2027-01-01T03:49:30.417046+00:00",
+      "effect": 0.00741
     },
     "Anaheim Ducks|New Jersey Devils|2027-01-01T21:10:00+00:00": {
       "start": "2027-01-01T21:10:00+00:00",
       "home": {
-        "name": "Lukas Dostal",
-        "status": "projected"
+        "name": "Laurent Brossoit",
+        "status": "confirmed"
       },
       "away": {
         "name": "Connor Hellebuyck",
         "status": "projected"
       },
-      "probability": 0.46197,
-      "checked_at": "2026-12-31T21:24:42.197147+00:00",
-      "effect": -0.005843
+      "probability": 0.470332,
+      "checked_at": "2027-01-01T03:49:30.417046+00:00",
+      "effect": 0.006111
     },
     "San Jose Sharks|Philadelphia Flyers|2027-01-01T21:10:00+00:00": {
       "start": "2027-01-01T21:10:00+00:00",
@@ -95,9 +53,9 @@
         "name": "Joseph Woll",
         "status": "projected"
       },
-      "probability": 0.521949,
-      "checked_at": "2026-12-31T21:24:42.197147+00:00",
-      "effect": 0.003677
+      "probability": 0.520641,
+      "checked_at": "2027-01-01T03:49:30.417046+00:00",
+      "effect": 0.003683
     },
     "Pittsburgh Penguins|Minnesota Wild|2027-01-01T23:10:00+00:00": {
       "start": "2027-01-01T23:10:00+00:00",
@@ -109,78 +67,27 @@
         "name": "Jesper Wallstedt",
         "status": "confirmed"
       },
-      "probability": 0.456685,
-      "checked_at": "2026-12-31T21:24:42.197147+00:00",
-      "effect": -0.014158
+      "probability": 0.445791,
+      "checked_at": "2027-01-01T03:49:30.417046+00:00",
+      "effect": -0.014074
     }
   },
   "changes": [
     {
-      "team": "Calgary Flames",
-      "home": "Calgary Flames",
-      "away": "Winnipeg Jets",
-      "start": "2027-01-01T01:10:00+00:00",
+      "team": "Anaheim Ducks",
+      "home": "Anaheim Ducks",
+      "away": "New Jersey Devils",
+      "start": "2027-01-01T21:10:00+00:00",
       "before": {
-        "name": "Dustin Wolf",
+        "name": "Lukas Dostal",
         "status": "projected"
       },
       "after": {
-        "name": "Dustin Wolf",
-        "status": "confirmed"
-      },
-      "type": "confirmation",
-      "home_probability_effect_change": 0.002162,
-      "alert": false
-    },
-    {
-      "team": "Winnipeg Jets",
-      "home": "Calgary Flames",
-      "away": "Winnipeg Jets",
-      "start": "2027-01-01T01:10:00+00:00",
-      "before": {
-        "name": "Stuart Skinner",
-        "status": "projected"
-      },
-      "after": {
-        "name": "Stuart Skinner",
-        "status": "confirmed"
-      },
-      "type": "confirmation",
-      "home_probability_effect_change": 0.002162,
-      "alert": false
-    },
-    {
-      "team": "Dallas Stars",
-      "home": "Dallas Stars",
-      "away": "New York Rangers",
-      "start": "2027-01-01T02:10:00+00:00",
-      "before": {
-        "name": "Jake Oettinger",
-        "status": "projected"
-      },
-      "after": {
-        "name": "Casey DeSmith",
+        "name": "Laurent Brossoit",
         "status": "confirmed"
       },
       "type": "replacement",
-      "home_probability_effect_change": -0.01396,
-      "alert": false
-    },
-    {
-      "team": "New York Rangers",
-      "home": "Dallas Stars",
-      "away": "New York Rangers",
-      "start": "2027-01-01T02:10:00+00:00",
-      "before": {
-        "name": "Joonas Korpisalo",
-        "status": "projected"
-      },
-      "after": {
-        "name": "Joonas Korpisalo",
-        "status": "confirmed"
-      },
-      "type": "confirmation",
-      "home_probability_effect_change": -0.01396,
+      "home_probability_effect_change": 0.011954,
       "alert": false
     }
   ],
