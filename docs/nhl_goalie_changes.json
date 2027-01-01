@@ -1,93 +1,227 @@
 {
-  "updated": "2027-01-01T03:49:30.417046+00:00",
+  "updated": "2027-01-01T21:42:43.904947+00:00",
   "games": {
-    "Nashville Predators|Florida Panthers|2027-01-01T19:10:00+00:00": {
-      "start": "2027-01-01T19:10:00+00:00",
-      "home": {
-        "name": "Juuse Saros",
-        "status": "projected"
-      },
-      "away": {
-        "name": "Jacob Markstrom",
-        "status": "projected"
-      },
-      "probability": 0.518668,
-      "checked_at": "2027-01-01T03:49:30.417046+00:00",
-      "effect": 0.002411
-    },
-    "Chicago Blackhawks|Boston Bruins|2027-01-01T20:10:00+00:00": {
-      "start": "2027-01-01T20:10:00+00:00",
-      "home": {
-        "name": "Spencer Knight",
-        "status": "projected"
-      },
-      "away": {
-        "name": "Jeremy Swayman",
-        "status": "projected"
-      },
-      "probability": 0.471903,
-      "checked_at": "2027-01-01T03:49:30.417046+00:00",
-      "effect": 0.00741
-    },
-    "Anaheim Ducks|New Jersey Devils|2027-01-01T21:10:00+00:00": {
-      "start": "2027-01-01T21:10:00+00:00",
-      "home": {
-        "name": "Laurent Brossoit",
-        "status": "confirmed"
-      },
-      "away": {
-        "name": "Connor Hellebuyck",
-        "status": "projected"
-      },
-      "probability": 0.470332,
-      "checked_at": "2027-01-01T03:49:30.417046+00:00",
-      "effect": 0.006111
-    },
-    "San Jose Sharks|Philadelphia Flyers|2027-01-01T21:10:00+00:00": {
-      "start": "2027-01-01T21:10:00+00:00",
-      "home": {
-        "name": "Alex Nedeljkovic",
-        "status": "projected"
-      },
-      "away": {
-        "name": "Joseph Woll",
-        "status": "projected"
-      },
-      "probability": 0.520641,
-      "checked_at": "2027-01-01T03:49:30.417046+00:00",
-      "effect": 0.003683
-    },
     "Pittsburgh Penguins|Minnesota Wild|2027-01-01T23:10:00+00:00": {
       "start": "2027-01-01T23:10:00+00:00",
       "home": {
         "name": "Sergei Murashov",
-        "status": "projected"
+        "status": "confirmed"
       },
       "away": {
         "name": "Jesper Wallstedt",
         "status": "confirmed"
       },
-      "probability": 0.445791,
-      "checked_at": "2027-01-01T03:49:30.417046+00:00",
-      "effect": -0.014074
+      "probability": 0.450244,
+      "checked_at": "2027-01-01T21:42:43.904947+00:00",
+      "effect": -0.009831
+    },
+    "Florida Panthers|Montr\u00e9al Canadiens|2027-01-02T18:10:00+00:00": {
+      "start": "2027-01-02T18:10:00+00:00",
+      "home": {},
+      "away": {},
+      "probability": null,
+      "checked_at": "2027-01-01T21:42:43.904947+00:00",
+      "effect": null
+    },
+    "Detroit Red Wings|Edmonton Oilers|2027-01-02T20:30:00+00:00": {
+      "start": "2027-01-02T20:30:00+00:00",
+      "home": {
+        "name": "Michal Postava",
+        "status": "confirmed"
+      },
+      "away": {
+        "name": "Devon Levi",
+        "status": "projected"
+      },
+      "probability": 0.456651,
+      "checked_at": "2027-01-01T21:42:43.904947+00:00",
+      "effect": 0.035869
+    },
+    "Columbus Blue Jackets|Boston Bruins|2027-01-03T00:10:00+00:00": {
+      "start": "2027-01-03T00:10:00+00:00",
+      "home": {
+        "name": "Jet Greaves",
+        "status": "projected"
+      },
+      "away": {
+        "name": "Michael DiPietro",
+        "status": "projected"
+      },
+      "probability": 0.526872,
+      "checked_at": "2027-01-01T21:42:43.904947+00:00",
+      "effect": -0.005965
+    },
+    "Tampa Bay Lightning|Buffalo Sabres|2027-01-03T00:10:00+00:00": {
+      "start": "2027-01-03T00:10:00+00:00",
+      "home": {
+        "name": "Andrei Vasilevskiy",
+        "status": "projected"
+      },
+      "away": {
+        "name": "Ukko-Pekka Luukkonen",
+        "status": "projected"
+      },
+      "probability": 0.427235,
+      "checked_at": "2027-01-01T21:42:43.904947+00:00",
+      "effect": 0.003054
+    },
+    "Winnipeg Jets|Calgary Flames|2027-01-03T00:10:00+00:00": {
+      "start": "2027-01-03T00:10:00+00:00",
+      "home": {
+        "name": "Stuart Skinner",
+        "status": "projected"
+      },
+      "away": {
+        "name": "Dustin Wolf",
+        "status": "projected"
+      },
+      "probability": 0.558502,
+      "checked_at": "2027-01-01T21:42:43.904947+00:00",
+      "effect": -0.001924
+    },
+    "Carolina Hurricanes|Nashville Predators|2027-01-03T00:10:00+00:00": {
+      "start": "2027-01-03T00:10:00+00:00",
+      "home": {
+        "name": "Pyotr Kochetkov",
+        "status": "projected"
+      },
+      "away": {
+        "name": "Justus Annunen",
+        "status": "projected"
+      },
+      "probability": 0.733466,
+      "checked_at": "2027-01-01T21:42:43.904947+00:00",
+      "effect": 0.001904
+    },
+    "Minnesota Wild|St. Louis Blues|2027-01-03T00:10:00+00:00": {
+      "start": "2027-01-03T00:10:00+00:00",
+      "home": {
+        "name": "Filip Gustavsson",
+        "status": "confirmed"
+      },
+      "away": {
+        "name": "Jordan Binnington",
+        "status": "projected"
+      },
+      "probability": 0.534094,
+      "checked_at": "2027-01-01T21:42:43.904947+00:00",
+      "effect": 0.013017
+    },
+    "Washington Capitals|Ottawa Senators|2027-01-03T00:10:00+00:00": {
+      "start": "2027-01-03T00:10:00+00:00",
+      "home": {
+        "name": "Logan Thompson",
+        "status": "projected"
+      },
+      "away": {
+        "name": "Linus Ullmark",
+        "status": "projected"
+      },
+      "probability": 0.607887,
+      "checked_at": "2027-01-01T21:42:43.904947+00:00",
+      "effect": 0.013769
+    },
+    "San Jose Sharks|Toronto Maple Leafs|2027-01-03T00:10:00+00:00": {
+      "start": "2027-01-03T00:10:00+00:00",
+      "home": {
+        "name": "Yaroslav Askarov",
+        "status": "projected"
+      },
+      "away": {
+        "name": "Anthony Stolarz",
+        "status": "projected"
+      },
+      "probability": 0.590448,
+      "checked_at": "2027-01-01T21:42:43.904947+00:00",
+      "effect": -0.007514
+    },
+    "Dallas Stars|Chicago Blackhawks|2027-01-03T01:10:00+00:00": {
+      "start": "2027-01-03T01:10:00+00:00",
+      "home": {
+        "name": "Jake Oettinger",
+        "status": "projected"
+      },
+      "away": {
+        "name": "Drew Commesso",
+        "status": "projected"
+      },
+      "probability": 0.656839,
+      "checked_at": "2027-01-01T21:42:43.904947+00:00",
+      "effect": -0.005652
+    },
+    "Los Angeles Kings|New Jersey Devils|2027-01-03T02:10:00+00:00": {
+      "start": "2027-01-03T02:10:00+00:00",
+      "home": {
+        "name": "Anton Forsberg",
+        "status": "projected"
+      },
+      "away": {
+        "name": "Jake Allen",
+        "status": "projected"
+      },
+      "probability": 0.524043,
+      "checked_at": "2027-01-01T21:42:43.904947+00:00",
+      "effect": 0.010413
+    },
+    "Vegas Golden Knights|Colorado Avalanche|2027-01-03T03:10:00+00:00": {
+      "start": "2027-01-03T03:10:00+00:00",
+      "home": {
+        "name": "Carter Hart",
+        "status": "projected"
+      },
+      "away": {
+        "name": "Scott Wedgewood",
+        "status": "projected"
+      },
+      "probability": 0.462152,
+      "checked_at": "2027-01-01T21:42:43.904947+00:00",
+      "effect": -0.014738
+    },
+    "Seattle Kraken|New York Islanders|2027-01-03T03:10:00+00:00": {
+      "start": "2027-01-03T03:10:00+00:00",
+      "home": {
+        "name": "Philipp Grubauer",
+        "status": "projected"
+      },
+      "away": {
+        "name": "Ilya Sorokin",
+        "status": "projected"
+      },
+      "probability": 0.510018,
+      "checked_at": "2027-01-01T21:42:43.904947+00:00",
+      "effect": 0.010107
+    },
+    "Utah Mammoth|Vancouver Canucks|2027-01-03T03:10:00+00:00": {
+      "start": "2027-01-03T03:10:00+00:00",
+      "home": {
+        "name": "Karel Vejmelka",
+        "status": "projected"
+      },
+      "away": {
+        "name": "Leevi Merilainen",
+        "status": "projected"
+      },
+      "probability": null,
+      "checked_at": "2027-01-01T21:42:43.904947+00:00",
+      "effect": null
     }
   },
   "changes": [
     {
-      "team": "Anaheim Ducks",
-      "home": "Anaheim Ducks",
-      "away": "New Jersey Devils",
-      "start": "2027-01-01T21:10:00+00:00",
+      "team": "Pittsburgh Penguins",
+      "home": "Pittsburgh Penguins",
+      "away": "Minnesota Wild",
+      "start": "2027-01-01T23:10:00+00:00",
       "before": {
-        "name": "Lukas Dostal",
+        "name": "Sergei Murashov",
         "status": "projected"
       },
       "after": {
-        "name": "Laurent Brossoit",
+        "name": "Sergei Murashov",
         "status": "confirmed"
       },
-      "type": "replacement",
-      "home_probability_effect_change": 0.011954,
+      "type": "confirmation",
+      "home_probability_effect_change": 0.004243,
       "alert": false
     }
   ],
