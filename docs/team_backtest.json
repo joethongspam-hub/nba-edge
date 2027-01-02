@@ -1,28 +1,28 @@
 {
-  "updated": "2027-01-02T03:30:36.220195+00:00",
+  "updated": "2027-01-02T20:00:55.109226+00:00",
   "sports": [
     {
       "sport": "NBA",
-      "games": 386,
-      "available_games": 510,
-      "decisive": 386,
-      "accuracy": 0.6373056994818653,
-      "brier": 0.43913991809376685,
-      "margin_mae": 11.392564766839378,
+      "games": 388,
+      "available_games": 512,
+      "decisive": 388,
+      "accuracy": 0.6365979381443299,
+      "brier": 0.4388915384471856,
+      "margin_mae": 11.378041237113402,
       "calibration": [
         {
           "low": 0,
           "high": 0.5,
-          "n": 142,
-          "predicted": 0.36589647887323945,
-          "observed": 0.323943661971831
+          "n": 143,
+          "predicted": 0.36483681118881117,
+          "observed": 0.32167832167832167
         },
         {
           "low": 0.5,
           "high": 0.6,
-          "n": 66,
-          "predicted": 0.5550189242424242,
-          "observed": 0.5
+          "n": 67,
+          "predicted": 0.5555017611940298,
+          "observed": 0.4925373134328358
         },
         {
           "low": 0.6,
@@ -4292,6 +4292,28 @@
           "correct": true,
           "brier": 0.22662066291200003,
           "margin_error": 6.94
+        },
+        {
+          "time": "2027-01-02T01:30:00+00:00",
+          "home": "Houston Rockets",
+          "away": "Dallas Mavericks",
+          "home_probability": 0.587369,
+          "tie_probability": 0.0,
+          "actual": "loss",
+          "correct": false,
+          "brier": 0.690004684322,
+          "margin_error": 12.65
+        },
+        {
+          "time": "2027-01-02T02:30:00+00:00",
+          "home": "Utah Jazz",
+          "away": "Boston Celtics",
+          "home_probability": 0.214364,
+          "tie_probability": 0.0,
+          "actual": "loss",
+          "correct": true,
+          "brier": 0.09190384899199999,
+          "margin_error": 4.5
         }
       ],
       "calibration_holdout": {
@@ -4300,28 +4322,28 @@
         "split": "2026-12-12",
         "training_games": 231,
         "baseline": {
-          "games": 155,
-          "brier": 0.42303242365588384,
-          "log_loss": 0.608349943248277,
-          "accuracy": 0.6645161290322581
+          "games": 157,
+          "brier": 0.4226237847132229,
+          "log_loss": 0.6077751875763937,
+          "accuracy": 0.6624203821656051
         },
         "challenger": {
-          "games": 155,
-          "brier": 0.4294377536290154,
-          "log_loss": 0.6184646322720017,
-          "accuracy": 0.6645161290322581
+          "games": 157,
+          "brier": 0.42908168941074204,
+          "log_loss": 0.6180394480468103,
+          "accuracy": 0.6624203821656051
         },
         "coin_flip": {
-          "games": 155,
+          "games": 157,
           "brier": 0.5,
           "log_loss": 0.6931471805599464,
-          "accuracy": 0.5161290322580645
+          "accuracy": 0.5095541401273885
         },
-        "home_only_accuracy": 0.5161290322580645
+        "home_only_accuracy": 0.5095541401273885
       },
       "parameter_holdout": {
         "status": "Experimental holdout",
-        "games": 386,
+        "games": 388,
         "training_games": 231,
         "split": "2026-12-12",
         "tested": 11,
@@ -4340,16 +4362,16 @@
           "margin_sd": 12
         },
         "baseline": {
-          "games": 155,
-          "brier": 0.42303237574824176,
-          "mae": 11.138632750342303,
-          "accuracy": 0.6645161290322581
+          "games": 157,
+          "brier": 0.4226237340876906,
+          "mae": 11.105993658419669,
+          "accuracy": 0.6624203821656051
         },
         "challenger": {
-          "games": 155,
-          "brier": 0.41616937366648044,
-          "mae": 11.169724610859898,
-          "accuracy": 0.6645161290322581
+          "games": 157,
+          "brier": 0.41423222695551426,
+          "mae": 11.099923376265146,
+          "accuracy": 0.6687898089171974
         },
         "training": [
           {

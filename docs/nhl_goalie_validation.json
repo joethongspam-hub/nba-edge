@@ -4401,11 +4401,290 @@
         "home_goals": 2,
         "away_goals": 5
       }
+    },
+    "Detroit Red Wings|Edmonton Oilers|2027-01-02T20:30:00+00:00": {
+      "home": "Detroit Red Wings",
+      "away": "Edmonton Oilers",
+      "start": "2027-01-02T20:30:00+00:00",
+      "observed_at": "2027-01-02T20:00:55.109230+00:00",
+      "home_goalie": "Michal Postava",
+      "away_goalie": "Devon Levi",
+      "both_confirmed": false,
+      "forecasts": {
+        "0.0": {
+          "probability": 0.42177192462972396,
+          "margin": -0.48533521791159684
+        },
+        "0.25": {
+          "probability": 0.4394276591661784,
+          "margin": -0.37158521791159677
+        },
+        "0.5": {
+          "probability": 0.4575108756590596,
+          "margin": -0.2578352179115969
+        },
+        "0.75": {
+          "probability": 0.47600674642022445,
+          "margin": -0.14408521791159698
+        },
+        "1.0": {
+          "probability": 0.49489782652456543,
+          "margin": -0.030335217911596685
+        }
+      }
+    },
+    "Columbus Blue Jackets|Boston Bruins|2027-01-03T00:10:00+00:00": {
+      "home": "Columbus Blue Jackets",
+      "away": "Boston Bruins",
+      "start": "2027-01-03T00:10:00+00:00",
+      "observed_at": "2027-01-02T20:00:55.109230+00:00",
+      "home_goalie": "Jet Greaves",
+      "away_goalie": "Michael DiPietro",
+      "both_confirmed": false,
+      "forecasts": {
+        "0.0": {
+          "probability": 0.5472452868920493,
+          "margin": 0.320183111135911
+        },
+        "0.25": {
+          "probability": 0.5468950477546349,
+          "margin": 0.3161831111359109
+        },
+        "0.5": {
+          "probability": 0.5465423827530004,
+          "margin": 0.3121831111359108
+        },
+        "0.75": {
+          "probability": 0.5461872447363597,
+          "margin": 0.3081831111359107
+        },
+        "1.0": {
+          "probability": 0.5458295850610269,
+          "margin": 0.30418311113591073
+        }
+      }
+    },
+    "Tampa Bay Lightning|Buffalo Sabres|2027-01-03T00:10:00+00:00": {
+      "home": "Tampa Bay Lightning",
+      "away": "Buffalo Sabres",
+      "start": "2027-01-03T00:10:00+00:00",
+      "observed_at": "2027-01-02T20:00:55.109230+00:00",
+      "home_goalie": "Andrei Vasilevskiy",
+      "away_goalie": "Alex Lyon",
+      "both_confirmed": true,
+      "forecasts": {
+        "0.0": {
+          "probability": 0.41991230114753836,
+          "margin": -0.5170085118904436
+        },
+        "0.25": {
+          "probability": 0.42377912637990606,
+          "margin": -0.48925851189044317
+        },
+        "0.5": {
+          "probability": 0.42769061333360536,
+          "margin": -0.46150851189044384
+        },
+        "0.75": {
+          "probability": 0.43164747189416064,
+          "margin": -0.43375851189044357
+        },
+        "1.0": {
+          "probability": 0.4356504281237174,
+          "margin": -0.4060085118904431
+        }
+      }
+    },
+    "Winnipeg Jets|Calgary Flames|2027-01-03T00:10:00+00:00": {
+      "home": "Winnipeg Jets",
+      "away": "Calgary Flames",
+      "start": "2027-01-03T00:10:00+00:00",
+      "observed_at": "2027-01-02T20:00:55.109230+00:00",
+      "home_goalie": "Nico Daws",
+      "away_goalie": "Dustin Wolf",
+      "both_confirmed": true,
+      "forecasts": {
+        "0.0": {
+          "probability": 0.5599895030824832,
+          "margin": 0.37455049570437365
+        },
+        "0.25": {
+          "probability": 0.5622510968103395,
+          "margin": 0.3885504957043738
+        },
+        "0.5": {
+          "probability": 0.5645134991844122,
+          "margin": 0.4025504957043738
+        },
+        "0.75": {
+          "probability": 0.5667766473882379,
+          "margin": 0.4165504957043737
+        },
+        "1.0": {
+          "probability": 0.5690404783428588,
+          "margin": 0.4305504957043733
+        }
+      }
+    },
+    "Carolina Hurricanes|Nashville Predators|2027-01-03T00:10:00+00:00": {
+      "home": "Carolina Hurricanes",
+      "away": "Nashville Predators",
+      "start": "2027-01-03T00:10:00+00:00",
+      "observed_at": "2027-01-02T20:00:55.109230+00:00",
+      "home_goalie": "Pyotr Kochetkov",
+      "away_goalie": "Juuse Saros",
+      "both_confirmed": false,
+      "forecasts": {
+        "0.0": {
+          "probability": 0.7218840647206949,
+          "margin": 1.5260230212885466
+        },
+        "0.25": {
+          "probability": 0.7231895882311707,
+          "margin": 1.5372730212885473
+        },
+        "0.5": {
+          "probability": 0.7244903605610713,
+          "margin": 1.5485230212885466
+        },
+        "0.75": {
+          "probability": 0.7257863880392359,
+          "margin": 1.5597730212885472
+        },
+        "1.0": {
+          "probability": 0.7270776770890489,
+          "margin": 1.5710230212885463
+        }
+      }
+    },
+    "Minnesota Wild|St. Louis Blues|2027-01-03T00:10:00+00:00": {
+      "home": "Minnesota Wild",
+      "away": "St. Louis Blues",
+      "start": "2027-01-03T00:10:00+00:00",
+      "observed_at": "2027-01-02T20:00:55.109230+00:00",
+      "home_goalie": "Filip Gustavsson",
+      "away_goalie": "Joel Hofer",
+      "both_confirmed": true,
+      "forecasts": {
+        "0.0": {
+          "probability": 0.5428812553827508,
+          "margin": 0.28883416510335475
+        },
+        "0.25": {
+          "probability": 0.5270255238950154,
+          "margin": 0.18133416510335545
+        },
+        "0.5": {
+          "probability": 0.5110415256358313,
+          "margin": 0.07383416510335485
+        },
+        "0.75": {
+          "probability": 0.494950634572891,
+          "margin": -0.03366583489664476
+        },
+        "1.0": {
+          "probability": 0.478774981988423,
+          "margin": -0.14116583489664486
+        }
+      }
+    },
+    "Washington Capitals|Ottawa Senators|2027-01-03T00:10:00+00:00": {
+      "home": "Washington Capitals",
+      "away": "Ottawa Senators",
+      "start": "2027-01-03T00:10:00+00:00",
+      "observed_at": "2027-01-02T20:00:55.109230+00:00",
+      "home_goalie": "Logan Thompson",
+      "away_goalie": "Linus Ullmark",
+      "both_confirmed": true,
+      "forecasts": {
+        "0.0": {
+          "probability": 0.5942167404851204,
+          "margin": 0.6201282229157652
+        },
+        "0.25": {
+          "probability": 0.6079664007106228,
+          "margin": 0.7081282229157653
+        },
+        "0.5": {
+          "probability": 0.6217729452709785,
+          "margin": 0.7961282229157655
+        },
+        "0.75": {
+          "probability": 0.6356222529882318,
+          "margin": 0.8841282229157652
+        },
+        "1.0": {
+          "probability": 0.6494995330676264,
+          "margin": 0.9721282229157653
+        }
+      }
+    },
+    "San Jose Sharks|Toronto Maple Leafs|2027-01-03T00:10:00+00:00": {
+      "home": "San Jose Sharks",
+      "away": "Toronto Maple Leafs",
+      "start": "2027-01-03T00:10:00+00:00",
+      "observed_at": "2027-01-02T20:00:55.109230+00:00",
+      "home_goalie": "Yaroslav Askarov",
+      "away_goalie": "Anthony Stolarz",
+      "both_confirmed": false,
+      "forecasts": {
+        "0.0": {
+          "probability": 0.5946145739124332,
+          "margin": 0.5939549164125489
+        },
+        "0.25": {
+          "probability": 0.5904389939366075,
+          "margin": 0.5680799164125493
+        },
+        "0.5": {
+          "probability": 0.5862656698615956,
+          "margin": 0.5422049164125486
+        },
+        "0.75": {
+          "probability": 0.5820949999113677,
+          "margin": 0.5163299164125486
+        },
+        "1.0": {
+          "probability": 0.5779273785805171,
+          "margin": 0.49045491641254907
+        }
+      }
+    },
+    "Dallas Stars|Chicago Blackhawks|2027-01-03T01:10:00+00:00": {
+      "home": "Dallas Stars",
+      "away": "Chicago Blackhawks",
+      "start": "2027-01-03T01:10:00+00:00",
+      "observed_at": "2027-01-02T20:00:55.109230+00:00",
+      "home_goalie": "Casey DeSmith",
+      "away_goalie": "Spencer Knight",
+      "both_confirmed": false,
+      "forecasts": {
+        "0.0": {
+          "probability": 0.6526544530557298,
+          "margin": 1.0040888647400183
+        },
+        "0.25": {
+          "probability": 0.6429330922402695,
+          "margin": 0.9392138647400183
+        },
+        "0.5": {
+          "probability": 0.6331666174122875,
+          "margin": 0.8743388647400183
+        },
+        "0.75": {
+          "probability": 0.6233607830549267,
+          "margin": 0.8094638647400182
+        },
+        "1.0": {
+          "probability": 0.6135213390729236,
+          "margin": 0.7445888647400188
+        }
+      }
     }
   },
-  "updated": "2027-01-02T03:30:36.220200+00:00",
+  "updated": "2027-01-02T20:00:55.109230+00:00",
   "summary": {
-    "recorded": 116,
+    "recorded": 125,
     "settled": 116,
     "all": {
       "0.0": {

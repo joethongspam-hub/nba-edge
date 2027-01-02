@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T03:30:36.220195+00:00",
+  "updated": "2027-01-02T20:00:55.109226+00:00",
   "status": "Experimental paper analysis; uncalibrated",
   "limitations": [
     "Assumes independent outcomes; distinct games do not guarantee independence.",
@@ -10,6 +10,36 @@
   "candidates": {
     "2": [
       {
+        "book": "fanduel",
+        "legs": [
+          {
+            "sport": "NHL",
+            "event_id": "06206fcfecee73decb99d12ea54803fa",
+            "start": "2027-01-03T00:10:00Z",
+            "team": "San Jose Sharks",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -196,
+            "probability": 0.811037,
+            "decimal": 1.510204081632653
+          },
+          {
+            "sport": "NHL",
+            "event_id": "8bc38d2280722e66aa67ba53bc6b13e9",
+            "start": "2027-01-03T00:10:00Z",
+            "team": "Buffalo Sabres",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -265,
+            "probability": 0.794393,
+            "decimal": 1.3773584905660377
+          }
+        ],
+        "probability": 0.644282115541,
+        "estimated_decimal_odds": 2.08009241432422,
+        "estimated_ev": 0.3401663412215947
+      },
+      {
         "book": "draftkings",
         "legs": [
           {
@@ -20,37 +50,7 @@
             "market": "spreads",
             "line": 1.5,
             "odds": -205,
-            "probability": 0.811138,
-            "decimal": 1.4878048780487805
-          },
-          {
-            "sport": "NHL",
-            "event_id": "8bc38d2280722e66aa67ba53bc6b13e9",
-            "start": "2027-01-03T00:10:00Z",
-            "team": "Buffalo Sabres",
-            "market": "spreads",
-            "line": 1.5,
-            "odds": -250,
-            "probability": 0.794801,
-            "decimal": 1.4
-          }
-        ],
-        "probability": 0.644693293538,
-        "estimated_decimal_odds": 2.0829268292682928,
-        "estimated_ev": 0.342848957759639
-      },
-      {
-        "book": "fanduel",
-        "legs": [
-          {
-            "sport": "NHL",
-            "event_id": "06206fcfecee73decb99d12ea54803fa",
-            "start": "2027-01-03T00:10:00Z",
-            "team": "San Jose Sharks",
-            "market": "spreads",
-            "line": 1.5,
-            "odds": -205,
-            "probability": 0.811138,
+            "probability": 0.811037,
             "decimal": 1.4878048780487805
           },
           {
@@ -61,43 +61,13 @@
             "market": "spreads",
             "line": 1.5,
             "odds": -265,
-            "probability": 0.794801,
+            "probability": 0.794393,
             "decimal": 1.3773584905660377
           }
         ],
-        "probability": 0.644693293538,
+        "probability": 0.644282115541,
         "estimated_decimal_odds": 2.049240681086056,
-        "estimated_ev": 0.32113172394142375
-      },
-      {
-        "book": "draftkings",
-        "legs": [
-          {
-            "sport": "NHL",
-            "event_id": "06206fcfecee73decb99d12ea54803fa",
-            "start": "2027-01-03T00:10:00Z",
-            "team": "San Jose Sharks",
-            "market": "spreads",
-            "line": 1.5,
-            "odds": -205,
-            "probability": 0.811138,
-            "decimal": 1.4878048780487805
-          },
-          {
-            "sport": "NHL",
-            "event_id": "c236104d1a43d419aff99bb6c285ee57",
-            "start": "2027-01-03T03:10:00Z",
-            "team": "Seattle Kraken",
-            "market": "spreads",
-            "line": 1.5,
-            "odds": -230,
-            "probability": 0.731712,
-            "decimal": 1.434782608695652
-          }
-        ],
-        "probability": 0.593519408256,
-        "estimated_decimal_odds": 2.134676564156946,
-        "estimated_ev": 0.26697197117638183
+        "estimated_ev": 0.32028912126280407
       },
       {
         "book": "fanduel",
@@ -109,55 +79,25 @@
             "team": "San Jose Sharks",
             "market": "spreads",
             "line": 1.5,
-            "odds": -205,
-            "probability": 0.811138,
-            "decimal": 1.4878048780487805
+            "odds": -196,
+            "probability": 0.811037,
+            "decimal": 1.510204081632653
           },
           {
             "sport": "NHL",
-            "event_id": "c236104d1a43d419aff99bb6c285ee57",
-            "start": "2027-01-03T03:10:00Z",
-            "team": "Seattle Kraken",
+            "event_id": "5a109fcbde347dd505fb86eb1949e97f",
+            "start": "2027-01-03T02:10:00Z",
+            "team": "Los Angeles Kings",
             "market": "spreads",
             "line": 1.5,
-            "odds": -235,
-            "probability": 0.731712,
-            "decimal": 1.425531914893617
+            "odds": -280,
+            "probability": 0.757632,
+            "decimal": 1.3571428571428572
           }
         ],
-        "probability": 0.593519408256,
-        "estimated_decimal_odds": 2.1209133367929422,
-        "estimated_ev": 0.2588032286156057
-      },
-      {
-        "book": "draftkings",
-        "legs": [
-          {
-            "sport": "NHL",
-            "event_id": "8bc38d2280722e66aa67ba53bc6b13e9",
-            "start": "2027-01-03T00:10:00Z",
-            "team": "Buffalo Sabres",
-            "market": "spreads",
-            "line": 1.5,
-            "odds": -250,
-            "probability": 0.794801,
-            "decimal": 1.4
-          },
-          {
-            "sport": "NHL",
-            "event_id": "c236104d1a43d419aff99bb6c285ee57",
-            "start": "2027-01-03T03:10:00Z",
-            "team": "Seattle Kraken",
-            "market": "spreads",
-            "line": 1.5,
-            "odds": -230,
-            "probability": 0.731712,
-            "decimal": 1.434782608695652
-          }
-        ],
-        "probability": 0.5815654293120001,
-        "estimated_decimal_odds": 2.008695652173913,
-        "estimated_ev": 0.16818794931366976
+        "probability": 0.614467584384,
+        "estimated_decimal_odds": 2.0495626822157433,
+        "estimated_ev": 0.25938983038469954
       },
       {
         "book": "fanduel",
@@ -170,8 +110,38 @@
             "market": "spreads",
             "line": 1.5,
             "odds": -265,
-            "probability": 0.794801,
+            "probability": 0.794393,
             "decimal": 1.3773584905660377
+          },
+          {
+            "sport": "NHL",
+            "event_id": "5a109fcbde347dd505fb86eb1949e97f",
+            "start": "2027-01-03T02:10:00Z",
+            "team": "Los Angeles Kings",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -280,
+            "probability": 0.757632,
+            "decimal": 1.3571428571428572
+          }
+        ],
+        "probability": 0.601857557376,
+        "estimated_decimal_odds": 1.8692722371967654,
+        "estimated_ev": 0.125035622750016
+      },
+      {
+        "book": "draftkings",
+        "legs": [
+          {
+            "sport": "NHL",
+            "event_id": "06206fcfecee73decb99d12ea54803fa",
+            "start": "2027-01-03T00:10:00Z",
+            "team": "San Jose Sharks",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -205,
+            "probability": 0.811037,
+            "decimal": 1.4878048780487805
           },
           {
             "sport": "NHL",
@@ -180,107 +150,47 @@
             "team": "Seattle Kraken",
             "market": "spreads",
             "line": 1.5,
-            "odds": -235,
-            "probability": 0.731712,
-            "decimal": 1.425531914893617
-          }
-        ],
-        "probability": 0.5815654293120001,
-        "estimated_decimal_odds": 1.9634684865515855,
-        "estimated_ev": 0.1418853933219557
-      },
-      {
-        "book": "draftkings",
-        "legs": [
-          {
-            "sport": "NHL",
-            "event_id": "06206fcfecee73decb99d12ea54803fa",
-            "start": "2027-01-03T00:10:00Z",
-            "team": "San Jose Sharks",
-            "market": "spreads",
-            "line": 1.5,
-            "odds": -205,
-            "probability": 0.811138,
-            "decimal": 1.4878048780487805
-          },
-          {
-            "sport": "NHL",
-            "event_id": "6daa78500be74bdd05fb227e3f500bd8",
-            "start": "2027-01-03T03:10:00Z",
-            "team": "Vegas Golden Knights",
-            "market": "spreads",
-            "line": 1.5,
-            "odds": -225,
-            "probability": 0.707482,
-            "decimal": 1.4444444444444444
-          }
-        ],
-        "probability": 0.5738655345160001,
-        "estimated_decimal_odds": 2.149051490514905,
-        "estimated_ev": 0.2332665823067428
-      },
-      {
-        "book": "fanduel",
-        "legs": [
-          {
-            "sport": "NHL",
-            "event_id": "06206fcfecee73decb99d12ea54803fa",
-            "start": "2027-01-03T00:10:00Z",
-            "team": "San Jose Sharks",
-            "market": "spreads",
-            "line": 1.5,
-            "odds": -205,
-            "probability": 0.811138,
-            "decimal": 1.4878048780487805
-          },
-          {
-            "sport": "NHL",
-            "event_id": "6daa78500be74bdd05fb227e3f500bd8",
-            "start": "2027-01-03T03:10:00Z",
-            "team": "Vegas Golden Knights",
-            "market": "spreads",
-            "line": 1.5,
             "odds": -230,
-            "probability": 0.707482,
+            "probability": 0.732027,
             "decimal": 1.434782608695652
           }
         ],
-        "probability": 0.5738655345160001,
+        "probability": 0.593700981999,
         "estimated_decimal_odds": 2.134676564156946,
-        "estimated_ev": 0.2250173075087043
-      },
-      {
-        "book": "draftkings",
-        "legs": [
-          {
-            "sport": "NHL",
-            "event_id": "8bc38d2280722e66aa67ba53bc6b13e9",
-            "start": "2027-01-03T00:10:00Z",
-            "team": "Buffalo Sabres",
-            "market": "spreads",
-            "line": 1.5,
-            "odds": -250,
-            "probability": 0.794801,
-            "decimal": 1.4
-          },
-          {
-            "sport": "NHL",
-            "event_id": "6daa78500be74bdd05fb227e3f500bd8",
-            "start": "2027-01-03T03:10:00Z",
-            "team": "Vegas Golden Knights",
-            "market": "spreads",
-            "line": 1.5,
-            "odds": -225,
-            "probability": 0.707482,
-            "decimal": 1.4444444444444444
-          }
-        ],
-        "probability": 0.5623074010820001,
-        "estimated_decimal_odds": 2.022222222222222,
-        "estimated_ev": 0.13711052218804443
+        "estimated_ev": 0.26735957239023
       },
       {
         "book": "fanduel",
+        "legs": [
+          {
+            "sport": "NHL",
+            "event_id": "06206fcfecee73decb99d12ea54803fa",
+            "start": "2027-01-03T00:10:00Z",
+            "team": "San Jose Sharks",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -196,
+            "probability": 0.811037,
+            "decimal": 1.510204081632653
+          },
+          {
+            "sport": "NHL",
+            "event_id": "c236104d1a43d419aff99bb6c285ee57",
+            "start": "2027-01-03T03:10:00Z",
+            "team": "Seattle Kraken",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -245,
+            "probability": 0.732027,
+            "decimal": 1.4081632653061225
+          }
+        ],
+        "probability": 0.593700981999,
+        "estimated_decimal_odds": 2.1266139108704705,
+        "estimated_ev": 0.2625727672165321
+      },
+      {
+        "book": "draftkings",
         "legs": [
           {
             "sport": "NHL",
@@ -290,24 +200,114 @@
             "market": "spreads",
             "line": 1.5,
             "odds": -265,
-            "probability": 0.794801,
+            "probability": 0.794393,
             "decimal": 1.3773584905660377
           },
           {
             "sport": "NHL",
-            "event_id": "6daa78500be74bdd05fb227e3f500bd8",
+            "event_id": "c236104d1a43d419aff99bb6c285ee57",
             "start": "2027-01-03T03:10:00Z",
-            "team": "Vegas Golden Knights",
+            "team": "Seattle Kraken",
             "market": "spreads",
             "line": 1.5,
             "odds": -230,
-            "probability": 0.707482,
+            "probability": 0.732027,
             "decimal": 1.434782608695652
           }
         ],
-        "probability": 0.5623074010820001,
+        "probability": 0.581517124611,
         "estimated_decimal_odds": 1.9762100082034453,
-        "estimated_ev": 0.11123751370511736
+        "estimated_ev": 0.14919996159794824
+      },
+      {
+        "book": "fanduel",
+        "legs": [
+          {
+            "sport": "NHL",
+            "event_id": "8bc38d2280722e66aa67ba53bc6b13e9",
+            "start": "2027-01-03T00:10:00Z",
+            "team": "Buffalo Sabres",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -265,
+            "probability": 0.794393,
+            "decimal": 1.3773584905660377
+          },
+          {
+            "sport": "NHL",
+            "event_id": "c236104d1a43d419aff99bb6c285ee57",
+            "start": "2027-01-03T03:10:00Z",
+            "team": "Seattle Kraken",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -245,
+            "probability": 0.732027,
+            "decimal": 1.4081632653061225
+          }
+        ],
+        "probability": 0.581517124611,
+        "estimated_decimal_odds": 1.9395456295725837,
+        "estimated_ev": 0.12787899756088073
+      },
+      {
+        "book": "fanduel",
+        "legs": [
+          {
+            "sport": "NHL",
+            "event_id": "06206fcfecee73decb99d12ea54803fa",
+            "start": "2027-01-03T00:10:00Z",
+            "team": "San Jose Sharks",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -196,
+            "probability": 0.811037,
+            "decimal": 1.510204081632653
+          },
+          {
+            "sport": "NHL",
+            "event_id": "6daa78500be74bdd05fb227e3f500bd8",
+            "start": "2027-01-03T03:10:00Z",
+            "team": "Vegas Golden Knights",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -235,
+            "probability": 0.707914,
+            "decimal": 1.425531914893617
+          }
+        ],
+        "probability": 0.574144446818,
+        "estimated_decimal_odds": 2.152844116369952,
+        "estimated_ev": 0.23604349427861204
+      },
+      {
+        "book": "draftkings",
+        "legs": [
+          {
+            "sport": "NHL",
+            "event_id": "06206fcfecee73decb99d12ea54803fa",
+            "start": "2027-01-03T00:10:00Z",
+            "team": "San Jose Sharks",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -205,
+            "probability": 0.811037,
+            "decimal": 1.4878048780487805
+          },
+          {
+            "sport": "NHL",
+            "event_id": "6daa78500be74bdd05fb227e3f500bd8",
+            "start": "2027-01-03T03:10:00Z",
+            "team": "Vegas Golden Knights",
+            "market": "spreads",
+            "line": 1.5,
+            "odds": -225,
+            "probability": 0.707914,
+            "decimal": 1.4444444444444444
+          }
+        ],
+        "probability": 0.574144446818,
+        "estimated_decimal_odds": 2.149051490514905,
+        "estimated_ev": 0.2338659792050788
       }
     ],
     "3": []

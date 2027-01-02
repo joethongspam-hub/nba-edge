@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T03:30:36.220195+00:00",
+  "updated": "2027-01-02T20:00:55.109226+00:00",
   "forecasts": [
     {
       "book": "draftkings",
@@ -9703,12 +9703,84 @@
         "pending",
         "pending"
       ]
+    },
+    {
+      "book": "fanduel",
+      "legs": [
+        {
+          "sport": "NHL",
+          "event_id": "06206fcfecee73decb99d12ea54803fa",
+          "start": "2027-01-03T00:10:00Z",
+          "team": "San Jose Sharks",
+          "market": "spreads",
+          "line": 1.5,
+          "odds": -196,
+          "probability": 0.811037,
+          "decimal": 1.510204081632653
+        },
+        {
+          "sport": "NHL",
+          "event_id": "5a109fcbde347dd505fb86eb1949e97f",
+          "start": "2027-01-03T02:10:00Z",
+          "team": "Los Angeles Kings",
+          "market": "spreads",
+          "line": 1.5,
+          "odds": -280,
+          "probability": 0.757632,
+          "decimal": 1.3571428571428572
+        }
+      ],
+      "probability": 0.614467584384,
+      "estimated_decimal_odds": 2.0495626822157433,
+      "estimated_ev": 0.25938983038469954,
+      "captured": "2027-01-02T20:00:55.109226+00:00",
+      "result": "pending",
+      "leg_results": [
+        "pending",
+        "pending"
+      ]
+    },
+    {
+      "book": "fanduel",
+      "legs": [
+        {
+          "sport": "NHL",
+          "event_id": "8bc38d2280722e66aa67ba53bc6b13e9",
+          "start": "2027-01-03T00:10:00Z",
+          "team": "Buffalo Sabres",
+          "market": "spreads",
+          "line": 1.5,
+          "odds": -265,
+          "probability": 0.794393,
+          "decimal": 1.3773584905660377
+        },
+        {
+          "sport": "NHL",
+          "event_id": "5a109fcbde347dd505fb86eb1949e97f",
+          "start": "2027-01-03T02:10:00Z",
+          "team": "Los Angeles Kings",
+          "market": "spreads",
+          "line": 1.5,
+          "odds": -280,
+          "probability": 0.757632,
+          "decimal": 1.3571428571428572
+        }
+      ],
+      "probability": 0.601857557376,
+      "estimated_decimal_odds": 1.8692722371967654,
+      "estimated_ev": 0.125035622750016,
+      "captured": "2027-01-02T20:00:55.109226+00:00",
+      "result": "pending",
+      "leg_results": [
+        "pending",
+        "pending"
+      ]
     }
   ],
   "summary": {
     "2": {
-      "archived": 252,
-      "pending": 13,
+      "archived": 254,
+      "pending": 15,
       "settled": 239,
       "wins": 99,
       "losses": 140,
