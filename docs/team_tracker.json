@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T21:42:43.880487+00:00",
+  "updated": "2027-01-02T03:30:36.220195+00:00",
   "forecasts": [
     {
       "event_id": "3c522e32c3035d7dc3e1734903b84654",
@@ -197125,7 +197125,7 @@
       "goalie_model_status": "experimental_projected",
       "sport": "NHL",
       "captured": "2026-12-31T21:24:42.168504+00:00",
-      "result": "pending",
+      "result": "win",
       "archived_agreement": "All agree",
       "archived_challenger_count": 2,
       "market_reference": {
@@ -197139,7 +197139,8 @@
         "line": null,
         "odds": 105
       },
-      "settlement_status": "upcoming"
+      "settlement_status": "upcoming",
+      "actual_margin": 1
     },
     {
       "event_id": "f40f7bd395573df6789eb2a286f9ea4f",
@@ -197227,7 +197228,7 @@
       "goalie_model_status": "experimental_projected",
       "sport": "NHL",
       "captured": "2026-12-31T21:24:42.168504+00:00",
-      "result": "pending",
+      "result": "win",
       "archived_agreement": "All agree",
       "archived_challenger_count": 2,
       "market_reference": {
@@ -197241,7 +197242,8 @@
         "line": 1.5,
         "odds": -238
       },
-      "settlement_status": "upcoming"
+      "settlement_status": "upcoming",
+      "actual_margin": 1
     },
     {
       "event_id": "f40f7bd395573df6789eb2a286f9ea4f",
@@ -197329,7 +197331,7 @@
       "goalie_model_status": "experimental_projected",
       "sport": "NHL",
       "captured": "2026-12-31T21:24:42.168504+00:00",
-      "result": "pending",
+      "result": "win",
       "archived_agreement": "All agree",
       "archived_challenger_count": 2,
       "market_reference": {
@@ -197343,7 +197345,8 @@
         "line": null,
         "odds": 100
       },
-      "settlement_status": "upcoming"
+      "settlement_status": "upcoming",
+      "actual_margin": 1
     },
     {
       "event_id": "f40f7bd395573df6789eb2a286f9ea4f",
@@ -197431,7 +197434,7 @@
       "goalie_model_status": "experimental_projected",
       "sport": "NHL",
       "captured": "2026-12-31T21:24:42.168504+00:00",
-      "result": "pending",
+      "result": "win",
       "archived_agreement": "All agree",
       "archived_challenger_count": 2,
       "market_reference": {
@@ -197445,7 +197448,8 @@
         "line": 1.5,
         "odds": -250
       },
-      "settlement_status": "upcoming"
+      "settlement_status": "upcoming",
+      "actual_margin": 1
     },
     {
       "event_id": "b602c18b40d6e46d9e9b4f1dff9b4d03",
@@ -197533,7 +197537,7 @@
       "goalie_model_status": "experimental_projected",
       "sport": "NHL",
       "captured": "2026-12-31T21:24:42.168504+00:00",
-      "result": "pending",
+      "result": "loss",
       "archived_agreement": "Mixed or tied",
       "archived_challenger_count": 2,
       "market_reference": {
@@ -197547,7 +197551,8 @@
         "line": null,
         "odds": -155
       },
-      "settlement_status": "upcoming"
+      "settlement_status": "upcoming",
+      "actual_margin": -1
     },
     {
       "event_id": "b602c18b40d6e46d9e9b4f1dff9b4d03",
@@ -197635,7 +197640,7 @@
       "goalie_model_status": "experimental_projected",
       "sport": "NHL",
       "captured": "2026-12-31T21:24:42.168504+00:00",
-      "result": "pending",
+      "result": "win",
       "archived_agreement": "All agree",
       "archived_challenger_count": 2,
       "market_reference": {
@@ -197649,7 +197654,8 @@
         "line": 1.5,
         "odds": -192
       },
-      "settlement_status": "upcoming"
+      "settlement_status": "upcoming",
+      "actual_margin": 1
     },
     {
       "event_id": "b602c18b40d6e46d9e9b4f1dff9b4d03",
@@ -197737,7 +197743,7 @@
       "goalie_model_status": "experimental_projected",
       "sport": "NHL",
       "captured": "2026-12-31T21:24:42.168504+00:00",
-      "result": "pending",
+      "result": "loss",
       "archived_agreement": "Mixed or tied",
       "archived_challenger_count": 2,
       "market_reference": {
@@ -197751,7 +197757,8 @@
         "line": null,
         "odds": -156
       },
-      "settlement_status": "upcoming"
+      "settlement_status": "upcoming",
+      "actual_margin": -1
     },
     {
       "event_id": "b602c18b40d6e46d9e9b4f1dff9b4d03",
@@ -197839,7 +197846,7 @@
       "goalie_model_status": "experimental_projected",
       "sport": "NHL",
       "captured": "2026-12-31T21:24:42.168504+00:00",
-      "result": "pending",
+      "result": "win",
       "archived_agreement": "All agree",
       "archived_challenger_count": 2,
       "market_reference": {
@@ -197853,7 +197860,8 @@
         "line": 1.5,
         "odds": -196
       },
-      "settlement_status": "upcoming"
+      "settlement_status": "upcoming",
+      "actual_margin": 1
     },
     {
       "event_id": "5ee4c90ae3b0e36645afdfc5b4e6ce29",
@@ -197941,7 +197949,7 @@
       "goalie_model_status": "experimental_projected",
       "sport": "NHL",
       "captured": "2026-12-31T21:24:42.168504+00:00",
-      "result": "pending",
+      "result": "loss",
       "archived_agreement": "Mixed or tied",
       "archived_challenger_count": 2,
       "market_reference": {
@@ -197955,7 +197963,8 @@
         "line": null,
         "odds": -148
       },
-      "settlement_status": "upcoming"
+      "settlement_status": "upcoming",
+      "actual_margin": -2
     },
     {
       "event_id": "5ee4c90ae3b0e36645afdfc5b4e6ce29",
@@ -198043,7 +198052,7 @@
       "goalie_model_status": "experimental_projected",
       "sport": "NHL",
       "captured": "2026-12-31T21:24:42.168504+00:00",
-      "result": "pending",
+      "result": "win",
       "archived_agreement": "All agree",
       "archived_challenger_count": 2,
       "market_reference": {
@@ -198057,7 +198066,8 @@
         "line": 1.5,
         "odds": -192
       },
-      "settlement_status": "upcoming"
+      "settlement_status": "upcoming",
+      "actual_margin": 2
     },
     {
       "event_id": "5ee4c90ae3b0e36645afdfc5b4e6ce29",
@@ -198145,7 +198155,7 @@
       "goalie_model_status": "experimental_projected",
       "sport": "NHL",
       "captured": "2026-12-31T21:24:42.168504+00:00",
-      "result": "pending",
+      "result": "loss",
       "archived_agreement": "Mixed or tied",
       "archived_challenger_count": 2,
       "market_reference": {
@@ -198159,7 +198169,8 @@
         "line": null,
         "odds": -144
       },
-      "settlement_status": "upcoming"
+      "settlement_status": "upcoming",
+      "actual_margin": -2
     },
     {
       "event_id": "5ee4c90ae3b0e36645afdfc5b4e6ce29",
@@ -198247,7 +198258,7 @@
       "goalie_model_status": "experimental_projected",
       "sport": "NHL",
       "captured": "2026-12-31T21:24:42.168504+00:00",
-      "result": "pending",
+      "result": "win",
       "archived_agreement": "All agree",
       "archived_challenger_count": 2,
       "market_reference": {
@@ -198261,7 +198272,8 @@
         "line": 1.5,
         "odds": -196
       },
-      "settlement_status": "upcoming"
+      "settlement_status": "upcoming",
+      "actual_margin": 2
     },
     {
       "event_id": "641e60c8f48f57a221fc315cb5330534",
@@ -198349,7 +198361,7 @@
       "goalie_model_status": "experimental_projected",
       "sport": "NHL",
       "captured": "2026-12-31T21:24:42.168504+00:00",
-      "result": "pending",
+      "result": "loss",
       "archived_agreement": "All agree",
       "archived_challenger_count": 2,
       "market_reference": {
@@ -198363,7 +198375,8 @@
         "line": null,
         "odds": -108
       },
-      "settlement_status": "upcoming"
+      "settlement_status": "upcoming",
+      "actual_margin": -1
     },
     {
       "event_id": "641e60c8f48f57a221fc315cb5330534",
@@ -198451,7 +198464,7 @@
       "goalie_model_status": "experimental_projected",
       "sport": "NHL",
       "captured": "2026-12-31T21:24:42.168504+00:00",
-      "result": "pending",
+      "result": "win",
       "archived_agreement": "All agree",
       "archived_challenger_count": 2,
       "market_reference": {
@@ -198465,7 +198478,8 @@
         "line": 1.5,
         "odds": -285
       },
-      "settlement_status": "upcoming"
+      "settlement_status": "upcoming",
+      "actual_margin": 1
     },
     {
       "event_id": "641e60c8f48f57a221fc315cb5330534",
@@ -198553,7 +198567,7 @@
       "goalie_model_status": "experimental_projected",
       "sport": "NHL",
       "captured": "2026-12-31T21:24:42.168504+00:00",
-      "result": "pending",
+      "result": "loss",
       "archived_agreement": "All agree",
       "archived_challenger_count": 2,
       "market_reference": {
@@ -198567,7 +198581,8 @@
         "line": null,
         "odds": -108
       },
-      "settlement_status": "upcoming"
+      "settlement_status": "upcoming",
+      "actual_margin": -1
     },
     {
       "event_id": "641e60c8f48f57a221fc315cb5330534",
@@ -198655,7 +198670,7 @@
       "goalie_model_status": "experimental_projected",
       "sport": "NHL",
       "captured": "2026-12-31T21:24:42.168504+00:00",
-      "result": "pending",
+      "result": "win",
       "archived_agreement": "All agree",
       "archived_challenger_count": 2,
       "market_reference": {
@@ -198669,7 +198684,8 @@
         "line": 1.5,
         "odds": -290
       },
-      "settlement_status": "upcoming"
+      "settlement_status": "upcoming",
+      "actual_margin": -1
     },
     {
       "event_id": "ea45dd769f60f2e0e0770554f0f1d3fe",
@@ -198757,7 +198773,7 @@
       "goalie_model_status": "experimental_projected",
       "sport": "NHL",
       "captured": "2026-12-31T21:24:42.168504+00:00",
-      "result": "pending",
+      "result": "win",
       "archived_agreement": "All agree",
       "archived_challenger_count": 2,
       "market_reference": {
@@ -198771,7 +198787,8 @@
         "line": null,
         "odds": -230
       },
-      "settlement_status": "upcoming"
+      "settlement_status": "upcoming",
+      "actual_margin": 3
     },
     {
       "event_id": "ea45dd769f60f2e0e0770554f0f1d3fe",
@@ -198859,7 +198876,7 @@
       "goalie_model_status": "experimental_projected",
       "sport": "NHL",
       "captured": "2026-12-31T21:24:42.168504+00:00",
-      "result": "pending",
+      "result": "loss",
       "archived_agreement": "All agree",
       "archived_challenger_count": 2,
       "market_reference": {
@@ -198873,7 +198890,8 @@
         "line": 1.5,
         "odds": -130
       },
-      "settlement_status": "upcoming"
+      "settlement_status": "upcoming",
+      "actual_margin": -3
     },
     {
       "event_id": "ea45dd769f60f2e0e0770554f0f1d3fe",
@@ -198961,7 +198979,7 @@
       "goalie_model_status": "experimental_projected",
       "sport": "NHL",
       "captured": "2026-12-31T21:24:42.168504+00:00",
-      "result": "pending",
+      "result": "win",
       "archived_agreement": "All agree",
       "archived_challenger_count": 2,
       "market_reference": {
@@ -198975,7 +198993,8 @@
         "line": null,
         "odds": -245
       },
-      "settlement_status": "upcoming"
+      "settlement_status": "upcoming",
+      "actual_margin": 3
     },
     {
       "event_id": "ea45dd769f60f2e0e0770554f0f1d3fe",
@@ -199063,7 +199082,7 @@
       "goalie_model_status": "experimental_projected",
       "sport": "NHL",
       "captured": "2026-12-31T21:24:42.168504+00:00",
-      "result": "pending",
+      "result": "loss",
       "archived_agreement": "All agree",
       "archived_challenger_count": 2,
       "market_reference": {
@@ -199077,7 +199096,8 @@
         "line": 1.5,
         "odds": -132
       },
-      "settlement_status": "upcoming"
+      "settlement_status": "upcoming",
+      "actual_margin": -3
     },
     {
       "event_id": "6aaf2faa33b42f9639075b084d480ddb",
@@ -199183,7 +199203,7 @@
       "injury_shadow_status": "unavailable",
       "sport": "NBA",
       "captured": "2027-01-01T03:49:30.403568+00:00",
-      "result": "pending",
+      "result": "win",
       "archived_agreement": "All agree",
       "archived_challenger_count": 2,
       "market_reference": {
@@ -199197,7 +199217,8 @@
         "captured": "2027-01-01T21:42:43.880487+00:00",
         "line": null,
         "odds": -650
-      }
+      },
+      "actual_margin": 19
     },
     {
       "event_id": "6aaf2faa33b42f9639075b084d480ddb",
@@ -199303,7 +199324,7 @@
       "injury_shadow_status": "unavailable",
       "sport": "NBA",
       "captured": "2027-01-01T03:49:30.403568+00:00",
-      "result": "pending",
+      "result": "loss",
       "archived_agreement": "All agree",
       "archived_challenger_count": 2,
       "market_reference": {
@@ -199317,7 +199338,8 @@
         "captured": "2027-01-01T21:42:43.880487+00:00",
         "line": 11.5,
         "odds": -104
-      }
+      },
+      "actual_margin": -19
     },
     {
       "event_id": "6aaf2faa33b42f9639075b084d480ddb",
@@ -199423,7 +199445,7 @@
       "injury_shadow_status": "unavailable",
       "sport": "NBA",
       "captured": "2027-01-01T03:49:30.403568+00:00",
-      "result": "pending",
+      "result": "win",
       "archived_agreement": "All agree",
       "archived_challenger_count": 2,
       "market_reference": {
@@ -199437,7 +199459,8 @@
         "captured": "2027-01-01T21:42:43.880487+00:00",
         "line": null,
         "odds": -567
-      }
+      },
+      "actual_margin": 19
     },
     {
       "event_id": "6aaf2faa33b42f9639075b084d480ddb",
@@ -199543,7 +199566,7 @@
       "injury_shadow_status": "unavailable",
       "sport": "NBA",
       "captured": "2027-01-01T03:49:30.403568+00:00",
-      "result": "pending",
+      "result": "loss",
       "archived_agreement": "All agree",
       "archived_challenger_count": 2,
       "market_reference": {
@@ -199557,7 +199580,8 @@
         "captured": "2027-01-01T21:42:43.880487+00:00",
         "line": 11.5,
         "odds": -104
-      }
+      },
+      "actual_margin": -19
     },
     {
       "event_id": "fd7f1e2627194d4c3aac56e52b2313f2",
@@ -199648,7 +199672,7 @@
       "injury_shadow_status": "unavailable",
       "sport": "NBA",
       "captured": "2027-01-01T03:49:30.403568+00:00",
-      "result": "pending",
+      "result": "win",
       "archived_agreement": "All agree",
       "archived_challenger_count": 2,
       "market_reference": {
@@ -199662,7 +199686,8 @@
         "captured": "2027-01-01T21:42:43.880487+00:00",
         "line": null,
         "odds": -245
-      }
+      },
+      "actual_margin": 15
     },
     {
       "event_id": "fd7f1e2627194d4c3aac56e52b2313f2",
@@ -199753,7 +199778,7 @@
       "injury_shadow_status": "unavailable",
       "sport": "NBA",
       "captured": "2027-01-01T03:49:30.403568+00:00",
-      "result": "pending",
+      "result": "loss",
       "archived_agreement": "All agree",
       "archived_challenger_count": 2,
       "market_reference": {
@@ -199767,7 +199792,8 @@
         "captured": "2027-01-01T21:42:43.880487+00:00",
         "line": 6.5,
         "odds": -108
-      }
+      },
+      "actual_margin": -15
     },
     {
       "event_id": "fd7f1e2627194d4c3aac56e52b2313f2",
@@ -199858,7 +199884,7 @@
       "injury_shadow_status": "unavailable",
       "sport": "NBA",
       "captured": "2027-01-01T03:49:30.403568+00:00",
-      "result": "pending",
+      "result": "win",
       "archived_agreement": "All agree",
       "archived_challenger_count": 2,
       "market_reference": {
@@ -199872,7 +199898,8 @@
         "captured": "2027-01-01T21:42:43.880487+00:00",
         "line": null,
         "odds": -259
-      }
+      },
+      "actual_margin": 15
     },
     {
       "event_id": "fd7f1e2627194d4c3aac56e52b2313f2",
@@ -199963,7 +199990,7 @@
       "injury_shadow_status": "unavailable",
       "sport": "NBA",
       "captured": "2027-01-01T03:49:30.403568+00:00",
-      "result": "pending",
+      "result": "loss",
       "archived_agreement": "All agree",
       "archived_challenger_count": 2,
       "market_reference": {
@@ -199977,7 +200004,8 @@
         "captured": "2027-01-01T21:42:43.880487+00:00",
         "line": 6.5,
         "odds": -108
-      }
+      },
+      "actual_margin": -15
     },
     {
       "event_id": "4bf3ad85e25b0ca7e0a5a6931312fc6c",
@@ -200058,7 +200086,7 @@
       "injury_shadow_status": "unavailable",
       "sport": "NBA",
       "captured": "2027-01-01T03:49:30.403568+00:00",
-      "result": "pending",
+      "result": "win",
       "archived_agreement": "All agree",
       "archived_challenger_count": 2,
       "market_reference": {
@@ -200072,7 +200100,8 @@
         "captured": "2027-01-01T21:42:43.880487+00:00",
         "line": null,
         "odds": -400
-      }
+      },
+      "actual_margin": 35
     },
     {
       "event_id": "4bf3ad85e25b0ca7e0a5a6931312fc6c",
@@ -200153,7 +200182,7 @@
       "injury_shadow_status": "unavailable",
       "sport": "NBA",
       "captured": "2027-01-01T03:49:30.403568+00:00",
-      "result": "pending",
+      "result": "loss",
       "archived_agreement": "Mixed or tied",
       "archived_challenger_count": 2,
       "market_reference": {
@@ -200167,7 +200196,8 @@
         "captured": "2027-01-01T21:42:43.880487+00:00",
         "line": 9.5,
         "odds": -105
-      }
+      },
+      "actual_margin": -35
     },
     {
       "event_id": "4bf3ad85e25b0ca7e0a5a6931312fc6c",
@@ -200248,7 +200278,7 @@
       "injury_shadow_status": "unavailable",
       "sport": "NBA",
       "captured": "2027-01-01T03:49:30.403568+00:00",
-      "result": "pending",
+      "result": "win",
       "archived_agreement": "All agree",
       "archived_challenger_count": 2,
       "market_reference": {
@@ -200262,7 +200292,8 @@
         "captured": "2027-01-01T21:42:43.880487+00:00",
         "line": null,
         "odds": -382
-      }
+      },
+      "actual_margin": 35
     },
     {
       "event_id": "4bf3ad85e25b0ca7e0a5a6931312fc6c",
@@ -200343,7 +200374,7 @@
       "injury_shadow_status": "unavailable",
       "sport": "NBA",
       "captured": "2027-01-01T03:49:30.403568+00:00",
-      "result": "pending",
+      "result": "win",
       "archived_agreement": "All agree",
       "archived_challenger_count": 2,
       "market_reference": {
@@ -200357,7 +200388,8 @@
         "captured": "2027-01-01T21:42:43.880487+00:00",
         "line": -9.5,
         "odds": -112
-      }
+      },
+      "actual_margin": 35
     },
     {
       "event_id": "8e77ce35933c6111ecd32e5cfd7bf93f",
@@ -200433,7 +200465,7 @@
       "injury_shadow_status": "unavailable",
       "sport": "NBA",
       "captured": "2027-01-01T03:49:30.403568+00:00",
-      "result": "pending",
+      "result": "win",
       "archived_agreement": "All agree",
       "archived_challenger_count": 2,
       "market_reference": {
@@ -200447,7 +200479,8 @@
         "captured": "2027-01-01T21:42:43.880487+00:00",
         "line": null,
         "odds": -590
-      }
+      },
+      "actual_margin": 12
     },
     {
       "event_id": "8e77ce35933c6111ecd32e5cfd7bf93f",
@@ -200523,7 +200556,7 @@
       "injury_shadow_status": "unavailable",
       "sport": "NBA",
       "captured": "2027-01-01T03:49:30.403568+00:00",
-      "result": "pending",
+      "result": "loss",
       "archived_agreement": "All agree",
       "archived_challenger_count": 2,
       "market_reference": {
@@ -200537,7 +200570,8 @@
         "captured": "2027-01-01T21:42:43.880487+00:00",
         "line": 12.5,
         "odds": -118
-      }
+      },
+      "actual_margin": -12
     },
     {
       "event_id": "8e77ce35933c6111ecd32e5cfd7bf93f",
@@ -200613,7 +200647,7 @@
       "injury_shadow_status": "unavailable",
       "sport": "NBA",
       "captured": "2027-01-01T03:49:30.403568+00:00",
-      "result": "pending",
+      "result": "win",
       "archived_agreement": "All agree",
       "archived_challenger_count": 2,
       "market_reference": {
@@ -200627,7 +200661,8 @@
         "captured": "2027-01-01T21:42:43.880487+00:00",
         "line": null,
         "odds": -545
-      }
+      },
+      "actual_margin": 12
     },
     {
       "event_id": "8e77ce35933c6111ecd32e5cfd7bf93f",
@@ -200703,7 +200738,7 @@
       "injury_shadow_status": "unavailable",
       "sport": "NBA",
       "captured": "2027-01-01T03:49:30.403568+00:00",
-      "result": "pending",
+      "result": "loss",
       "archived_agreement": "All agree",
       "archived_challenger_count": 2,
       "market_reference": {
@@ -200717,7 +200752,8 @@
         "captured": "2027-01-01T21:42:43.880487+00:00",
         "line": 12.5,
         "odds": -114
-      }
+      },
+      "actual_margin": -12
     },
     {
       "event_id": "73848306120bddb1683f27c1ce84357a",
@@ -201653,6 +201689,11 @@
         "line": null,
         "odds": -142,
         "market_probability": 0.563492
+      },
+      "latest_pregame": {
+        "captured": "2027-01-02T03:30:36.220195+00:00",
+        "line": null,
+        "odds": -142
       }
     },
     {
@@ -201749,6 +201790,11 @@
         "line": 1.5,
         "odds": -218,
         "market_probability": 0.657475
+      },
+      "latest_pregame": {
+        "captured": "2027-01-02T03:30:36.220195+00:00",
+        "line": 1.5,
+        "odds": -218
       }
     },
     {
@@ -201845,6 +201891,11 @@
         "line": null,
         "odds": -137,
         "market_probability": 0.552982
+      },
+      "latest_pregame": {
+        "captured": "2027-01-02T03:30:36.220195+00:00",
+        "line": null,
+        "odds": -142
       }
     },
     {
@@ -201941,6 +201992,11 @@
         "line": 1.5,
         "odds": -240,
         "market_probability": 0.671815
+      },
+      "latest_pregame": {
+        "captured": "2027-01-02T03:30:36.220195+00:00",
+        "line": 1.5,
+        "odds": -230
       }
     },
     {
@@ -202037,6 +202093,11 @@
         "line": null,
         "odds": -142,
         "market_probability": 0.563492
+      },
+      "latest_pregame": {
+        "captured": "2027-01-02T03:30:36.220195+00:00",
+        "line": null,
+        "odds": -142
       }
     },
     {
@@ -202133,6 +202194,11 @@
         "line": 1.5,
         "odds": -205,
         "market_probability": 0.644729
+      },
+      "latest_pregame": {
+        "captured": "2027-01-02T03:30:36.220195+00:00",
+        "line": 1.5,
+        "odds": -205
       }
     },
     {
@@ -202229,6 +202295,11 @@
         "line": null,
         "odds": -150,
         "market_probability": 0.574468
+      },
+      "latest_pregame": {
+        "captured": "2027-01-02T03:30:36.220195+00:00",
+        "line": null,
+        "odds": -150
       }
     },
     {
@@ -202325,6 +202396,11 @@
         "line": 1.5,
         "odds": -205,
         "market_probability": 0.639565
+      },
+      "latest_pregame": {
+        "captured": "2027-01-02T03:30:36.220195+00:00",
+        "line": 1.5,
+        "odds": -200
       }
     },
     {
@@ -202421,6 +202497,11 @@
         "line": null,
         "odds": -125,
         "market_probability": 0.532468
+      },
+      "latest_pregame": {
+        "captured": "2027-01-02T03:30:36.220195+00:00",
+        "line": null,
+        "odds": 105
       }
     },
     {
@@ -202517,6 +202598,11 @@
         "line": 1.5,
         "odds": -250,
         "market_probability": 0.685393
+      },
+      "latest_pregame": {
+        "captured": "2027-01-02T03:30:36.220195+00:00",
+        "line": 1.5,
+        "odds": -250
       }
     },
     {
@@ -202613,6 +202699,11 @@
         "line": null,
         "odds": -120,
         "market_probability": 0.521739
+      },
+      "latest_pregame": {
+        "captured": "2027-01-02T03:30:36.220195+00:00",
+        "line": null,
+        "odds": -102
       }
     },
     {
@@ -202709,6 +202800,11 @@
         "line": 1.5,
         "odds": -260,
         "market_probability": 0.687771
+      },
+      "latest_pregame": {
+        "captured": "2027-01-02T03:30:36.220195+00:00",
+        "line": 1.5,
+        "odds": -265
       }
     },
     {
@@ -202805,6 +202901,11 @@
         "line": null,
         "odds": -170,
         "market_probability": 0.603757
+      },
+      "latest_pregame": {
+        "captured": "2027-01-02T03:30:36.220195+00:00",
+        "line": null,
+        "odds": -175
       }
     },
     {
@@ -202901,6 +203002,11 @@
         "line": 1.5,
         "odds": -185,
         "market_probability": 0.622467
+      },
+      "latest_pregame": {
+        "captured": "2027-01-02T03:30:36.220195+00:00",
+        "line": 1.5,
+        "odds": -180
       }
     },
     {
@@ -202997,6 +203103,11 @@
         "line": null,
         "odds": -172,
         "market_probability": 0.604789
+      },
+      "latest_pregame": {
+        "captured": "2027-01-02T03:30:36.220195+00:00",
+        "line": null,
+        "odds": -170
       }
     },
     {
@@ -203093,6 +203204,11 @@
         "line": 1.5,
         "odds": -176,
         "market_probability": 0.606793
+      },
+      "latest_pregame": {
+        "captured": "2027-01-02T03:30:36.220195+00:00",
+        "line": 1.5,
+        "odds": -192
       }
     },
     {
@@ -203189,6 +203305,11 @@
         "line": null,
         "odds": -325,
         "market_probability": 0.733542
+      },
+      "latest_pregame": {
+        "captured": "2027-01-02T03:30:36.220195+00:00",
+        "line": null,
+        "odds": -360
       }
     },
     {
@@ -203285,6 +203406,11 @@
         "line": -1.5,
         "odds": -135,
         "market_probability": 0.551441
+      },
+      "latest_pregame": {
+        "captured": "2027-01-02T03:30:36.220195+00:00",
+        "line": -1.5,
+        "odds": -135
       }
     },
     {
@@ -203381,6 +203507,11 @@
         "line": null,
         "odds": -350,
         "market_probability": 0.744681
+      },
+      "latest_pregame": {
+        "captured": "2027-01-02T03:30:36.220195+00:00",
+        "line": null,
+        "odds": -385
       }
     },
     {
@@ -203477,6 +203608,11 @@
         "line": -1.5,
         "odds": -142,
         "market_probability": 0.558974
+      },
+      "latest_pregame": {
+        "captured": "2027-01-02T03:30:36.220195+00:00",
+        "line": -1.5,
+        "odds": -134
       }
     },
     {
@@ -203573,6 +203709,11 @@
         "line": null,
         "odds": -162,
         "market_probability": 0.59337
+      },
+      "latest_pregame": {
+        "captured": "2027-01-02T03:30:36.220195+00:00",
+        "line": null,
+        "odds": -155
       }
     },
     {
@@ -203669,6 +203810,11 @@
         "line": 1.5,
         "odds": -185,
         "market_probability": 0.622467
+      },
+      "latest_pregame": {
+        "captured": "2027-01-02T03:30:36.220195+00:00",
+        "line": 1.5,
+        "odds": -192
       }
     },
     {
@@ -203765,6 +203911,11 @@
         "line": null,
         "odds": -162,
         "market_probability": 0.591315
+      },
+      "latest_pregame": {
+        "captured": "2027-01-02T03:30:36.220195+00:00",
+        "line": null,
+        "odds": -156
       }
     },
     {
@@ -203861,6 +204012,11 @@
         "line": 1.5,
         "odds": -184,
         "market_probability": 0.616382
+      },
+      "latest_pregame": {
+        "captured": "2027-01-02T03:30:36.220195+00:00",
+        "line": 1.5,
+        "odds": -192
       }
     },
     {
@@ -203957,6 +204113,11 @@
         "line": null,
         "odds": -135,
         "market_probability": 0.551441
+      },
+      "latest_pregame": {
+        "captured": "2027-01-02T03:30:36.220195+00:00",
+        "line": null,
+        "odds": -135
       }
     },
     {
@@ -204053,6 +204214,11 @@
         "line": 1.5,
         "odds": -238,
         "market_probability": 0.675031
+      },
+      "latest_pregame": {
+        "captured": "2027-01-02T03:30:36.220195+00:00",
+        "line": 1.5,
+        "odds": -238
       }
     },
     {
@@ -204149,6 +204315,11 @@
         "line": null,
         "odds": -128,
         "market_probability": 0.536284
+      },
+      "latest_pregame": {
+        "captured": "2027-01-02T03:30:36.220195+00:00",
+        "line": null,
+        "odds": -134
       }
     },
     {
@@ -204245,6 +204416,11 @@
         "line": 1.5,
         "odds": -245,
         "market_probability": 0.676148
+      },
+      "latest_pregame": {
+        "captured": "2027-01-02T03:30:36.220195+00:00",
+        "line": 1.5,
+        "odds": -250
       }
     },
     {
@@ -204341,6 +204517,11 @@
         "line": null,
         "odds": -142,
         "market_probability": 0.563492
+      },
+      "latest_pregame": {
+        "captured": "2027-01-02T03:30:36.220195+00:00",
+        "line": null,
+        "odds": 124
       }
     },
     {
@@ -204437,6 +204618,11 @@
         "line": 1.5,
         "odds": -205,
         "market_probability": 0.644729
+      },
+      "latest_pregame": {
+        "captured": "2027-01-02T03:30:36.220195+00:00",
+        "line": 1.5,
+        "odds": -205
       }
     },
     {
@@ -204533,6 +204719,11 @@
         "line": null,
         "odds": -146,
         "market_probability": 0.568512
+      },
+      "latest_pregame": {
+        "captured": "2027-01-02T03:30:36.220195+00:00",
+        "line": null,
+        "odds": 122
       }
     },
     {
@@ -204629,6 +204820,11 @@
         "line": 1.5,
         "odds": -210,
         "market_probability": 0.644821
+      },
+      "latest_pregame": {
+        "captured": "2027-01-02T03:30:36.220195+00:00",
+        "line": 1.5,
+        "odds": -205
       }
     },
     {
@@ -204725,6 +204921,11 @@
         "line": null,
         "odds": -310,
         "market_probability": 0.725753
+      },
+      "latest_pregame": {
+        "captured": "2027-01-02T03:30:36.220195+00:00",
+        "line": null,
+        "odds": -310
       }
     },
     {
@@ -204821,6 +205022,11 @@
         "line": -1.5,
         "odds": -125,
         "market_probability": 0.532468
+      },
+      "latest_pregame": {
+        "captured": "2027-01-02T03:30:36.220195+00:00",
+        "line": 1.5,
+        "odds": -108
       }
     },
     {
@@ -204917,6 +205123,11 @@
         "line": null,
         "odds": -310,
         "market_probability": 0.722879
+      },
+      "latest_pregame": {
+        "captured": "2027-01-02T03:30:36.220195+00:00",
+        "line": null,
+        "odds": -300
       }
     },
     {
@@ -205013,6 +205224,11 @@
         "line": -1.5,
         "odds": -112,
         "market_probability": 0.50433
+      },
+      "latest_pregame": {
+        "captured": "2027-01-02T03:30:36.220195+00:00",
+        "line": 1.5,
+        "odds": -118
       }
     },
     {
@@ -205109,6 +205325,11 @@
         "line": null,
         "odds": -115,
         "market_probability": 0.510834
+      },
+      "latest_pregame": {
+        "captured": "2027-01-02T03:30:36.220195+00:00",
+        "line": null,
+        "odds": -110
       }
     },
     {
@@ -205205,6 +205426,11 @@
         "line": 1.5,
         "odds": -250,
         "market_probability": 0.685393
+      },
+      "latest_pregame": {
+        "captured": "2027-01-02T03:30:36.220195+00:00",
+        "line": 1.5,
+        "odds": -265
       }
     },
     {
@@ -205301,6 +205527,11 @@
         "line": null,
         "odds": -115,
         "market_probability": 0.512003
+      },
+      "latest_pregame": {
+        "captured": "2027-01-02T03:30:36.220195+00:00",
+        "line": null,
+        "odds": -115
       }
     },
     {
@@ -205397,6 +205628,11 @@
         "line": 1.5,
         "odds": -260,
         "market_probability": 0.687771
+      },
+      "latest_pregame": {
+        "captured": "2027-01-02T03:30:36.220195+00:00",
+        "line": 1.5,
+        "odds": -265
       }
     },
     {
@@ -205493,6 +205729,11 @@
         "line": null,
         "odds": -135,
         "market_probability": 0.551441
+      },
+      "latest_pregame": {
+        "captured": "2027-01-02T03:30:36.220195+00:00",
+        "line": null,
+        "odds": -135
       }
     },
     {
@@ -205589,6 +205830,11 @@
         "line": 1.5,
         "odds": -225,
         "market_probability": 0.663648
+      },
+      "latest_pregame": {
+        "captured": "2027-01-02T03:30:36.220195+00:00",
+        "line": 1.5,
+        "odds": -225
       }
     },
     {
@@ -205685,6 +205931,11 @@
         "line": null,
         "odds": -132,
         "market_probability": 0.544383
+      },
+      "latest_pregame": {
+        "captured": "2027-01-02T03:30:36.220195+00:00",
+        "line": null,
+        "odds": -137
       }
     },
     {
@@ -205781,6 +206032,11 @@
         "line": 1.5,
         "odds": -230,
         "market_probability": 0.664361
+      },
+      "latest_pregame": {
+        "captured": "2027-01-02T03:30:36.220195+00:00",
+        "line": 1.5,
+        "odds": -230
       }
     },
     {
@@ -205877,6 +206133,11 @@
         "line": null,
         "odds": -125,
         "market_probability": 0.532468
+      },
+      "latest_pregame": {
+        "captured": "2027-01-02T03:30:36.220195+00:00",
+        "line": null,
+        "odds": -130
       }
     },
     {
@@ -205973,6 +206234,11 @@
         "line": 1.5,
         "odds": -230,
         "market_probability": 0.669007
+      },
+      "latest_pregame": {
+        "captured": "2027-01-02T03:30:36.220195+00:00",
+        "line": 1.5,
+        "odds": -230
       }
     },
     {
@@ -206069,6 +206335,11 @@
         "line": null,
         "odds": -132,
         "market_probability": 0.544383
+      },
+      "latest_pregame": {
+        "captured": "2027-01-02T03:30:36.220195+00:00",
+        "line": null,
+        "odds": -132
       }
     },
     {
@@ -206165,6 +206436,11 @@
         "line": 1.5,
         "odds": -240,
         "market_probability": 0.671815
+      },
+      "latest_pregame": {
+        "captured": "2027-01-02T03:30:36.220195+00:00",
+        "line": 1.5,
+        "odds": -235
       }
     },
     {
@@ -206235,6 +206511,11 @@
         "line": null,
         "odds": -325,
         "market_probability": 0.733542
+      },
+      "latest_pregame": {
+        "captured": "2027-01-02T03:30:36.220195+00:00",
+        "line": null,
+        "odds": -325
       }
     },
     {
@@ -206305,6 +206586,11 @@
         "line": -1.5,
         "odds": -125,
         "market_probability": 0.532468
+      },
+      "latest_pregame": {
+        "captured": "2027-01-02T03:30:36.220195+00:00",
+        "line": 1.5,
+        "odds": 100
       }
     },
     {
@@ -206375,6 +206661,11 @@
         "line": null,
         "odds": -330,
         "market_probability": 0.73424
+      },
+      "latest_pregame": {
+        "captured": "2027-01-02T03:30:36.220195+00:00",
+        "line": null,
+        "odds": -335
       }
     },
     {
@@ -206445,6 +206736,2363 @@
         "line": -1.5,
         "odds": -130,
         "market_probability": 0.537967
+      },
+      "latest_pregame": {
+        "captured": "2027-01-02T03:30:36.220195+00:00",
+        "line": 1.5,
+        "odds": -104
+      }
+    },
+    {
+      "event_id": "52c3d3c0342683f1f7798a376a252ea6",
+      "home": "Charlotte Hornets",
+      "away": "Cleveland Cavaliers",
+      "start": "2027-01-02T18:10:00Z",
+      "book": "fanduel",
+      "market": "h2h",
+      "team": "Charlotte Hornets",
+      "line": null,
+      "odds": 114,
+      "market_probability": 0.449343,
+      "projected_margin": 4.12,
+      "model_probability": 0.634469,
+      "push_probability": 0.0,
+      "model_status": "Experimental; uncalibrated",
+      "history_games": 33,
+      "shadow_margin": 3.41,
+      "shadow_probability": 0.611767,
+      "shadow_rest_adjustment": 0,
+      "shadow_venue_adjustment": -0.72,
+      "efficiency_margin": 3.9,
+      "efficiency_probability": 0.627373,
+      "efficiency_push": 0,
+      "efficiency_off": 112.9,
+      "efficiency_def": 111.99,
+      "efficiency_pace": 98.36,
+      "reliability": {
+        "market_gap": 6.62,
+        "review_required": true,
+        "parlay_eligible": false,
+        "injury_status": "reported injuries; verify lineup",
+        "injuries": [
+          {
+            "player": "Kon Knueppel",
+            "team": "Charlotte Hornets",
+            "status": "Out"
+          },
+          {
+            "player": "Coby White",
+            "team": "Charlotte Hornets",
+            "status": "Out"
+          },
+          {
+            "player": "Jaylon Tyson",
+            "team": "Cleveland Cavaliers",
+            "status": "Out"
+          },
+          {
+            "player": "Jarrett Allen",
+            "team": "Cleveland Cavaliers",
+            "status": "Day-To-Day"
+          },
+          {
+            "player": "Ernest Udeh Jr.",
+            "team": "Cleveland Cavaliers",
+            "status": "Day-To-Day"
+          },
+          {
+            "player": "Nae'Qwan Tomlin",
+            "team": "Cleveland Cavaliers",
+            "status": "Out"
+          }
+        ],
+        "source": "ESPN public injury feed; not official participation",
+        "manual_availability_check_required": true
+      },
+      "injury_shadow_status": "unavailable",
+      "sport": "NBA",
+      "captured": "2027-01-02T03:30:36.220195+00:00",
+      "result": "pending",
+      "archived_agreement": "All agree",
+      "archived_challenger_count": 2,
+      "market_reference": {
+        "team": "Cleveland Cavaliers",
+        "line": null,
+        "odds": -134,
+        "market_probability": 0.550657
+      }
+    },
+    {
+      "event_id": "52c3d3c0342683f1f7798a376a252ea6",
+      "home": "Charlotte Hornets",
+      "away": "Cleveland Cavaliers",
+      "start": "2027-01-02T18:10:00Z",
+      "book": "fanduel",
+      "market": "spreads",
+      "team": "Charlotte Hornets",
+      "line": 2.5,
+      "odds": -115,
+      "market_probability": 0.510834,
+      "projected_margin": 4.12,
+      "model_probability": 0.709542,
+      "push_probability": 0.0,
+      "model_status": "Experimental; uncalibrated",
+      "history_games": 33,
+      "shadow_margin": 3.41,
+      "shadow_probability": 0.688733,
+      "shadow_rest_adjustment": 0,
+      "shadow_venue_adjustment": -0.72,
+      "efficiency_margin": 3.9,
+      "efficiency_probability": 0.703065,
+      "efficiency_push": 0,
+      "efficiency_off": 112.9,
+      "efficiency_def": 111.99,
+      "efficiency_pace": 98.36,
+      "reliability": {
+        "market_gap": 6.62,
+        "review_required": true,
+        "parlay_eligible": false,
+        "injury_status": "reported injuries; verify lineup",
+        "injuries": [
+          {
+            "player": "Kon Knueppel",
+            "team": "Charlotte Hornets",
+            "status": "Out"
+          },
+          {
+            "player": "Coby White",
+            "team": "Charlotte Hornets",
+            "status": "Out"
+          },
+          {
+            "player": "Jaylon Tyson",
+            "team": "Cleveland Cavaliers",
+            "status": "Out"
+          },
+          {
+            "player": "Jarrett Allen",
+            "team": "Cleveland Cavaliers",
+            "status": "Day-To-Day"
+          },
+          {
+            "player": "Ernest Udeh Jr.",
+            "team": "Cleveland Cavaliers",
+            "status": "Day-To-Day"
+          },
+          {
+            "player": "Nae'Qwan Tomlin",
+            "team": "Cleveland Cavaliers",
+            "status": "Out"
+          }
+        ],
+        "source": "ESPN public injury feed; not official participation",
+        "manual_availability_check_required": true
+      },
+      "injury_shadow_status": "unavailable",
+      "sport": "NBA",
+      "captured": "2027-01-02T03:30:36.220195+00:00",
+      "result": "pending",
+      "archived_agreement": "All agree",
+      "archived_challenger_count": 2,
+      "market_reference": {
+        "team": "Charlotte Hornets",
+        "line": 2.5,
+        "odds": -115,
+        "market_probability": 0.510834
+      }
+    },
+    {
+      "event_id": "52c3d3c0342683f1f7798a376a252ea6",
+      "home": "Charlotte Hornets",
+      "away": "Cleveland Cavaliers",
+      "start": "2027-01-02T18:10:00Z",
+      "book": "draftkings",
+      "market": "h2h",
+      "team": "Charlotte Hornets",
+      "line": null,
+      "odds": 124,
+      "market_probability": 0.428611,
+      "projected_margin": 4.12,
+      "model_probability": 0.634469,
+      "push_probability": 0.0,
+      "model_status": "Experimental; uncalibrated",
+      "history_games": 33,
+      "shadow_margin": 3.41,
+      "shadow_probability": 0.611767,
+      "shadow_rest_adjustment": 0,
+      "shadow_venue_adjustment": -0.72,
+      "efficiency_margin": 3.9,
+      "efficiency_probability": 0.627373,
+      "efficiency_push": 0,
+      "efficiency_off": 112.9,
+      "efficiency_def": 111.99,
+      "efficiency_pace": 98.36,
+      "reliability": {
+        "market_gap": 6.62,
+        "review_required": true,
+        "parlay_eligible": false,
+        "injury_status": "reported injuries; verify lineup",
+        "injuries": [
+          {
+            "player": "Kon Knueppel",
+            "team": "Charlotte Hornets",
+            "status": "Out"
+          },
+          {
+            "player": "Coby White",
+            "team": "Charlotte Hornets",
+            "status": "Out"
+          },
+          {
+            "player": "Jaylon Tyson",
+            "team": "Cleveland Cavaliers",
+            "status": "Out"
+          },
+          {
+            "player": "Jarrett Allen",
+            "team": "Cleveland Cavaliers",
+            "status": "Day-To-Day"
+          },
+          {
+            "player": "Ernest Udeh Jr.",
+            "team": "Cleveland Cavaliers",
+            "status": "Day-To-Day"
+          },
+          {
+            "player": "Nae'Qwan Tomlin",
+            "team": "Cleveland Cavaliers",
+            "status": "Out"
+          }
+        ],
+        "source": "ESPN public injury feed; not official participation",
+        "manual_availability_check_required": true
+      },
+      "injury_shadow_status": "unavailable",
+      "sport": "NBA",
+      "captured": "2027-01-02T03:30:36.220195+00:00",
+      "result": "pending",
+      "archived_agreement": "All agree",
+      "archived_challenger_count": 2,
+      "market_reference": {
+        "team": "Cleveland Cavaliers",
+        "line": null,
+        "odds": -147,
+        "market_probability": 0.571389
+      }
+    },
+    {
+      "event_id": "52c3d3c0342683f1f7798a376a252ea6",
+      "home": "Charlotte Hornets",
+      "away": "Cleveland Cavaliers",
+      "start": "2027-01-02T18:10:00Z",
+      "book": "draftkings",
+      "market": "spreads",
+      "team": "Charlotte Hornets",
+      "line": 2.5,
+      "odds": -105,
+      "market_probability": 0.489166,
+      "projected_margin": 4.12,
+      "model_probability": 0.709542,
+      "push_probability": 0.0,
+      "model_status": "Experimental; uncalibrated",
+      "history_games": 33,
+      "shadow_margin": 3.41,
+      "shadow_probability": 0.688733,
+      "shadow_rest_adjustment": 0,
+      "shadow_venue_adjustment": -0.72,
+      "efficiency_margin": 3.9,
+      "efficiency_probability": 0.703065,
+      "efficiency_push": 0,
+      "efficiency_off": 112.9,
+      "efficiency_def": 111.99,
+      "efficiency_pace": 98.36,
+      "reliability": {
+        "market_gap": 6.62,
+        "review_required": true,
+        "parlay_eligible": false,
+        "injury_status": "reported injuries; verify lineup",
+        "injuries": [
+          {
+            "player": "Kon Knueppel",
+            "team": "Charlotte Hornets",
+            "status": "Out"
+          },
+          {
+            "player": "Coby White",
+            "team": "Charlotte Hornets",
+            "status": "Out"
+          },
+          {
+            "player": "Jaylon Tyson",
+            "team": "Cleveland Cavaliers",
+            "status": "Out"
+          },
+          {
+            "player": "Jarrett Allen",
+            "team": "Cleveland Cavaliers",
+            "status": "Day-To-Day"
+          },
+          {
+            "player": "Ernest Udeh Jr.",
+            "team": "Cleveland Cavaliers",
+            "status": "Day-To-Day"
+          },
+          {
+            "player": "Nae'Qwan Tomlin",
+            "team": "Cleveland Cavaliers",
+            "status": "Out"
+          }
+        ],
+        "source": "ESPN public injury feed; not official participation",
+        "manual_availability_check_required": true
+      },
+      "injury_shadow_status": "unavailable",
+      "sport": "NBA",
+      "captured": "2027-01-02T03:30:36.220195+00:00",
+      "result": "pending",
+      "archived_agreement": "All agree",
+      "archived_challenger_count": 2,
+      "market_reference": {
+        "team": "Cleveland Cavaliers",
+        "line": -2.5,
+        "odds": -115,
+        "market_probability": 0.510834
+      }
+    },
+    {
+      "event_id": "8d6588822c9860e0e6caa1e7dc4f0d7f",
+      "home": "Denver Nuggets",
+      "away": "New York Knicks",
+      "start": "2027-01-02T22:10:00Z",
+      "book": "fanduel",
+      "market": "h2h",
+      "team": "Denver Nuggets",
+      "line": null,
+      "odds": -205,
+      "market_probability": 0.646418,
+      "projected_margin": 6.55,
+      "model_probability": 0.707397,
+      "push_probability": 0.0,
+      "model_status": "Experimental; uncalibrated",
+      "history_games": 32,
+      "shadow_margin": 5.86,
+      "shadow_probability": 0.687468,
+      "shadow_rest_adjustment": 0,
+      "shadow_venue_adjustment": -0.69,
+      "efficiency_margin": 5.96,
+      "efficiency_probability": 0.690386,
+      "efficiency_push": 0,
+      "efficiency_off": 113.39,
+      "efficiency_def": 110.45,
+      "efficiency_pace": 100.15,
+      "reliability": {
+        "market_gap": 1.05,
+        "review_required": false,
+        "parlay_eligible": true,
+        "injury_status": "reported injuries; verify lineup",
+        "injuries": [
+          {
+            "player": "Kris Dunn",
+            "team": "Denver Nuggets",
+            "status": "Suspension"
+          },
+          {
+            "player": "Derrick Jones Jr.",
+            "team": "Denver Nuggets",
+            "status": "Out"
+          },
+          {
+            "player": "Rui Hachimura",
+            "team": "Denver Nuggets",
+            "status": "Out"
+          },
+          {
+            "player": "Spencer Jones",
+            "team": "Denver Nuggets",
+            "status": "Out"
+          },
+          {
+            "player": "Landry Shamet",
+            "team": "New York Knicks",
+            "status": "Day-To-Day"
+          },
+          {
+            "player": "Jordan Clarkson",
+            "team": "New York Knicks",
+            "status": "Out"
+          },
+          {
+            "player": "OG Anunoby",
+            "team": "New York Knicks",
+            "status": "Day-To-Day"
+          },
+          {
+            "player": "Miles McBride",
+            "team": "New York Knicks",
+            "status": "Out"
+          },
+          {
+            "player": "Mohamed Diawara",
+            "team": "New York Knicks",
+            "status": "Out"
+          },
+          {
+            "player": "Tyler Nickel",
+            "team": "New York Knicks",
+            "status": "Day-To-Day"
+          }
+        ],
+        "source": "ESPN public injury feed; not official participation",
+        "manual_availability_check_required": true
+      },
+      "injury_shadow_status": "unavailable",
+      "sport": "NBA",
+      "captured": "2027-01-02T03:30:36.220195+00:00",
+      "result": "pending",
+      "archived_agreement": "All agree",
+      "archived_challenger_count": 2,
+      "market_reference": {
+        "team": "Denver Nuggets",
+        "line": null,
+        "odds": -205,
+        "market_probability": 0.646418
+      }
+    },
+    {
+      "event_id": "8d6588822c9860e0e6caa1e7dc4f0d7f",
+      "home": "Denver Nuggets",
+      "away": "New York Knicks",
+      "start": "2027-01-02T22:10:00Z",
+      "book": "fanduel",
+      "market": "spreads",
+      "team": "Denver Nuggets",
+      "line": -5.5,
+      "odds": -106,
+      "market_probability": 0.491336,
+      "projected_margin": 6.55,
+      "model_probability": 0.534848,
+      "push_probability": 0.0,
+      "model_status": "Experimental; uncalibrated",
+      "history_games": 32,
+      "shadow_margin": 5.86,
+      "shadow_probability": 0.512107,
+      "shadow_rest_adjustment": 0,
+      "shadow_venue_adjustment": -0.69,
+      "efficiency_margin": 5.96,
+      "efficiency_probability": 0.515399,
+      "efficiency_push": 0,
+      "efficiency_off": 113.39,
+      "efficiency_def": 110.45,
+      "efficiency_pace": 100.15,
+      "reliability": {
+        "market_gap": 1.05,
+        "review_required": false,
+        "parlay_eligible": true,
+        "injury_status": "reported injuries; verify lineup",
+        "injuries": [
+          {
+            "player": "Kris Dunn",
+            "team": "Denver Nuggets",
+            "status": "Suspension"
+          },
+          {
+            "player": "Derrick Jones Jr.",
+            "team": "Denver Nuggets",
+            "status": "Out"
+          },
+          {
+            "player": "Rui Hachimura",
+            "team": "Denver Nuggets",
+            "status": "Out"
+          },
+          {
+            "player": "Spencer Jones",
+            "team": "Denver Nuggets",
+            "status": "Out"
+          },
+          {
+            "player": "Landry Shamet",
+            "team": "New York Knicks",
+            "status": "Day-To-Day"
+          },
+          {
+            "player": "Jordan Clarkson",
+            "team": "New York Knicks",
+            "status": "Out"
+          },
+          {
+            "player": "OG Anunoby",
+            "team": "New York Knicks",
+            "status": "Day-To-Day"
+          },
+          {
+            "player": "Miles McBride",
+            "team": "New York Knicks",
+            "status": "Out"
+          },
+          {
+            "player": "Mohamed Diawara",
+            "team": "New York Knicks",
+            "status": "Out"
+          },
+          {
+            "player": "Tyler Nickel",
+            "team": "New York Knicks",
+            "status": "Day-To-Day"
+          }
+        ],
+        "source": "ESPN public injury feed; not official participation",
+        "manual_availability_check_required": true
+      },
+      "injury_shadow_status": "unavailable",
+      "sport": "NBA",
+      "captured": "2027-01-02T03:30:36.220195+00:00",
+      "result": "pending",
+      "archived_agreement": "All agree",
+      "archived_challenger_count": 2,
+      "market_reference": {
+        "team": "New York Knicks",
+        "line": 5.5,
+        "odds": -114,
+        "market_probability": 0.508664
+      }
+    },
+    {
+      "event_id": "8d6588822c9860e0e6caa1e7dc4f0d7f",
+      "home": "Denver Nuggets",
+      "away": "New York Knicks",
+      "start": "2027-01-02T22:10:00Z",
+      "book": "draftkings",
+      "market": "h2h",
+      "team": "Denver Nuggets",
+      "line": null,
+      "odds": -191,
+      "market_probability": 0.630523,
+      "projected_margin": 6.55,
+      "model_probability": 0.707397,
+      "push_probability": 0.0,
+      "model_status": "Experimental; uncalibrated",
+      "history_games": 32,
+      "shadow_margin": 5.86,
+      "shadow_probability": 0.687468,
+      "shadow_rest_adjustment": 0,
+      "shadow_venue_adjustment": -0.69,
+      "efficiency_margin": 5.96,
+      "efficiency_probability": 0.690386,
+      "efficiency_push": 0,
+      "efficiency_off": 113.39,
+      "efficiency_def": 110.45,
+      "efficiency_pace": 100.15,
+      "reliability": {
+        "market_gap": 1.05,
+        "review_required": false,
+        "parlay_eligible": true,
+        "injury_status": "reported injuries; verify lineup",
+        "injuries": [
+          {
+            "player": "Kris Dunn",
+            "team": "Denver Nuggets",
+            "status": "Suspension"
+          },
+          {
+            "player": "Derrick Jones Jr.",
+            "team": "Denver Nuggets",
+            "status": "Out"
+          },
+          {
+            "player": "Rui Hachimura",
+            "team": "Denver Nuggets",
+            "status": "Out"
+          },
+          {
+            "player": "Spencer Jones",
+            "team": "Denver Nuggets",
+            "status": "Out"
+          },
+          {
+            "player": "Landry Shamet",
+            "team": "New York Knicks",
+            "status": "Day-To-Day"
+          },
+          {
+            "player": "Jordan Clarkson",
+            "team": "New York Knicks",
+            "status": "Out"
+          },
+          {
+            "player": "OG Anunoby",
+            "team": "New York Knicks",
+            "status": "Day-To-Day"
+          },
+          {
+            "player": "Miles McBride",
+            "team": "New York Knicks",
+            "status": "Out"
+          },
+          {
+            "player": "Mohamed Diawara",
+            "team": "New York Knicks",
+            "status": "Out"
+          },
+          {
+            "player": "Tyler Nickel",
+            "team": "New York Knicks",
+            "status": "Day-To-Day"
+          }
+        ],
+        "source": "ESPN public injury feed; not official participation",
+        "manual_availability_check_required": true
+      },
+      "injury_shadow_status": "unavailable",
+      "sport": "NBA",
+      "captured": "2027-01-02T03:30:36.220195+00:00",
+      "result": "pending",
+      "archived_agreement": "All agree",
+      "archived_challenger_count": 2,
+      "market_reference": {
+        "team": "Denver Nuggets",
+        "line": null,
+        "odds": -191,
+        "market_probability": 0.630523
+      }
+    },
+    {
+      "event_id": "8d6588822c9860e0e6caa1e7dc4f0d7f",
+      "home": "Denver Nuggets",
+      "away": "New York Knicks",
+      "start": "2027-01-02T22:10:00Z",
+      "book": "draftkings",
+      "market": "spreads",
+      "team": "Denver Nuggets",
+      "line": -4.5,
+      "odds": -112,
+      "market_probability": 0.50433,
+      "projected_margin": 6.55,
+      "model_probability": 0.567808,
+      "push_probability": 0.0,
+      "model_status": "Experimental; uncalibrated",
+      "history_games": 32,
+      "shadow_margin": 5.86,
+      "shadow_probability": 0.545257,
+      "shadow_rest_adjustment": 0,
+      "shadow_venue_adjustment": -0.69,
+      "efficiency_margin": 5.96,
+      "efficiency_probability": 0.548528,
+      "efficiency_push": 0,
+      "efficiency_off": 113.39,
+      "efficiency_def": 110.45,
+      "efficiency_pace": 100.15,
+      "reliability": {
+        "market_gap": 1.05,
+        "review_required": false,
+        "parlay_eligible": true,
+        "injury_status": "reported injuries; verify lineup",
+        "injuries": [
+          {
+            "player": "Kris Dunn",
+            "team": "Denver Nuggets",
+            "status": "Suspension"
+          },
+          {
+            "player": "Derrick Jones Jr.",
+            "team": "Denver Nuggets",
+            "status": "Out"
+          },
+          {
+            "player": "Rui Hachimura",
+            "team": "Denver Nuggets",
+            "status": "Out"
+          },
+          {
+            "player": "Spencer Jones",
+            "team": "Denver Nuggets",
+            "status": "Out"
+          },
+          {
+            "player": "Landry Shamet",
+            "team": "New York Knicks",
+            "status": "Day-To-Day"
+          },
+          {
+            "player": "Jordan Clarkson",
+            "team": "New York Knicks",
+            "status": "Out"
+          },
+          {
+            "player": "OG Anunoby",
+            "team": "New York Knicks",
+            "status": "Day-To-Day"
+          },
+          {
+            "player": "Miles McBride",
+            "team": "New York Knicks",
+            "status": "Out"
+          },
+          {
+            "player": "Mohamed Diawara",
+            "team": "New York Knicks",
+            "status": "Out"
+          },
+          {
+            "player": "Tyler Nickel",
+            "team": "New York Knicks",
+            "status": "Day-To-Day"
+          }
+        ],
+        "source": "ESPN public injury feed; not official participation",
+        "manual_availability_check_required": true
+      },
+      "injury_shadow_status": "unavailable",
+      "sport": "NBA",
+      "captured": "2027-01-02T03:30:36.220195+00:00",
+      "result": "pending",
+      "archived_agreement": "All agree",
+      "archived_challenger_count": 2,
+      "market_reference": {
+        "team": "Denver Nuggets",
+        "line": -4.5,
+        "odds": -112,
+        "market_probability": 0.50433
+      }
+    },
+    {
+      "event_id": "b5d81f5defb6f0f0b18af7d1fd1e1a69",
+      "home": "Indiana Pacers",
+      "away": "Minnesota Timberwolves",
+      "start": "2027-01-03T00:10:00Z",
+      "book": "fanduel",
+      "market": "h2h",
+      "team": "Indiana Pacers",
+      "line": null,
+      "odds": 112,
+      "market_probability": 0.453267,
+      "projected_margin": 0.92,
+      "model_probability": 0.530613,
+      "push_probability": 0.0,
+      "model_status": "Experimental; uncalibrated",
+      "history_games": 34,
+      "shadow_margin": 0.19,
+      "shadow_probability": 0.506186,
+      "shadow_rest_adjustment": 0,
+      "shadow_venue_adjustment": -0.74,
+      "efficiency_margin": 0.57,
+      "efficiency_probability": 0.51889,
+      "efficiency_push": 0,
+      "efficiency_off": 113.01,
+      "efficiency_def": 112.57,
+      "efficiency_pace": 101.21,
+      "reliability": {
+        "market_gap": 3.42,
+        "review_required": false,
+        "parlay_eligible": true,
+        "injury_status": "reported injuries; verify lineup",
+        "injuries": [
+          {
+            "player": "Quenton Jackson",
+            "team": "Indiana Pacers",
+            "status": "Out"
+          },
+          {
+            "player": "Tyrese Haliburton",
+            "team": "Indiana Pacers",
+            "status": "Out"
+          },
+          {
+            "player": "Ben Sheppard",
+            "team": "Indiana Pacers",
+            "status": "Out"
+          },
+          {
+            "player": "Terrence Shannon Jr.",
+            "team": "Minnesota Timberwolves",
+            "status": "Out"
+          },
+          {
+            "player": "Bones Hyland",
+            "team": "Minnesota Timberwolves",
+            "status": "Out"
+          },
+          {
+            "player": "Jaylen Clark",
+            "team": "Minnesota Timberwolves",
+            "status": "Out"
+          },
+          {
+            "player": "Jonathan Kuminga",
+            "team": "Minnesota Timberwolves",
+            "status": "Out"
+          },
+          {
+            "player": "Joan Beringer",
+            "team": "Minnesota Timberwolves",
+            "status": "Out"
+          },
+          {
+            "player": "Anthony Edwards",
+            "team": "Minnesota Timberwolves",
+            "status": "Out"
+          }
+        ],
+        "source": "ESPN public injury feed; not official participation",
+        "manual_availability_check_required": true
+      },
+      "injury_shadow_status": "unavailable",
+      "sport": "NBA",
+      "captured": "2027-01-02T03:30:36.220195+00:00",
+      "result": "pending",
+      "archived_agreement": "All agree",
+      "archived_challenger_count": 2,
+      "market_reference": {
+        "team": "Minnesota Timberwolves",
+        "line": null,
+        "odds": -132,
+        "market_probability": 0.546733
+      }
+    },
+    {
+      "event_id": "b5d81f5defb6f0f0b18af7d1fd1e1a69",
+      "home": "Indiana Pacers",
+      "away": "Minnesota Timberwolves",
+      "start": "2027-01-03T00:10:00Z",
+      "book": "fanduel",
+      "market": "spreads",
+      "team": "Indiana Pacers",
+      "line": 2.5,
+      "odds": -110,
+      "market_probability": 0.5,
+      "projected_margin": 0.92,
+      "model_probability": 0.612233,
+      "push_probability": 0.0,
+      "model_status": "Experimental; uncalibrated",
+      "history_games": 34,
+      "shadow_margin": 0.19,
+      "shadow_probability": 0.588559,
+      "shadow_rest_adjustment": 0,
+      "shadow_venue_adjustment": -0.74,
+      "efficiency_margin": 0.57,
+      "efficiency_probability": 0.600909,
+      "efficiency_push": 0,
+      "efficiency_off": 113.01,
+      "efficiency_def": 112.57,
+      "efficiency_pace": 101.21,
+      "reliability": {
+        "market_gap": 3.42,
+        "review_required": false,
+        "parlay_eligible": true,
+        "injury_status": "reported injuries; verify lineup",
+        "injuries": [
+          {
+            "player": "Quenton Jackson",
+            "team": "Indiana Pacers",
+            "status": "Out"
+          },
+          {
+            "player": "Tyrese Haliburton",
+            "team": "Indiana Pacers",
+            "status": "Out"
+          },
+          {
+            "player": "Ben Sheppard",
+            "team": "Indiana Pacers",
+            "status": "Out"
+          },
+          {
+            "player": "Terrence Shannon Jr.",
+            "team": "Minnesota Timberwolves",
+            "status": "Out"
+          },
+          {
+            "player": "Bones Hyland",
+            "team": "Minnesota Timberwolves",
+            "status": "Out"
+          },
+          {
+            "player": "Jaylen Clark",
+            "team": "Minnesota Timberwolves",
+            "status": "Out"
+          },
+          {
+            "player": "Jonathan Kuminga",
+            "team": "Minnesota Timberwolves",
+            "status": "Out"
+          },
+          {
+            "player": "Joan Beringer",
+            "team": "Minnesota Timberwolves",
+            "status": "Out"
+          },
+          {
+            "player": "Anthony Edwards",
+            "team": "Minnesota Timberwolves",
+            "status": "Out"
+          }
+        ],
+        "source": "ESPN public injury feed; not official participation",
+        "manual_availability_check_required": true
+      },
+      "injury_shadow_status": "unavailable",
+      "sport": "NBA",
+      "captured": "2027-01-02T03:30:36.220195+00:00",
+      "result": "pending",
+      "archived_agreement": "All agree",
+      "archived_challenger_count": 2,
+      "market_reference": {
+        "team": "Minnesota Timberwolves",
+        "line": -2.5,
+        "odds": -110,
+        "market_probability": 0.5
+      }
+    },
+    {
+      "event_id": "b5d81f5defb6f0f0b18af7d1fd1e1a69",
+      "home": "Indiana Pacers",
+      "away": "Minnesota Timberwolves",
+      "start": "2027-01-03T00:10:00Z",
+      "book": "draftkings",
+      "market": "h2h",
+      "team": "Indiana Pacers",
+      "line": null,
+      "odds": 124,
+      "market_probability": 0.428611,
+      "projected_margin": 0.92,
+      "model_probability": 0.530613,
+      "push_probability": 0.0,
+      "model_status": "Experimental; uncalibrated",
+      "history_games": 34,
+      "shadow_margin": 0.19,
+      "shadow_probability": 0.506186,
+      "shadow_rest_adjustment": 0,
+      "shadow_venue_adjustment": -0.74,
+      "efficiency_margin": 0.57,
+      "efficiency_probability": 0.51889,
+      "efficiency_push": 0,
+      "efficiency_off": 113.01,
+      "efficiency_def": 112.57,
+      "efficiency_pace": 101.21,
+      "reliability": {
+        "market_gap": 3.42,
+        "review_required": false,
+        "parlay_eligible": true,
+        "injury_status": "reported injuries; verify lineup",
+        "injuries": [
+          {
+            "player": "Quenton Jackson",
+            "team": "Indiana Pacers",
+            "status": "Out"
+          },
+          {
+            "player": "Tyrese Haliburton",
+            "team": "Indiana Pacers",
+            "status": "Out"
+          },
+          {
+            "player": "Ben Sheppard",
+            "team": "Indiana Pacers",
+            "status": "Out"
+          },
+          {
+            "player": "Terrence Shannon Jr.",
+            "team": "Minnesota Timberwolves",
+            "status": "Out"
+          },
+          {
+            "player": "Bones Hyland",
+            "team": "Minnesota Timberwolves",
+            "status": "Out"
+          },
+          {
+            "player": "Jaylen Clark",
+            "team": "Minnesota Timberwolves",
+            "status": "Out"
+          },
+          {
+            "player": "Jonathan Kuminga",
+            "team": "Minnesota Timberwolves",
+            "status": "Out"
+          },
+          {
+            "player": "Joan Beringer",
+            "team": "Minnesota Timberwolves",
+            "status": "Out"
+          },
+          {
+            "player": "Anthony Edwards",
+            "team": "Minnesota Timberwolves",
+            "status": "Out"
+          }
+        ],
+        "source": "ESPN public injury feed; not official participation",
+        "manual_availability_check_required": true
+      },
+      "injury_shadow_status": "unavailable",
+      "sport": "NBA",
+      "captured": "2027-01-02T03:30:36.220195+00:00",
+      "result": "pending",
+      "archived_agreement": "All agree",
+      "archived_challenger_count": 2,
+      "market_reference": {
+        "team": "Minnesota Timberwolves",
+        "line": null,
+        "odds": -147,
+        "market_probability": 0.571389
+      }
+    },
+    {
+      "event_id": "b5d81f5defb6f0f0b18af7d1fd1e1a69",
+      "home": "Indiana Pacers",
+      "away": "Minnesota Timberwolves",
+      "start": "2027-01-03T00:10:00Z",
+      "book": "draftkings",
+      "market": "spreads",
+      "team": "Indiana Pacers",
+      "line": 3.5,
+      "odds": -118,
+      "market_probability": 0.516161,
+      "projected_margin": 0.92,
+      "model_probability": 0.643741,
+      "push_probability": 0.0,
+      "model_status": "Experimental; uncalibrated",
+      "history_games": 34,
+      "shadow_margin": 0.19,
+      "shadow_probability": 0.620644,
+      "shadow_rest_adjustment": 0,
+      "shadow_venue_adjustment": -0.74,
+      "efficiency_margin": 0.57,
+      "efficiency_probability": 0.632708,
+      "efficiency_push": 0,
+      "efficiency_off": 113.01,
+      "efficiency_def": 112.57,
+      "efficiency_pace": 101.21,
+      "reliability": {
+        "market_gap": 3.42,
+        "review_required": false,
+        "parlay_eligible": true,
+        "injury_status": "reported injuries; verify lineup",
+        "injuries": [
+          {
+            "player": "Quenton Jackson",
+            "team": "Indiana Pacers",
+            "status": "Out"
+          },
+          {
+            "player": "Tyrese Haliburton",
+            "team": "Indiana Pacers",
+            "status": "Out"
+          },
+          {
+            "player": "Ben Sheppard",
+            "team": "Indiana Pacers",
+            "status": "Out"
+          },
+          {
+            "player": "Terrence Shannon Jr.",
+            "team": "Minnesota Timberwolves",
+            "status": "Out"
+          },
+          {
+            "player": "Bones Hyland",
+            "team": "Minnesota Timberwolves",
+            "status": "Out"
+          },
+          {
+            "player": "Jaylen Clark",
+            "team": "Minnesota Timberwolves",
+            "status": "Out"
+          },
+          {
+            "player": "Jonathan Kuminga",
+            "team": "Minnesota Timberwolves",
+            "status": "Out"
+          },
+          {
+            "player": "Joan Beringer",
+            "team": "Minnesota Timberwolves",
+            "status": "Out"
+          },
+          {
+            "player": "Anthony Edwards",
+            "team": "Minnesota Timberwolves",
+            "status": "Out"
+          }
+        ],
+        "source": "ESPN public injury feed; not official participation",
+        "manual_availability_check_required": true
+      },
+      "injury_shadow_status": "unavailable",
+      "sport": "NBA",
+      "captured": "2027-01-02T03:30:36.220195+00:00",
+      "result": "pending",
+      "archived_agreement": "All agree",
+      "archived_challenger_count": 2,
+      "market_reference": {
+        "team": "Indiana Pacers",
+        "line": 3.5,
+        "odds": -118,
+        "market_probability": 0.516161
+      }
+    },
+    {
+      "event_id": "96a3741b1258a8a7e316ccab01eeb271",
+      "home": "New Orleans Pelicans",
+      "away": "Miami Heat",
+      "start": "2027-01-03T00:10:00Z",
+      "book": "fanduel",
+      "market": "h2h",
+      "team": "Miami Heat",
+      "line": null,
+      "odds": -235,
+      "market_probability": 0.673457,
+      "projected_margin": 1.24,
+      "model_probability": 0.541034,
+      "push_probability": 0.0,
+      "model_status": "Experimental; uncalibrated",
+      "history_games": 34,
+      "shadow_margin": 1.73,
+      "shadow_probability": 0.557216,
+      "shadow_rest_adjustment": 0,
+      "shadow_venue_adjustment": 0.49,
+      "efficiency_margin": 1.21,
+      "efficiency_probability": 0.540061,
+      "efficiency_push": 0,
+      "efficiency_off": 112.1,
+      "efficiency_def": 114.11,
+      "efficiency_pace": 101.43,
+      "reliability": {
+        "market_gap": 5.26,
+        "review_required": false,
+        "parlay_eligible": true,
+        "injury_status": "reported injuries; verify lineup",
+        "injuries": [
+          {
+            "player": "Herbert Jones",
+            "team": "New Orleans Pelicans",
+            "status": "Day-To-Day"
+          },
+          {
+            "player": "Saddiq Bey",
+            "team": "New Orleans Pelicans",
+            "status": "Day-To-Day"
+          },
+          {
+            "player": "Zion Williamson",
+            "team": "New Orleans Pelicans",
+            "status": "Day-To-Day"
+          },
+          {
+            "player": "Michael Porter Jr.",
+            "team": "New Orleans Pelicans",
+            "status": "Day-To-Day"
+          },
+          {
+            "player": "Pelle Larsson",
+            "team": "Miami Heat",
+            "status": "Day-To-Day"
+          },
+          {
+            "player": "Tim Hardaway Jr.",
+            "team": "Miami Heat",
+            "status": "Day-To-Day"
+          }
+        ],
+        "source": "ESPN public injury feed; not official participation",
+        "manual_availability_check_required": true
+      },
+      "injury_shadow_status": "unavailable",
+      "sport": "NBA",
+      "captured": "2027-01-02T03:30:36.220195+00:00",
+      "result": "pending",
+      "archived_agreement": "All agree",
+      "archived_challenger_count": 2,
+      "market_reference": {
+        "team": "Miami Heat",
+        "line": null,
+        "odds": -235,
+        "market_probability": 0.673457
+      }
+    },
+    {
+      "event_id": "96a3741b1258a8a7e316ccab01eeb271",
+      "home": "New Orleans Pelicans",
+      "away": "Miami Heat",
+      "start": "2027-01-03T00:10:00Z",
+      "book": "fanduel",
+      "market": "spreads",
+      "team": "New Orleans Pelicans",
+      "line": 6.5,
+      "odds": -115,
+      "market_probability": 0.510834,
+      "projected_margin": -1.24,
+      "model_probability": 0.669534,
+      "push_probability": 0.0,
+      "model_status": "Experimental; uncalibrated",
+      "history_games": 34,
+      "shadow_margin": -1.73,
+      "shadow_probability": 0.654594,
+      "shadow_rest_adjustment": 0,
+      "shadow_venue_adjustment": -0.49,
+      "efficiency_margin": -1.21,
+      "efficiency_probability": 0.670422,
+      "efficiency_push": 0,
+      "efficiency_off": 107.0,
+      "efficiency_def": 112.66,
+      "efficiency_pace": 101.43,
+      "reliability": {
+        "market_gap": 5.26,
+        "review_required": false,
+        "parlay_eligible": true,
+        "injury_status": "reported injuries; verify lineup",
+        "injuries": [
+          {
+            "player": "Herbert Jones",
+            "team": "New Orleans Pelicans",
+            "status": "Day-To-Day"
+          },
+          {
+            "player": "Saddiq Bey",
+            "team": "New Orleans Pelicans",
+            "status": "Day-To-Day"
+          },
+          {
+            "player": "Zion Williamson",
+            "team": "New Orleans Pelicans",
+            "status": "Day-To-Day"
+          },
+          {
+            "player": "Michael Porter Jr.",
+            "team": "New Orleans Pelicans",
+            "status": "Day-To-Day"
+          },
+          {
+            "player": "Pelle Larsson",
+            "team": "Miami Heat",
+            "status": "Day-To-Day"
+          },
+          {
+            "player": "Tim Hardaway Jr.",
+            "team": "Miami Heat",
+            "status": "Day-To-Day"
+          }
+        ],
+        "source": "ESPN public injury feed; not official participation",
+        "manual_availability_check_required": true
+      },
+      "injury_shadow_status": "unavailable",
+      "sport": "NBA",
+      "captured": "2027-01-02T03:30:36.220195+00:00",
+      "result": "pending",
+      "archived_agreement": "All agree",
+      "archived_challenger_count": 2,
+      "market_reference": {
+        "team": "New Orleans Pelicans",
+        "line": 6.5,
+        "odds": -115,
+        "market_probability": 0.510834
+      }
+    },
+    {
+      "event_id": "96a3741b1258a8a7e316ccab01eeb271",
+      "home": "New Orleans Pelicans",
+      "away": "Miami Heat",
+      "start": "2027-01-03T00:10:00Z",
+      "book": "draftkings",
+      "market": "h2h",
+      "team": "Miami Heat",
+      "line": null,
+      "odds": -225,
+      "market_probability": 0.66443,
+      "projected_margin": 1.24,
+      "model_probability": 0.541034,
+      "push_probability": 0.0,
+      "model_status": "Experimental; uncalibrated",
+      "history_games": 34,
+      "shadow_margin": 1.73,
+      "shadow_probability": 0.557216,
+      "shadow_rest_adjustment": 0,
+      "shadow_venue_adjustment": 0.49,
+      "efficiency_margin": 1.21,
+      "efficiency_probability": 0.540061,
+      "efficiency_push": 0,
+      "efficiency_off": 112.1,
+      "efficiency_def": 114.11,
+      "efficiency_pace": 101.43,
+      "reliability": {
+        "market_gap": 5.26,
+        "review_required": false,
+        "parlay_eligible": true,
+        "injury_status": "reported injuries; verify lineup",
+        "injuries": [
+          {
+            "player": "Herbert Jones",
+            "team": "New Orleans Pelicans",
+            "status": "Day-To-Day"
+          },
+          {
+            "player": "Saddiq Bey",
+            "team": "New Orleans Pelicans",
+            "status": "Day-To-Day"
+          },
+          {
+            "player": "Zion Williamson",
+            "team": "New Orleans Pelicans",
+            "status": "Day-To-Day"
+          },
+          {
+            "player": "Michael Porter Jr.",
+            "team": "New Orleans Pelicans",
+            "status": "Day-To-Day"
+          },
+          {
+            "player": "Pelle Larsson",
+            "team": "Miami Heat",
+            "status": "Day-To-Day"
+          },
+          {
+            "player": "Tim Hardaway Jr.",
+            "team": "Miami Heat",
+            "status": "Day-To-Day"
+          }
+        ],
+        "source": "ESPN public injury feed; not official participation",
+        "manual_availability_check_required": true
+      },
+      "injury_shadow_status": "unavailable",
+      "sport": "NBA",
+      "captured": "2027-01-02T03:30:36.220195+00:00",
+      "result": "pending",
+      "archived_agreement": "All agree",
+      "archived_challenger_count": 2,
+      "market_reference": {
+        "team": "Miami Heat",
+        "line": null,
+        "odds": -225,
+        "market_probability": 0.66443
+      }
+    },
+    {
+      "event_id": "96a3741b1258a8a7e316ccab01eeb271",
+      "home": "New Orleans Pelicans",
+      "away": "Miami Heat",
+      "start": "2027-01-03T00:10:00Z",
+      "book": "draftkings",
+      "market": "spreads",
+      "team": "New Orleans Pelicans",
+      "line": 5.5,
+      "odds": -103,
+      "market_probability": 0.483839,
+      "projected_margin": -1.24,
+      "model_probability": 0.638815,
+      "push_probability": 0.0,
+      "model_status": "Experimental; uncalibrated",
+      "history_games": 34,
+      "shadow_margin": -1.73,
+      "shadow_probability": 0.623399,
+      "shadow_rest_adjustment": 0,
+      "shadow_venue_adjustment": -0.49,
+      "efficiency_margin": -1.21,
+      "efficiency_probability": 0.639733,
+      "efficiency_push": 0,
+      "efficiency_off": 107.0,
+      "efficiency_def": 112.66,
+      "efficiency_pace": 101.43,
+      "reliability": {
+        "market_gap": 5.26,
+        "review_required": false,
+        "parlay_eligible": true,
+        "injury_status": "reported injuries; verify lineup",
+        "injuries": [
+          {
+            "player": "Herbert Jones",
+            "team": "New Orleans Pelicans",
+            "status": "Day-To-Day"
+          },
+          {
+            "player": "Saddiq Bey",
+            "team": "New Orleans Pelicans",
+            "status": "Day-To-Day"
+          },
+          {
+            "player": "Zion Williamson",
+            "team": "New Orleans Pelicans",
+            "status": "Day-To-Day"
+          },
+          {
+            "player": "Michael Porter Jr.",
+            "team": "New Orleans Pelicans",
+            "status": "Day-To-Day"
+          },
+          {
+            "player": "Pelle Larsson",
+            "team": "Miami Heat",
+            "status": "Day-To-Day"
+          },
+          {
+            "player": "Tim Hardaway Jr.",
+            "team": "Miami Heat",
+            "status": "Day-To-Day"
+          }
+        ],
+        "source": "ESPN public injury feed; not official participation",
+        "manual_availability_check_required": true
+      },
+      "injury_shadow_status": "unavailable",
+      "sport": "NBA",
+      "captured": "2027-01-02T03:30:36.220195+00:00",
+      "result": "pending",
+      "archived_agreement": "All agree",
+      "archived_challenger_count": 2,
+      "market_reference": {
+        "team": "Miami Heat",
+        "line": -5.5,
+        "odds": -118,
+        "market_probability": 0.516161
+      }
+    },
+    {
+      "event_id": "9d23a2619260a71988e5161681c994de",
+      "home": "Chicago Bulls",
+      "away": "Los Angeles Lakers",
+      "start": "2027-01-03T01:10:00Z",
+      "book": "fanduel",
+      "market": "h2h",
+      "team": "Chicago Bulls",
+      "line": null,
+      "odds": 230,
+      "market_probability": 0.291411,
+      "projected_margin": 0.37,
+      "model_probability": 0.51217,
+      "push_probability": 0.0,
+      "model_status": "Experimental; uncalibrated",
+      "history_games": 33,
+      "shadow_margin": -0.41,
+      "shadow_probability": 0.486361,
+      "shadow_rest_adjustment": 0,
+      "shadow_venue_adjustment": -0.78,
+      "efficiency_margin": -1.1,
+      "efficiency_probability": 0.463611,
+      "efficiency_push": 0,
+      "efficiency_off": 111.41,
+      "efficiency_def": 112.31,
+      "efficiency_pace": 101.29,
+      "reliability": {
+        "market_gap": 7.87,
+        "review_required": true,
+        "parlay_eligible": false,
+        "injury_status": "reported injuries; verify lineup",
+        "injuries": [
+          {
+            "player": "Josh Giddey",
+            "team": "Chicago Bulls",
+            "status": "Day-To-Day"
+          },
+          {
+            "player": "Tobe Awaka",
+            "team": "Chicago Bulls",
+            "status": "Day-To-Day"
+          },
+          {
+            "player": "Jalen Smith",
+            "team": "Chicago Bulls",
+            "status": "Out"
+          },
+          {
+            "player": "Walker Kessler",
+            "team": "Los Angeles Lakers",
+            "status": "Day-To-Day"
+          },
+          {
+            "player": "Chris Manon",
+            "team": "Los Angeles Lakers",
+            "status": "Day-To-Day"
+          }
+        ],
+        "source": "ESPN public injury feed; not official participation",
+        "manual_availability_check_required": true
+      },
+      "injury_shadow_status": "unavailable",
+      "sport": "NBA",
+      "captured": "2027-01-02T03:30:36.220195+00:00",
+      "result": "pending",
+      "archived_agreement": "All disagree",
+      "archived_challenger_count": 2,
+      "market_reference": {
+        "team": "Los Angeles Lakers",
+        "line": null,
+        "odds": -280,
+        "market_probability": 0.708589
+      }
+    },
+    {
+      "event_id": "9d23a2619260a71988e5161681c994de",
+      "home": "Chicago Bulls",
+      "away": "Los Angeles Lakers",
+      "start": "2027-01-03T01:10:00Z",
+      "book": "fanduel",
+      "market": "spreads",
+      "team": "Chicago Bulls",
+      "line": 7.5,
+      "odds": -115,
+      "market_probability": 0.510834,
+      "projected_margin": 0.37,
+      "model_probability": 0.743931,
+      "push_probability": 0.0,
+      "model_status": "Experimental; uncalibrated",
+      "history_games": 33,
+      "shadow_margin": -0.41,
+      "shadow_probability": 0.722675,
+      "shadow_rest_adjustment": 0,
+      "shadow_venue_adjustment": -0.78,
+      "efficiency_margin": -1.1,
+      "efficiency_probability": 0.703211,
+      "efficiency_push": 0,
+      "efficiency_off": 111.41,
+      "efficiency_def": 112.31,
+      "efficiency_pace": 101.29,
+      "reliability": {
+        "market_gap": 7.87,
+        "review_required": true,
+        "parlay_eligible": false,
+        "injury_status": "reported injuries; verify lineup",
+        "injuries": [
+          {
+            "player": "Josh Giddey",
+            "team": "Chicago Bulls",
+            "status": "Day-To-Day"
+          },
+          {
+            "player": "Tobe Awaka",
+            "team": "Chicago Bulls",
+            "status": "Day-To-Day"
+          },
+          {
+            "player": "Jalen Smith",
+            "team": "Chicago Bulls",
+            "status": "Out"
+          },
+          {
+            "player": "Walker Kessler",
+            "team": "Los Angeles Lakers",
+            "status": "Day-To-Day"
+          },
+          {
+            "player": "Chris Manon",
+            "team": "Los Angeles Lakers",
+            "status": "Day-To-Day"
+          }
+        ],
+        "source": "ESPN public injury feed; not official participation",
+        "manual_availability_check_required": true
+      },
+      "injury_shadow_status": "unavailable",
+      "sport": "NBA",
+      "captured": "2027-01-02T03:30:36.220195+00:00",
+      "result": "pending",
+      "archived_agreement": "All agree",
+      "archived_challenger_count": 2,
+      "market_reference": {
+        "team": "Chicago Bulls",
+        "line": 7.5,
+        "odds": -115,
+        "market_probability": 0.510834
+      }
+    },
+    {
+      "event_id": "9d23a2619260a71988e5161681c994de",
+      "home": "Chicago Bulls",
+      "away": "Los Angeles Lakers",
+      "start": "2027-01-03T01:10:00Z",
+      "book": "draftkings",
+      "market": "h2h",
+      "team": "Chicago Bulls",
+      "line": null,
+      "odds": 240,
+      "market_probability": 0.282546,
+      "projected_margin": 0.37,
+      "model_probability": 0.51217,
+      "push_probability": 0.0,
+      "model_status": "Experimental; uncalibrated",
+      "history_games": 33,
+      "shadow_margin": -0.41,
+      "shadow_probability": 0.486361,
+      "shadow_rest_adjustment": 0,
+      "shadow_venue_adjustment": -0.78,
+      "efficiency_margin": -1.1,
+      "efficiency_probability": 0.463611,
+      "efficiency_push": 0,
+      "efficiency_off": 111.41,
+      "efficiency_def": 112.31,
+      "efficiency_pace": 101.29,
+      "reliability": {
+        "market_gap": 7.87,
+        "review_required": true,
+        "parlay_eligible": false,
+        "injury_status": "reported injuries; verify lineup",
+        "injuries": [
+          {
+            "player": "Josh Giddey",
+            "team": "Chicago Bulls",
+            "status": "Day-To-Day"
+          },
+          {
+            "player": "Tobe Awaka",
+            "team": "Chicago Bulls",
+            "status": "Day-To-Day"
+          },
+          {
+            "player": "Jalen Smith",
+            "team": "Chicago Bulls",
+            "status": "Out"
+          },
+          {
+            "player": "Walker Kessler",
+            "team": "Los Angeles Lakers",
+            "status": "Day-To-Day"
+          },
+          {
+            "player": "Chris Manon",
+            "team": "Los Angeles Lakers",
+            "status": "Day-To-Day"
+          }
+        ],
+        "source": "ESPN public injury feed; not official participation",
+        "manual_availability_check_required": true
+      },
+      "injury_shadow_status": "unavailable",
+      "sport": "NBA",
+      "captured": "2027-01-02T03:30:36.220195+00:00",
+      "result": "pending",
+      "archived_agreement": "All disagree",
+      "archived_challenger_count": 2,
+      "market_reference": {
+        "team": "Los Angeles Lakers",
+        "line": null,
+        "odds": -295,
+        "market_probability": 0.717454
+      }
+    },
+    {
+      "event_id": "9d23a2619260a71988e5161681c994de",
+      "home": "Chicago Bulls",
+      "away": "Los Angeles Lakers",
+      "start": "2027-01-03T01:10:00Z",
+      "book": "draftkings",
+      "market": "spreads",
+      "team": "Chicago Bulls",
+      "line": 7.5,
+      "odds": -115,
+      "market_probability": 0.510834,
+      "projected_margin": 0.37,
+      "model_probability": 0.743931,
+      "push_probability": 0.0,
+      "model_status": "Experimental; uncalibrated",
+      "history_games": 33,
+      "shadow_margin": -0.41,
+      "shadow_probability": 0.722675,
+      "shadow_rest_adjustment": 0,
+      "shadow_venue_adjustment": -0.78,
+      "efficiency_margin": -1.1,
+      "efficiency_probability": 0.703211,
+      "efficiency_push": 0,
+      "efficiency_off": 111.41,
+      "efficiency_def": 112.31,
+      "efficiency_pace": 101.29,
+      "reliability": {
+        "market_gap": 7.87,
+        "review_required": true,
+        "parlay_eligible": false,
+        "injury_status": "reported injuries; verify lineup",
+        "injuries": [
+          {
+            "player": "Josh Giddey",
+            "team": "Chicago Bulls",
+            "status": "Day-To-Day"
+          },
+          {
+            "player": "Tobe Awaka",
+            "team": "Chicago Bulls",
+            "status": "Day-To-Day"
+          },
+          {
+            "player": "Jalen Smith",
+            "team": "Chicago Bulls",
+            "status": "Out"
+          },
+          {
+            "player": "Walker Kessler",
+            "team": "Los Angeles Lakers",
+            "status": "Day-To-Day"
+          },
+          {
+            "player": "Chris Manon",
+            "team": "Los Angeles Lakers",
+            "status": "Day-To-Day"
+          }
+        ],
+        "source": "ESPN public injury feed; not official participation",
+        "manual_availability_check_required": true
+      },
+      "injury_shadow_status": "unavailable",
+      "sport": "NBA",
+      "captured": "2027-01-02T03:30:36.220195+00:00",
+      "result": "pending",
+      "archived_agreement": "All agree",
+      "archived_challenger_count": 2,
+      "market_reference": {
+        "team": "Chicago Bulls",
+        "line": 7.5,
+        "odds": -115,
+        "market_probability": 0.510834
+      }
+    },
+    {
+      "event_id": "9ccc2fa4f4cd5aa99a38b73643b55eea",
+      "home": "Golden State Warriors",
+      "away": "Brooklyn Nets",
+      "start": "2027-01-03T01:40:00Z",
+      "book": "fanduel",
+      "market": "h2h",
+      "team": "Golden State Warriors",
+      "line": null,
+      "odds": -350,
+      "market_probability": 0.747191,
+      "projected_margin": 2.32,
+      "model_probability": 0.576678,
+      "push_probability": 0.0,
+      "model_status": "Experimental; uncalibrated",
+      "history_games": 34,
+      "shadow_margin": 2.85,
+      "shadow_probability": 0.593871,
+      "shadow_rest_adjustment": 0,
+      "shadow_venue_adjustment": 0.53,
+      "efficiency_margin": 2.35,
+      "efficiency_probability": 0.577665,
+      "efficiency_push": 0,
+      "efficiency_off": 111.02,
+      "efficiency_def": 112.17,
+      "efficiency_pace": 99.83,
+      "reliability": {
+        "market_gap": 6.18,
+        "review_required": true,
+        "parlay_eligible": false,
+        "injury_status": "reported injuries; verify lineup",
+        "injuries": [
+          {
+            "player": "De'Anthony Melton",
+            "team": "Golden State Warriors",
+            "status": "Out"
+          },
+          {
+            "player": "Gary Payton II",
+            "team": "Golden State Warriors",
+            "status": "Out"
+          },
+          {
+            "player": "Stephen Curry",
+            "team": "Golden State Warriors",
+            "status": "Day-To-Day"
+          },
+          {
+            "player": "Brandin Podziemski",
+            "team": "Golden State Warriors",
+            "status": "Out"
+          },
+          {
+            "player": "Jimmy Butler III",
+            "team": "Golden State Warriors",
+            "status": "Out"
+          },
+          {
+            "player": "Nolan Traore",
+            "team": "Brooklyn Nets",
+            "status": "Out"
+          }
+        ],
+        "source": "ESPN public injury feed; not official participation",
+        "manual_availability_check_required": true
+      },
+      "injury_shadow_status": "unavailable",
+      "sport": "NBA",
+      "captured": "2027-01-02T03:30:36.220195+00:00",
+      "result": "pending",
+      "archived_agreement": "All agree",
+      "archived_challenger_count": 2,
+      "market_reference": {
+        "team": "Golden State Warriors",
+        "line": null,
+        "odds": -350,
+        "market_probability": 0.747191
+      }
+    },
+    {
+      "event_id": "9ccc2fa4f4cd5aa99a38b73643b55eea",
+      "home": "Golden State Warriors",
+      "away": "Brooklyn Nets",
+      "start": "2027-01-03T01:40:00Z",
+      "book": "fanduel",
+      "market": "spreads",
+      "team": "Brooklyn Nets",
+      "line": 8.5,
+      "odds": -105,
+      "market_probability": 0.489166,
+      "projected_margin": -2.32,
+      "model_probability": 0.6967,
+      "push_probability": 0.0,
+      "model_status": "Experimental; uncalibrated",
+      "history_games": 34,
+      "shadow_margin": -2.85,
+      "shadow_probability": 0.681115,
+      "shadow_rest_adjustment": 0,
+      "shadow_venue_adjustment": -0.53,
+      "efficiency_margin": -2.35,
+      "efficiency_probability": 0.695818,
+      "efficiency_push": 0,
+      "efficiency_off": 111.79,
+      "efficiency_def": 112.78,
+      "efficiency_pace": 99.83,
+      "reliability": {
+        "market_gap": 6.18,
+        "review_required": true,
+        "parlay_eligible": false,
+        "injury_status": "reported injuries; verify lineup",
+        "injuries": [
+          {
+            "player": "De'Anthony Melton",
+            "team": "Golden State Warriors",
+            "status": "Out"
+          },
+          {
+            "player": "Gary Payton II",
+            "team": "Golden State Warriors",
+            "status": "Out"
+          },
+          {
+            "player": "Stephen Curry",
+            "team": "Golden State Warriors",
+            "status": "Day-To-Day"
+          },
+          {
+            "player": "Brandin Podziemski",
+            "team": "Golden State Warriors",
+            "status": "Out"
+          },
+          {
+            "player": "Jimmy Butler III",
+            "team": "Golden State Warriors",
+            "status": "Out"
+          },
+          {
+            "player": "Nolan Traore",
+            "team": "Brooklyn Nets",
+            "status": "Out"
+          }
+        ],
+        "source": "ESPN public injury feed; not official participation",
+        "manual_availability_check_required": true
+      },
+      "injury_shadow_status": "unavailable",
+      "sport": "NBA",
+      "captured": "2027-01-02T03:30:36.220195+00:00",
+      "result": "pending",
+      "archived_agreement": "All agree",
+      "archived_challenger_count": 2,
+      "market_reference": {
+        "team": "Golden State Warriors",
+        "line": -8.5,
+        "odds": -115,
+        "market_probability": 0.510834
+      }
+    },
+    {
+      "event_id": "9ccc2fa4f4cd5aa99a38b73643b55eea",
+      "home": "Golden State Warriors",
+      "away": "Brooklyn Nets",
+      "start": "2027-01-03T01:40:00Z",
+      "book": "draftkings",
+      "market": "h2h",
+      "team": "Golden State Warriors",
+      "line": null,
+      "odds": -322,
+      "market_probability": 0.733114,
+      "projected_margin": 2.32,
+      "model_probability": 0.576678,
+      "push_probability": 0.0,
+      "model_status": "Experimental; uncalibrated",
+      "history_games": 34,
+      "shadow_margin": 2.85,
+      "shadow_probability": 0.593871,
+      "shadow_rest_adjustment": 0,
+      "shadow_venue_adjustment": 0.53,
+      "efficiency_margin": 2.35,
+      "efficiency_probability": 0.577665,
+      "efficiency_push": 0,
+      "efficiency_off": 111.02,
+      "efficiency_def": 112.17,
+      "efficiency_pace": 99.83,
+      "reliability": {
+        "market_gap": 6.18,
+        "review_required": true,
+        "parlay_eligible": false,
+        "injury_status": "reported injuries; verify lineup",
+        "injuries": [
+          {
+            "player": "De'Anthony Melton",
+            "team": "Golden State Warriors",
+            "status": "Out"
+          },
+          {
+            "player": "Gary Payton II",
+            "team": "Golden State Warriors",
+            "status": "Out"
+          },
+          {
+            "player": "Stephen Curry",
+            "team": "Golden State Warriors",
+            "status": "Day-To-Day"
+          },
+          {
+            "player": "Brandin Podziemski",
+            "team": "Golden State Warriors",
+            "status": "Out"
+          },
+          {
+            "player": "Jimmy Butler III",
+            "team": "Golden State Warriors",
+            "status": "Out"
+          },
+          {
+            "player": "Nolan Traore",
+            "team": "Brooklyn Nets",
+            "status": "Out"
+          }
+        ],
+        "source": "ESPN public injury feed; not official participation",
+        "manual_availability_check_required": true
+      },
+      "injury_shadow_status": "unavailable",
+      "sport": "NBA",
+      "captured": "2027-01-02T03:30:36.220195+00:00",
+      "result": "pending",
+      "archived_agreement": "All agree",
+      "archived_challenger_count": 2,
+      "market_reference": {
+        "team": "Golden State Warriors",
+        "line": null,
+        "odds": -322,
+        "market_probability": 0.733114
+      }
+    },
+    {
+      "event_id": "9ccc2fa4f4cd5aa99a38b73643b55eea",
+      "home": "Golden State Warriors",
+      "away": "Brooklyn Nets",
+      "start": "2027-01-03T01:40:00Z",
+      "book": "draftkings",
+      "market": "spreads",
+      "team": "Brooklyn Nets",
+      "line": 8.5,
+      "odds": -109,
+      "market_probability": 0.497835,
+      "projected_margin": -2.32,
+      "model_probability": 0.6967,
+      "push_probability": 0.0,
+      "model_status": "Experimental; uncalibrated",
+      "history_games": 34,
+      "shadow_margin": -2.85,
+      "shadow_probability": 0.681115,
+      "shadow_rest_adjustment": 0,
+      "shadow_venue_adjustment": -0.53,
+      "efficiency_margin": -2.35,
+      "efficiency_probability": 0.695818,
+      "efficiency_push": 0,
+      "efficiency_off": 111.79,
+      "efficiency_def": 112.78,
+      "efficiency_pace": 99.83,
+      "reliability": {
+        "market_gap": 6.18,
+        "review_required": true,
+        "parlay_eligible": false,
+        "injury_status": "reported injuries; verify lineup",
+        "injuries": [
+          {
+            "player": "De'Anthony Melton",
+            "team": "Golden State Warriors",
+            "status": "Out"
+          },
+          {
+            "player": "Gary Payton II",
+            "team": "Golden State Warriors",
+            "status": "Out"
+          },
+          {
+            "player": "Stephen Curry",
+            "team": "Golden State Warriors",
+            "status": "Day-To-Day"
+          },
+          {
+            "player": "Brandin Podziemski",
+            "team": "Golden State Warriors",
+            "status": "Out"
+          },
+          {
+            "player": "Jimmy Butler III",
+            "team": "Golden State Warriors",
+            "status": "Out"
+          },
+          {
+            "player": "Nolan Traore",
+            "team": "Brooklyn Nets",
+            "status": "Out"
+          }
+        ],
+        "source": "ESPN public injury feed; not official participation",
+        "manual_availability_check_required": true
+      },
+      "injury_shadow_status": "unavailable",
+      "sport": "NBA",
+      "captured": "2027-01-02T03:30:36.220195+00:00",
+      "result": "pending",
+      "archived_agreement": "All agree",
+      "archived_challenger_count": 2,
+      "market_reference": {
+        "team": "Golden State Warriors",
+        "line": -8.5,
+        "odds": -111,
+        "market_probability": 0.502165
+      }
+    },
+    {
+      "event_id": "4689bc57e22f0b88c6634d587940099d",
+      "home": "Phoenix Suns",
+      "away": "Sacramento Kings",
+      "start": "2027-01-03T02:10:00Z",
+      "book": "fanduel",
+      "market": "h2h",
+      "team": "Phoenix Suns",
+      "line": null,
+      "odds": -720,
+      "market_probability": 0.844815,
+      "projected_margin": 13.4,
+      "model_probability": 0.867908,
+      "push_probability": 0.0,
+      "model_status": "Experimental; uncalibrated",
+      "history_games": 32,
+      "shadow_margin": 13.49,
+      "shadow_probability": 0.869597,
+      "shadow_rest_adjustment": 0,
+      "shadow_venue_adjustment": 0.1,
+      "efficiency_margin": 13.17,
+      "efficiency_probability": 0.863724,
+      "efficiency_push": 0,
+      "efficiency_off": 113.51,
+      "efficiency_def": 113.16,
+      "efficiency_pace": 100.1,
+      "reliability": {
+        "market_gap": 0.9,
+        "review_required": false,
+        "parlay_eligible": true,
+        "injury_status": "reported injuries; verify lineup",
+        "injuries": [
+          {
+            "player": "Koa Peat",
+            "team": "Phoenix Suns",
+            "status": "Out"
+          },
+          {
+            "player": "Dillon Brooks",
+            "team": "Phoenix Suns",
+            "status": "Out"
+          },
+          {
+            "player": "Mark Williams",
+            "team": "Phoenix Suns",
+            "status": "Out"
+          },
+          {
+            "player": "De'Andre Hunter",
+            "team": "Sacramento Kings",
+            "status": "Day-To-Day"
+          },
+          {
+            "player": "Leaky Black",
+            "team": "Sacramento Kings",
+            "status": "Out"
+          },
+          {
+            "player": "Gabe Vincent",
+            "team": "Sacramento Kings",
+            "status": "Out"
+          },
+          {
+            "player": "Ben Simmons",
+            "team": "Sacramento Kings",
+            "status": "Out"
+          }
+        ],
+        "source": "ESPN public injury feed; not official participation",
+        "manual_availability_check_required": true
+      },
+      "injury_shadow_status": "unavailable",
+      "sport": "NBA",
+      "captured": "2027-01-02T03:30:36.220195+00:00",
+      "result": "pending",
+      "archived_agreement": "All agree",
+      "archived_challenger_count": 2,
+      "market_reference": {
+        "team": "Phoenix Suns",
+        "line": null,
+        "odds": -720,
+        "market_probability": 0.844815
+      }
+    },
+    {
+      "event_id": "4689bc57e22f0b88c6634d587940099d",
+      "home": "Phoenix Suns",
+      "away": "Sacramento Kings",
+      "start": "2027-01-03T02:10:00Z",
+      "book": "fanduel",
+      "market": "spreads",
+      "team": "Phoenix Suns",
+      "line": -12.5,
+      "odds": -115,
+      "market_probability": 0.510834,
+      "projected_margin": 13.4,
+      "model_probability": 0.529849,
+      "push_probability": 0.0,
+      "model_status": "Experimental; uncalibrated",
+      "history_games": 32,
+      "shadow_margin": 13.49,
+      "shadow_probability": 0.533004,
+      "shadow_rest_adjustment": 0,
+      "shadow_venue_adjustment": 0.1,
+      "efficiency_margin": 13.17,
+      "efficiency_probability": 0.522146,
+      "efficiency_push": 0,
+      "efficiency_off": 113.51,
+      "efficiency_def": 113.16,
+      "efficiency_pace": 100.1,
+      "reliability": {
+        "market_gap": 0.9,
+        "review_required": false,
+        "parlay_eligible": true,
+        "injury_status": "reported injuries; verify lineup",
+        "injuries": [
+          {
+            "player": "Koa Peat",
+            "team": "Phoenix Suns",
+            "status": "Out"
+          },
+          {
+            "player": "Dillon Brooks",
+            "team": "Phoenix Suns",
+            "status": "Out"
+          },
+          {
+            "player": "Mark Williams",
+            "team": "Phoenix Suns",
+            "status": "Out"
+          },
+          {
+            "player": "De'Andre Hunter",
+            "team": "Sacramento Kings",
+            "status": "Day-To-Day"
+          },
+          {
+            "player": "Leaky Black",
+            "team": "Sacramento Kings",
+            "status": "Out"
+          },
+          {
+            "player": "Gabe Vincent",
+            "team": "Sacramento Kings",
+            "status": "Out"
+          },
+          {
+            "player": "Ben Simmons",
+            "team": "Sacramento Kings",
+            "status": "Out"
+          }
+        ],
+        "source": "ESPN public injury feed; not official participation",
+        "manual_availability_check_required": true
+      },
+      "injury_shadow_status": "unavailable",
+      "sport": "NBA",
+      "captured": "2027-01-02T03:30:36.220195+00:00",
+      "result": "pending",
+      "archived_agreement": "All agree",
+      "archived_challenger_count": 2,
+      "market_reference": {
+        "team": "Phoenix Suns",
+        "line": -12.5,
+        "odds": -115,
+        "market_probability": 0.510834
+      }
+    },
+    {
+      "event_id": "4689bc57e22f0b88c6634d587940099d",
+      "home": "Phoenix Suns",
+      "away": "Sacramento Kings",
+      "start": "2027-01-03T02:10:00Z",
+      "book": "draftkings",
+      "market": "h2h",
+      "team": "Phoenix Suns",
+      "line": null,
+      "odds": -670,
+      "market_probability": 0.835333,
+      "projected_margin": 13.4,
+      "model_probability": 0.867908,
+      "push_probability": 0.0,
+      "model_status": "Experimental; uncalibrated",
+      "history_games": 32,
+      "shadow_margin": 13.49,
+      "shadow_probability": 0.869597,
+      "shadow_rest_adjustment": 0,
+      "shadow_venue_adjustment": 0.1,
+      "efficiency_margin": 13.17,
+      "efficiency_probability": 0.863724,
+      "efficiency_push": 0,
+      "efficiency_off": 113.51,
+      "efficiency_def": 113.16,
+      "efficiency_pace": 100.1,
+      "reliability": {
+        "market_gap": 0.9,
+        "review_required": false,
+        "parlay_eligible": true,
+        "injury_status": "reported injuries; verify lineup",
+        "injuries": [
+          {
+            "player": "Koa Peat",
+            "team": "Phoenix Suns",
+            "status": "Out"
+          },
+          {
+            "player": "Dillon Brooks",
+            "team": "Phoenix Suns",
+            "status": "Out"
+          },
+          {
+            "player": "Mark Williams",
+            "team": "Phoenix Suns",
+            "status": "Out"
+          },
+          {
+            "player": "De'Andre Hunter",
+            "team": "Sacramento Kings",
+            "status": "Day-To-Day"
+          },
+          {
+            "player": "Leaky Black",
+            "team": "Sacramento Kings",
+            "status": "Out"
+          },
+          {
+            "player": "Gabe Vincent",
+            "team": "Sacramento Kings",
+            "status": "Out"
+          },
+          {
+            "player": "Ben Simmons",
+            "team": "Sacramento Kings",
+            "status": "Out"
+          }
+        ],
+        "source": "ESPN public injury feed; not official participation",
+        "manual_availability_check_required": true
+      },
+      "injury_shadow_status": "unavailable",
+      "sport": "NBA",
+      "captured": "2027-01-02T03:30:36.220195+00:00",
+      "result": "pending",
+      "archived_agreement": "All agree",
+      "archived_challenger_count": 2,
+      "market_reference": {
+        "team": "Phoenix Suns",
+        "line": null,
+        "odds": -670,
+        "market_probability": 0.835333
+      }
+    },
+    {
+      "event_id": "4689bc57e22f0b88c6634d587940099d",
+      "home": "Phoenix Suns",
+      "away": "Sacramento Kings",
+      "start": "2027-01-03T02:10:00Z",
+      "book": "draftkings",
+      "market": "spreads",
+      "team": "Sacramento Kings",
+      "line": 13.5,
+      "odds": -116,
+      "market_probability": 0.511838,
+      "projected_margin": -13.4,
+      "model_probability": 0.503368,
+      "push_probability": 0.0,
+      "model_status": "Experimental; uncalibrated",
+      "history_games": 32,
+      "shadow_margin": -13.49,
+      "shadow_probability": 0.500203,
+      "shadow_rest_adjustment": 0,
+      "shadow_venue_adjustment": -0.1,
+      "efficiency_margin": -13.17,
+      "efficiency_probability": 0.511087,
+      "efficiency_push": 0,
+      "efficiency_off": 106.01,
+      "efficiency_def": 116.32,
+      "efficiency_pace": 100.1,
+      "reliability": {
+        "market_gap": 0.9,
+        "review_required": false,
+        "parlay_eligible": true,
+        "injury_status": "reported injuries; verify lineup",
+        "injuries": [
+          {
+            "player": "Koa Peat",
+            "team": "Phoenix Suns",
+            "status": "Out"
+          },
+          {
+            "player": "Dillon Brooks",
+            "team": "Phoenix Suns",
+            "status": "Out"
+          },
+          {
+            "player": "Mark Williams",
+            "team": "Phoenix Suns",
+            "status": "Out"
+          },
+          {
+            "player": "De'Andre Hunter",
+            "team": "Sacramento Kings",
+            "status": "Day-To-Day"
+          },
+          {
+            "player": "Leaky Black",
+            "team": "Sacramento Kings",
+            "status": "Out"
+          },
+          {
+            "player": "Gabe Vincent",
+            "team": "Sacramento Kings",
+            "status": "Out"
+          },
+          {
+            "player": "Ben Simmons",
+            "team": "Sacramento Kings",
+            "status": "Out"
+          }
+        ],
+        "source": "ESPN public injury feed; not official participation",
+        "manual_availability_check_required": true
+      },
+      "injury_shadow_status": "unavailable",
+      "sport": "NBA",
+      "captured": "2027-01-02T03:30:36.220195+00:00",
+      "result": "pending",
+      "archived_agreement": "All agree",
+      "archived_challenger_count": 2,
+      "market_reference": {
+        "team": "Sacramento Kings",
+        "line": 13.5,
+        "odds": -116,
+        "market_probability": 0.511838
       }
     }
   ],
@@ -206453,45 +209101,45 @@
       "sport": "NBA",
       "market": "h2h",
       "book": "draftkings",
-      "wins": 141,
+      "wins": 145,
       "losses": 95,
       "pushes": 0,
-      "pending": 6,
-      "accuracy": 0.597457627118644,
-      "brier": 0.4601869136492627
+      "pending": 9,
+      "accuracy": 0.6041666666666666,
+      "brier": 0.45583411945950003
     },
     {
       "sport": "NBA",
       "market": "h2h",
       "book": "fanduel",
-      "wins": 141,
+      "wins": 145,
       "losses": 95,
       "pushes": 0,
-      "pending": 7,
-      "accuracy": 0.597457627118644,
-      "brier": 0.4597769856265084
+      "pending": 10,
+      "accuracy": 0.6041666666666666,
+      "brier": 0.45543102357045834
     },
     {
       "sport": "NBA",
       "market": "spreads",
       "book": "draftkings",
-      "wins": 121,
-      "losses": 115,
+      "wins": 122,
+      "losses": 118,
       "pushes": 0,
-      "pending": 6,
-      "accuracy": 0.5127118644067796,
-      "brier": 0.5256322477924491
+      "pending": 9,
+      "accuracy": 0.5083333333333333,
+      "brier": 0.5298373495287333
     },
     {
       "sport": "NBA",
       "market": "spreads",
       "book": "fanduel",
       "wins": 126,
-      "losses": 110,
+      "losses": 114,
       "pushes": 0,
-      "pending": 7,
-      "accuracy": 0.5338983050847458,
-      "brier": 0.5272778017563983
+      "pending": 10,
+      "accuracy": 0.525,
+      "brier": 0.5307483130774666
     },
     {
       "sport": "NFL",
@@ -206541,45 +209189,45 @@
       "sport": "NHL",
       "market": "h2h",
       "book": "draftkings",
-      "wins": 134,
-      "losses": 100,
+      "wins": 136,
+      "losses": 103,
       "pushes": 0,
-      "pending": 18,
-      "accuracy": 0.5726495726495726,
-      "brier": 0.48280793454893167
+      "pending": 13,
+      "accuracy": 0.5690376569037657,
+      "brier": 0.4835032820956987
     },
     {
       "sport": "NHL",
       "market": "h2h",
       "book": "fanduel",
-      "wins": 133,
-      "losses": 101,
+      "wins": 135,
+      "losses": 104,
       "pushes": 0,
-      "pending": 18,
-      "accuracy": 0.5683760683760684,
-      "brier": 0.48372344784164956
+      "pending": 13,
+      "accuracy": 0.5648535564853556,
+      "brier": 0.4843996423906611
     },
     {
       "sport": "NHL",
       "market": "spreads",
       "book": "draftkings",
-      "wins": 146,
-      "losses": 88,
+      "wins": 150,
+      "losses": 89,
       "pushes": 0,
-      "pending": 18,
-      "accuracy": 0.6239316239316239,
-      "brier": 0.46863467595739317
+      "pending": 13,
+      "accuracy": 0.6276150627615062,
+      "brier": 0.4656469105218829
     },
     {
       "sport": "NHL",
       "market": "spreads",
       "book": "fanduel",
-      "wins": 146,
-      "losses": 88,
+      "wins": 150,
+      "losses": 89,
       "pushes": 0,
-      "pending": 18,
-      "accuracy": 0.6239316239316239,
-      "brier": 0.4678868921874872
+      "pending": 13,
+      "accuracy": 0.6276150627615062,
+      "brier": 0.4647763742618075
     }
   ],
   "benchmark": [
@@ -206588,31 +209236,31 @@
       "market": "h2h",
       "book": "draftkings",
       "model": {
-        "settled": 236,
-        "wins": 141,
+        "settled": 240,
+        "wins": 145,
         "losses": 95,
         "pushes": 0,
-        "accuracy": 0.597457627118644,
-        "units": -22.922216692420392,
-        "roi": -0.0971280368322898
+        "accuracy": 0.6041666666666666,
+        "units": -21.983192993761186,
+        "roi": -0.09159663747400494
       },
       "matched_model": {
-        "settled": 225,
-        "wins": 136,
+        "settled": 229,
+        "wins": 140,
         "losses": 89,
         "pushes": 0,
-        "accuracy": 0.6044444444444445,
-        "units": -18.413163188054057,
-        "roi": -0.0818362808357958
+        "accuracy": 0.611353711790393,
+        "units": -17.47413948939485,
+        "roi": -0.07630628597989018
       },
       "market_reference": {
-        "settled": 225,
-        "wins": 149,
+        "settled": 229,
+        "wins": 153,
         "losses": 76,
         "pushes": 0,
-        "accuracy": 0.6622222222222223,
-        "units": -4.08877541931334,
-        "roi": -0.018172335196948178
+        "accuracy": 0.6681222707423581,
+        "units": -3.1497517206541334,
+        "roi": -0.013754374326000582
       },
       "confidence": [
         {
@@ -206629,60 +209277,72 @@
         {
           "low": 0.55,
           "high": 0.6,
-          "settled": 46,
-          "wins": 25,
+          "settled": 47,
+          "wins": 26,
           "losses": 21,
           "pushes": 0,
-          "accuracy": 0.5434782608695652,
-          "units": -1.9354656625511002,
-          "roi": -0.04207534049024131
+          "accuracy": 0.5531914893617021,
+          "units": -1.5508502779357154,
+          "roi": -0.032996814424164155
         },
         {
           "low": 0.6,
           "high": 0.7,
-          "settled": 73,
-          "wins": 43,
+          "settled": 74,
+          "wins": 44,
           "losses": 30,
           "pushes": 0,
-          "accuracy": 0.589041095890411,
-          "units": -7.7410757261456435,
-          "roi": -0.10604213323487183
+          "accuracy": 0.5945945945945946,
+          "units": -7.577141299916136,
+          "roi": -0.10239380135021806
         },
         {
           "low": 0.7,
           "high": 0.8,
-          "settled": 49,
-          "wins": 30,
+          "settled": 50,
+          "wins": 31,
           "losses": 19,
           "pushes": 0,
-          "accuracy": 0.6122448979591837,
-          "units": -6.088608495839685,
-          "roi": -0.12425731624162621
+          "accuracy": 0.62,
+          "units": -5.8045175867487755,
+          "roi": -0.1160903517349755
         },
         {
           "low": 0.8,
           "high": 1,
-          "settled": 27,
-          "wins": 25,
+          "settled": 28,
+          "wins": 26,
           "losses": 2,
           "pushes": 0,
-          "accuracy": 0.9259259259259259,
-          "units": 3.797605519410995,
-          "roi": 0.1406520562744813
+          "accuracy": 0.9285714285714286,
+          "units": 3.903988498134399,
+          "roi": 0.13942816064765712
         }
       ],
       "segments": [
         {
           "dimension": "Challenger direction",
           "label": "All agree",
-          "forecasts": 225,
-          "settled": 219,
-          "wins": 135,
+          "forecasts": 231,
+          "settled": 223,
+          "wins": 139,
           "losses": 84,
           "pushes": 0,
-          "accuracy": 0.6164383561643836,
-          "units": -14.117388540166733,
-          "roi": -0.06446296137062435
+          "accuracy": 0.6233183856502242,
+          "units": -13.178364841507527,
+          "roi": -0.059095806464159316
+        },
+        {
+          "dimension": "Challenger direction",
+          "label": "All disagree",
+          "forecasts": 1,
+          "settled": 0,
+          "wins": 0,
+          "losses": 0,
+          "pushes": 0,
+          "accuracy": null,
+          "units": 0,
+          "roi": null
         },
         {
           "dimension": "Challenger direction",
@@ -206711,19 +209371,19 @@
         {
           "dimension": "Market side",
           "label": "Favorite",
-          "forecasts": 202,
-          "settled": 196,
-          "wins": 128,
+          "forecasts": 206,
+          "settled": 200,
+          "wins": 132,
           "losses": 68,
           "pushes": 0,
-          "accuracy": 0.6530612244897959,
-          "units": -11.85328849863014,
-          "roi": -0.0604759617277048
+          "accuracy": 0.66,
+          "units": -10.914264799970935,
+          "roi": -0.054571323999854676
         },
         {
           "dimension": "Market side",
           "label": "Underdog",
-          "forecasts": 40,
+          "forecasts": 43,
           "settled": 40,
           "wins": 13,
           "losses": 27,
@@ -206735,7 +209395,7 @@
         {
           "dimension": "Model minus no-vig market",
           "label": "0\u2013<5 pp",
-          "forecasts": 42,
+          "forecasts": 43,
           "settled": 42,
           "wins": 27,
           "losses": 15,
@@ -206747,7 +209407,7 @@
         {
           "dimension": "Model minus no-vig market",
           "label": "10+ pp",
-          "forecasts": 56,
+          "forecasts": 59,
           "settled": 56,
           "wins": 32,
           "losses": 24,
@@ -206759,7 +209419,7 @@
         {
           "dimension": "Model minus no-vig market",
           "label": "5\u2013<10 pp",
-          "forecasts": 43,
+          "forecasts": 44,
           "settled": 42,
           "wins": 22,
           "losses": 20,
@@ -206771,67 +209431,67 @@
         {
           "dimension": "Model minus no-vig market",
           "label": "Below market",
-          "forecasts": 101,
-          "settled": 96,
-          "wins": 60,
+          "forecasts": 103,
+          "settled": 100,
+          "wins": 64,
           "losses": 36,
           "pushes": 0,
-          "accuracy": 0.625,
-          "units": -12.914558670768926,
-          "roi": -0.13452665282050966
+          "accuracy": 0.64,
+          "units": -11.97553497210972,
+          "roi": -0.1197553497210972
         },
         {
           "dimension": "Model probability",
           "label": "55\u201359%",
-          "forecasts": 48,
-          "settled": 46,
-          "wins": 25,
+          "forecasts": 49,
+          "settled": 47,
+          "wins": 26,
           "losses": 21,
           "pushes": 0,
-          "accuracy": 0.5434782608695652,
-          "units": -1.9354656625511002,
-          "roi": -0.04207534049024131
+          "accuracy": 0.5531914893617021,
+          "units": -1.5508502779357154,
+          "roi": -0.032996814424164155
         },
         {
           "dimension": "Model probability",
           "label": "60\u201369%",
-          "forecasts": 74,
-          "settled": 73,
-          "wins": 43,
+          "forecasts": 75,
+          "settled": 74,
+          "wins": 44,
           "losses": 30,
           "pushes": 0,
-          "accuracy": 0.589041095890411,
-          "units": -7.7410757261456435,
-          "roi": -0.10604213323487183
+          "accuracy": 0.5945945945945946,
+          "units": -7.577141299916136,
+          "roi": -0.10239380135021806
         },
         {
           "dimension": "Model probability",
           "label": "70\u201379%",
-          "forecasts": 51,
-          "settled": 49,
-          "wins": 30,
+          "forecasts": 52,
+          "settled": 50,
+          "wins": 31,
           "losses": 19,
           "pushes": 0,
-          "accuracy": 0.6122448979591837,
-          "units": -6.088608495839685,
-          "roi": -0.12425731624162621
+          "accuracy": 0.62,
+          "units": -5.8045175867487755,
+          "roi": -0.1160903517349755
         },
         {
           "dimension": "Model probability",
           "label": "80%+",
-          "forecasts": 28,
-          "settled": 27,
-          "wins": 25,
+          "forecasts": 29,
+          "settled": 28,
+          "wins": 26,
           "losses": 2,
           "pushes": 0,
-          "accuracy": 0.9259259259259259,
-          "units": 3.797605519410995,
-          "roi": 0.1406520562744813
+          "accuracy": 0.9285714285714286,
+          "units": 3.903988498134399,
+          "roi": 0.13942816064765712
         },
         {
           "dimension": "Model probability",
           "label": "Below 55%",
-          "forecasts": 41,
+          "forecasts": 44,
           "settled": 41,
           "wins": 18,
           "losses": 23,
@@ -206843,7 +209503,7 @@
         {
           "dimension": "Model vs break-even",
           "label": "Above",
-          "forecasts": 117,
+          "forecasts": 121,
           "settled": 116,
           "wins": 62,
           "losses": 54,
@@ -206855,38 +209515,38 @@
         {
           "dimension": "Model vs break-even",
           "label": "Below",
-          "forecasts": 125,
-          "settled": 120,
-          "wins": 79,
+          "forecasts": 128,
+          "settled": 124,
+          "wins": 83,
           "losses": 41,
           "pushes": 0,
-          "accuracy": 0.6583333333333333,
-          "units": -10.095429774879793,
-          "roi": -0.08412858145733161
+          "accuracy": 0.6693548387096774,
+          "units": -9.156406076220588,
+          "roi": -0.0738419844856499
         },
         {
           "dimension": "Venue",
           "label": "Away",
-          "forecasts": 79,
-          "settled": 76,
-          "wins": 49,
+          "forecasts": 80,
+          "settled": 78,
+          "wins": 51,
           "losses": 27,
           "pushes": 0,
-          "accuracy": 0.6447368421052632,
-          "units": -2.4061964541462366,
-          "roi": -0.031660479659818906
+          "accuracy": 0.6538461538461539,
+          "units": -2.135879049193324,
+          "roi": -0.027383064733247746
         },
         {
           "dimension": "Venue",
           "label": "Home",
-          "forecasts": 163,
-          "settled": 160,
-          "wins": 92,
+          "forecasts": 169,
+          "settled": 162,
+          "wins": 94,
           "losses": 68,
           "pushes": 0,
-          "accuracy": 0.575,
-          "units": -20.516020238274155,
-          "roi": -0.12822512648921347
+          "accuracy": 0.5802469135802469,
+          "units": -19.847313944567862,
+          "roi": -0.12251428360844359
         }
       ]
     },
@@ -206895,31 +209555,31 @@
       "market": "h2h",
       "book": "fanduel",
       "model": {
-        "settled": 236,
-        "wins": 141,
+        "settled": 240,
+        "wins": 145,
         "losses": 95,
         "pushes": 0,
-        "accuracy": 0.597457627118644,
-        "units": -22.612699829014932,
-        "roi": -0.09581652469921581
+        "accuracy": 0.6041666666666666,
+        "units": -21.665430525813427,
+        "roi": -0.09027262719088928
       },
       "matched_model": {
-        "settled": 225,
-        "wins": 136,
+        "settled": 229,
+        "wins": 140,
         "losses": 89,
         "pushes": 0,
-        "accuracy": 0.6044444444444445,
-        "units": -18.15951899841475,
-        "roi": -0.08070897332628778
+        "accuracy": 0.611353711790393,
+        "units": -17.21224969521324,
+        "roi": -0.07516266242451197
       },
       "market_reference": {
-        "settled": 225,
-        "wins": 149,
+        "settled": 229,
+        "wins": 153,
         "losses": 76,
         "pushes": 0,
-        "accuracy": 0.6622222222222223,
-        "units": -4.443863900044321,
-        "roi": -0.019750506222419206
+        "accuracy": 0.6681222707423581,
+        "units": -3.4965945968428143,
+        "roi": -0.015268972038614909
       },
       "confidence": [
         {
@@ -206936,60 +209596,72 @@
         {
           "low": 0.55,
           "high": 0.6,
-          "settled": 47,
-          "wins": 25,
+          "settled": 48,
+          "wins": 26,
           "losses": 22,
           "pushes": 0,
-          "accuracy": 0.5319148936170213,
-          "units": -2.8278858336208796,
-          "roi": -0.06016778369406127
+          "accuracy": 0.5416666666666666,
+          "units": -2.4278858336208793,
+          "roi": -0.05058095486710165
         },
         {
           "low": 0.6,
           "high": 0.7,
-          "settled": 72,
-          "wins": 43,
+          "settled": 73,
+          "wins": 44,
           "losses": 29,
           "pushes": 0,
-          "accuracy": 0.5972222222222222,
-          "units": -6.5898858214986,
-          "roi": -0.09152619196525832
+          "accuracy": 0.6027397260273972,
+          "units": -6.42039429607487,
+          "roi": -0.08795060679554617
         },
         {
           "low": 0.7,
           "high": 0.8,
-          "settled": 49,
-          "wins": 30,
+          "settled": 50,
+          "wins": 31,
           "losses": 19,
           "pushes": 0,
-          "accuracy": 0.6122448979591837,
-          "units": -6.0113882562752945,
-          "roi": -0.1226813929852101
+          "accuracy": 0.62,
+          "units": -5.744721589608628,
+          "roi": -0.11489443179217255
         },
         {
           "low": 0.8,
           "high": 1,
-          "settled": 27,
-          "wins": 25,
+          "settled": 28,
+          "wins": 26,
           "losses": 2,
           "pushes": 0,
-          "accuracy": 0.9259259259259259,
-          "units": 3.7736368993415,
-          "roi": 0.13976432960524074
+          "accuracy": 0.9285714285714286,
+          "units": 3.8847480104526113,
+          "roi": 0.13874100037330755
         }
       ],
       "segments": [
         {
           "dimension": "Challenger direction",
           "label": "All agree",
-          "forecasts": 226,
-          "settled": 219,
-          "wins": 135,
+          "forecasts": 232,
+          "settled": 223,
+          "wins": 139,
           "losses": 84,
           "pushes": 0,
-          "accuracy": 0.6164383561643836,
-          "units": -13.800544639440389,
-          "roi": -0.06301618556822096
+          "accuracy": 0.6233183856502242,
+          "units": -12.853275336238884,
+          "roi": -0.05763800599210262
+        },
+        {
+          "dimension": "Challenger direction",
+          "label": "All disagree",
+          "forecasts": 1,
+          "settled": 0,
+          "wins": 0,
+          "losses": 0,
+          "pushes": 0,
+          "accuracy": null,
+          "units": 0,
+          "roi": null
         },
         {
           "dimension": "Challenger direction",
@@ -207030,19 +209702,19 @@
         {
           "dimension": "Market side",
           "label": "Favorite",
-          "forecasts": 201,
-          "settled": 194,
-          "wins": 128,
+          "forecasts": 205,
+          "settled": 198,
+          "wins": 132,
           "losses": 66,
           "pushes": 0,
-          "accuracy": 0.6597938144329897,
-          "units": -9.96763451696849,
-          "roi": -0.05137955936581696
+          "accuracy": 0.6666666666666666,
+          "units": -9.020365213766983,
+          "roi": -0.04555740006953021
         },
         {
           "dimension": "Market side",
           "label": "Underdog",
-          "forecasts": 40,
+          "forecasts": 43,
           "settled": 40,
           "wins": 13,
           "losses": 27,
@@ -207054,7 +209726,7 @@
         {
           "dimension": "Model minus no-vig market",
           "label": "0\u2013<5 pp",
-          "forecasts": 44,
+          "forecasts": 45,
           "settled": 44,
           "wins": 30,
           "losses": 14,
@@ -207066,7 +209738,7 @@
         {
           "dimension": "Model minus no-vig market",
           "label": "10+ pp",
-          "forecasts": 56,
+          "forecasts": 58,
           "settled": 56,
           "wins": 33,
           "losses": 23,
@@ -207078,7 +209750,7 @@
         {
           "dimension": "Model minus no-vig market",
           "label": "5\u2013<10 pp",
-          "forecasts": 41,
+          "forecasts": 43,
           "settled": 40,
           "wins": 18,
           "losses": 22,
@@ -207090,67 +209762,67 @@
         {
           "dimension": "Model minus no-vig market",
           "label": "Below market",
-          "forecasts": 102,
-          "settled": 96,
-          "wins": 60,
+          "forecasts": 104,
+          "settled": 100,
+          "wins": 64,
           "losses": 36,
           "pushes": 0,
-          "accuracy": 0.625,
-          "units": -12.830200710295284,
-          "roi": -0.13364792406557588
+          "accuracy": 0.64,
+          "units": -11.882931407093777,
+          "roi": -0.11882931407093776
         },
         {
           "dimension": "Model probability",
           "label": "55\u201359%",
-          "forecasts": 49,
-          "settled": 47,
-          "wins": 25,
+          "forecasts": 50,
+          "settled": 48,
+          "wins": 26,
           "losses": 22,
           "pushes": 0,
-          "accuracy": 0.5319148936170213,
-          "units": -2.8278858336208796,
-          "roi": -0.06016778369406127
+          "accuracy": 0.5416666666666666,
+          "units": -2.4278858336208793,
+          "roi": -0.05058095486710165
         },
         {
           "dimension": "Model probability",
           "label": "60\u201369%",
-          "forecasts": 73,
-          "settled": 72,
-          "wins": 43,
+          "forecasts": 74,
+          "settled": 73,
+          "wins": 44,
           "losses": 29,
           "pushes": 0,
-          "accuracy": 0.5972222222222222,
-          "units": -6.5898858214986,
-          "roi": -0.09152619196525832
+          "accuracy": 0.6027397260273972,
+          "units": -6.42039429607487,
+          "roi": -0.08795060679554617
         },
         {
           "dimension": "Model probability",
           "label": "70\u201379%",
-          "forecasts": 52,
-          "settled": 49,
-          "wins": 30,
+          "forecasts": 53,
+          "settled": 50,
+          "wins": 31,
           "losses": 19,
           "pushes": 0,
-          "accuracy": 0.6122448979591837,
-          "units": -6.0113882562752945,
-          "roi": -0.1226813929852101
+          "accuracy": 0.62,
+          "units": -5.744721589608628,
+          "roi": -0.11489443179217255
         },
         {
           "dimension": "Model probability",
           "label": "80%+",
-          "forecasts": 28,
-          "settled": 27,
-          "wins": 25,
+          "forecasts": 29,
+          "settled": 28,
+          "wins": 26,
           "losses": 2,
           "pushes": 0,
-          "accuracy": 0.9259259259259259,
-          "units": 3.7736368993415,
-          "roi": 0.13976432960524074
+          "accuracy": 0.9285714285714286,
+          "units": 3.8847480104526113,
+          "roi": 0.13874100037330755
         },
         {
           "dimension": "Model probability",
           "label": "Below 55%",
-          "forecasts": 41,
+          "forecasts": 44,
           "settled": 41,
           "wins": 18,
           "losses": 23,
@@ -207162,7 +209834,7 @@
         {
           "dimension": "Model vs break-even",
           "label": "Above",
-          "forecasts": 118,
+          "forecasts": 122,
           "settled": 117,
           "wins": 63,
           "losses": 54,
@@ -207174,47 +209846,47 @@
         {
           "dimension": "Model vs break-even",
           "label": "Below",
-          "forecasts": 125,
-          "settled": 119,
-          "wins": 78,
+          "forecasts": 128,
+          "settled": 123,
+          "wins": 82,
           "losses": 41,
           "pushes": 0,
-          "accuracy": 0.6554621848739496,
-          "units": -11.063099741264255,
-          "roi": -0.09296722471650634
+          "accuracy": 0.6666666666666666,
+          "units": -10.115830438062748,
+          "roi": -0.08224252388668901
         },
         {
           "dimension": "Venue",
           "label": "Away",
-          "forecasts": 80,
-          "settled": 76,
-          "wins": 49,
+          "forecasts": 81,
+          "settled": 78,
+          "wins": 51,
           "losses": 27,
           "pushes": 0,
-          "accuracy": 0.6447368421052632,
-          "units": -2.4577356732624556,
-          "roi": -0.032338627279769154
+          "accuracy": 0.6538461538461539,
+          "units": -2.1771330367276156,
+          "roi": -0.027911962009328405
         },
         {
           "dimension": "Venue",
           "label": "Home",
-          "forecasts": 163,
-          "settled": 160,
-          "wins": 92,
+          "forecasts": 169,
+          "settled": 162,
+          "wins": 94,
           "losses": 68,
           "pushes": 0,
-          "accuracy": 0.575,
-          "units": -20.154964155752477,
-          "roi": -0.12596852597345298
+          "accuracy": 0.5802469135802469,
+          "units": -19.488297489085813,
+          "roi": -0.12029813264867786
         }
       ],
       "paired_brier": {
-        "scored": 225,
+        "scored": 229,
         "excluded_pushes": 0,
         "unmatched_settled": 11,
-        "model_brier": 0.22877164109803558,
-        "market_brier": 0.22157877890054223,
-        "improvement": -0.007192862197493349
+        "model_brier": 0.22651378939556768,
+        "market_brier": 0.21861156191524891,
+        "improvement": -0.007902227480318769
       }
     },
     {
@@ -207222,43 +209894,43 @@
       "market": "spreads",
       "book": "draftkings",
       "model": {
-        "settled": 236,
-        "wins": 121,
-        "losses": 115,
+        "settled": 240,
+        "wins": 122,
+        "losses": 118,
         "pushes": 0,
-        "accuracy": 0.5127118644067796,
-        "units": -5.177188930415386,
-        "roi": -0.021937241230573667
+        "accuracy": 0.5083333333333333,
+        "units": -7.307623713024082,
+        "roi": -0.030448432137600342
       },
       "matched_model": {
-        "settled": 225,
-        "wins": 118,
-        "losses": 107,
+        "settled": 229,
+        "wins": 119,
+        "losses": 110,
         "pushes": 0,
-        "accuracy": 0.5244444444444445,
-        "units": 0.11177210854565289,
-        "roi": 0.0004967649268695684
+        "accuracy": 0.519650655021834,
+        "units": -2.0186626740630427,
+        "roi": -0.008815120847436868
       },
       "market_reference": {
-        "settled": 225,
-        "wins": 113,
-        "losses": 112,
+        "settled": 229,
+        "wins": 115,
+        "losses": 114,
         "pushes": 0,
-        "accuracy": 0.5022222222222222,
-        "units": -12.49151846939209,
-        "roi": -0.05551785986396485
+        "accuracy": 0.5021834061135371,
+        "units": -12.712862342909878,
+        "roi": -0.05551468272013047
       },
       "confidence": [
         {
           "low": 0,
           "high": 0.55,
-          "settled": 68,
-          "wins": 32,
+          "settled": 69,
+          "wins": 33,
           "losses": 36,
           "pushes": 0,
-          "accuracy": 0.47058823529411764,
-          "units": -6.836349291442523,
-          "roi": -0.10053454840356651
+          "accuracy": 0.4782608695652174,
+          "units": -5.966784074051218,
+          "roi": -0.08647513150798866
         },
         {
           "low": 0.55,
@@ -207274,24 +209946,24 @@
         {
           "low": 0.6,
           "high": 0.7,
-          "settled": 76,
+          "settled": 78,
           "wins": 40,
-          "losses": 36,
+          "losses": 38,
           "pushes": 0,
-          "accuracy": 0.5263157894736842,
-          "units": 0.33571860266884535,
-          "roi": 0.004417350035116386
+          "accuracy": 0.5128205128205128,
+          "units": -1.6642813973311545,
+          "roi": -0.02133694099142506
         },
         {
           "low": 0.7,
           "high": 0.8,
-          "settled": 24,
+          "settled": 25,
           "wins": 12,
-          "losses": 12,
+          "losses": 13,
           "pushes": 0,
-          "accuracy": 0.5,
-          "units": -1.2225842509806093,
-          "roi": -0.05094101045752539
+          "accuracy": 0.48,
+          "units": -2.222584250980609,
+          "roi": -0.08890337003922437
         },
         {
           "low": 0.8,
@@ -207309,14 +209981,14 @@
         {
           "dimension": "Challenger direction",
           "label": "All agree",
-          "forecasts": 207,
-          "settled": 201,
-          "wins": 107,
-          "losses": 94,
+          "forecasts": 214,
+          "settled": 205,
+          "wins": 108,
+          "losses": 97,
           "pushes": 0,
-          "accuracy": 0.5323383084577115,
-          "units": 3.142987812624842,
-          "roi": 0.015636755286690757
+          "accuracy": 0.526829268292683,
+          "units": 1.0125530300161463,
+          "roi": 0.004939283073249494
         },
         {
           "dimension": "Challenger direction",
@@ -207357,26 +210029,26 @@
         {
           "dimension": "Market side",
           "label": "Giving points",
-          "forecasts": 85,
-          "settled": 83,
-          "wins": 39,
+          "forecasts": 86,
+          "settled": 84,
+          "wins": 40,
           "losses": 44,
           "pushes": 0,
-          "accuracy": 0.46987951807228917,
-          "units": -8.583487691402995,
-          "roi": -0.10341551435425296
+          "accuracy": 0.47619047619047616,
+          "units": -7.7139224740116905,
+          "roi": -0.09183241040490107
         },
         {
           "dimension": "Market side",
           "label": "Receiving points",
-          "forecasts": 157,
-          "settled": 153,
+          "forecasts": 163,
+          "settled": 156,
           "wins": 82,
-          "losses": 71,
+          "losses": 74,
           "pushes": 0,
-          "accuracy": 0.5359477124183006,
-          "units": 3.4062987609876085,
-          "roi": 0.022263390594690253
+          "accuracy": 0.5256410256410257,
+          "units": 0.40629876098760875,
+          "roi": 0.002604479237100056
         },
         {
           "dimension": "Model minus no-vig market",
@@ -207393,19 +210065,19 @@
         {
           "dimension": "Model minus no-vig market",
           "label": "10+ pp",
-          "forecasts": 109,
-          "settled": 105,
+          "forecasts": 114,
+          "settled": 108,
           "wins": 56,
-          "losses": 49,
+          "losses": 52,
           "pushes": 0,
-          "accuracy": 0.5333333333333333,
-          "units": 1.883907791443932,
-          "roi": 0.017941978966132685
+          "accuracy": 0.5185185185185185,
+          "units": -1.116092208556068,
+          "roi": -0.010334187116259889
         },
         {
           "dimension": "Model minus no-vig market",
           "label": "5\u2013<10 pp",
-          "forecasts": 69,
+          "forecasts": 70,
           "settled": 68,
           "wins": 33,
           "losses": 35,
@@ -207417,19 +210089,19 @@
         {
           "dimension": "Model minus no-vig market",
           "label": "Below market",
-          "forecasts": 6,
-          "settled": 5,
-          "wins": 2,
+          "forecasts": 7,
+          "settled": 6,
+          "wins": 3,
           "losses": 3,
           "pushes": 0,
-          "accuracy": 0.4,
-          "units": -1.2375776397515528,
-          "roi": -0.24751552795031057
+          "accuracy": 0.5,
+          "units": -0.36801242236024845,
+          "roi": -0.06133540372670807
         },
         {
           "dimension": "Model probability",
           "label": "55\u201359%",
-          "forecasts": 67,
+          "forecasts": 68,
           "settled": 66,
           "wins": 36,
           "losses": 30,
@@ -207441,26 +210113,26 @@
         {
           "dimension": "Model probability",
           "label": "60\u201369%",
-          "forecasts": 78,
-          "settled": 76,
+          "forecasts": 81,
+          "settled": 78,
           "wins": 40,
-          "losses": 36,
+          "losses": 38,
           "pushes": 0,
-          "accuracy": 0.5263157894736842,
-          "units": 0.33571860266884535,
-          "roi": 0.004417350035116386
+          "accuracy": 0.5128205128205128,
+          "units": -1.6642813973311545,
+          "roi": -0.02133694099142506
         },
         {
           "dimension": "Model probability",
           "label": "70\u201379%",
-          "forecasts": 25,
-          "settled": 24,
+          "forecasts": 27,
+          "settled": 25,
           "wins": 12,
-          "losses": 12,
+          "losses": 13,
           "pushes": 0,
-          "accuracy": 0.5,
-          "units": -1.2225842509806093,
-          "roi": -0.05094101045752539
+          "accuracy": 0.48,
+          "units": -2.222584250980609,
+          "roi": -0.08890337003922437
         },
         {
           "dimension": "Model probability",
@@ -207477,62 +210149,62 @@
         {
           "dimension": "Model probability",
           "label": "Below 55%",
-          "forecasts": 69,
-          "settled": 68,
-          "wins": 32,
+          "forecasts": 70,
+          "settled": 69,
+          "wins": 33,
           "losses": 36,
           "pushes": 0,
-          "accuracy": 0.47058823529411764,
-          "units": -6.836349291442523,
-          "roi": -0.10053454840356651
+          "accuracy": 0.4782608695652174,
+          "units": -5.966784074051218,
+          "roi": -0.08647513150798866
         },
         {
           "dimension": "Model vs break-even",
           "label": "Above",
-          "forecasts": 211,
-          "settled": 206,
+          "forecasts": 217,
+          "settled": 209,
           "wins": 105,
-          "losses": 101,
+          "losses": 104,
           "pushes": 0,
-          "accuracy": 0.5097087378640777,
-          "units": -5.383927662207144,
-          "roi": -0.026135571175762835
+          "accuracy": 0.5023923444976076,
+          "units": -8.383927662207144,
+          "roi": -0.04011448642204375
         },
         {
           "dimension": "Model vs break-even",
           "label": "Below",
-          "forecasts": 31,
-          "settled": 30,
-          "wins": 16,
+          "forecasts": 32,
+          "settled": 31,
+          "wins": 17,
           "losses": 14,
           "pushes": 0,
-          "accuracy": 0.5333333333333333,
-          "units": 0.2067387317917585,
-          "roi": 0.006891291059725284
+          "accuracy": 0.5483870967741935,
+          "units": 1.0763039491830628,
+          "roi": 0.0347194822317117
         },
         {
           "dimension": "Venue",
           "label": "Away",
-          "forecasts": 92,
-          "settled": 89,
+          "forecasts": 94,
+          "settled": 90,
           "wins": 51,
-          "losses": 38,
+          "losses": 39,
           "pushes": 0,
-          "accuracy": 0.5730337078651685,
-          "units": 8.420810039010501,
-          "roi": 0.09461584313494945
+          "accuracy": 0.5666666666666667,
+          "units": 7.4208100390105,
+          "roi": 0.08245344487789444
         },
         {
           "dimension": "Venue",
           "label": "Home",
-          "forecasts": 150,
-          "settled": 147,
-          "wins": 70,
-          "losses": 77,
+          "forecasts": 155,
+          "settled": 150,
+          "wins": 71,
+          "losses": 79,
           "pushes": 0,
-          "accuracy": 0.47619047619047616,
-          "units": -13.597998969425886,
-          "roi": -0.09250339434983595
+          "accuracy": 0.47333333333333333,
+          "units": -14.728433752034583,
+          "roi": -0.09818955834689722
         }
       ]
     },
@@ -207541,65 +210213,65 @@
       "market": "spreads",
       "book": "fanduel",
       "model": {
-        "settled": 236,
+        "settled": 240,
         "wins": 126,
-        "losses": 110,
+        "losses": 114,
         "pushes": 0,
-        "accuracy": 0.5338983050847458,
-        "units": 4.216250716396342,
-        "roi": 0.017865469137272636
+        "accuracy": 0.525,
+        "units": 0.21625071639634197,
+        "roi": 0.0009010446516514249
       },
       "matched_model": {
-        "settled": 225,
+        "settled": 229,
         "wins": 121,
-        "losses": 104,
-        "pushes": 0,
-        "accuracy": 0.5377777777777778,
-        "units": 5.698929745986127,
-        "roi": 0.02532857664882723
-      },
-      "market_reference": {
-        "settled": 225,
-        "wins": 117,
         "losses": 108,
         "pushes": 0,
-        "accuracy": 0.52,
-        "units": -4.718496180156967,
-        "roi": -0.020971094134030963
+        "accuracy": 0.5283842794759825,
+        "units": 1.6989297459861268,
+        "roi": 0.007418907187712344
+      },
+      "market_reference": {
+        "settled": 229,
+        "wins": 119,
+        "losses": 110,
+        "pushes": 0,
+        "accuracy": 0.519650655021834,
+        "units": -4.939840053674753,
+        "roi": -0.02157135394617796
       },
       "confidence": [
         {
           "low": 0,
           "high": 0.55,
-          "settled": 71,
+          "settled": 72,
           "wins": 39,
-          "losses": 32,
+          "losses": 33,
           "pushes": 0,
-          "accuracy": 0.5492957746478874,
-          "units": 3.0658471374311627,
-          "roi": 0.04318094559762201
+          "accuracy": 0.5416666666666666,
+          "units": 2.0658471374311627,
+          "roi": 0.028692321353210593
         },
         {
           "low": 0.55,
           "high": 0.6,
-          "settled": 65,
+          "settled": 66,
           "wins": 36,
-          "losses": 29,
+          "losses": 30,
           "pushes": 0,
-          "accuracy": 0.5538461538461539,
-          "units": 3.6305734491351527,
-          "roi": 0.05585497614054081
+          "accuracy": 0.5454545454545454,
+          "units": 2.6305734491351527,
+          "roi": 0.039857173471744736
         },
         {
           "low": 0.6,
           "high": 0.7,
-          "settled": 70,
+          "settled": 72,
           "wins": 36,
-          "losses": 34,
+          "losses": 36,
           "pushes": 0,
-          "accuracy": 0.5142857142857142,
-          "units": -1.0646321161204457,
-          "roi": -0.015209030230292082
+          "accuracy": 0.5,
+          "units": -3.0646321161204457,
+          "roi": -0.042564334946117305
         },
         {
           "low": 0.7,
@@ -207628,14 +210300,14 @@
         {
           "dimension": "Challenger direction",
           "label": "All agree",
-          "forecasts": 206,
-          "settled": 201,
+          "forecasts": 213,
+          "settled": 204,
           "wins": 108,
-          "losses": 93,
+          "losses": 96,
           "pushes": 0,
-          "accuracy": 0.5373134328358209,
-          "units": 5.162442044987878,
-          "roi": 0.025683791268596406
+          "accuracy": 0.5294117647058824,
+          "units": 2.162442044987878,
+          "roi": 0.010600206102881754
         },
         {
           "dimension": "Challenger direction",
@@ -207653,13 +210325,13 @@
           "dimension": "Challenger direction",
           "label": "Mixed or tied",
           "forecasts": 21,
-          "settled": 19,
+          "settled": 20,
           "wins": 8,
-          "losses": 11,
+          "losses": 12,
           "pushes": 0,
-          "accuracy": 0.42105263157894735,
-          "units": -3.955614777212342,
-          "roi": -0.20819025143222852
+          "accuracy": 0.4,
+          "units": -4.955614777212341,
+          "roi": -0.24778073886061708
         },
         {
           "dimension": "Challenger direction",
@@ -207676,7 +210348,7 @@
         {
           "dimension": "Market side",
           "label": "Giving points",
-          "forecasts": 82,
+          "forecasts": 84,
           "settled": 81,
           "wins": 42,
           "losses": 39,
@@ -207688,50 +210360,50 @@
         {
           "dimension": "Market side",
           "label": "Receiving points",
-          "forecasts": 161,
-          "settled": 155,
+          "forecasts": 166,
+          "settled": 159,
           "wins": 84,
-          "losses": 71,
+          "losses": 75,
           "pushes": 0,
-          "accuracy": 0.5419354838709678,
-          "units": 5.212515194367723,
-          "roi": 0.03362913028624337
+          "accuracy": 0.5283018867924528,
+          "units": 1.2125151943677228,
+          "roi": 0.007625881725583162
         },
         {
           "dimension": "Model minus no-vig market",
           "label": "0\u2013<5 pp",
-          "forecasts": 65,
-          "settled": 63,
+          "forecasts": 67,
+          "settled": 64,
           "wins": 36,
-          "losses": 27,
+          "losses": 28,
           "pushes": 0,
-          "accuracy": 0.5714285714285714,
-          "units": 5.420683596635792,
-          "roi": 0.0860425967719967
+          "accuracy": 0.5625,
+          "units": 4.420683596635792,
+          "roi": 0.06907318119743425
         },
         {
           "dimension": "Model minus no-vig market",
           "label": "10+ pp",
-          "forecasts": 103,
-          "settled": 100,
+          "forecasts": 108,
+          "settled": 102,
           "wins": 51,
-          "losses": 49,
+          "losses": 51,
           "pushes": 0,
-          "accuracy": 0.51,
-          "units": -2.297407717068837,
-          "roi": -0.02297407717068837
+          "accuracy": 0.5,
+          "units": -4.297407717068837,
+          "roi": -0.042131448206557225
         },
         {
           "dimension": "Model minus no-vig market",
           "label": "5\u2013<10 pp",
           "forecasts": 67,
-          "settled": 65,
+          "settled": 66,
           "wins": 33,
-          "losses": 32,
+          "losses": 33,
           "pushes": 0,
-          "accuracy": 0.5076923076923077,
-          "units": -2.1023088772457785,
-          "roi": -0.0323432134960889
+          "accuracy": 0.5,
+          "units": -3.1023088772457785,
+          "roi": -0.047004679958269374
         },
         {
           "dimension": "Model minus no-vig market",
@@ -207749,30 +210421,30 @@
           "dimension": "Model probability",
           "label": "55\u201359%",
           "forecasts": 66,
-          "settled": 65,
+          "settled": 66,
           "wins": 36,
-          "losses": 29,
+          "losses": 30,
           "pushes": 0,
-          "accuracy": 0.5538461538461539,
-          "units": 3.6305734491351527,
-          "roi": 0.05585497614054081
+          "accuracy": 0.5454545454545454,
+          "units": 2.6305734491351527,
+          "roi": 0.039857173471744736
         },
         {
           "dimension": "Model probability",
           "label": "60\u201369%",
-          "forecasts": 73,
-          "settled": 70,
+          "forecasts": 76,
+          "settled": 72,
           "wins": 36,
-          "losses": 34,
+          "losses": 36,
           "pushes": 0,
-          "accuracy": 0.5142857142857142,
-          "units": -1.0646321161204457,
-          "roi": -0.015209030230292082
+          "accuracy": 0.5,
+          "units": -3.0646321161204457,
+          "roi": -0.042564334946117305
         },
         {
           "dimension": "Model probability",
           "label": "70\u201379%",
-          "forecasts": 28,
+          "forecasts": 30,
           "settled": 28,
           "wins": 14,
           "losses": 14,
@@ -207796,31 +210468,31 @@
         {
           "dimension": "Model probability",
           "label": "Below 55%",
-          "forecasts": 73,
-          "settled": 71,
+          "forecasts": 75,
+          "settled": 72,
           "wins": 39,
-          "losses": 32,
+          "losses": 33,
           "pushes": 0,
-          "accuracy": 0.5492957746478874,
-          "units": 3.0658471374311627,
-          "roi": 0.04318094559762201
+          "accuracy": 0.5416666666666666,
+          "units": 2.0658471374311627,
+          "roi": 0.028692321353210593
         },
         {
           "dimension": "Model vs break-even",
           "label": "Above",
-          "forecasts": 212,
-          "settled": 206,
+          "forecasts": 218,
+          "settled": 210,
           "wins": 107,
-          "losses": 99,
+          "losses": 103,
           "pushes": 0,
-          "accuracy": 0.5194174757281553,
-          "units": -1.598336433666721,
-          "roi": -0.007758914726537481
+          "accuracy": 0.5095238095238095,
+          "units": -5.598336433666721,
+          "roi": -0.02665874492222248
         },
         {
           "dimension": "Model vs break-even",
           "label": "Below",
-          "forecasts": 31,
+          "forecasts": 32,
           "settled": 30,
           "wins": 19,
           "losses": 11,
@@ -207832,35 +210504,35 @@
         {
           "dimension": "Venue",
           "label": "Away",
-          "forecasts": 92,
-          "settled": 88,
+          "forecasts": 93,
+          "settled": 90,
           "wins": 53,
-          "losses": 35,
+          "losses": 37,
           "pushes": 0,
-          "accuracy": 0.6022727272727273,
-          "units": 12.785956737962007,
-          "roi": 0.14529496293138644
+          "accuracy": 0.5888888888888889,
+          "units": 10.785956737962007,
+          "roi": 0.11984396375513341
         },
         {
           "dimension": "Venue",
           "label": "Home",
-          "forecasts": 151,
-          "settled": 148,
+          "forecasts": 157,
+          "settled": 150,
           "wins": 73,
-          "losses": 75,
+          "losses": 77,
           "pushes": 0,
-          "accuracy": 0.49324324324324326,
-          "units": -8.569706021565665,
-          "roi": -0.05790341906463287
+          "accuracy": 0.4866666666666667,
+          "units": -10.569706021565665,
+          "roi": -0.07046470681043776
         }
       ],
       "paired_brier": {
-        "scored": 225,
+        "scored": 229,
         "excluded_pushes": 0,
         "unmatched_settled": 11,
-        "model_brier": 0.2625854442886045,
-        "market_brier": 0.25012615054001774,
-        "improvement": -0.01245929374858673
+        "model_brier": 0.2644224538295939,
+        "market_brier": 0.2501343015757904,
+        "improvement": -0.014288152253803477
       }
     },
     {
@@ -209066,43 +211738,43 @@
       "market": "h2h",
       "book": "draftkings",
       "model": {
-        "settled": 234,
-        "wins": 134,
-        "losses": 100,
+        "settled": 239,
+        "wins": 136,
+        "losses": 103,
         "pushes": 0,
-        "accuracy": 0.5726495726495726,
-        "units": -18.241536135258993,
-        "roi": -0.07795528262931194
+        "accuracy": 0.5690376569037657,
+        "units": -19.67070280192566,
+        "roi": -0.08230419582395673
       },
       "matched_model": {
-        "settled": 219,
-        "wins": 130,
-        "losses": 89,
+        "settled": 224,
+        "wins": 132,
+        "losses": 92,
         "pushes": 0,
-        "accuracy": 0.593607305936073,
-        "units": -10.048034220666217,
-        "roi": -0.04588143479756263
+        "accuracy": 0.5892857142857143,
+        "units": -11.477200887332884,
+        "roi": -0.051237503961307516
       },
       "market_reference": {
-        "settled": 219,
-        "wins": 142,
-        "losses": 77,
+        "settled": 224,
+        "wins": 144,
+        "losses": 80,
         "pushes": 0,
-        "accuracy": 0.6484018264840182,
-        "units": 9.561688607058896,
-        "roi": 0.043660678571045185
+        "accuracy": 0.6428571428571429,
+        "units": 7.975379083249372,
+        "roi": 0.03560437090736327
       },
       "confidence": [
         {
           "low": 0,
           "high": 0.55,
-          "settled": 58,
-          "wins": 26,
-          "losses": 32,
+          "settled": 63,
+          "wins": 28,
+          "losses": 35,
           "pushes": 0,
-          "accuracy": 0.4482758620689655,
-          "units": -11.28979098305748,
-          "roi": -0.19465156867340483
+          "accuracy": 0.4444444444444444,
+          "units": -12.718957649724148,
+          "roi": -0.20188821666228807
         },
         {
           "low": 0.55,
@@ -209154,13 +211826,13 @@
           "dimension": "Challenger direction",
           "label": "All agree",
           "forecasts": 193,
-          "settled": 180,
-          "wins": 111,
-          "losses": 69,
+          "settled": 183,
+          "wins": 113,
+          "losses": 70,
           "pushes": 0,
-          "accuracy": 0.6166666666666667,
-          "units": -5.25380059048693,
-          "roi": -0.02918778105826072
+          "accuracy": 0.6174863387978142,
+          "units": -4.682967257153597,
+          "roi": -0.025589985011768287
         },
         {
           "dimension": "Challenger direction",
@@ -209178,13 +211850,13 @@
           "dimension": "Challenger direction",
           "label": "Mixed or tied",
           "forecasts": 42,
-          "settled": 37,
+          "settled": 39,
           "wins": 19,
-          "losses": 18,
+          "losses": 20,
           "pushes": 0,
-          "accuracy": 0.5135135135135135,
-          "units": -2.7942336301792876,
-          "roi": -0.07551982784268345
+          "accuracy": 0.48717948717948717,
+          "units": -4.794233630179288,
+          "roi": -0.12292906744049456
         },
         {
           "dimension": "Challenger direction",
@@ -209214,37 +211886,37 @@
           "dimension": "Market side",
           "label": "Favorite",
           "forecasts": 218,
-          "settled": 204,
-          "wins": 125,
-          "losses": 79,
+          "settled": 207,
+          "wins": 126,
+          "losses": 81,
           "pushes": 0,
-          "accuracy": 0.6127450980392157,
-          "units": -6.824859848582708,
-          "roi": -0.03345519533618974
+          "accuracy": 0.6086956521739131,
+          "units": -8.304026515249374,
+          "roi": -0.040116070121977654
         },
         {
           "dimension": "Market side",
           "label": "Underdog",
           "forecasts": 32,
-          "settled": 28,
-          "wins": 8,
-          "losses": 20,
+          "settled": 30,
+          "wins": 9,
+          "losses": 21,
           "pushes": 0,
-          "accuracy": 0.2857142857142857,
-          "units": -11.325767195767195,
-          "roi": -0.4044916855631141
+          "accuracy": 0.3,
+          "units": -11.275767195767196,
+          "roi": -0.3758589065255732
         },
         {
           "dimension": "Model minus no-vig market",
           "label": "0\u2013<5 pp",
           "forecasts": 69,
-          "settled": 65,
+          "settled": 66,
           "wins": 37,
-          "losses": 28,
+          "losses": 29,
           "pushes": 0,
-          "accuracy": 0.5692307692307692,
-          "units": -4.793800681130658,
-          "roi": -0.07375077970970242
+          "accuracy": 0.5606060606060606,
+          "units": -5.793800681130658,
+          "roi": -0.08778485880500997
         },
         {
           "dimension": "Model minus no-vig market",
@@ -209262,25 +211934,25 @@
           "dimension": "Model minus no-vig market",
           "label": "5\u2013<10 pp",
           "forecasts": 62,
-          "settled": 61,
-          "wins": 32,
+          "settled": 62,
+          "wins": 33,
           "losses": 29,
           "pushes": 0,
-          "accuracy": 0.5245901639344263,
-          "units": -7.4139744808584185,
-          "roi": -0.12154056525997407
+          "accuracy": 0.532258064516129,
+          "units": -6.363974480858419,
+          "roi": -0.10264474969126482
         },
         {
           "dimension": "Model minus no-vig market",
           "label": "Below market",
           "forecasts": 99,
-          "settled": 88,
-          "wins": 58,
-          "losses": 30,
+          "settled": 91,
+          "wins": 59,
+          "losses": 32,
           "pushes": 0,
-          "accuracy": 0.6590909090909091,
-          "units": 0.951907488370821,
-          "roi": 0.01081713054966842
+          "accuracy": 0.6483516483516484,
+          "units": -0.5272591782958456,
+          "roi": -0.005794056904349951
         },
         {
           "dimension": "Model probability",
@@ -209334,61 +212006,61 @@
           "dimension": "Model probability",
           "label": "Below 55%",
           "forecasts": 68,
-          "settled": 58,
-          "wins": 26,
-          "losses": 32,
+          "settled": 63,
+          "wins": 28,
+          "losses": 35,
           "pushes": 0,
-          "accuracy": 0.4482758620689655,
-          "units": -11.28979098305748,
-          "roi": -0.19465156867340483
+          "accuracy": 0.4444444444444444,
+          "units": -12.718957649724148,
+          "roi": -0.20188821666228807
         },
         {
           "dimension": "Model vs break-even",
           "label": "Above",
           "forecasts": 116,
-          "settled": 112,
-          "wins": 57,
+          "settled": 113,
+          "wins": 58,
           "losses": 55,
           "pushes": 0,
-          "accuracy": 0.5089285714285714,
-          "units": -16.346588548749544,
-          "roi": -0.14595168347097806
+          "accuracy": 0.5132743362831859,
+          "units": -15.296588548749543,
+          "roi": -0.13536804025442073
         },
         {
           "dimension": "Model vs break-even",
           "label": "Below",
           "forecasts": 136,
-          "settled": 122,
-          "wins": 77,
-          "losses": 45,
+          "settled": 126,
+          "wins": 78,
+          "losses": 48,
           "pushes": 0,
-          "accuracy": 0.6311475409836066,
-          "units": -1.8949475865094518,
-          "roi": -0.015532357266470917
+          "accuracy": 0.6190476190476191,
+          "units": -4.374114253176119,
+          "roi": -0.03471519248552475
         },
         {
           "dimension": "Venue",
           "label": "Away",
           "forecasts": 86,
-          "settled": 79,
-          "wins": 44,
-          "losses": 35,
+          "settled": 82,
+          "wins": 45,
+          "losses": 37,
           "pushes": 0,
-          "accuracy": 0.5569620253164557,
-          "units": -6.368477754448024,
-          "roi": -0.0806136424613674
+          "accuracy": 0.5487804878048781,
+          "units": -7.847644421114691,
+          "roi": -0.09570298074530112
         },
         {
           "dimension": "Venue",
           "label": "Home",
           "forecasts": 166,
-          "settled": 155,
-          "wins": 90,
-          "losses": 65,
+          "settled": 157,
+          "wins": 91,
+          "losses": 66,
           "pushes": 0,
-          "accuracy": 0.5806451612903226,
-          "units": -11.87305838081097,
-          "roi": -0.07660037665039336
+          "accuracy": 0.5796178343949044,
+          "units": -11.82305838081097,
+          "roi": -0.0753061043363756
         }
       ]
     },
@@ -209397,43 +212069,43 @@
       "market": "h2h",
       "book": "fanduel",
       "model": {
-        "settled": 234,
-        "wins": 133,
-        "losses": 101,
+        "settled": 239,
+        "wins": 135,
+        "losses": 104,
         "pushes": 0,
-        "accuracy": 0.5683760683760684,
-        "units": -20.917226944227117,
-        "roi": -0.08938985873601332
+        "accuracy": 0.5648535564853556,
+        "units": -22.332782499782674,
+        "roi": -0.09344260460160114
       },
       "matched_model": {
-        "settled": 219,
-        "wins": 129,
-        "losses": 90,
+        "settled": 224,
+        "wins": 131,
+        "losses": 93,
         "pushes": 0,
-        "accuracy": 0.589041095890411,
-        "units": -12.672359906502937,
-        "roi": -0.05786465710731935
+        "accuracy": 0.5848214285714286,
+        "units": -14.087915462058492,
+        "roi": -0.06289247974133255
       },
       "market_reference": {
-        "settled": 219,
-        "wins": 139,
-        "losses": 80,
+        "settled": 224,
+        "wins": 140,
+        "losses": 84,
         "pushes": 0,
-        "accuracy": 0.634703196347032,
-        "units": 2.7471823862879434,
-        "roi": 0.012544211809533988
+        "accuracy": 0.625,
+        "units": -0.8083731692676119,
+        "roi": -0.0036088087913732675
       },
       "confidence": [
         {
           "low": 0,
           "high": 0.55,
-          "settled": 57,
-          "wins": 25,
-          "losses": 32,
+          "settled": 62,
+          "wins": 27,
+          "losses": 35,
           "pushes": 0,
-          "accuracy": 0.43859649122807015,
-          "units": -12.335801293263799,
-          "roi": -0.2164175665484877
+          "accuracy": 0.43548387096774194,
+          "units": -13.751356848819356,
+          "roi": -0.2217960782067638
         },
         {
           "low": 0.55,
@@ -209485,13 +212157,13 @@
           "dimension": "Challenger direction",
           "label": "All agree",
           "forecasts": 192,
-          "settled": 179,
-          "wins": 110,
-          "losses": 69,
+          "settled": 182,
+          "wins": 112,
+          "losses": 70,
           "pushes": 0,
-          "accuracy": 0.6145251396648045,
-          "units": -6.8163379782554845,
-          "roi": -0.03808010043718148
+          "accuracy": 0.6153846153846154,
+          "units": -6.23189353381104,
+          "roi": -0.03424117326269802
         },
         {
           "dimension": "Challenger direction",
@@ -209509,13 +212181,13 @@
           "dimension": "Challenger direction",
           "label": "Mixed or tied",
           "forecasts": 43,
-          "settled": 38,
+          "settled": 40,
           "wins": 19,
-          "losses": 19,
+          "losses": 21,
           "pushes": 0,
-          "accuracy": 0.5,
-          "units": -3.8560219282474524,
-          "roi": -0.1014742612696698
+          "accuracy": 0.475,
+          "units": -5.856021928247452,
+          "roi": -0.1464005482061863
         },
         {
           "dimension": "Challenger direction",
@@ -209533,49 +212205,49 @@
           "dimension": "Market side",
           "label": "Even",
           "forecasts": 4,
-          "settled": 3,
+          "settled": 4,
           "wins": 2,
-          "losses": 1,
+          "losses": 2,
           "pushes": 0,
-          "accuracy": 0.6666666666666666,
-          "units": 0.8181818181818181,
-          "roi": 0.2727272727272727
+          "accuracy": 0.5,
+          "units": -0.18181818181818188,
+          "roi": -0.04545454545454547
         },
         {
           "dimension": "Market side",
           "label": "Favorite",
           "forecasts": 218,
-          "settled": 204,
-          "wins": 123,
-          "losses": 81,
+          "settled": 207,
+          "wins": 124,
+          "losses": 83,
           "pushes": 0,
-          "accuracy": 0.6029411764705882,
-          "units": -11.480562824033585,
-          "roi": -0.056277268745262676
+          "accuracy": 0.5990338164251208,
+          "units": -13.03611837958914,
+          "roi": -0.06297641729270116
         },
         {
           "dimension": "Market side",
           "label": "Underdog",
           "forecasts": 30,
-          "settled": 27,
-          "wins": 8,
+          "settled": 28,
+          "wins": 9,
           "losses": 19,
           "pushes": 0,
-          "accuracy": 0.2962962962962963,
-          "units": -10.25484593837535,
-          "roi": -0.37980910882871666
+          "accuracy": 0.32142857142857145,
+          "units": -9.11484593837535,
+          "roi": -0.3255302120848339
         },
         {
           "dimension": "Model minus no-vig market",
           "label": "0\u2013<5 pp",
           "forecasts": 67,
-          "settled": 64,
+          "settled": 65,
           "wins": 39,
-          "losses": 25,
+          "losses": 26,
           "pushes": 0,
-          "accuracy": 0.609375,
-          "units": -1.9619115029233052,
-          "roi": -0.030654867233176643
+          "accuracy": 0.6,
+          "units": -2.961911502923305,
+          "roi": -0.045567869275743154
         },
         {
           "dimension": "Model minus no-vig market",
@@ -209593,25 +212265,25 @@
           "dimension": "Model minus no-vig market",
           "label": "5\u2013<10 pp",
           "forecasts": 60,
-          "settled": 57,
-          "wins": 26,
+          "settled": 58,
+          "wins": 27,
           "losses": 31,
           "pushes": 0,
-          "accuracy": 0.45614035087719296,
-          "units": -12.16197174534169,
-          "roi": -0.21336792535687177
+          "accuracy": 0.46551724137931033,
+          "units": -11.02197174534169,
+          "roi": -0.19003399560933948
         },
         {
           "dimension": "Model minus no-vig market",
           "label": "Below market",
           "forecasts": 98,
-          "settled": 87,
-          "wins": 57,
-          "losses": 30,
+          "settled": 90,
+          "wins": 58,
+          "losses": 32,
           "pushes": 0,
-          "accuracy": 0.6551724137931034,
-          "units": -0.33014692065380075,
-          "roi": -0.003794792191422997
+          "accuracy": 0.6444444444444445,
+          "units": -1.8857024762093564,
+          "roi": -0.020952249735659515
         },
         {
           "dimension": "Model probability",
@@ -209665,70 +212337,70 @@
           "dimension": "Model probability",
           "label": "Below 55%",
           "forecasts": 67,
-          "settled": 57,
-          "wins": 25,
-          "losses": 32,
+          "settled": 62,
+          "wins": 27,
+          "losses": 35,
           "pushes": 0,
-          "accuracy": 0.43859649122807015,
-          "units": -12.335801293263799,
-          "roi": -0.2164175665484877
+          "accuracy": 0.43548387096774194,
+          "units": -13.751356848819356,
+          "roi": -0.2217960782067638
         },
         {
           "dimension": "Model vs break-even",
           "label": "Above",
           "forecasts": 114,
-          "settled": 109,
-          "wins": 52,
+          "settled": 110,
+          "wins": 53,
           "losses": 57,
           "pushes": 0,
-          "accuracy": 0.47706422018348627,
-          "units": -20.716903944046408,
-          "roi": -0.19006333893620558
+          "accuracy": 0.4818181818181818,
+          "units": -19.576903944046407,
+          "roi": -0.17797185403678553
         },
         {
           "dimension": "Model vs break-even",
           "label": "Below",
           "forecasts": 138,
-          "settled": 125,
-          "wins": 81,
-          "losses": 44,
+          "settled": 129,
+          "wins": 82,
+          "losses": 47,
           "pushes": 0,
-          "accuracy": 0.648,
-          "units": -0.20032300018070917,
-          "roi": -0.0016025840014456734
+          "accuracy": 0.6356589147286822,
+          "units": -2.7558785557362646,
+          "roi": -0.021363399656870268
         },
         {
           "dimension": "Venue",
           "label": "Away",
           "forecasts": 87,
-          "settled": 80,
-          "wins": 44,
-          "losses": 36,
+          "settled": 83,
+          "wins": 45,
+          "losses": 38,
           "pushes": 0,
-          "accuracy": 0.55,
-          "units": -7.6184966970604515,
-          "roi": -0.09523120871325565
+          "accuracy": 0.5421686746987951,
+          "units": -9.174052252616008,
+          "roi": -0.11053075003151816
         },
         {
           "dimension": "Venue",
           "label": "Home",
           "forecasts": 165,
-          "settled": 154,
-          "wins": 89,
-          "losses": 65,
+          "settled": 156,
+          "wins": 90,
+          "losses": 66,
           "pushes": 0,
-          "accuracy": 0.577922077922078,
-          "units": -13.298730247166665,
-          "roi": -0.08635539121536795
+          "accuracy": 0.5769230769230769,
+          "units": -13.158730247166666,
+          "roi": -0.08435083491773504
         }
       ],
       "paired_brier": {
-        "scored": 219,
+        "scored": 224,
         "excluded_pushes": 0,
         "unmatched_settled": 15,
-        "model_brier": 0.23769794216723744,
-        "market_brier": 0.22627460618195888,
-        "improvement": -0.01142333598527856
+        "model_brier": 0.23815162144123217,
+        "market_brier": 0.22724564283743748,
+        "improvement": -0.010905978603794692
       }
     },
     {
@@ -209736,31 +212408,31 @@
       "market": "spreads",
       "book": "draftkings",
       "model": {
-        "settled": 234,
-        "wins": 146,
-        "losses": 88,
+        "settled": 239,
+        "wins": 150,
+        "losses": 89,
         "pushes": 0,
-        "accuracy": 0.6239316239316239,
-        "units": -7.462185813485555,
-        "roi": -0.03188968296361348
+        "accuracy": 0.6276150627615062,
+        "units": -6.629980709221627,
+        "roi": -0.027740505059504716
       },
       "matched_model": {
-        "settled": 219,
-        "wins": 134,
-        "losses": 85,
-        "pushes": 0,
-        "accuracy": 0.6118721461187214,
-        "units": -10.543609750625947,
-        "roi": -0.048144336760849074
-      },
-      "market_reference": {
-        "settled": 219,
-        "wins": 133,
+        "settled": 224,
+        "wins": 138,
         "losses": 86,
         "pushes": 0,
-        "accuracy": 0.6073059360730594,
-        "units": -15.164292734446187,
-        "roi": -0.06924334581938899
+        "accuracy": 0.6160714285714286,
+        "units": -9.71140464636202,
+        "roi": -0.043354485028401876
+      },
+      "market_reference": {
+        "settled": 224,
+        "wins": 137,
+        "losses": 87,
+        "pushes": 0,
+        "accuracy": 0.6116071428571429,
+        "units": -14.332087630182258,
+        "roi": -0.06398253406331365
       },
       "confidence": [
         {
@@ -209788,24 +212460,24 @@
         {
           "low": 0.6,
           "high": 0.7,
-          "settled": 101,
-          "wins": 59,
-          "losses": 42,
+          "settled": 104,
+          "wins": 61,
+          "losses": 43,
           "pushes": 0,
-          "accuracy": 0.5841584158415841,
-          "units": -11.926298829421725,
-          "roi": -0.11808216662793787
+          "accuracy": 0.5865384615384616,
+          "units": -11.884632162755059,
+          "roi": -0.11427530925726018
         },
         {
           "low": 0.7,
           "high": 0.8,
-          "settled": 52,
-          "wins": 37,
+          "settled": 54,
+          "wins": 39,
           "losses": 15,
           "pushes": 0,
-          "accuracy": 0.7115384615384616,
-          "units": 2.381837424264642,
-          "roi": 0.045804565851243116
+          "accuracy": 0.7222222222222222,
+          "units": 3.1723758618619033,
+          "roi": 0.0587477011455908
         },
         {
           "low": 0.8,
@@ -209824,13 +212496,13 @@
           "dimension": "Challenger direction",
           "label": "All agree",
           "forecasts": 215,
-          "settled": 198,
-          "wins": 124,
-          "losses": 74,
+          "settled": 203,
+          "wins": 128,
+          "losses": 75,
           "pushes": 0,
-          "accuracy": 0.6262626262626263,
-          "units": -9.592557015286623,
-          "roi": -0.04844725765296274
+          "accuracy": 0.6305418719211823,
+          "units": -8.760351911022696,
+          "roi": -0.04315444291144185
         },
         {
           "dimension": "Challenger direction",
@@ -209884,49 +212556,49 @@
           "dimension": "Market side",
           "label": "Receiving points",
           "forecasts": 230,
-          "settled": 213,
-          "wins": 136,
-          "losses": 77,
+          "settled": 218,
+          "wins": 140,
+          "losses": 78,
           "pushes": 0,
-          "accuracy": 0.6384976525821596,
-          "units": -6.51113307814623,
-          "roi": -0.03056869989740014
+          "accuracy": 0.6422018348623854,
+          "units": -5.678927973882303,
+          "roi": -0.02605012832056102
         },
         {
           "dimension": "Model minus no-vig market",
           "label": "0\u2013<5 pp",
           "forecasts": 78,
-          "settled": 73,
-          "wins": 46,
+          "settled": 74,
+          "wins": 47,
           "losses": 27,
           "pushes": 0,
-          "accuracy": 0.6301369863013698,
-          "units": -2.5879117645282035,
-          "roi": -0.035450846089427446
+          "accuracy": 0.6351351351351351,
+          "units": -2.2175413941578332,
+          "roi": -0.029966775596727478
         },
         {
           "dimension": "Model minus no-vig market",
           "label": "10+ pp",
           "forecasts": 43,
-          "settled": 38,
+          "settled": 39,
           "wins": 20,
-          "losses": 18,
+          "losses": 19,
           "pushes": 0,
-          "accuracy": 0.5263157894736842,
-          "units": -5.4675513065545305,
-          "roi": -0.14388292911985606
+          "accuracy": 0.5128205128205128,
+          "units": -6.4675513065545305,
+          "roi": -0.1658346488860136
         },
         {
           "dimension": "Model minus no-vig market",
           "label": "5\u2013<10 pp",
           "forecasts": 61,
-          "settled": 55,
-          "wins": 33,
+          "settled": 58,
+          "wins": 36,
           "losses": 22,
           "pushes": 0,
-          "accuracy": 0.6,
-          "units": -2.560372568902066,
-          "roi": -0.04655222852549211
+          "accuracy": 0.6206896551724138,
+          "units": -1.0985378350085087,
+          "roi": -0.018940307500146702
         },
         {
           "dimension": "Model minus no-vig market",
@@ -209956,25 +212628,25 @@
           "dimension": "Model probability",
           "label": "60\u201369%",
           "forecasts": 108,
-          "settled": 101,
-          "wins": 59,
-          "losses": 42,
+          "settled": 104,
+          "wins": 61,
+          "losses": 43,
           "pushes": 0,
-          "accuracy": 0.5841584158415841,
-          "units": -11.926298829421725,
-          "roi": -0.11808216662793787
+          "accuracy": 0.5865384615384616,
+          "units": -11.884632162755059,
+          "roi": -0.11427530925726018
         },
         {
           "dimension": "Model probability",
           "label": "70\u201379%",
           "forecasts": 59,
-          "settled": 52,
-          "wins": 37,
+          "settled": 54,
+          "wins": 39,
           "losses": 15,
           "pushes": 0,
-          "accuracy": 0.7115384615384616,
-          "units": 2.381837424264642,
-          "roi": 0.045804565851243116
+          "accuracy": 0.7222222222222222,
+          "units": 3.1723758618619033,
+          "roi": 0.0587477011455908
         },
         {
           "dimension": "Model probability",
@@ -210004,49 +212676,49 @@
           "dimension": "Model vs break-even",
           "label": "Above",
           "forecasts": 141,
-          "settled": 127,
-          "wins": 77,
-          "losses": 50,
+          "settled": 131,
+          "wins": 80,
+          "losses": 51,
           "pushes": 0,
-          "accuracy": 0.6062992125984252,
-          "units": -4.53687448548931,
-          "roi": -0.03572342114558512
+          "accuracy": 0.6106870229007634,
+          "units": -4.075039751595752,
+          "roi": -0.031107173676303453
         },
         {
           "dimension": "Model vs break-even",
           "label": "Below",
           "forecasts": 111,
-          "settled": 107,
-          "wins": 69,
+          "settled": 108,
+          "wins": 70,
           "losses": 38,
           "pushes": 0,
-          "accuracy": 0.6448598130841121,
-          "units": -2.925311327996245,
-          "roi": -0.027339358205572383
+          "accuracy": 0.6481481481481481,
+          "units": -2.554940957625875,
+          "roi": -0.0236568607187581
         },
         {
           "dimension": "Venue",
           "label": "Away",
           "forecasts": 139,
-          "settled": 130,
-          "wins": 86,
+          "settled": 131,
+          "wins": 87,
           "losses": 44,
           "pushes": 0,
-          "accuracy": 0.6615384615384615,
-          "units": 2.0300211614625367,
-          "roi": 0.015615547395865667
+          "accuracy": 0.6641221374045801,
+          "units": 2.4003915318329074,
+          "roi": 0.018323599479640514
         },
         {
           "dimension": "Venue",
           "label": "Home",
           "forecasts": 113,
-          "settled": 104,
-          "wins": 60,
-          "losses": 44,
+          "settled": 108,
+          "wins": 63,
+          "losses": 45,
           "pushes": 0,
-          "accuracy": 0.5769230769230769,
-          "units": -9.492206974948092,
-          "roi": -0.09127122091296241
+          "accuracy": 0.5833333333333334,
+          "units": -9.030372241054534,
+          "roi": -0.08361455778754198
         }
       ]
     },
@@ -210055,31 +212727,31 @@
       "market": "spreads",
       "book": "fanduel",
       "model": {
-        "settled": 234,
-        "wins": 146,
-        "losses": 88,
+        "settled": 239,
+        "wins": 150,
+        "losses": 89,
         "pushes": 0,
-        "accuracy": 0.6239316239316239,
-        "units": -8.472296983593216,
-        "roi": -0.036206397365782975
+        "accuracy": 0.6276150627615062,
+        "units": -7.67438674155976,
+        "roi": -0.03211040477640067
       },
       "matched_model": {
-        "settled": 219,
-        "wins": 134,
-        "losses": 85,
+        "settled": 224,
+        "wins": 138,
+        "losses": 86,
         "pushes": 0,
-        "accuracy": 0.6118721461187214,
-        "units": -11.371867223828747,
-        "roi": -0.05192633435538241
+        "accuracy": 0.6160714285714286,
+        "units": -10.573956981795293,
+        "roi": -0.04720516509730042
       },
       "market_reference": {
-        "settled": 219,
-        "wins": 134,
-        "losses": 85,
+        "settled": 224,
+        "wins": 138,
+        "losses": 86,
         "pushes": 0,
-        "accuracy": 0.6118721461187214,
-        "units": -14.071942688194799,
-        "roi": -0.06425544606481644
+        "accuracy": 0.6160714285714286,
+        "units": -13.274032446161344,
+        "roi": -0.05925907342036314
       },
       "confidence": [
         {
@@ -210107,24 +212779,24 @@
         {
           "low": 0.6,
           "high": 0.7,
-          "settled": 103,
-          "wins": 61,
-          "losses": 42,
+          "settled": 106,
+          "wins": 63,
+          "losses": 43,
           "pushes": 0,
-          "accuracy": 0.5922330097087378,
-          "units": -11.336492308444138,
-          "roi": -0.11006303212081688
+          "accuracy": 0.5943396226415094,
+          "units": -11.327854097062023,
+          "roi": -0.10686654808549079
         },
         {
           "low": 0.7,
           "high": 0.8,
-          "settled": 51,
-          "wins": 37,
+          "settled": 53,
+          "wins": 39,
           "losses": 14,
           "pushes": 0,
-          "accuracy": 0.7254901960784313,
-          "units": 3.2678915790681975,
-          "roi": 0.06407630547192544
+          "accuracy": 0.7358490566037735,
+          "units": 4.057163609719538,
+          "roi": 0.0765502567871611
         },
         {
           "low": 0.8,
@@ -210143,13 +212815,13 @@
           "dimension": "Challenger direction",
           "label": "All agree",
           "forecasts": 215,
-          "settled": 198,
-          "wins": 124,
-          "losses": 74,
+          "settled": 203,
+          "wins": 128,
+          "losses": 75,
           "pushes": 0,
-          "accuracy": 0.6262626262626263,
-          "units": -10.183922999314063,
-          "roi": -0.05143395454199022
+          "accuracy": 0.6305418719211823,
+          "units": -9.386012757280609,
+          "roi": -0.04623651604571728
         },
         {
           "dimension": "Challenger direction",
@@ -210203,49 +212875,49 @@
           "dimension": "Market side",
           "label": "Receiving points",
           "forecasts": 230,
-          "settled": 213,
-          "wins": 136,
-          "losses": 77,
+          "settled": 218,
+          "wins": 140,
+          "losses": 78,
           "pushes": 0,
-          "accuracy": 0.6384976525821596,
-          "units": -7.284352759078533,
-          "roi": -0.03419883924450015
+          "accuracy": 0.6422018348623854,
+          "units": -6.486442517045077,
+          "roi": -0.02975432347268384
         },
         {
           "dimension": "Model minus no-vig market",
           "label": "0\u2013<5 pp",
           "forecasts": 75,
-          "settled": 71,
-          "wins": 45,
+          "settled": 72,
+          "wins": 46,
           "losses": 26,
           "pushes": 0,
-          "accuracy": 0.6338028169014085,
-          "units": -2.7218392694768268,
-          "roi": -0.038335764358828545
+          "accuracy": 0.6388888888888888,
+          "units": -2.37701168326993,
+          "roi": -0.03301405115652681
         },
         {
           "dimension": "Model minus no-vig market",
           "label": "10+ pp",
           "forecasts": 38,
-          "settled": 34,
+          "settled": 35,
           "wins": 18,
-          "losses": 16,
+          "losses": 17,
           "pushes": 0,
-          "accuracy": 0.5294117647058824,
-          "units": -4.560047794547982,
-          "roi": -0.134119052780823
+          "accuracy": 0.5142857142857142,
+          "units": -5.560047794547982,
+          "roi": -0.15885850841565663
         },
         {
           "dimension": "Model minus no-vig market",
           "label": "5\u2013<10 pp",
           "forecasts": 67,
-          "settled": 60,
-          "wins": 36,
+          "settled": 63,
+          "wins": 39,
           "losses": 24,
           "pushes": 0,
-          "accuracy": 0.6,
-          "units": -1.9607981439149758,
-          "roi": -0.032679969065249594
+          "accuracy": 0.6190476190476191,
+          "units": -0.5077154880884174,
+          "roi": -0.008058976001403451
         },
         {
           "dimension": "Model minus no-vig market",
@@ -210275,25 +212947,25 @@
           "dimension": "Model probability",
           "label": "60\u201369%",
           "forecasts": 110,
-          "settled": 103,
-          "wins": 61,
-          "losses": 42,
+          "settled": 106,
+          "wins": 63,
+          "losses": 43,
           "pushes": 0,
-          "accuracy": 0.5922330097087378,
-          "units": -11.336492308444138,
-          "roi": -0.11006303212081688
+          "accuracy": 0.5943396226415094,
+          "units": -11.327854097062023,
+          "roi": -0.10686654808549079
         },
         {
           "dimension": "Model probability",
           "label": "70\u201379%",
           "forecasts": 58,
-          "settled": 51,
-          "wins": 37,
+          "settled": 53,
+          "wins": 39,
           "losses": 14,
           "pushes": 0,
-          "accuracy": 0.7254901960784313,
-          "units": 3.2678915790681975,
-          "roi": 0.06407630547192544
+          "accuracy": 0.7358490566037735,
+          "units": 4.057163609719538,
+          "roi": 0.0765502567871611
         },
         {
           "dimension": "Model probability",
@@ -210323,13 +212995,13 @@
           "dimension": "Model vs break-even",
           "label": "Above",
           "forecasts": 132,
-          "settled": 118,
-          "wins": 71,
-          "losses": 47,
+          "settled": 123,
+          "wins": 75,
+          "losses": 48,
           "pushes": 0,
-          "accuracy": 0.6016949152542372,
-          "units": -4.615291026144307,
-          "roi": -0.03911263581478226
+          "accuracy": 0.6097560975609756,
+          "units": -3.8173807841108522,
+          "roi": -0.03103561613098254
         },
         {
           "dimension": "Model vs break-even",
@@ -210359,22 +213031,22 @@
           "dimension": "Venue",
           "label": "Home",
           "forecasts": 113,
-          "settled": 103,
-          "wins": 59,
-          "losses": 44,
+          "settled": 108,
+          "wins": 63,
+          "losses": 45,
           "pushes": 0,
-          "accuracy": 0.5728155339805825,
-          "units": -10.361543725905069,
-          "roi": -0.10059751190199095
+          "accuracy": 0.5833333333333334,
+          "units": -9.563633483871614,
+          "roi": -0.08855216188770013
         }
       ],
       "paired_brier": {
-        "scored": 219,
+        "scored": 224,
         "excluded_pushes": 0,
         "unmatched_settled": 15,
-        "model_brier": 0.23802413522214155,
-        "market_brier": 0.22985262292388584,
-        "improvement": -0.008171512298255718
+        "model_brier": 0.23627364264285267,
+        "market_brier": 0.22818497973972768,
+        "improvement": -0.008088662903124988
       }
     }
   ],
@@ -210383,49 +213055,49 @@
       "sport": "NBA",
       "market": "h2h",
       "book": "draftkings",
-      "settled": 236,
-      "observed": 126,
+      "settled": 240,
+      "observed": 130,
       "avg_points": null,
-      "comparable_prices": 126,
-      "avg_price_pp": -0.5197166062342131,
-      "positive_rate": 0.42857142857142855,
-      "avg_minutes_before_start": 177.310842689418
+      "comparable_prices": 130,
+      "avg_price_pp": -0.5460088464003924,
+      "positive_rate": 0.4230769230769231,
+      "avg_minutes_before_start": 176.3864677928205
     },
     {
       "sport": "NBA",
       "market": "h2h",
       "book": "fanduel",
-      "settled": 236,
-      "observed": 124,
+      "settled": 240,
+      "observed": 128,
       "avg_points": null,
-      "comparable_prices": 124,
-      "avg_price_pp": -0.2203008078445002,
-      "positive_rate": 0.46774193548387094,
-      "avg_minutes_before_start": 177.04308209462366
+      "comparable_prices": 128,
+      "avg_price_pp": -0.234469379703533,
+      "positive_rate": 0.4609375,
+      "avg_minutes_before_start": 176.11263135885417
     },
     {
       "sport": "NBA",
       "market": "spreads",
       "book": "draftkings",
-      "settled": 236,
-      "observed": 126,
-      "avg_points": -0.031746031746031744,
+      "settled": 240,
+      "observed": 130,
+      "avg_points": 0.0,
       "comparable_prices": 46,
       "avg_price_pp": -0.16110708690620876,
-      "positive_rate": 0.42063492063492064,
-      "avg_minutes_before_start": 177.310842689418
+      "positive_rate": 0.4307692307692308,
+      "avg_minutes_before_start": 176.3864677928205
     },
     {
       "sport": "NBA",
       "market": "spreads",
       "book": "fanduel",
-      "settled": 236,
-      "observed": 124,
-      "avg_points": -0.08870967741935484,
-      "comparable_prices": 60,
-      "avg_price_pp": -0.008236895686137835,
-      "positive_rate": 0.3870967741935484,
-      "avg_minutes_before_start": 177.04308209462366
+      "settled": 240,
+      "observed": 128,
+      "avg_points": -0.1015625,
+      "comparable_prices": 61,
+      "avg_price_pp": -0.030199423860237953,
+      "positive_rate": 0.3828125,
+      "avg_minutes_before_start": 176.11263135885417
     },
     {
       "sport": "NFL",
@@ -210479,49 +213151,49 @@
       "sport": "NHL",
       "market": "h2h",
       "book": "draftkings",
-      "settled": 234,
-      "observed": 165,
+      "settled": 239,
+      "observed": 170,
       "avg_points": null,
-      "comparable_prices": 165,
-      "avg_price_pp": -0.004363692479417736,
-      "positive_rate": 0.3151515151515151,
-      "avg_minutes_before_start": 358.62136646575755
+      "comparable_prices": 170,
+      "avg_price_pp": 0.018961975178420777,
+      "positive_rate": 0.31176470588235294,
+      "avg_minutes_before_start": 372.0103954168627
     },
     {
       "sport": "NHL",
       "market": "h2h",
       "book": "fanduel",
-      "settled": 234,
-      "observed": 166,
+      "settled": 239,
+      "observed": 171,
       "avg_points": null,
-      "comparable_prices": 166,
-      "avg_price_pp": -0.10695256042084846,
-      "positive_rate": 0.3674698795180723,
-      "avg_minutes_before_start": 356.82323229728917
+      "comparable_prices": 171,
+      "avg_price_pp": -0.08637881137262417,
+      "positive_rate": 0.3742690058479532,
+      "avg_minutes_before_start": 370.1865398559454
     },
     {
       "sport": "NHL",
       "market": "spreads",
       "book": "draftkings",
-      "settled": 234,
-      "observed": 165,
-      "avg_points": 0.10909090909090909,
-      "comparable_prices": 159,
-      "avg_price_pp": 0.0721305028476681,
-      "positive_rate": 0.32727272727272727,
-      "avg_minutes_before_start": 358.62136646575755
+      "settled": 239,
+      "observed": 170,
+      "avg_points": 0.10588235294117647,
+      "comparable_prices": 164,
+      "avg_price_pp": 0.06320612308415753,
+      "positive_rate": 0.3235294117647059,
+      "avg_minutes_before_start": 372.0103954168627
     },
     {
       "sport": "NHL",
       "market": "spreads",
       "book": "fanduel",
-      "settled": 234,
-      "observed": 166,
-      "avg_points": 0.09036144578313253,
-      "comparable_prices": 161,
-      "avg_price_pp": 0.010108017222589825,
-      "positive_rate": 0.42168674698795183,
-      "avg_minutes_before_start": 356.82323229728917
+      "settled": 239,
+      "observed": 171,
+      "avg_points": 0.08771929824561403,
+      "comparable_prices": 166,
+      "avg_price_pp": 0.013279785772686752,
+      "positive_rate": 0.42105263157894735,
+      "avg_minutes_before_start": 370.1865398559454
     }
   ]
 }
